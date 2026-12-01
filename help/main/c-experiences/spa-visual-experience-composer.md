@@ -134,7 +134,7 @@ Le VEC SPA ne prend pas en charge le ciblage automatique, mais les activités A/
 | --- | --- |
 | [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) | Oui |
 | [Audiences Experience Cloud](/help/main/c-integrating-target-with-mac/mmp.md) | Oui |
-| [Attributs du client](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank} | Oui |
+| [Attributs du client](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=fr){target=_blank} | Oui |
 | [Fragments d’expérience AEM](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) | Oui |
 
 ## Fonctionnalités prises en charge {#supported-features}

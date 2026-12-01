@@ -131,7 +131,7 @@ Les paramètres de **[!UICONTROL Diffusion de page]** configurent les règles qu
 
 ![Boîte de dialogue Options de diffusion de page](/help/main/c-experiences/assets/page-delivery.png)
 
-Avec les paramètres de **[!UICONTROL Diffusion de page]** affichés ci-dessus, une activité [!DNL Target] est qualifiée et exécutée lorsqu’un visiteur arrive directement sur `https://www.adobe.com` *ou* sur toute URL contenant `https://www.adobe.com/products`. Cette configuration fonctionne pour toute application multi-pages dans laquelle chaque interaction avec la page appelle un rechargement de page, car at.js récupère ensuite les activités qui remplissent les critères pour l’URL à laquelle l’utilisateur accède.
+Avec les paramètres de **[!UICONTROL Diffusion de page]** affichés ci-dessus, une activité [!DNL Target] est qualifiée et exécutée lorsqu’un visiteur arrive directement sur `https://www.adobe.com/fr` *ou* sur toute URL contenant `https://www.adobe.com/fr/products`. Cette configuration fonctionne pour toute application multi-pages dans laquelle chaque interaction avec la page appelle un rechargement de page, car at.js récupère ensuite les activités qui remplissent les critères pour l’URL à laquelle l’utilisateur accède.
 
 Les SPA fonctionnent différemment. Par conséquent, les paramètres de **[!UICONTROL Diffusion de page]** doivent être configurés de manière à permettre l’application de toutes les actions aux vues définies dans l’activité du VEC SPA.
 
