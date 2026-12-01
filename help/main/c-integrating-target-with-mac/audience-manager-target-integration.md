@@ -41,4 +41,4 @@ Pour plus d’informations, voir [Intégration [!DNL Audience Manager] à [!DNL 
 
 ## Vidéo : intégrer [!DNL Target] à [!DNL Adobe Audience Manager] (3:06) {#video}
 
->[!VIDEO](https://video.tv.adobe.com/v/35151)
+>[!VIDEO](https://video.tv.adobe.com/v/3421743?captions=fre_fr)

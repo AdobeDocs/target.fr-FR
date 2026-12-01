@@ -136,7 +136,7 @@ Cette vidéo explique comment utiliser [!DNL Analytics] comme source de créatio
 * Comment fonctionne A4T
 * Conditions préalables d’A4T
 
->[!VIDEO](https://video.tv.adobe.com/v/17384)
+>[!VIDEO](https://video.tv.adobe.com/v/3421725?captions=fre_fr)
 
 ### Intégration d’Analytics/d’Adobe Target (A4T) (40:33) ![Badge du tutoriel](/help/main/assets/tutorial.png)
 
