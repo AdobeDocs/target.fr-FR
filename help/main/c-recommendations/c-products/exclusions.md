@@ -103,6 +103,6 @@ Cette vidéo traite des sujets suivants :
 * Créer une collection
 * Créer une exclusion
 
->[!VIDEO](https://video.tv.adobe.com/v/27689)
+>[!VIDEO](https://video.tv.adobe.com/v/29332?captions=fre_fr)
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-exclusions.md}}

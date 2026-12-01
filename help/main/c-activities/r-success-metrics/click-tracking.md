@@ -152,6 +152,6 @@ Cette vidéo comporte des informations sur la création de mesures de suivi des 
 * Comprendre et créer les mesures **[!UICONTROL Conversion]**, **[!UICONTROL Chiffre d’affaires]** et **[!UICONTROL Engagement]**
 * Créer une mesure de suivi des clics
 
->[!VIDEO](https://video.tv.adobe.com/v/17380)
+>[!VIDEO](https://video.tv.adobe.com/v/3507817?captions=fre_fr)
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-click-tracking.md}}

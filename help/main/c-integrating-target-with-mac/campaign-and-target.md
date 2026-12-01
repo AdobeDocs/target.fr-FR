@@ -84,6 +84,6 @@ Pour plus d&#39;informations, consultez la documentation [!DNL Adobe Campaign].
 
 ## Vidéo : intégrer [!DNL Target] à [!DNL Campaign]
 
->[!VIDEO](https://video.tv.adobe.com/v/35149)
+>[!VIDEO](https://video.tv.adobe.com/v/3508008?captions=fre_fr)
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-campaign-and-target.md}}
