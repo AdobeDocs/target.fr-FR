@@ -2,7 +2,7 @@
 keywords: automated personalization;offres;cible;audience;règles de ciblage;ciblage
 description: Découvrez comment cibler des offres individuelles vers des audiences spécifiques à l’aide d’[!UICONTROL Automated Personalization] (AP).
 title: Comment Cibler Les Offres [!UICONTROL Automated Personalization] ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate

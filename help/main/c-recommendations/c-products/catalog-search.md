@@ -2,7 +2,7 @@
 keywords: recherche catalogue;catalogue;recherche;exclusion;collection;filtre;recommandations
 description: Découvrez comment utiliser la [!DNL Recommendations] [!UICONTROL recherche catalogue] pour localiser des produits ou du contenu, supprimer des éléments de votre catalogue, etc.
 title: Comment utiliser la [!DNL Recommendations] [!UICONTROL recherche catalogue] ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate

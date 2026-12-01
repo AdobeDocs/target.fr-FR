@@ -2,7 +2,7 @@
 keywords: conception personnalisée;velocity;décimale;virgule;personnaliser le concept
 description: Découvrez comment utiliser le langage de conception open-source [!DNL Velocity] pour personnaliser des conceptions de recommandations dans [!DNL Target] Recommandations.
 title: Personnalisation d’une conception à l’aide de Velocity
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
 role: Developer, User
 level: Intermediate, Experienced

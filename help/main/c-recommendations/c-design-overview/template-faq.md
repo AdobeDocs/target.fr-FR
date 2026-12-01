@@ -2,7 +2,7 @@
 keywords: recommandations;foire aux questions;faq
 description: Questions fréquentes (FAQ) sur les conceptions [!DNL Target Recommendations] et réponses.
 title: Questions fréquentes sur la conception
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
 role: Developer, User
 level: Intermediate, Experienced

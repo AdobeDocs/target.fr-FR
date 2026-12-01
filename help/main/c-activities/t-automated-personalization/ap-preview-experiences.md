@@ -2,7 +2,7 @@
 keywords: Automated Personalization;ap;prévisualisation;exclure l’expérience
 description: Découvrez comment prévisualiser chaque expérience dans une activité [!UICONTROL Automated Personalization] (AP) à l’aide du [!UICONTROL compositeur d’expérience visuelle] (VEC).
 title: Comment prévisualiser les expériences [!UICONTROL Automated Personalization] dans le VEC ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate

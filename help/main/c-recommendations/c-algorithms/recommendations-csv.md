@@ -2,7 +2,7 @@
 keywords: création de critères personnalisés;algorithmes;critères;critères de recommandations;csv;ftp;sftp;charger csv
 description: Découvrez comment télécharger un fichier CSV pour personnaliser les recommandations dans les Recommandations [!DNL Target] d’Adobe.
 title: Téléchargement de critères personnalisés
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Experienced

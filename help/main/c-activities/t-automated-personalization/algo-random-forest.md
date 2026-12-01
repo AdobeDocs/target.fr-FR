@@ -2,7 +2,7 @@
 keywords: forêt aléatoire;arborescence de décision;ap;Automated Personalization
 description: Découvrez comment [!DNL Adobe Target] utilise l’algorithme Forêt aléatoire dans les activités [!UICONTROL Automated Personalization] (AP) et [!UICONTROL Ciblage automatique].
 title: Comment [!DNL Target] utilise-t-il l'algorithme Forêt aléatoire ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Automated Personalization
 role: User
 level: Experienced
