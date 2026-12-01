@@ -1,7 +1,7 @@
 ---
 keywords: Audiences Experience Cloud, audiences
 description: Découvrez comment les audiences Adobe Experience Cloud permettent aux applications Experience Cloud de communiquer et de partager des informations sur les visiteurs du site web avec d’autres applications Adobe.
-title: Comment utiliser les audiences Adobe Experience Cloud dans Target ?
+title: Audiences Experience Cloud
 feature: Integrations
 role: User, Admin
 level: Beginner, Intermediate
@@ -20,24 +20,30 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '120'
-ht-degree: 13%
+source-wordcount: '127'
+ht-degree: 14%
 ---
-# Audiences Experience Cloud
+# Audiences Experience Cloud {#experience-cloud-audiences}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment [!DNL Adobe Experience Cloud audiences] permet aux applications [!DNL Experience Cloud] de partager des informations sur les visiteurs du site web et de regarder la vidéo sur l’intégration de [!DNL Target] avec eux.
+
+>[!ENDSHADEBOX]
 
 [!DNL Adobe Experience Cloud audiences] permet aux applications [!DNL Experience Cloud] de communiquer et de partager des informations sur les visiteurs du site web, afin que les mêmes données puissent être utilisées par chaque application.
 
-Découvrez les [audiences Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=fr) (bibliothèque d’audiences) dans le *Guide d’interface et d’administration Experience Cloud*.
+Pour plus d’informations, voir [Audiences Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=fr) (Bibliothèque d’audiences).
 
-## Vidéo : intégrer [!DNL Target] à [!DNL Experience Cloud Audiences] (10:48)
+## Vidéo : intégrer [!DNL Target] à [!DNL Experience Cloud Audiences] (10:48) {#video}
 
-Dans cette vidéo, vous apprendrez à :
+La vidéo couvre les objectifs d’apprentissage suivants :
 
 * Décrire la création et l’utilisation de l’audience avec [!DNL Analytics] et [!DNL Audience Manager]
 * Décrire comment importer des audiences d&#39;autres solutions [!DNL Adobe]
 * Explorer le panneau d’administration [!DNL Adobe Experience Cloud] (AEC)
 * Liste des exigences pour l’identifiant [!DNL Experience Cloud] (ECID)
 
->[!VIDEO](https://video.tv.adobe.com/v/3421749?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/35152)

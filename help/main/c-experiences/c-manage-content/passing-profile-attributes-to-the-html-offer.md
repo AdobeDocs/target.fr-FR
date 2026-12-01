@@ -1,7 +1,7 @@
 ---
 keywords: données dynamiques ; ressources ; données ; offres ; offres personnalisées ; offres personnelles ; remplacer le jeton
-description: Découvrez comment transmettre des données dynamiques dans les offres dans [!DNL Adobe Target].
-title: Comment transmettre des données dynamiques aux offres ?
+description: Découvrez comment afficher les informations sur les visiteurs et les activités dans les offres avec des valeurs dynamiques que [!DNL Adobe Target] remplace côté serveur.
+title: Transmission de données dynamiques dans les offres
 feature: Experiences and Offers
 role: User, Developer
 level: Intermediate
@@ -23,33 +23,49 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '548'
-ht-degree: 55%
+source-wordcount: '587'
+ht-degree: 12%
 ---
-# Transmission de données dynamiques dans les offres
+# Transmission de données dynamiques dans les offres {#pass-dynamic-data}
 
-Vous pouvez afficher de manière dynamique les informations sur les visiteurs stockées dans le profil [!DNL Adobe Target]. De même, les informations sur l’activité (comme le nom de l’activité ou le nom de l’expérience) peuvent également être utilisées pour créer une offre unique qui renvoie dynamiquement un contenu personnalisé en fonction des intérêts du visiteur, du comportement passé et du profil global.
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment afficher les informations sur les visiteurs et les activités dans les offres avec des valeurs dynamiques que [!DNL Adobe Target] remplace côté serveur.
+
+>[!ENDSHADEBOX]
+
+Les offres peuvent afficher les informations sur les visiteurs stockées dans le profil [!DNL Adobe Target]. Les informations sur l’activité, telles que le nom de l’activité ou de l’expérience, peuvent être utilisées de la même manière. Une seule offre renvoie ensuite un contenu personnalisé en fonction des intérêts, du comportement passé et du profil global de chaque visiteur.
+
+Les préférences, les comportements et le statut d’un visiteur ou d’une visiteuse peuvent être stockés dans le profil, de sorte que le message puisse être répété lors des visites suivantes. Les offres dynamiques se mettent également à l’échelle : une seule offre au sein d’une activité affiche des messages personnalisés pour tous les visiteurs. À mesure que l’intention d’un visiteur ou d’une visiteuse change, le contenu du site web reflète automatiquement ces modifications.
 
 ## Business cases
 
-* Promotion d’une offre réduite pour « redéfinir » ou « reconstituer » le dernier produit acheté. Au lieu de créer une offre distincte pour chaque élément de votre catalogue, vous pouvez créer une offre avec du texte dynamique qui lit le « dernier produit acheté » depuis le profil et affiche un lien dans l’offre.
-* Un visiteur arrive sur votre page d’entrée avec `keyword=world` `cup`. Vous affichez les termes *coupe du monde* dans l’offre.
-* Personnalisez une étiquette de recommandations avec des informations telles que (1) le dernier article ajouté au panier d’un visiteur (Nike Air Max 1000), (2) la préférence de couleur du visiteur (noir) et (3) sa catégorie de chaussures préférée (hoodies). Exemple : « Accessoirisez vos « Nike Air Max 1000 » avec ces « sweat-shirts à capuche » « noirs » ! »
-
-## Avantages techniques
-
-Étant donné que les préférences, comportements et statuts spécifiques au visiteur peuvent être stockés dans son profil, vous pouvez répéter ce message lors de ses prochaines visites. Les offres dynamiques offrent une plus grande échelle en vous permettant de configurer une offre unique dans une activité qui affiche des messages personnalisés pour tous vos visiteurs. Le contenu de votre site web change automatiquement pour refléter les modifications des intentions du visiteur.
+* Promotion d’une offre réduite pour « redéfinir » ou « reconstituer » le dernier produit acheté. Au lieu d’une offre distincte pour chaque article du catalogue, une offre avec du texte dynamique lit le « dernier produit acheté » du profil et affiche un lien dans l’offre.
+* Un visiteur arrive sur la page de destination avec `keyword=world cup`. L&#39;offre affiche le terme *Coupe du monde*.
+* Personnalisez une étiquette de recommandations avec des informations telles que (1) le dernier article ajouté au panier du visiteur (Nike Air Max 1000), (2) la préférence de couleur du visiteur (noir) et (3) la catégorie de non-chaussure préférée du visiteur (hoodies). Exemple : « Accessoirisez vos « Nike Air Max 1000 » avec ces « sweat-shirts à capuche » « noirs » ! »
 
 ## Exemple
 
-* `mboxCreate("landingpage"`, `"profile.keyword=World Cup");`
+Avec at.js 2.x, le paramètre de profil est transmis dans la requête de chargement de page avec [targetPageParams()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html) :
 
-* Code offre HTML : `Get your ${profile.keyword} information here!`
-* Les visiteurs voient : Obtenez vos informations sur la Coupe du Monde ici !
+```javascript
+targetPageParams = function() {
+  return {
+    "profile.keyword": "World Cup"
+  };
+};
+```
 
-Les valeurs suivantes peuvent être « remplacées par un jeton » :
+L’offre utilise ensuite le paramètre :
+
+* Code d&#39;offre HTML : `Get your ${profile.keyword} information here!`
+* Texte affiché au visiteur : Obtenez vos informations sur la Coupe du Monde ici !
+
+## Valeurs disponibles pour le remplacement du jeton {#token-values}
+
+Les valeurs suivantes peuvent être remplacées par leur contenu dans une offre :
 
 | Valeur | Exemples |
 |--- |--- |
@@ -57,47 +73,59 @@ Les valeurs suivantes peuvent être « remplacées par un jeton » :
 | Paramètres de profil de script | `${user.lifetimeSpend}` |
 | Paramètres mbox | `${mbox.favoriteColor}` |
 | Informations sur la campagne | `${campaign.name}`, `${campaign.recipe.name}`, `${campaign.id}`, `${campaign.recipe.id}`, et `${campaign.recipe.trafficType}` |
-| Identifiant visiteur unique | `${user.pcId}` |
+| ID de visiteur unique | `${user.pcId}` |
 | ID de session unique | `${user.sessionId}` |
-| Première session du visiteur (vrai ou faux) | `${user.isFirstSession}` |
+| Première session du visiteur (true ou false) | `${user.isFirstSession}` |
 | Comportement passé | `${user.endpoint.lastPurchasedEntity}`, `${user.endpoint.lastViewedEntity}`, `${user.endpoint.mostViewedEntity}`, `${user.endpoint.categoryAffinity}` |
 
-Consigner les informations dans la console à des fins de débogage, telles que `${campaign.name}`, `${campaign.id}`, `${campaign.recipe.name}`, `${campaign.recipe.id}`, `${offer.name}`, `${offer.id}`, `${campaign.name}`
+À des fins de débogage, des informations telles que `${campaign.name}`, `${campaign.id}`, `${campaign.recipe.name}`, `${campaign.recipe.id}`, `${offer.name}` et `${offer.id}` peuvent être consignées dans la console.
 
-Pour [!DNL Recommendations] conceptions, consultez des exemples supplémentaires dans [Présentation de la conception](/help/main/c-recommendations/c-design-overview/design-overview.md).
+Pour [!DNL Recommendations] conceptions, consultez les exemples supplémentaires dans [Présentation de la conception](/help/main/c-recommendations/c-design-overview/design-overview.md).
 
 ## Mise en œuvre
 
-Pour les paramètres de profil transmis dans une mbox, utilisez la syntaxe suivante :
+Les paramètres de profil transmis dans une mbox utilisent la syntaxe suivante :
 
-`${profile.parameter}`
+```text
+${profile.parameter}
+```
 
-Pour les paramètres de profil créés dans un script de profil, utilisez la syntaxe suivante :
+Les paramètres de profil créés dans un script de profil utilisent la syntaxe suivante :
 
-`${user.parameter}`
+```text
+${user.parameter}
+```
 
-Lors de l’utilisation d’attributs dynamiques dans une conception [!DNL Recommendations], vous devez insérer une barre oblique inverse ( \ ) avant le signe dollar ( $ ) pour que la valeur dynamique s’affiche correctement :
+Dans une conception [!DNL Recommendations], un attribut dynamique s’affiche correctement uniquement avec une barre oblique inverse ( \ ) avant le signe dollar ( $ ) :
 
-`\${user.endpoint.lastViewedEntity}`
+```text
+\${user.endpoint.lastViewedEntity}
+```
 
-Ces variables sont remplacées par la valeur du côté serveur. Aucun guillemet ni autre code JavaScript n’est nécessaire pour l’affichage.
+Ces variables sont remplacées par leur valeur côté serveur. Par conséquent, l’affichage ne nécessite pas de guillemets ni d’autres JavaScript.
 
-Les valeurs par défaut peuvent également être spécifiées pour les valeurs que vous souhaitez exposer aux offres. La syntaxe se présente comme suit :
+Les valeurs exposées aux offres peuvent également avoir une valeur par défaut, avec la syntaxe suivante :
 
-`${user.testAttribute default="All Items!"}`
+```text
+${user.testAttribute default="All Items!"}
+```
 
-Lorsque `testAttribute` n’existe pas ou est vide, « Tous les éléments ! » est écrit. Si une valeur d’attribut vide est valide et que vous souhaitez l’écrire plutôt que de présenter la valeur par défaut, utilisez :
+Lorsque `testAttribute` n’existe pas ou est vide, « Tous les éléments ! » est écrit. Lorsqu’une valeur d’attribut vide est valide et doit être écrite à la place de la valeur par défaut, utilisez :
 
-`${user.testAttribute default="All Items!" show_blank="true"}`
+```text
+${user.testAttribute default="All Items!" show_blank="true"}
+```
 
-Vous pouvez également inclure les valeurs à afficher dans une séquence d’échappement et d’annulation d’échappement. Si votre valeur comporte une apostrophe, par exemple, vous pouvez lui appliquer une séquence d’échappement afin qu’elle ne rompe pas le JavaScript de la page. (Les offres sont écrites en JavaScript. Une apostrophe peut donc être prise pour un guillemet simple.) Par exemple :
+Les valeurs affichées peuvent également être placées dans une séquence d’échappement ou non. Par exemple, une valeur avec une apostrophe peut être placée dans une séquence d’échappement afin de ne pas interrompre le JavaScript sur la page : les offres sont écrites en JavaScript, de sorte qu’une apostrophe unique peut être confondue avec un guillemet. Par exemple :
 
-`${user.encodedValue encode="unescape"}`
+```text
+${user.encodedValue encode="unescape"}
+```
 
-`${user.unencodedValue encode="escape"}`
+```text
+${user.unencodedValue encode="escape"}
+```
 
-Pour les paramètres d’offre (offer.name, offer.id) utilisés dans le contenu d’une offre :
-
-Si cette offre fait partie de plusieurs offres définies sur une expérience, la valeur de la dernière offre ajoutée renseigne la valeur du paramètre . En d’autres termes, ces paramètres sont évalués au niveau de l’expérience.
+Les paramètres d’offre (`offer.name`, `offer.id`) utilisés dans le contenu d’une offre sont évalués au niveau de l’expérience. Lorsque l’offre fait partie de plusieurs offres définies sur une expérience, le paramètre prend la valeur de la dernière offre ajoutée.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-passing-profile-attributes-to-the-html-offer.md}}

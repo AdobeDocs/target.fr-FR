@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
 source-wordcount: '2918'
 ht-degree: 48%
@@ -86,17 +86,17 @@ Restez à jour avec [!DNL Target] versions.
 
 +++
 
-**Existe-t-il une communauté/un forum dans lequel je peux trouver des réponses et plus d&#39;informations sur [!DNL Target] ?**&#x200B;[!DNL Adobe]
+**Existe-t-il une communauté/un forum dans lequel je peux trouver des réponses et plus d&#39;informations sur [!DNL Target] ?**[!DNL Adobe]
 
 +++Afficher les détails
-Communiquez avec d’autres [!DNL Target] utilisateurs et utilisatrices du [forum de la communauté Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=fr){target=_blank}. Partagez votre expertise, posez des questions et collaborez avec d’autres personnes qui utilisent [!DNL Target] pour stimuler la personnalisation et l’expérimentation. Une communauté prospère dépend d&#39;une participation active. Vos idées et vos expériences peuvent aider les autres à réussir. Intervenez, contribuez et trouvez les réponses dont vous avez besoin.
+Communiquez avec d’autres [!DNL Target] utilisateurs et utilisatrices du [forum de la communauté Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank}. Partagez votre expertise, posez des questions et collaborez avec d’autres personnes qui utilisent [!DNL Target] pour stimuler la personnalisation et l’expérimentation. Une communauté prospère dépend d&#39;une participation active. Vos idées et vos expériences peuvent aider les autres à réussir. Intervenez, contribuez et trouvez les réponses dont vous avez besoin.
 
 +++
 
 **Quels navigateurs [!DNL Target] prend-il en charge ?**
 
 +++Afficher les détails
-Veuillez lire notre grille [Navigateurs pris en charge](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=fr){target=_blank} pour plus d’informations. Notez qu’il existe deux aspects : la prise en charge de l’interface [!DNL Target Standard/Premium] et la prise en charge du navigateur de l’utilisateur final sur les ordinateurs de bureau/appareils.
+Veuillez lire notre grille [Navigateurs pris en charge](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} pour plus d’informations. Notez qu’il existe deux aspects : la prise en charge de l’interface [!DNL Target Standard/Premium] et la prise en charge du navigateur de l’utilisateur final sur les ordinateurs de bureau/appareils.
 
 [!DNL Safari] est pris en charge pour l’interface [!DNL Target]. Vous pouvez créer des activités basées sur des formulaires dans [!DNL Safari] et utiliser toutes les fonctionnalités, à l’exception du [!UICONTROL compositeur d’expérience visuelle] (VEC) et du [!UICONTROL compositeur d’expérience amélioré] (EEC), qui ne sont pas pris en charge dans [!DNL Safari]. Pour modifier des expériences dans le VEC ou l’EEC, utilisez [!DNL Google Chrome].
 
@@ -196,7 +196,7 @@ N’oubliez pas d’activer l’activité. Seules les activités actives respect
 **Puis-je apporter une modification à l’étape [!UICONTROL Ciblage] et ne pas passer par l’ensemble du workflow guidé en trois étapes pour la modification ?**
 
 +++Afficher les détails
-Pour ce faire, [&#x200B; accédez directement à l’étape de votre choix à partir de la page [!UICONTROL Aperçu de l’activité]](/help/main/c-activities/edit-activity.md#section_176180DAD17E40CEA441903F39E0AA1C), puis quittez cette étape à l’aide de l’option [!UICONTROL Enregistrer et fermer].
+Pour ce faire, [ accédez directement à l’étape de votre choix à partir de la page [!UICONTROL Aperçu de l’activité]](/help/main/c-activities/edit-activity.md#section_176180DAD17E40CEA441903F39E0AA1C), puis quittez cette étape à l’aide de l’option [!UICONTROL Enregistrer et fermer].
 
 +++
 
@@ -217,7 +217,7 @@ Utilisez notre [puissante fonctionnalité Mode de QA](/help/main/c-activities/c-
 **Comment puis-je utiliser le pouvoir de prise de décision de [!DNL Target] pour recevoir une expérience/offre qui peut être utilisée dans des applications monopages (SPA) ou des intégrations côté serveur ?**
 
 +++Afficher les détails
-Utilisez la puissance des [activités d’après les formulaires](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) avec les [offres JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) pour atteindre votre objectif.
+Utilisez la puissance des [activités d’après les formulaires](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) avec les [offres JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers) pour atteindre votre objectif.
 
 +++
 
@@ -275,8 +275,8 @@ Utilisez les contrôles d&#39;allocation en pourcentage disponibles à l&#39;[É
 +++ Afficher les détails
 Consultez les aspects suivants du produit :
 
-* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
-* [Attributs du client](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=fr)
+* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
+* [Attributs du client](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [Audiences](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -390,7 +390,7 @@ Utilisez notre [débogueur](/help/main/c-activities/c-troubleshooting-activities
 
 
 +++Afficher les détails
-Nous proposons une [fonction d’URL de redirection](/help/main/c-experiences/c-manage-content/offer-redirect.md#task_33C80CD722564303B687948261484F94) qui vous permet de rediriger les utilisateurs vers la page de votre choix (avec ou sans paramètres de la requête actuelle).
+Nous proposons une [fonction d’URL de redirection](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers) qui vous permet de rediriger les utilisateurs vers la page de votre choix (avec ou sans paramètres de la requête actuelle).
 
 +++
 
@@ -411,7 +411,7 @@ Utilisez notre [débogueur](/help/main/c-activities/c-troubleshooting-activities
 **Puis-je utiliser le pouvoir de prise de décision de [!UICONTROL Target] pour recevoir une expérience/offre pouvant être utilisée dans des applications monopages (SPA) ou des intégrations côté serveur ?**
 
 +++Afficher les détails
-Utilisez la puissance des [activités d’après les formulaires](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) avec les [offres JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) pour atteindre votre objectif.
+Utilisez la puissance des [activités d’après les formulaires](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) avec les [offres JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers) pour atteindre votre objectif.
 
 +++
 
@@ -422,8 +422,8 @@ Utilisez la puissance des [activités d’après les formulaires](/help/main/c-e
 +++Afficher les détails
 Consultez les aspects suivants du produit :
 
-* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
-* [Attributs du client](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=fr)
+* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
+* [Attributs du client](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [Audiences](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -442,7 +442,7 @@ Notez que [!DNL Target] collecte les données à cet égard à partir du moment 
 **Je ne parviens pas à définir des audiences avant l’exécution de l’activité. Je trouve cet aspect du rapport d’audiences dans les activités [!DNL Target] restrictif. Que puis-je faire pour faciliter ce processus ?**
 
 +++Afficher les détails
-C’est là que [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) s’avère pratique. Si vous disposez de [!DNL Adobe Analytics], il vous suffit de choisir la source en tant que [!DNL Analytics], ce qui élimine cette restriction. Vous pouvez désormais effectuer une analyse sur n’importe quelle audience à tout moment et vous n’avez pas besoin de définir les audiences de rapport au préalable.
+C’est là que [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) s’avère pratique. Si vous disposez de [!DNL Adobe Analytics], il vous suffit de choisir la source en tant que [!DNL Analytics], ce qui élimine cette restriction. Vous pouvez désormais effectuer une analyse sur n’importe quelle audience à tout moment et vous n’avez pas besoin de définir les audiences de rapport au préalable.
 
 +++
 
@@ -463,7 +463,7 @@ Effectuez ces modifications à l’aide de l’engrenage [Paramètres de la page
 **Comment dois-je interpréter les rapports ?**
 
 +++Afficher les détails
-L’équipe [!DNL Target] a essayé de rendre les rapports aussi intuitifs que possible avec des fonctionnalités telles que les [barres d’intervalle de confiance, les limites de l’effet élévateur, les sélections de niveau de pertinence/confiance et de mesures multiples, les vues tabulaires et graphiques, les moyennes d’exécution, etc.](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA) afin de permettre une analyse de rapports à la fois puissante et facile à utiliser. Vous pouvez rechercher [!DNL Analytics] si vous utilisez des activités [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) pour une analyse plus approfondie des audiences.
+L’équipe [!DNL Target] a essayé de rendre les rapports aussi intuitifs que possible avec des fonctionnalités telles que les [barres d’intervalle de confiance, les limites de l’effet élévateur, les sélections de niveau de pertinence/confiance et de mesures multiples, les vues tabulaires et graphiques, les moyennes d’exécution, etc.](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA) afin de permettre une analyse de rapports à la fois puissante et facile à utiliser. Vous pouvez rechercher [!DNL Analytics] si vous utilisez des activités [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) pour une analyse plus approfondie des audiences.
 
 +++
 

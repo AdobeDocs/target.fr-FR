@@ -1,7 +1,7 @@
 ---
 keywords: faq;questions fréquentes;analytics for target;a4t;provisionnement;provisionnement;Adobe Experience Cloud
-description: Trouvez des réponses aux questions fréquentes sur l’approvisionnement d’Analytics pour [!DNL Target] (A4T), qui vous permet d’utiliser les rapports Analytics pour les activités [!DNL Target].
-title: Où puis-je trouver des informations sur l’approvisionnement initial d’A4T ?
+description: Trouvez des réponses aux questions fréquentes sur l’approvisionnement d’Analytics pour [!DNL Target] (A4T), qui active la création de rapports Analytics pour les activités [!DNL Target].
+title: FAQ sur la configuration initiale - A4T
 feature: Analytics for Target (A4T)
 role: Admin, Developer
 level: Intermediate
@@ -22,66 +22,55 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '479'
-ht-degree: 57%
+source-wordcount: '410'
+ht-degree: 9%
 ---
-# FAQ sur l&#39;approvisionnement initial - A4T
+# FAQ sur la configuration initiale - A4T {#a4t-faq-initial-provisioning}
 
-Cette rubrique contient les réponses aux questions fréquentes sur l’approvisionnement de [!DNL Adobe Analytics] en tant que source de création de rapports pour [!DNL Adobe Target] (A4T).
+>[!BEGINSHADEBOX]
 
-## Comment configurer une activité A4T multi-page ?
+**Sur cette page :** Découvrez comment configurer une activité A4T à plusieurs pages, comment vérifier que A4T est activé et comment résoudre les problèmes d’approvisionnement.
 
-+++Réponse
-Pour implémenter un cas d’utilisation A4T multipage de base :
+>[!ENDSHADEBOX]
 
-* Implémentez les bibliothèques JavaScript pour Target et Analytics sur l’URL/la page de destination de l’activité. Implémenter les deux solutions regroupe les données Target avec les données Analytics pour chaque visiteur. Ces données restent dans Analytics jusqu’à ce qu’elles expirent. Le délai d’expiration est défini par défaut sur 90 jours.
+Cette page répond aux questions fréquentes sur l’approvisionnement de [!DNL Adobe Analytics] en tant que source de création de rapports pour [!DNL Adobe Target] (A4T).
 
-* Pour les autres pages du site, où seules les mesures Analytics doivent faire l’objet d’un suivi, implémentez Analytics sur ces pages. Il n’est pas nécessaire d’implémenter Target sur ces pages. Les mesures Analytics capturées sur ces pages sont automatiquement associées à l’activité Target initialement qualifiée par l’utilisateur, en fonction des informations Target associées à ce visiteur à partir de l’étape précédente.
++++ Configuration d’une activité A4T multipage
+
+Un cas d’utilisation de base de A4T multi-pages est implémenté comme suit :
+
+* Implémentez les bibliothèques JavaScript pour [!DNL Target] et [!DNL Analytics] sur l’URL ou la page de destination de l’activité. La mise en œuvre des deux solutions regroupe les données [!DNL Target] avec les données [!DNL Analytics] pour chaque visiteur. Ces données restent dans [!DNL Analytics] jusqu’à leur expiration, l’expiration par défaut étant définie sur 90 jours.
+
+* Pour les pages restantes du site, où seules les mesures [!DNL Analytics] doivent être suivies, implémentez [!DNL Analytics]. Il n’est pas nécessaire d’implémenter [!DNL Target] sur ces pages. Les [!DNL Analytics] mesures capturées sur ces pages sont automatiquement associées à l’activité [!DNL Target] pour laquelle le visiteur s’est initialement qualifié, en fonction des [!DNL Target] informations jointes à ce visiteur à partir de la page de destination.
 
 +++
 
-## Comment puis-je savoir si A4T est activé sur mon compte [!DNL Target] ? {#section_4437D284448F4313BF953D4B6EDBACA6}
++++ Vérifier si A4T est activé sur un compte Target {#section_4437D284448F4313BF953D4B6EDBACA6}
 
-+++Réponse
-Pour qu’une suite de rapports puisse être sélectionnée lors de la définition d’une activité Analytics, vous avez besoin d’un compte utilisateur Analytics et, également, d’un compte utilisateur Target. Les comptes d’utilisateur doivent être configurés comme décrit dans la documentation. Voir [Exigences D’Autorisation De L’Utilisateur](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md#concept_4BC06CAB00BF46FF9362AFE98656B083).
+Pour pouvoir sélectionner une suite de rapports lorsqu’une activité [!DNL Analytics] est définie, un compte d’utilisateur [!DNL Analytics] et un compte d’utilisateur [!DNL Target] sont requis. Les comptes utilisateur doivent être configurés comme décrit dans Autorisations pour A4T](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md#a4t-permissions).[
 
-Une fois que vous êtes membre d’un ou de plusieurs groupes Experience Cloud qui ont accès à Analytics et Target, ainsi qu’à toutes les suites de rapports, vous devriez voir l’option permettant de créer un test A/B à l’aide d’Analytics sous **[!UICONTROL Créer une activité]**.
+Une fois que l’utilisateur est membre d’un ou de plusieurs groupes [!DNL Experience Cloud] ayant accès à [!DNL Analytics] et [!DNL Target], et qu’il a accès à toutes les suites de rapports, l’option de création d’un test A/B qui utilise [!DNL Analytics] doit apparaître sous **[!UICONTROL Créer une activité]**.
 
 Si des problèmes de mise en service se produisent, vérifiez que A4T a été configuré correctement.
 
 +++
 
-## Pourquoi mes suites de rapports ne se chargent-elles pas ? {#section_6CC8B2B3568A46C499895EB9811FDC2E}
++++ Les suites de rapports ne se chargent pas, les options Analytics ou les rapports A4T sont manquants ou les rapports Target sont vides
 
-+++Réponse
-Vérifiez les éléments suivants si l’un de ces problèmes survient :
+Les problèmes suivants ont la même cause première :
 
-* Vérifiez que vos comptes Analytics et Target sont liés dans Experience Cloud.
-* Certains clients utilisent plusieurs connexions d’entreprise Analytics dans la même entreprise Experience Cloud. Si vous utilisez plusieurs connexions, assurez-vous que la dernière société Analytics à laquelle vous vous êtes connecté est celle qui est liée au compte Target pour l’intégration.
-* Si vous êtes connecté à Experience Cloud depuis plusieurs heures, il arrive que la session Analytics expire. Déconnectez-vous puis connectez-vous à nouveau pour réessayer.
+* Les suites de rapports ne se chargent pas.
+* Les options [!DNL Analytics] n’apparaissent pas dans [!DNL Target].
+* Les rapports A4T n’apparaissent pas dans [!DNL Analytics].
+* Les rapports dans [!DNL Target] sont vides.
 
-+++
+Vérifiez les points suivants lorsque l’un de ces problèmes se produit :
 
-## Pourquoi les options Analytics ne s’affichent-elles pas dans Target ? {#section_EDD996AFB08B4DB196DD934BE55BF48D}
-
-+++Réponse
-Voir « Pourquoi mes suites de rapports ne se chargent-elles pas ? » Ci-dessus. La cause à l’origine de ce problème est la même.
-
-+++
-
-## Pourquoi les rapports A4T ne s’affichent-ils pas dans Analytics ? {#section_FEB41E7B7E4F4F78897E4D9F021DEA59}
-
-+++Réponse
-Voir « Pourquoi mes suites de rapports ne se chargent-elles pas ? » ci-dessus. La cause à l’origine de ce problème est la même.
-
-+++
-
-## Pourquoi mes rapports dans [!DNL Target] sont-ils vides ? {#section_3837104757464CB488C5A83014A669A1}
-
-+++Réponse
-Voir « Pourquoi mes suites de rapports ne se chargent-elles pas ? » ci-dessus. La cause à l’origine de ce problème est la même.
+* Assurez-vous que les comptes [!DNL Analytics] et [!DNL Target] sont liés dans le [!DNL Experience Cloud].
+* Certains clients utilisent plusieurs identifiants de société [!DNL Analytics] dans la même société [!DNL Experience Cloud]. Avec plusieurs connexions, assurez-vous que la dernière société [!DNL Analytics] connectée à est celle qui est liée au compte [!DNL Target] pour l’intégration.
+* Après plusieurs heures de connexion à [!DNL Experience Cloud], la session [!DNL Analytics] peut parfois expirer. Déconnectez-vous puis connectez-vous à nouveau pour réessayer.
 
 +++
 

@@ -3,10 +3,10 @@ user-guide-title: Guide du spécialiste d’Adobe Target
 breadcrumb-title: Guide de Target
 user-guide-description: Découvrez comment personnaliser les expériences clientèle sur les sites web, les applications et les canaux sociaux pour augmenter le chiffre d’affaires.
 feature-set: Target
-source-git-commit: f9d9207b8f80db20a681fd5265a020e2f851e79f
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '1338'
-ht-degree: 70%
+source-wordcount: '1314'
+ht-degree: 72%
 ---
 
 # Guide du spécialiste d’Adobe Target {#using}
@@ -87,8 +87,7 @@ ht-degree: 70%
     + [Prise en charge d’A4T pour les activités d’affectation automatique et de ciblage automatique](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)
     + [Utilisation d’un serveur de suivi Analytics](c-integrating-target-with-mac/a4t/analytics-tracking-server.md)
     + [Rapports A4T](c-integrating-target-with-mac/a4t/reporting.md)
-    + Résolution des problèmes d’intégration d’Analytics et de Target (A4T) {#troubleshoot-a4t}
-      + [Dépannage d’A4T](c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)
+    + [Dépannage d’A4T](c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)
     + Questions fréquentes sur A4T {#a4t-faq}
       + [FAQ sur l&#39;approvisionnement initial - A4T](c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-initial-provisioning.md)
       + [FAQ sur le paramétrage des activités - A4T](c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-activity-setup.md)
@@ -111,11 +110,9 @@ ht-degree: 70%
       + {hide-from-toc}[Ajouter ou masquer des composants sur votre page web](/help/main/c-integrating-target-with-mac/ajo/add-hide-content-using-ajo.md)
   + [Audiences Experience Cloud](/help/main/c-integrating-target-with-mac/mmp.md)
   + Intégration de Target à Adobe Experience Manager (AEM) {#aem}
-    + [Prise en main de l’intégration de Target à AEM](/help/main/c-integrating-target-with-mac/aem/aem-target-integration.md)
-    + Fragments d’expérience et fragments de contenu {#fragments}
-      + [Prise en main des fragments d’expérience et des fragments de contenu AEM](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)
-      + [Fragments d’expérience AEM](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md)
-      + [Fragments de contenu AEM](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)
+    + [Prise en main des fragments d’expérience et des fragments de contenu AEM](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)
+    + [Fragments d’expérience AEM](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md)
+    + [Fragments de contenu AEM](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)
   + [Intégration de Target à Adobe Audience Manager (AAM)](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md)
   + [Intégration à Real-time Customer Data Platform](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md)
   + [Intégration de Target à Adobe Campaign](c-integrating-target-with-mac/campaign-and-target.md)
@@ -263,7 +260,6 @@ ht-degree: 70%
     + [Utilisation du contenu de la bibliothèque](c-experiences/c-manage-content/assets-working.md)
     + [Recherche et filtrage de contenu](c-experiences/c-manage-content/filter-and-search-content.md)
     + [Transmission de données dynamiques dans les offres](c-experiences/c-manage-content/passing-profile-attributes-to-the-html-offer.md)
-    + [Expérience AEM et fragments de contenu](c-experiences/c-manage-content/aem-experience-fragments.md)
 + Rapports {#reports}
   + [Prise en main des rapports](c-reports/reports.md)
   + Paramètres des rapports {#settings}
@@ -335,4 +331,4 @@ ht-degree: 70%
   + [Limites](r-troubleshooting-target/target-limits.md)
 + API de Target {#apis}
   + [Prise en main des SDK et API d’Adobe Target](/help/main/api/api-overview.md)
-+ [Informations sur les ressources et les contacts &#x200B;](cmp-resources-and-contact-information.md)
++ [Informations sur les ressources et les contacts ](cmp-resources-and-contact-information.md)
