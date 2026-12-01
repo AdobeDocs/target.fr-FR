@@ -1,7 +1,7 @@
 ---
 keywords: offre distante;contenu mis en cache;contenu dynamique;type d’url
-description: Découvrez comment exploiter les offres distantes dans [!DNL Target] pour héberger du contenu externe à partir d'un CMS ou d'autres systèmes.
-title: Comment Créer Des Offres À Distance ?
+description: Découvrez comment créer des offres distantes qui diffusent du contenu hébergé en dehors de [!DNL Target] et comment choisir entre les offres distantes dynamiques et mises en cache.
+title: Créer des offres distantes
 feature: Experiences and Offers
 role: User, Developer
 level: Intermediate
@@ -23,20 +23,24 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '1148'
-ht-degree: 24%
+source-wordcount: '1278'
+ht-degree: 6%
 ---
-# Créer des offres distantes
+# Créer des offres distantes {#create-remote-offers}
 
-Utilisez des offres distantes pour héberger du contenu en dehors de [!DNL Adobe Target], ce qui permet à [!DNL Target] de référencer et de diffuser ce contenu sur les sites web des utilisateurs. Ce contenu peut se trouver dans un système de gestion de contenu (CMS) ou un autre système pour des raisons de facilité d’utilisation ou de sécurité.
+>[!BEGINSHADEBOX]
 
-Les offres distantes peuvent être créées sur la page [!UICONTROL Offres] > [!UICONTROL Offres de code] ou dans le [Compositeur d’expérience basé sur Forms](/help/main/c-experiences/form-experience-composer.md). Vous ne pouvez pas créer ni appliquer d’offres distantes dans le [!UICONTROL compositeur d’expérience visuelle] (VEC). Le contenu est injecté dans les emplacements de requête [!DNL Target]. Ces emplacements ne sont donc probablement pas appropriés pour une requête [!DNL Target] globale.
+**Sur cette page :** Découvrez comment créer des offres distantes qui diffusent du contenu hébergé en dehors de [!DNL Target] et comment choisir entre les offres distantes dynamiques et mises en cache.
 
-Voici quelques exemples d’offres distantes :
+>[!ENDSHADEBOX]
 
-* les différentes versions de ventes croisées ;
+Une offre distante contient du contenu hébergé en dehors de [!DNL Adobe Target]. [!DNL Target] référence ce contenu et le diffuse sur des sites web. Le contenu peut résider dans un système de gestion de contenu (CMS) ou dans un autre système, pour des raisons de facilité d’utilisation ou de sécurité.
+
+Voici quelques exemples d’offres distantes :
+
+* Différentes versions des ventes croisées
 * les messages des paniers dynamiques ;
 * les formulaires ;
 * les calculateurs ;
@@ -45,9 +49,13 @@ Voici quelques exemples d’offres distantes :
 * Les kiosques
 * Assistants téléphoniques
 
+>[!NOTE]
+>
+>Les offres distantes peuvent être créées sur la page **[!UICONTROL Offres]** > **[!UICONTROL Offres de code]** ou dans le [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md). Ils ne peuvent pas être créés ni appliqués dans le [!UICONTROL compositeur d’expérience visuelle] (VEC), car le contenu est injecté dans les [!DNL Target] emplacements de requête, qui ne sont probablement pas appropriés pour une requête [!DNL Target] globale.
+
 ## Bonnes pratiques relatives à l’utilisation des offres distantes {#section_7718512D08E14121B6F6B8C38134F4BC}
 
-Bonnes pratiques pour l’utilisation d’offres distantes dans vos activités :
+Les bonnes pratiques suivantes s’appliquent aux offres distantes dans les activités .
 
 * Les offres distantes sont prises en charge dans :
 
@@ -57,119 +65,54 @@ Bonnes pratiques pour l’utilisation d’offres distantes dans vos activités 
 
 * Les offres distantes ne sont pas prises en charge dans :
 
-  * [Fonctionnalités Premium](/help/main/c-intro/intro.md#premium) (Automated Personalization (AP), ciblage automatique et Recommendations)
-  * Multivariate Testing (MVT), en raison de la dépendance au VEC (compositeur d’expérience visuelle), qui ne prend pas en charge les offres distantes.
+  * [Fonctionnalités Premium](/help/main/c-intro/intro.md#premium) : Automated Personalization (AP), ciblage automatique et Recommendations
+  * Multivariate Testing (MVT), qui repose sur le compositeur d’expérience visuelle, et le compositeur d’expérience visuelle ne prend pas en charge les offres distantes
 
-* Si votre offre réside dans le même domaine que les [!DNL Target] requêtes, l’utilisation de l’option [!UICONTROL Mise en cache] vous permet d’utiliser des URL relatives pour décrire l’emplacement de votre offre.
+* Lorsque l&#39;offre réside dans le même domaine que les [!DNL Target] requêtes, l&#39;option **[!UICONTROL Mise en cache sur site]** autorise les URL relatives pour l&#39;emplacement de l&#39;offre. Lorsque l’activité passe des serveurs d’évaluation à la production, le contenu reste alors accessible sans modification manuelle de l’URL.
 
-  Cela signifie que lorsque vous déplacez votre activité de vos serveurs d’évaluation vers la production, le contenu est automatiquement accessible sans avoir à modifier l’URL manuellement.
+* Pour un test impliquant des données générées dynamiquement par le serveur, l&#39;option **[!UICONTROL Dynamique sur site]** peut être le bon choix.
+* Pour tester uniquement l’aspect du contenu d’offre distante existant, utilisez le [!UICONTROL compositeur d’expérience visuelle] afin de modifier l’aspect du contenu renvoyé par le système de gestion de contenu.
+* La [matrice de sélection des offres distantes](#reference_B23BEDD29DDD47709A7651AFD27E776B) permet de choisir le type d’offre le mieux adapté à un cas spécifique. Pour toute question, consultez le représentant du compte.
 
-* Si votre test implique des données générées dynamiquement par votre serveur, l’option [!UICONTROL Dynamique] peut être un bon choix.
-* Si vous planifiez de tester uniquement l’apparence du contenu de votre offre distante existante, utilisez le [!UICONTROL compositeur d’expérience visuelle] pour modifier l’apparence du contenu renvoyé à partir du système de gestion du contenu.
-* Utilisez la [Matrice de sélection des offres distantes](#reference_B23BEDD29DDD47709A7651AFD27E776B) (ci-dessous) pour vous aider à choisir l’offre la mieux adaptée à votre cas spécifique. Si vous avez des questions, contactez le représentant du compte.
+## [!UICONTROL URL dynamiques sur site] et [!UICONTROL URL dynamiques sur site] {#url-type}
 
-## Créez une offre distante à partir de la page [!UICONTROL Offres de code]
+Le type d&#39;URL d&#39;une offre distante détermine si le contenu est diffusé à partir de [!DNL Target] ou du système qui l&#39;héberge.
 
-1. Cliquez sur **[!UICONTROL Offres]**, puis sélectionnez l’onglet **[!UICONTROL Offres (code)]**.
-
-1. Cliquez Sur **[!UICONTROL Créer Une Offre]** > **[!UICONTROL Offre Distante]**.
-
-1. Dans la boîte de dialogue [!UICONTROL Créer une offre distante] , attribuez un nom explicite à l’offre.
-
-   Un nom explicite vous permet, à vous et aux autres, de trouver rapidement l’offre dans la bibliothèque [!UICONTROL Offres].
-
-1. (Conditionnel) Si vous disposez d’un compte [Target Premium](/help/main/c-intro/intro.md#premium), sélectionnez l’[espace de travail](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md##section_B82EB409B67C4D9D9D20CE30E48DB1DC) souhaité.
-
-1. Spécifiez le type d’URL de redirection.
-
-   Pour plus d’informations, consultez [Type d’URL de redirection : [!UICONTROL Mise en cache sur site] ou [!UICONTROL Dynamique sur site]](#url-type) ci-dessous.
-
-1. Spécifiez l’URL distante absolue de l’offre distante.
-
-1. Cliquez sur **[!UICONTROL Créer]**.
-
-## Créer une offre distante à l’aide du [!UICONTROL compositeur d’expérience d’après les formulaires]
-
-1. Lors de la création d’une activité à l’aide du [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md), sélectionnez l’emplacement d’affichage de la section **[!UICONTROL Contenu]**.
-1. Cliquez sur la liste déroulante **[!UICONTROL Contenu]**, sur l’icône **[!UICONTROL Liste]** ( ![Liste](/help/main/assets/icons/MoreSmallList.svg) ), puis sur **[!UICONTROL Modifier l’offre distante]**.
-
-1. Cliquez Sur **[!UICONTROL Créer Une Offre]** > **[!UICONTROL Offre Distante]**.
-
-1. Attribuez un nom explicite à l’offre.
-
-   Un nom explicite aide les utilisateurs et vous-même à trouver rapidement l’offre dans la bibliothèque [!UICONTROL Ressources].
-
-1. (Conditionnel) Si vous disposez d’un compte [Target Premium](/help/main/c-intro/intro.md#premium), sélectionnez l’[espace de travail](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md##section_B82EB409B67C4D9D9D20CE30E48DB1DC) souhaité.
-
-1. Spécifiez le type d’URL de redirection.
-
-   Pour plus d’informations, consultez [Type d’URL de redirection : [!UICONTROL Mise en cache sur site] ou [!UICONTROL Dynamique sur site]](#url-type) ci-dessous.
-
-1. Spécifiez l’URL distante de l’offre distante.
-
-1. Cliquez sur **[!UICONTROL Créer]**.
-
-## Type d’URL de redirection : [!UICONTROL mise en cache sur site] ou [!UICONTROL dynamique sur site] {#url-type}
-
-Les informations suivantes vous aident à comprendre les différences entre les deux options :
-
-### [!UICONTROL URL mise en cache sur site]
+### [!UICONTROL URL mise en cache sur site] {#onsite-cached}
 
 Le contenu d’une offre distante mise en cache est diffusé à partir de [!DNL Target].
 
-Toutes les deux heures, [!DNL Target] récupère le contenu sur l’URL distante, puis le stocke dans [!DNL Target]. Lorsque des visiteurs chargent un site avec une expérience qui inclut une offre distante, [!DNL Target] diffuse l’offre.
+Toutes les deux heures, [!DNL Target] récupère le contenu sur l’URL distante et le stocke dans [!DNL Target]. Lorsque des visiteurs chargent un site avec une expérience qui inclut l’offre distante, [!DNL Target] diffuse l’offre.
 
-Les offres distantes mises en cache offrent une sécurité renforcée, car une personne connectée à [!DNL Target] ne peut pas modifier le contenu. Pour modifier le contenu, une personne doit se connecter à la gestion de contenu ou à un autre système et y modifier le contenu.
+Les offres distantes mises en cache offrent une sécurité renforcée : un utilisateur connecté à [!DNL Target] ne peut pas modifier le contenu. Pour modifier le contenu, connectez-vous au système de gestion de contenu ou à un autre système et modifiez-le.
 
-Vous pouvez spécifier une URL absolue ou relative pour une offre distante en mémoire cache.
+Une offre distante mise en cache accepte une URL absolue ou relative.
 
-### [!UICONTROL URL dynamique sur site]
+### [!UICONTROL URL dynamique sur site] {#onsite-dynamic}
 
 Une offre distante dynamique est diffusée à partir du système de gestion de contenu ou d’un autre système plutôt qu’à partir de [!DNL Target].
 
-Il est possible que vous ne souhaitiez pas que le contenu soit périodiquement mis en cache, puis diffusé par [!DNL Target] chaque fois que des visiteurs chargent un site avec une expérience qui inclut une offre distante. Au lieu de cela, vous devez appeler le système qui héberge le contenu, et éventuellement transmettre des informations spécifiques afin que l’offre renvoyée puisse être dynamique (ou différente) pour chaque utilisateur. Par exemple, si un utilisateur se connecte à un site web pour une carte de crédit incluant une expérience avec une offre distante dynamique, vous pouvez transférer des paramètres dans l’URL pour les informations de compte de l’utilisateur. Le site web peut ensuite fournir des informations spécifiques à l’utilisateur, telles que son solde.
+Au lieu du contenu mis en cache régulièrement et diffusé par [!DNL Target] chaque fois que les visiteurs chargent le site, une offre distante dynamique appelle le système qui héberge le contenu. Des informations spécifiques peuvent être transmises dans cet appel. De ce fait, l’offre renvoyée peut être dynamique ou différente pour chaque utilisateur. Par exemple, lorsqu’un utilisateur se connecte à un site web de carte de crédit avec une expérience qui inclut une offre distante dynamique, des paramètres contenant les informations de compte de l’utilisateur peuvent être transmis dans l’URL. Le site web peut ensuite fournir des informations spécifiques à l’utilisateur, telles que le solde du compte.
 
-Vous pouvez cliquer sur **[!UICONTROL Ajouter un paramètre]** pour ajouter une ou plusieurs [!DNL Target] requêtes ou paramètres de requête.
+Pour ajouter une ou plusieurs [!DNL Target] requêtes ou paramètres de requête, cliquez sur **[!UICONTROL Ajouter un paramètre]**.
 
-## Utilisation des offres distantes dans les activités
+### Fonctionnement des offres distantes dynamiques {#concept_CC2A969420B34364A9FA78C1CE251818}
 
-Appliquez des offres distantes à l’aide du [!UICONTROL compositeur d’expérience d’après les formulaires]. Vous ne pouvez actuellement pas appliquer d’offres distantes à l’aide du [!UICONTROL compositeur d’expérience visuelle] (VEC).
+Les offres distantes dynamiques utilisent la technologie de page dynamique du site pour transmettre des valeurs à l’offre.
 
-Le [!DNL Adobe Target] [!UICONTROL compositeur d’expérience d’après les formulaires] est une interface de création d’offres et d’expériences non visuelles qui est utile pour créer des expériences à utiliser dans des activités de [!UICONTROL tests A/B], [!UICONTROL ciblage d’expérience] (XT), [!UICONTROL Automated Personalization] (AP) et [!UICONTROL recommandations] lorsque le [!UICONTROL compositeur d’expérience visuelle] n’est pas disponible ou pratique à utiliser. Par exemple, vous pouvez utiliser le [!UICONTROL Compositeur d’expérience d’après les formulaires] pour créer des expériences qui utilisent des offres distantes.
+L’offre s’exécute après le rendu de la page. Un iFrame invisible rassemble les données, les copie hors du cadre et les insère sur la page avec les valeurs transmises.
 
-1. Créez ou modifiez une activité dans le [!UICONTROL Compositeur d’expérience d’après les formulaires].
+![Diagramme des cinq étapes d&#39;une offre distante dynamique entre le navigateur du visiteur, le site web et Target](assets/remote_offer_howitworks_2.png)
 
-   Consultez [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md) pour obtenir des instructions détaillées.
+1. Le navigateur du visiteur demande une page au serveur.
+1. Le navigateur effectue le rendu de la page, y compris des mbox.
+1. L&#39;appel `mboxCreate` inclut les paramètres nécessaires pour effectuer le rendu du contenu dynamique.
+1. [!DNL Target] renvoie une URL avec l’emplacement du contenu dynamique et de ses paramètres, et définit un iFrame dans la zone de mbox.
+1. Le navigateur demande l’URL et effectue le rendu du contenu dans la page.
 
-1. Spécifiez l’emplacement souhaité et ajoutez des améliorations d’audience si nécessaire.
+### Matrice de sélection des offres distantes {#reference_B23BEDD29DDD47709A7651AFD27E776B}
 
-1. Cliquez sur la liste déroulante **[!UICONTROL Contenu]**, sur l’icône **[!UICONTROL Liste]** ( ![Liste](/help/main/assets/icons/MoreSmallList.svg) ), puis sur **[!UICONTROL Modifier l’offre distante]**.
-
-1. Sélectionnez l’offre distante souhaitée dans la boîte de dialogue [!UICONTROL Modifier l’offre distante], puis cliquez sur **[!UICONTROL Créer une offre]** > **[!UICONTROL Offre distante]**.
-
-1. Terminez la configuration de l’activité.
-
-## Fonctionnement des offres distantes dynamiques {#concept_CC2A969420B34364A9FA78C1CE251818}
-
-Une offre distante dynamique applique la technologie de page dynamique pour transmettre des valeurs à l’offre.
-
-L’offre est exécutée une fois la page affichée. Un iFrame invisible rassemble les données, les copie hors du cadre et les insère dans la page, chargeant les valeurs transmises.
-
-![image remote_offer_howitworks_2](assets/remote_offer_howitworks_2.jpeg)
-
-1. Le navigateur du visiteur demande une page à votre serveur.
-
-2. Le navigateur effectue le rendu de la page, y compris des mbox.
-
-3. L’appel `mboxCreate` inclut les paramètres nécessaires pour effectuer le rendu du contenu dynamique.
-
-4. [!DNL Target] renvoie une URL avec l’emplacement du contenu dynamique et ses paramètres. Définit un iFrame dans la zone de mbox.
-
-5. Le navigateur demande l’URL et effectue le rendu dans la page.
-
-## Matrice de sélection des offres distantes {#reference_B23BEDD29DDD47709A7651AFD27E776B}
-
-La matrice de sélection des offres distantes vous permet de choisir le type d’offre distante à choisir : [!UICONTROL Mise en cache sur site] ou [!UICONTROL Dynamique sur site].
+La matrice de sélection des offres à distance permet de choisir le type d’offre à distance : **[!UICONTROL Mise en cache sur site]** ou **[!UICONTROL Dynamique sur site]**.
 
 | Fonctionnalité | Mise en cache sur site | Dynamique sur site |
 |--- |--- |--- |
@@ -179,6 +122,75 @@ La matrice de sélection des offres distantes vous permet de choisir le type d�
 | JavaScript visible dans la page | Oui | Non, mais peut transmettre par URL |
 | Les offres peuvent inclure du code JavaScript | Oui | Oui |
 | URL de l’offre | Absolue ou relative | Relatif |
-| Ordinateur émettant la requête | Serveurs Adobe | Ordinateur du visiteur qui stocke les cookies de celui-ci |
+| Ordinateur émettant la requête | Serveurs Adobe | L’ordinateur du visiteur, qui transporte les cookies du visiteur |
+
+## Créez une offre distante à partir de la page [!UICONTROL Offres de code] {#create-from-code-offers}
+
+Une offre distante créée sur la page [!UICONTROL Offres de code] fait référence à du contenu hébergé dans un CMS ou dans un autre système, de sorte que [!DNL Target] puisse diffuser ce contenu dans des activités.
+
+1. Cliquez sur **[!UICONTROL Offres]**, puis sélectionnez l’onglet **[!UICONTROL Offres (code)]**.
+1. Cliquez Sur **[!UICONTROL Créer Une Offre]** > **[!UICONTROL Offre Distante]**.
+
+   ![Boîte de dialogue Modifier l’offre de redirection avec une offre de redirection sélectionnée et le bouton Ajouter](assets/remote_offer_2.png)
+
+1. Dans la boîte de dialogue **[!UICONTROL Créer une offre distante]** , saisissez un nom explicite pour l’offre.
+
+   Un nom explicite permet aux utilisateurs de localiser rapidement l’offre dans la bibliothèque [!UICONTROL Offres].
+
+1. (Conditionnel) Pour un [[!DNL Target Premium] compte](/help/main/c-intro/intro.md#premium), sélectionnez l’[espace de travail](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
+
+1. Sélectionnez le type d’URL : **[!UICONTROL Mise en cache sur site]** ou **[!UICONTROL Dynamique sur site]**. Voir [URL dynamiques sur site et mises en cache](#url-type).
+
+   ![Boîte de dialogue Modifier l’offre de redirection avec une offre de redirection sélectionnée et le bouton Ajouter](assets/remote_offer_1.png)
+
+1. Saisissez l’URL distante de l’offre.
+
+1. Cliquez sur **[!UICONTROL Créer]**.
+
+## Créez une offre distante dans le [!UICONTROL Compositeur d’expérience d’après les formulaires] {#create-from-form-composer}
+
+Une offre distante peut également être créée lorsqu’une activité est créée dans le [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md), pour utiliser le contenu hébergé directement à un emplacement de cette activité.
+
+1. Lors de la création de l’activité, sélectionnez l’emplacement d’affichage de la section **[!UICONTROL Contenu]**.
+
+1. Cliquez sur la liste déroulante **[!UICONTROL Contenu]**, cliquez sur l’icône **[!UICONTROL Plus d’actions]** ( ![Icône Plus d’actions](/help/main/assets/icons/MoreSmallList.svg) ), puis cliquez sur **[!UICONTROL Modifier l’offre distante]**.
+
+   ![Boîte de dialogue Modifier l’offre de redirection avec une offre de redirection sélectionnée et le bouton Ajouter](assets/remote_offer_3.png)
+
+1. Cliquez Sur **[!UICONTROL Créer Une Offre]** > **[!UICONTROL Offre Distante]**.
+
+   ![Boîte de dialogue Modifier l’offre de redirection avec une offre de redirection sélectionnée et le bouton Ajouter](assets/remote_offer_4.png)
+
+1. Saisissez un nom explicite pour l’offre.
+
+   Un nom explicite permet aux utilisateurs de localiser rapidement l’offre dans la bibliothèque [!UICONTROL Assets].
+
+1. (Conditionnel) Pour un [[!DNL Target Premium] compte](/help/main/c-intro/intro.md#premium), sélectionnez l’[espace de travail](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
+
+1. Sélectionnez le type d’URL : **[!UICONTROL Mise en cache sur site]** ou **[!UICONTROL Dynamique sur site]**. Voir [URL dynamiques sur site et mises en cache](#url-type).
+
+   ![Boîte de dialogue Modifier l’offre de redirection avec une offre de redirection sélectionnée et le bouton Ajouter](assets/remote_offer_1.png)
+
+1. Saisissez l’URL distante de l’offre.
+
+1. Cliquez sur **[!UICONTROL Créer]**.
+
+## Utilisation des offres distantes dans les activités {#use-remote-offers}
+
+Les offres distantes sont appliquées avec le [[!UICONTROL Compositeur d’expérience d’après les formulaires]](/help/main/c-experiences/form-experience-composer.md), une interface non visuelle pour la création d’expériences et d’offres. Le compositeur est utile dans les activités [!UICONTROL Tests A/B], [!UICONTROL Ciblage d’expérience] (XT), [!UICONTROL Automated Personalization] (AP) et [!UICONTROL Recommendations] lorsque le [!UICONTROL compositeur d’expérience visuelle] n’est pas disponible ou pratique, par exemple pour créer des expériences qui utilisent des offres distantes. Les offres distantes ne peuvent actuellement pas être appliquées dans le [!UICONTROL compositeur d’expérience visuelle] (VEC).
+
+1. Créez ou modifiez une activité dans le [!UICONTROL Compositeur d’expérience d’après les formulaires].
+
+   Consultez [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md) pour obtenir des instructions détaillées.
+
+1. Spécifiez l’emplacement et ajoutez les ajustements d’audience nécessaires.
+
+1. Cliquez sur la liste déroulante **[!UICONTROL Contenu]**, cliquez sur l’icône **[!UICONTROL Plus d’actions]** ( ![Icône Plus d’actions](/help/main/assets/icons/MoreSmallList.svg) ), puis cliquez sur **[!UICONTROL Modifier l’offre distante]**.
+
+   ![Boîte de dialogue Modifier l’offre de redirection avec une offre de redirection sélectionnée et le bouton Ajouter](assets/remote_offer_3.png)
+
+1. Sélectionnez l’offre distante dans la boîte de dialogue **[!UICONTROL Modifier l’offre distante]**, puis cliquez sur **[!UICONTROL Ajouter]**.
+
+1. Terminez la configuration de l’activité.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-about-remote-offers.md}}

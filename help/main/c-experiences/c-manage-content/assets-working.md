@@ -1,7 +1,7 @@
 ---
 keywords: contenu de la bibliothèque;ressources;annoter;copie;supprimer une ressource;télécharger une ressource;modifier du contenu;partager une carte;afficher les propriétés du contenu
-description: Organisation et optimisation de vos offres de code et d’image dans la bibliothèque [!UICONTROL Offres].
-title: Explorer la gestion de contenu dans la bibliothèque [!UICONTROL Offres]
+description: Découvrez les tâches disponibles sur les offres de code, les offres d’image et les dossiers de la bibliothèque [!UICONTROL Offres] de [!DNL Adobe Target].
+title: Utilisation du contenu de la bibliothèque
 feature: Experiences and Offers
 role: User
 level: Intermediate
@@ -21,64 +21,72 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '794'
-ht-degree: 11%
+source-wordcount: '756'
+ht-degree: 3%
 ---
-# Utiliser le contenu de la bibliothèque [!UICONTROL Asset]
 
-Découvrez les tâches que vous pouvez effectuer sur les ressources dans la [!UICONTROL bibliothèque de contenu [!UICONTROL Adobe Target]]. Les tâches incluent l’annotation, la copie, la suppression, le téléchargement, la modification, le partage et l’affichage des propriétés.
+# Utilisation du contenu de la bibliothèque {#work-with-offers}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez les tâches disponibles sur les offres de code, les offres d’image et les dossiers de la bibliothèque [!UICONTROL Offres] de [!DNL Adobe Target].
+
+>[!ENDSHADEBOX]
+
+Les offres de code, les offres d’images et leurs dossiers sont gérés dans la bibliothèque [!UICONTROL Offres] de [!DNL Adobe Target]. Les tâches disponibles incluent l’annotation, la copie, la suppression, le téléchargement, la modification, le partage et l’affichage des propriétés.
 
 ## Accès à la bibliothèque des offres
 
+La bibliothèque donne accès à chaque offre de code et d’image, afin qu’elles puissent être organisées et gérées.
+
 1. Cliquez sur **[!UICONTROL Offres]** > **[!UICONTROL Offres de code]** ou **[!UICONTROL Offres d’image]**.
 
-   Pour plus d’informations sur la recherche dans la [!UICONTROL bibliothèque des offres] et la création de [!UICONTROL collections dynamiques], consultez [Filtrer et rechercher du contenu](/help/main/c-experiences/c-manage-content/filter-and-search-content.md#concept_3B59B8F025BF4CEA82ECC5199D365276).
+   Pour plus d’informations sur la recherche dans la bibliothèque [!UICONTROL Offres], consultez [Recherche et filtrage de contenu](/help/main/c-experiences/c-manage-content/filter-and-search-content.md).
 
-1. (Conditionnel) Pour les offres d’image, basculez entre la [!UICONTROL vue Carte] et la [!UICONTROL vue Liste], cliquez sur l’icône [!UICONTROL Vue Carte] ( ![icône Vue Carte](/help/main/assets/icons/ViewCard.svg) ) ou l’icône [!UICONTROL Vue Liste] ( ![icône Vue Liste](/help/main/assets/icons/ViewList.svg) ) dans le coin supérieur droit de la bibliothèque [!UICONTROL Ressource].
+1. (Conditionnel) Pour les offres d’image, pour basculer entre la [!UICONTROL vue Carte] et la [!UICONTROL vue Liste], cliquez sur l’icône [!UICONTROL Vue Carte] ( ![icône Vue Carte](/help/main/assets/icons/ViewCard.svg) ) ou l’icône [!UICONTROL Vue Liste] ( ![icône Vue Liste](/help/main/assets/icons/ViewList.svg) ) dans le coin supérieur droit de la bibliothèque.
 
-1. Exécutez l’action souhaitée, comme expliqué dans les sections suivantes :
+Les actions disponibles sont décrites dans les sections [Options d’offres de code](#code-offers-options) et [Options d’offres d’image](#image-offers-options).
 
-## [!UICONTROL Offres de code]
+## [!UICONTROL Offres de code] {#code-offers-options}
 
-Lors de l’affichage de la page [!UICONTROL Offres de code], vous pouvez effectuer les actions suivantes sur un élément en cliquant sur l’icône [!UICONTROL Informations rapides] ( ![icône Informations rapides](/help/main/assets/icons/InfoOutline.svg) ) ou sur l’icône [!UICONTROL Plus d’actions] ( ![icône Plus d’actions](/help/main/assets/icons/MoreSmallList.svg) ) à côté d’une offre ou d’un dossier, puis en sélectionnant l’icône appropriée.
+Sur la page **[!UICONTROL Offres de code]**, les actions sur une offre ou un dossier sont disponibles via l’icône **[!UICONTROL Informations rapides]** ( ![icône Informations rapides](/help/main/assets/icons/InfoOutline.svg) ) ou l’icône **[!UICONTROL Plus d’actions]** ( ![icône Plus d’actions](/help/main/assets/icons/MoreSmallList.svg) ) en regard de l’élément.
 
-* **Informations** : cliquez sur l&#39;icône **[!UICONTROL Informations rapides]** (![icône Informations rapides](/help/main/assets/icons/InfoOutline.svg) ) pour afficher les informations sur l&#39;offre, y compris [!UICONTROL Identifiant de l&#39;offre], [!UICONTROL Type], [!UICONTROL Dernière modification] (date, heure et nom du modificateur). Cliquez sur [!UICONTROL Afficher les détails complets] pour afficher des informations supplémentaires, y compris les attributs de l&#39;offre et l&#39;utilisation de l&#39;activité (nom de l&#39;activité, statut, espace de travail, date et heure de modification).
-* **[!UICONTROL Modifier]** : cliquez sur l’icône **[!UICONTROL Plus d’actions]** ( ![Icône Plus d’actions](/help/main/assets/icons/MoreSmallList.svg) ) > **[!UICONTROL Modifier]** pour modifier le dossier ou l’offre.
-* **[!UICONTROL Copier]** : cliquez sur l’icône **[!UICONTROL Plus d’actions]** ( ![Icône Plus d’actions](/help/main/assets/icons/MoreSmallList.svg) ) > **[!UICONTROL Copier]** pour copier l’offre. La copie et la modification de l’offre permettent de créer facilement une offre similaire.
-* **[!UICONTROL Supprimer]** : cliquez sur l’icône **[!UICONTROL Plus d’actions]** ( ![Icône Plus d’actions](/help/main/assets/icons/MoreSmallList.svg) ) > **[!UICONTROL Supprimer]** pour supprimer l’offre ou le dossier.
+* **Informations** : l’icône **[!UICONTROL Informations rapides]** affiche les informations de l’offre et son lien **[!UICONTROL Afficher tous les détails]** affiche les attributs de l’offre et l’utilisation de l’activité. Voir [Infos Rapides](/help/main/c-experiences/c-manage-content/manage-content.md#section_6B059DD121434E6292CAB393507D010E).
+* **[!UICONTROL Modifier]** : cliquez sur l’icône **[!UICONTROL Plus d’actions]** > **[!UICONTROL Modifier]** pour modifier le dossier ou l’offre.
+* **[!UICONTROL Copier]** : cliquez sur l’icône **[!UICONTROL Plus d’actions]** > **[!UICONTROL Copier]** pour copier l’offre. Une copie qui est ensuite modifiée devient une nouvelle offre similaire.
+* **[!UICONTROL Supprimer]** : cliquez sur l’icône **[!UICONTROL Plus d’actions]** > **[!UICONTROL Supprimer]** pour supprimer l’offre ou le dossier. Voir [Considérations lors de la suppression d&#39;éléments](#delete).
+* **[!UICONTROL Déplacer]** : cliquez sur l’icône **[!UICONTROL Autres actions]** > **[!UICONTROL Déplacer]**, accédez à la destination de l’offre ou du dossier, puis cliquez sur **[!UICONTROL Déplacer]**. Par exemple, le déplacement d’un ou de plusieurs dossiers dans un autre dossier crée des sous-dossiers.
 
-  Pour plus d&#39;informations, consultez les [Considérations relatives à la suppression d&#39;éléments](#delete).
+## [!UICONTROL Offres d’image] {#image-offers-options}
 
-* **[!UICONTROL Déplacer]** : cliquez sur l’icône **[!UICONTROL Autres actions]** ( ![Icône Autres actions](/help/main/assets/icons/MoreSmallList.svg) ) > **[!UICONTROL Déplacer]**, accédez à l’emplacement où vous souhaitez déplacer l’offre ou le dossier, puis cliquez sur **[!UICONTROL Déplacer]**. Par exemple, vous pouvez déplacer un ou plusieurs dossiers dans un autre dossier pour créer des sous-dossiers.
+Sur la page **[!UICONTROL Offres d’image]**, une offre ou un dossier est sélectionné en cliquant sur sa miniature sur le côté gauche de la colonne **[!UICONTROL Titre]**. L’action est alors sélectionnée pour cet élément.
 
-## [!UICONTROL Offres d’image]
+* **Dossiers** : les actions suivantes s&#39;appliquent à un ou plusieurs dossiers sélectionnés :
 
-Lors de l’affichage de la page [!UICONTROL Offres d’image], vous pouvez effectuer les actions suivantes sur un élément en sélectionnant une offre ou un dossier en cliquant sur sa miniature sur le côté gauche de la colonne [!UICONTROL Titre], puis en sélectionnant l’action appropriée.
+  * **[!UICONTROL Télécharger]** : télécharge le dossier et son contenu.
+  * **[!UICONTROL Copier]** : copie le dossier et son contenu.
+  * **[!UICONTROL Déplacer]** : cliquez sur l’icône **[!UICONTROL Déplacer]**, conservez le nom du dossier ou renommez-le, cliquez sur **[!UICONTROL Sélectionner la destination]** pour sélectionner la destination du dossier, puis cliquez sur **[!UICONTROL Déplacer]**.
+  * **[!UICONTROL Supprimer]** : supprime le dossier. Voir [Considérations lors de la suppression d&#39;éléments](#delete).
 
-* **Dossiers** : sélectionnez un ou plusieurs dossiers sur lesquels effectuer les actions suivantes :
+* **Offres** : les actions suivantes s’appliquent à une ou plusieurs offres d’image sélectionnées :
 
-  * Télécharger : téléchargez le dossier et son contenu.
-  * Copier : permet de copier le dossier et son contenu.
-  * Déplacer : cliquez sur l’icône **[!UICONTROL Déplacer]** ; conservez le même nom pour le dossier ou renommez-le ; cliquez sur **[!UICONTROL Sélectionner la destination]** pour sélectionner l’emplacement vers lequel vous souhaitez déplacer le dossier, puis cliquez sur **[!UICONTROL Déplacer]**.
-  * Supprimer (voir [Considérations relatives à la suppression d&#39;éléments](#delete)).
-
-* **Offres** : sélectionnez une ou plusieurs offres d’image sur lesquelles effectuer les actions suivantes :
-
-  * [!UICONTROL Partager] : partagez l’offre d’image avec des personnes ou des groupes de votre organisation.
-  * [!UICONTROL Télécharger] : téléchargez l’offre d’image ou le dossier et son contenu.
-  * [!UICONTROL Afficher les propriétés] : affichez les propriétés de l’élément. Veillez à cliquer sur l&#39;onglet [!UICONTROL De base] et l&#39;onglet [!UICONTROL Avancé] pour afficher toutes les informations disponibles. Vous pouvez modifier les propriétés et ajouter plus d’informations. telles que des informations de métadonnées, l’état de publication et les données de licence.
-  * [!UICONTROL Modifier] : modifiez le dossier ou l’offre.
-  * [!UICONTROL Annoter] : ajoutez une note à la ressource. Cliquez sur la ressource, sélectionnez la zone à annoter, puis entrez votre note.
-  * [!UICONTROL Copier] : copiez l’offre. La copie et la modification de l’offre permettent de créer facilement une offre similaire.
-  * [!UICONTROL Déplacer] : cliquez sur l’icône [!UICONTROL Déplacer], accédez à l’emplacement où vous souhaitez déplacer l’offre ou le dossier, puis cliquez sur **[!UICONTROL Déplacer]**. Par exemple, vous pouvez déplacer un ou plusieurs dossiers dans un autre dossier pour créer des sous-dossiers.
-  * [!UICONTROL Supprimer] : supprimez l’offre. Pour plus d&#39;informations, consultez les [Considérations relatives à la suppression des éléments](#delete) ci-dessous.
+  * **[!UICONTROL Partager]** : partage l&#39;offre d&#39;image avec des personnes ou des groupes de l&#39;organisation.
+  * **[!UICONTROL Télécharger]** : télécharge l&#39;offre d&#39;image, ou le dossier et son contenu.
+  * **[!UICONTROL Afficher les propriétés]** : affiche les propriétés de l’élément. L&#39;onglet **[!UICONTROL De base]** et l&#39;onglet **[!UICONTROL Avancé]** affichent toutes les informations disponibles. Les propriétés peuvent être modifiées et complétées avec des métadonnées, le statut de publication et les données de licence.
+  * **[!UICONTROL Modifier]** : modifie le dossier ou l’offre.
+  * **[!UICONTROL Annoter]** : ajoute une note à la ressource. Cliquez sur la ressource, sélectionnez la zone à annoter, puis saisissez la note.
+  * **[!UICONTROL Copier]** : copie l’offre. Une copie qui est ensuite modifiée devient une nouvelle offre similaire.
+  * **[!UICONTROL Déplacer]** : cliquez sur l’icône **[!UICONTROL Déplacer]**, accédez à la destination de l’offre ou du dossier, puis cliquez sur **[!UICONTROL Déplacer]**. Par exemple, le déplacement d’un ou de plusieurs dossiers dans un autre dossier crée des sous-dossiers.
+  * **[!UICONTROL Supprimer]** : supprime l’offre. Voir [Considérations lors de la suppression d&#39;éléments](#delete).
 
 ## Remarques concernant la suppression d’éléments {#delete}
 
-* Vous pouvez supprimer un dossier entier contenant un nombre illimité de ressources et de sous-dossiers. Cette fonctionnalité est également disponible dans l’interface utilisateur [!DNL Target] ainsi que dans l’interface utilisateur [!DNL Adobe Experience Cloud Assets].
-* Si vous supprimez un dossier contenant un grand nombre d’images, le processus qui s’exécute en arrière-plan peut prendre plusieurs minutes avant que l’interface utilisateur ne s’actualise pour afficher l’état final. La durée nécessaire est fonction du nombre d’images, et non de la taille des images. Une bonne estimation est de 10 minutes pour 2 000 images. Vous pouvez poursuivre d’autres travaux et vérifier l’état final ultérieurement pour vérifier la suppression.
-* Les dossiers non vides dans la [!UICONTROL bibliothèque d’offres d’images] peuvent être supprimés. Si toutes les images du dossier ne sont pas référencées dans une activité, le dossier entier et son contenu sont supprimés. Si certaines images du dossier sont référencées dans une activité, toutes les images non référencées sont supprimées. Les images référencées et les dossiers contenant ces images sont conservés.
+Les points suivants s’appliquent lorsque des offres et des dossiers sont supprimés. Pour connaître les étapes, voir [Supprimer des offres ou des dossiers d’images](/help/main/c-experiences/c-manage-content/assets-upload.md#delete-image-offers).
+
+* Un dossier entier peut être supprimé, avec un nombre illimité de ressources et de sous-dossiers à l’intérieur. Cette fonctionnalité est disponible dans l’interface utilisateur [!DNL Target] et dans l’interface utilisateur [!DNL Adobe Experience Cloud Assets].
+* Lorsqu’un dossier contenant un grand nombre d’images est supprimé, le processus en arrière-plan peut prendre plusieurs minutes avant que l’interface utilisateur ne s’actualise et n’affiche l’état final. Le temps dépend du nombre d’images et non de leur taille : une bonne estimation est de dix minutes pour 2 000 images. D’autres travaux peuvent se poursuivre en attendant et l’état final peut être vérifié ultérieurement pour vérifier la suppression.
+* Les dossiers non vides de la bibliothèque [!UICONTROL Offres d’image] peuvent être supprimés. Lorsqu’aucune image du dossier n’est référencée dans une activité, le dossier entier et son contenu sont supprimés. Lorsque certaines images du dossier sont référencées dans une activité, toutes les images non référencées sont supprimées et les images référencées ainsi que les dossiers qui les contiennent sont conservés.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

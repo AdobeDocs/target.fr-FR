@@ -1,7 +1,7 @@
 ---
 solution: Target
 product: target
-title: 'Serveur Adobe Target MCP : cas d’utilisation et procédures pas à pas'
+title: Cas d’utilisation et procédures pas à pas pour le serveur Adobe Target MCP
 description: Explorez les cas d’utilisation courants et les procédures pas à pas des invites pour le serveur Adobe Target MCP.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
@@ -23,18 +23,24 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '895'
-ht-degree: 0%
+source-wordcount: '925'
+ht-degree: 1%
 ---
-# Serveur MCP [!DNL Adobe Target] - cas d&#39;utilisation et procédures pas à pas {#target-mcp-use-cases}
+# Cas pratiques et procédures pas à pas pour le serveur MCP [!DNL Adobe Target] {#target-mcp-use-cases}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez les tâches que le serveur MCP [!DNL Adobe Target] effectue à partir d’invites en langage naturel, avec des exemples d’invites et les outils utilisés par l’assistant d’IA.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >Le serveur MCP [!DNL Adobe Target] est disponible pour tous les clients dans **Public Beta**. Il est actuellement pris en charge dans **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** et **ChatGPT**.
 
-Cette page vous montre ce que vous pouvez accomplir avec le serveur MCP [!DNL Adobe Target] à l&#39;aide d&#39;invites en langage naturel, des recherches rapides aux tâches d&#39;analyse et de création de rapports en plusieurs étapes.
+Le serveur MCP [!DNL Adobe Target] gère les tâches exprimées en langage naturel, depuis les recherches rapides jusqu&#39;à l&#39;analyse et la création de rapports en plusieurs étapes.
 
 >[!IMPORTANT]
 >
@@ -46,7 +52,7 @@ Cette page vous montre ce que vous pouvez accomplir avec le serveur MCP [!DNL Ad
 
 ## Cas d’utilisation {#mcp-use-cases}
 
-Les exemples suivants montrent comment interagir avec le serveur MCP [!DNL Adobe Target] en utilisant le langage naturel :
+Les exemples d&#39;invite suivants couvrent les tâches principales du serveur MCP [!DNL Adobe Target] :
 
 | Objectif | Exemple d’invite |
 |---|---|
@@ -57,37 +63,38 @@ Les exemples suivants montrent comment interagir avec le serveur MCP [!DNL Adobe
 | **Informations sur l’activité** | « Obtenez des informations pour mon test &#39;Summer Sale Banner&#39; — à quoi ressemble la performance et y a-t-il des anomalies ? » |
 | **Gestion de l’audience** | « Répertoriez toutes les audiences ciblant les utilisateurs mobiles et montrez-moi à quelles activités elles sont associées. » |
 | **QA et aperçu** | « Générer des URL d’aperçu d’AQ pour les 12345 d’activité afin que je puisse examiner toutes les variantes avant l’activation. » |
-<!-- | **Recommendations review** | "List all Recommendations criteria configured in this account and summarize the algorithm types in use." | -->
 | **Audit de l’implémentation** | « Quelle version d’at.js est configurée et quels jetons de réponse sont actuellement actifs ? » |
-| **Audit des modifications** | « Afficher toutes les modifications apportées à l’activité 98765 au cours des 30 derniers jours et qui les a effectuées. » |
+| **Modifier l&#39;audit** | « Montrez-moi toutes les modifications apportées aux 98765 d’activité au cours des 30 derniers jours et qui les a effectuées. » |
 | **Créer un test A/B** | « Créez un test A/B appelé « Test d’image du héros de la page d’accueil » avec deux expériences : « Contrôle » et « Variante » ciblant la mbox du héros de la page d’accueil. » |
 | **Créer une offre** | « Créez une offre HTML appelée « Bannière de vente d’été » avec une bannière promotionnelle « 20 % de réduction sur tous les articles d’été ». » |
 | **Créer une audience** | « Créez une audience appelée « Visiteurs mobiles de Californie » ciblant les utilisateurs mobiles en Californie. » |
 | **Créer une activité XT** | « Créez une activité de ciblage d’expérience appelée « Geo Personalization » qui présente différentes bannières principales aux visiteurs de différentes régions. » |
-| **Planifier une activité** | « Mettez à jour le planning de l’activité 12345 pour qu’elle commence le 1er juin et se termine le 30 juin. » |
-| **Activer ou mettre en pause** | « Activer l’activité 12345 » ou « Mettre en pause le test héros de la page d’accueil ». |
-| **Mettre à jour la répartition du trafic** | « Modifier la répartition du trafic pour l’activité 12345 en 70 % de contrôle et 30 % de variante A. » |
-| **Ajouter une variante** | « Ajoutez une nouvelle variante appelée « Thème des vacances » à l’activité A/B 12345 utilisant le 67890 d’offres. » |
+| **Planifier une activité** | « Mettez à jour le planning des 12345 d’activité pour qu’elles commencent le 1er et se terminent le 30 juin. » |
+| **Activer ou mettre en pause** | « Activer le 12345 d’activité » ou « Mettre en pause le test héros de la page d’accueil ». |
+| **Mettre à jour la répartition du trafic** | « Remplacez la répartition du trafic pour l’activité 12345 par 70 % de contrôle et 30 % de variante A. » |
+| **Ajouter une variante** | « Ajoutez une nouvelle variante appelée « Thème des vacances » aux 12345 d’activité A/B à l’aide du 67890 d’offres. » |
+
+<!-- | **Recommendations review** | "List all Recommendations criteria configured in this account and summarize the algorithm types in use." | -->
 
 ## Cas d’utilisation : présentation {#mcp-use-case-walkthroughs}
 
-Les procédures pas à pas suivantes montrent comment effectuer des tâches courantes à l&#39;aide d&#39;invites en langage naturel avec le serveur MCP [!DNL Adobe Target].
+Chaque présentation fournit une invite pour une tâche commune et l’outil que l’assistant d’IA utilise pour l’exécuter.
 
-+++Création d’un test A/B
++++Création d’un test A/B
 
 **Invite :**
 « Créez un test A/B appelé « Test d’image du héros de la page d’accueil » avec deux expériences : « Contrôle » montrant le héros actuel et « Variante » montrant une nouvelle image du héros sur le thème de l’été. Ciblez la mbox de la page d’accueil. »
 
-L’assistant d’IA utilise l’outil `create_ab_activity` pour créer l’activité avec la configuration que vous avez décrite. L’outil renvoie le nouvel identifiant d’activité et une confirmation des expériences créées.
+L’assistant d’IA utilise l’outil `create_ab_activity` pour créer l’activité avec la configuration décrite. L’outil renvoie l’identifiant de la nouvelle activité et une confirmation des expériences créées.
 
 +++
 
-+++Vérification des performances de l’activité
++++Vérifier les performances d’une activité
 
 **Invite :**
 « Affichez-moi les mesures de performances de mon activité « Optimisation du flux de passage en caisse » au cours des 30 derniers jours. »
 
-L’assistant d’IA utilise `get_ab_performance_report` ou `get_xt_performance_report` (selon le type d’activité) pour récupérer les taux de conversion, le nombre de visiteurs et d’autres mesures pour la fenêtre temporelle spécifiée.
+L’assistant d’IA utilise `get_ab_performance_report` ou `get_xt_performance_report`, selon le type d’activité, pour récupérer les taux de conversion, le nombre de visiteurs et d’autres mesures pour la fenêtre temporelle spécifiée.
 
 +++
 
@@ -96,34 +103,34 @@ L’assistant d’IA utilise `get_ab_performance_report` ou `get_xt_performance_
 **Invite :**
 « Créez une offre HTML appelée « Bannière de vente d’été » avec une bannière promotionnelle indiquant « 20 % de réduction sur tous les articles d’été ». »
 
-L’assistant d’IA utilise l’outil `create_target_offer` pour créer l’offre avec le contenu HTML spécifié et renvoie une confirmation avec le nouvel identifiant d’offre.
+L’assistant d’IA utilise l’outil `create_target_offer` pour créer l’offre avec le contenu HTML spécifié et renvoie une confirmation avec l’identifiant de la nouvelle offre.
 
 +++
 
-+++Création d’une audience
++++Créer une audience
 
 **Invite :**
 « Créez une audience appelée « Visiteurs mobiles de Californie » qui cible les utilisateurs sur les appareils mobiles situés en Californie. »
 
-L’assistant d’IA utilise l’outil `create_target_audience` avec les règles de ciblage appropriées dérivées de votre description.
+L’assistant d’IA utilise l’outil `create_target_audience` avec des règles de ciblage dérivées de la description.
 
 +++
 
-+++Génération des liens d’aperçu de l’AQ
++++Générer des liens d’aperçu de l’AQ
 
 **Invite :**
 « Générer des URL d’aperçu pour les 12345 d’activité afin que je puisse tester chaque expérience. »
 
-L’assistant d’IA utilise l’outil `preview_activity` pour générer des URL cliquables qui contournent le ciblage d’audience et vous permettent d’afficher chaque expérience directement dans votre navigateur.
+L’assistant d’IA utilise l’outil `preview_activity` pour générer des URL cliquables qui contournent le ciblage d’audience, de sorte que chaque expérience puisse être consultée directement dans le navigateur.
 
 +++
 
-+++Création d&#39;une activité de ciblage d&#39;expérience
++++Création d’une activité de ciblage d’expérience
 
 **Invite :**
 « Créez une activité de ciblage d’expérience appelée « Geo Personalization » qui présente différentes bannières principales aux visiteurs de différentes régions. »
 
-L’assistant d’IA utilise `create_xt_activity` pour créer l’activité avec un mappage d’expérience basé sur l’audience en fonction des régions que vous décrivez.
+L’assistant d’IA utilise `create_xt_activity` pour créer l’activité, avec un mappage d’expérience basé sur les audiences qui suit les régions décrites.
 
 +++
 

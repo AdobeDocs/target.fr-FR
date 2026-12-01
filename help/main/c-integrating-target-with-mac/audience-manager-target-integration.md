@@ -1,7 +1,7 @@
 ---
 keywords: segments;audiences;aam;audience manager;adobe audience manager;intégrer;intégration
 description: Découvrez comment utiliser l’intégration Target/Audience Manager pour envoyer des segments Audience Manager (AAM) à Adobe Target.
-title: Comment intégrer [!DNL Target] à Adobe Audience Manager (AAM) ?
+title: Intégration de Target à Adobe Audience Manager (AAM)
 feature: Integrations
 role: User, Admin
 level: Beginner, Intermediate
@@ -22,18 +22,23 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '77'
+source-wordcount: '87'
 ht-degree: 0%
 ---
-# Intégrer [!DNL Target] à [!DNL Adobe Audience Manager] (AAM)
+# Intégrer [!DNL Target] à [!DNL Adobe Audience Manager] (AAM) {#audience-manager-target-integration}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment l’intégration [!DNL Target]/[!DNL Audience Manager] envoie [!DNL Audience Manager] segments à [!DNL Target] et regardez la vidéo sur l’intégration.
+
+>[!ENDSHADEBOX]
 
 L’intégration [!DNL Target]/[!DNL Audience Manager] permet d’envoyer [!DNL Audience Manager] segments à [!DNL Target].
 
-Pour plus d’informations, consultez la section [Intégrer [!DNL Audience Manager] à [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html?lang=fr) du Guide d’utilisation de *[!DNL Audience Manager]*.
+Pour plus d’informations, voir [Intégration [!DNL Audience Manager] à [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html?lang=fr).
 
-## Vidéo : intégrer [!DNL Target] à [!DNL Adobe Audience Manager] (3:06)
+## Vidéo : intégrer [!DNL Target] à [!DNL Adobe Audience Manager] (3:06) {#video}
 
 >[!VIDEO](https://video.tv.adobe.com/v/3421743?captions=fre_fr)
-

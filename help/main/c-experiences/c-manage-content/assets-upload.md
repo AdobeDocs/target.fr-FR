@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '257'
+source-wordcount: '266'
 ht-degree: 0%
 ---
 # Chargement ou suppression d’offres d’image {#upload-image-offers}
@@ -43,7 +43,7 @@ Le chargement d’une image l’ajoute à la bibliothèque en tant qu’offre d�
 1. Accédez à l’image à ajouter, sélectionnez-la, puis cliquez sur **[!UICONTROL Ouvrir]**.
 1. Si nécessaire, modifiez le nom de fichier de l’image, puis cliquez sur **[!UICONTROL Télécharger]**.
 
-## Supprimer des offres ou des dossiers d’images
+## Supprimer des offres ou des dossiers d’images {#delete-image-offers}
 
 La suppression supprime une offre d’image ou un dossier de la bibliothèque. Pour supprimer une offre d’image ou un dossier :
 
@@ -54,5 +54,7 @@ La suppression supprime une offre d’image ou un dossier de la bibliothèque. P
    * Dans la vue [!UICONTROL Liste], cliquez sur la miniature située sur le côté gauche de la liste.
 
 1. Cliquez sur l’icône **[!UICONTROL Supprimer]** ( ![Icône Supprimer](/help/main/assets/icons/DeleteOutline.svg) ).
+
+Avant de supprimer un dossier, consultez les [Considérations relatives à la suppression d&#39;éléments](/help/main/c-experiences/c-manage-content/assets-working.md#delete).
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

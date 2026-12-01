@@ -23,18 +23,24 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '3804'
+source-wordcount: '3829'
 ht-degree: 14%
 ---
 # Référence des outils du serveur MCP [!DNL Adobe Target] {#target-mcp-tools-reference}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez les outils exposés par le serveur MCP [!DNL Adobe Target], avec les paramètres, la valeur renvoyée et un exemple d’invite pour chaque outil.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >Le serveur MCP [!DNL Adobe Target] est disponible pour tous les clients dans **Public Beta**. Il est actuellement pris en charge dans **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** et **ChatGPT**.
 
-Cette page est une référence complète pour tous les outils exposés par le serveur MCP [!DNL Adobe Target]. Pour chaque outil, vous trouverez une description, les détails du paramètre, la valeur renvoyée et un exemple d’invite en langage naturel. Pour obtenir des instructions de configuration et des cas d&#39;utilisation, consultez [Prise en main](target-mcp-get-started.md) et [Cas d&#39;utilisation et procédures pas à pas](target-mcp-use-cases.md).
+Cette référence décrit tous les outils exposés par le serveur MCP [!DNL Adobe Target]. Chaque outil comporte une description, ses paramètres, sa valeur de retour et un exemple d’invite en langage naturel. Pour obtenir des instructions de configuration et des cas d&#39;utilisation, consultez [Prise en main](target-mcp-get-started.md) et [Cas d&#39;utilisation et procédures pas à pas](target-mcp-use-cases.md).
 
 >[!IMPORTANT]
 >
@@ -46,11 +52,11 @@ Cette page est une référence complète pour tous les outils exposés par le se
 
 ## Conditions préalables {#tools-prerequisites}
 
-Votre rôle [!DNL Adobe Target] détermine les outils disponibles :
+Le rôle [!DNL Adobe Target] de l’utilisateur détermine les outils disponibles :
 
 * Rôle **Observateur** ou supérieur : accès à tous les outils en lecture seule
-* **Éditeur** ou version ultérieure : accès aux outils de lecture et aux outils d’écriture (création, mise à jour)
-* Rôle **Approbateur** : accès à tous les outils, y compris l&#39;activation et la désactivation
+* **Éditeur** ou version ultérieure : accès aux outils de lecture et d&#39;écriture (création, mise à jour)
+* Rôle **Approbateur** : accès à tous les outils, activation et désactivation comprises
 
 Pour obtenir des instructions de configuration complètes, consultez [Prise en main](target-mcp-get-started.md).
 
@@ -83,7 +89,7 @@ Récupère une liste paginée d’activités. Tous les filtres sont appliqués c
 |---|---|---|---|
 | `limit` | Entier | Non | Nombre maximum d’activités à retourner (serveur max : 200) |
 | `offset` | Entier | Non | Nombre d’activités à ignorer pour la pagination |
-| `sort_by` | string | Non | Champ par lequel trier. Préfixe avec `-` pour l&#39;ordre décroissant (par exemple, `-modifiedAt`). Options : `id`, `name`, `state`, `priority`, `startsAt`, `endsAt`, `lifetimeStart`, `lifetimeEnd`, `createdAt`, `createdBy`, `modifiedAt`, `modifiedBy`, `type`, `thirdPartyId` |
+| `sort_by` | string | Non | Champ par lequel trier. Préfixe avec `-` pour l’ordre décroissant (par exemple, `-modifiedAt`). Options : `id`, `name`, `state`, `priority`, `startsAt`, `endsAt`, `lifetimeStart`, `lifetimeEnd`, `createdAt`, `createdBy`, `modifiedAt`, `modifiedBy`, `type`, `thirdPartyId` |
 | `state` | string | Non | Filtrer par état d’activité : `approved` (actif/actif), `deactivated` (inactif), `paused`, `saved` (brouillon) |
 | `activity_type` | string | Non | Filtrer par type : `ab` (test A/B), `xt` (ciblage d’expérience), `abt` (Automated Personalization), `auto_allocate` (affectation automatique), `mvt` (test multivarié), `recs` (Recommendations) |
 | `name_contains` | string | Non | Filtrer les activités dont le nom contient cette chaîne (non-respect de la casse) |
@@ -183,7 +189,7 @@ Crée une activité XT qui diffuse différentes expériences à différentes aud
 
 Mettez à jour un test A/B, un ciblage d’expérience ou une activité Automated Personalization existants.
 
-Utilise un modèle de lecture-modification-écriture : récupère l’état actuel, fusionne vos modifications, valide et envoie la mise à jour. Prend en charge les activités de test A/B, de ciblage d’expérience et d’Automated Personalization. Les activités d’affectation automatique, de test multivarié et de recommandations sont en lecture seule. Les paramètres structurés `goal`, `audience_ids` et `additional_metrics` sont pris en charge uniquement pour le test A/B et le ciblage d’expérience ; les activités Automated Personalization acceptent les mises à jour de fusion de champs simples.
+Utilise un modèle de lecture-modification-écriture : récupère l’état actuel, fusionne les modifications demandées, valide et envoie la mise à jour. Prend en charge les activités de test A/B, de ciblage d’expérience et d’Automated Personalization. Les activités d’affectation automatique, de test multivarié et de recommandations sont en lecture seule. Les paramètres structurés `goal`, `audience_ids` et `additional_metrics` sont pris en charge uniquement pour le test A/B et le ciblage d’expérience ; les activités Automated Personalization acceptent les mises à jour de fusion de champs simples.
 
 | Paramètre | Type | Requis | Description |
 |---|---|---|---|
@@ -365,7 +371,7 @@ Supprime l’expérience, nettoie les options orphelines et rééquilibre unifor
 
 **Outil :** `list_target_offers`
 
-Répertorier toutes les offres de votre client [!DNL Target].
+Répertorier toutes les offres du client [!DNL Target].
 
 Récupère une liste paginée d’offres de contenu avec un filtrage facultatif.
 
@@ -458,7 +464,7 @@ Mettez à jour une offre existante.
 
 **Outil :** `list_target_audiences`
 
-Répertoriez toutes les audiences de votre client [!DNL Target].
+Répertorier toutes les audiences du client [!DNL Target].
 
 | Paramètre | Type | Requis | Description |
 |---|---|---|---|
@@ -514,7 +520,7 @@ Créez une audience avec des règles de ciblage.
 
 **Outil :** `list_target_mboxes`
 
-Répertorier toutes les mbox de votre client [!DNL Target].
+Répertorier toutes les mbox dans le client [!DNL Target].
 
 | Paramètre | Type | Requis | Description |
 |---|---|---|---|
@@ -565,7 +571,7 @@ Aucun paramètre requis.
 
 **Outil :** `list_target_properties`
 
-Répertorier toutes les propriétés de votre client [!DNL Target].
+Répertorier toutes les propriétés du client [!DNL Target].
 
 Les propriétés organisent des activités et contrôlent l’accès.
 
@@ -623,7 +629,7 @@ Prend en charge les activités de test A/B, de ciblage d’expérience, d’Auto
 
 Recherchez une activité par nom et obtenez son rapport de performances.
 
-Utile lorsque vous connaissez le nom de l’activité, mais pas son identifiant.
+Utile lorsque le nom de l’activité est connu mais pas son identifiant.
 
 | Paramètre | Type | Requis | Description |
 |---|---|---|---|
@@ -683,7 +689,7 @@ Crée des liens d’aperçu cliquables qui forcent l’affichage d’expérience
 
 **Outil :** `list_target_response_tokens`
 
-Répertoriez tous les jetons de réponse de votre client [!DNL Target].
+Répertorier tous les jetons de réponse du client [!DNL Target].
 
 Récupère tous les jetons de réponse configurés, intégrés et personnalisés.
 
@@ -789,8 +795,8 @@ Les critères sont des règles qui déterminent quels éléments recommander, en
 | `name` | string | Oui (créer) | Nom unique du critère |
 | `criteriaTitle` | string | Non | Afficher le titre utilisé dans la conception via `$criteria.title` |
 | `description` | string | Non | Description des critères |
-| `key` | string | Oui (créer/mettre à jour, la plupart des types) | Clé de recommandation (par exemple `CURRENT`, `LAST_VIEWED`, `LAST_PURCHASED`, `MOST_VIEWED`, `PROFILE_ATTRIBUTE`) |
-| `type` | string | Oui (créer/mettre à jour, la plupart des types) | Logique de recommandation (par exemple `VIEWED_BOUGHT`, `BOUGHT_CF`, `VIEWED_CF`, `SITE_AFFINITY`, `SIMILARITY`) |
+| `key` | string | Oui (créer/mettre à jour, la plupart des types) | Clé de recommandation (par exemple, `CURRENT`, `LAST_VIEWED`, `LAST_PURCHASED`, `MOST_VIEWED`, `PROFILE_ATTRIBUTE`) |
+| `type` | string | Oui (créer/mettre à jour, la plupart des types) | Logique de recommandation (par exemple, `VIEWED_BOUGHT`, `BOUGHT_CF`, `VIEWED_CF`, `SITE_AFFINITY`, `SIMILARITY`) |
 | `configuration` | objet | Oui (créer/mettre à jour) | Règles d’inclusion, pondération des attributs, filtre de prix et autres paramètres spécifiques à la famille |
 | `daysCount` | string | Variable | Période historique prise en compte (par exemple, `ONE_DAY` à `TWO_MONTHS`) |
 
@@ -925,7 +931,7 @@ Outils en lecture seule pour inspecter le catalogue de produits/contenu de Recom
 
 ## Ressources connexes {#tools-related}
 
-* [Utiliser les clients MCP](target-mcp.md)
+* [Aperçu](target-mcp.md)
 * [Référence de l’API d’administration [!DNL Adobe Target]](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-tools-reference.md}}

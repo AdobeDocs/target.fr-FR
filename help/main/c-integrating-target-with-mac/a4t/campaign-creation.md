@@ -1,7 +1,7 @@
 ---
 keywords: a4t, A4T, Analytics en tant que source de reporting pour Target
 description: Découvrez comment configurer une activité dans Adobe [!DNL Target] qui utilise Adobe Analytics comme source de création de rapports (A4T).
-title: Comment créer une activité qui utilise A4T ?
+title: Création d’une activité utilisant Analytics en tant que source de rapports
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate
@@ -20,75 +20,79 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
-source-wordcount: '666'
-ht-degree: 24%
+source-wordcount: '663'
+ht-degree: 9%
 ---
-# Création d’une activité utilisant Analytics en tant que source de rapports
+# Création d’une activité utilisant Analytics en tant que source de rapports {#create-a4t-activity}
 
-Vous pouvez configurer une activité dans [!DNL Adobe Target] pour utiliser [!DNL Adobe Analytics] comme source de création de rapports (A4T).
+>[!BEGINSHADEBOX]
 
-Avant de configurer une activité qui utilise [!DNL Analytics] comme source de création de rapports, définissez l’objectif de l’activité, tel que l’amélioration du chiffre d’affaires par visiteur (RPV) ou l’augmentation du nombre de clics sur votre panier. Sélectionnez une mesure de succès finale de l’activité. Bien que vous puissiez sélectionner d’autres mesures à tout moment dans [!DNL Analytics], vous devez toujours spécifier une mesure spécifique que ce test affectera.
+**Sur cette page :** Découvrez comment créer une activité dans [!DNL Adobe Target] qui utilise [!DNL Adobe Analytics] comme source de création de rapports (A4T).
 
-## Création de l’activité
+>[!ENDSHADEBOX]
 
-La création d’une activité [!DNL Target] qui utilise [!DNL Analytics] comme source de création de rapports est similaire à la configuration d’une activité [!DNL Target] normale, avec quelques différences importantes. Par exemple, vous ne pouvez pas sélectionner un segment pour le compte rendu des performances lors de la création de l’activité, car tous les segments disponibles dans [!DNL Analytics] peuvent être appliqués lors de l’affichage d’un rapport.
+Une activité dans [!DNL Adobe Target] peut utiliser [!DNL Adobe Analytics] comme source des rapports (A4T). La création d’une telle activité est similaire à la configuration d’une activité [!DNL Target] normale, avec quelques différences importantes. Par exemple, un segment pour les rapports ne peut pas être sélectionné lorsque l’activité est créée, car tous les segments disponibles dans [!DNL Analytics] peuvent être appliqués lorsqu’un rapport est affiché.
+
+## Avant de commencer {#before-you-begin}
+
+Avant de configurer une activité qui utilise [!DNL Analytics] comme source de création de rapports, définissez l’objectif de l’activité, tel que l’amélioration du chiffre d’affaires par visiteur (RPV) ou l’augmentation du nombre de clics sur le panier. Sélectionnez une mesure de succès finale de l’activité. D’autres mesures peuvent être sélectionnées à tout moment dans [!DNL Analytics], mais une mesure spécifique que le test est censé affecter doit toujours être spécifiée.
+
+## Considérations {#a4t-activity-considerations}
+
+Les points suivants décrivent les différences entre une activité A4T et une activité normale.
+
+### Noms d’activité
+
+* Un nom d’activité ne peut pas inclure le caractère « % » si [!DNL Analytics] est utilisé comme source de rapports.
+* Le même nom d’activité ne doit pas être utilisé pour deux activités provenant d’[espaces de travail](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) distincts qui utilisent les rapports A4T.
+
+### Objectif de l’activité {#activity-goal}
+
+Chaque activité nécessite une mesure de succès comme objectif. L’objectif est l’activité de conversion qui signale une activité réussie. Il est recommandé de ne jamais exécuter un test sans objectif d’amélioration spécifique. La définition d’un objectif n’empêche pas l’utilisation d’une autre mesure lors de l’évaluation des résultats du test. L&#39;objectif est cependant de rappeler une chose à améliorer avec l&#39;activité.
+
+Une mesure personnalisée basée sur [!DNL Target] peut être envoyée à [!DNL Analytics] au lieu de dépendre uniquement des données [!DNL Analytics]. Par exemple, il est possible de surveiller les clics sur une page dont le suivi n&#39;est généralement pas assuré par [!DNL Analytics]. Cette mesure personnalisée est envoyée automatiquement à [!DNL Analytics] à partir du serveur [!DNL Target] et apparaît comme la mesure « [!DNL Target] Conversion » dans le sélecteur de mesures dans [!DNL Analytics]. La mesure de conversion [!DNL Target] est vide lorsque [!DNL Analytics] mesures sont utilisées.
+
+### Visiteurs après l’objectif
+
+Le visiteur reste dans l’activité une fois l’objectif atteint. Le visiteur continue à voir le contenu de l’activité, mais il n’est pas comptabilisé comme une nouvelle entrée d’activité.
+
+### Audiences pour la création de rapports
+
+Lorsqu’une activité est configurée après que [!DNL Analytics] a été défini comme source de création de rapports, il n’existe aucune option permettant de configurer des audiences pour la création de rapports. [!DNL Analytics] segments sont disponibles dans le rapport d’activités [!DNL Target].
+
+## Création de l’activité {#create-activity}
+
+Les étapes suivantes créent une activité dont le compte rendu des performances est basé sur les données [!DNL Analytics]. Pour les règles de nommage A4T, consultez les [Considérations](#a4t-activity-considerations).
 
 1. Cliquez sur **[!UICONTROL Créer l’activité]**.
 
-   >[!NOTE]
-   >
-   >Un nom d’activité ne peut pas inclure le caractère « % » si [!DNL Analytics] est utilisé comme source de rapports.
-   >
-   >N’utilisez pas le même nom d’activité pour deux activités provenant d’[espaces de travail](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) distincts qui utilisent les rapports A4T.
-
 1. Sélectionnez le type d’activité et commencez à configurer l’activité.
 
-   Si vous souhaitez créer une activité d’[!UICONTROL affectation automatique] ou de [!UICONTROL ciblage automatique], consultez Prise en charge de [A4T pour les activités d’affectation automatique et de ciblage automatique](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md) pour plus d’informations.
+   Pour créer une activité **[!UICONTROL Affectation automatique]** ou **[!UICONTROL Ciblage automatique]**, consultez Prise en charge de [A4T pour les activités d’affectation automatique et de ciblage automatique](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md).
 
-1. Lorsque vous accédez à la partie **[!UICONTROL Paramètres]** du flux de création d’activité, choisissez **[!UICONTROL Adobe Analytics]** et spécifiez votre société.
+1. À l’étape **[!UICONTROL Paramètres]** du flux de création d’activité, choisissez **[!UICONTROL Adobe Analytics]** et spécifiez la société.
+   ![](assets/campaign_creation_1.png)
+
 1. Sélectionnez une suite de rapports.
 
-   Vous pouvez choisir n’importe quelle suite de rapports disponible dans [!DNL Analytics]. La suite de rapports définit l’emplacement où les données collectées sont disponibles. Les suites de rapports virtuelles ne sont pas incluses dans la liste des suites de rapports.
+   Toute suite de rapports disponible dans [!DNL Analytics] peut être choisie. La suite de rapports définit l’emplacement où les données collectées sont disponibles. Les suites de rapports virtuelles ne sont pas incluses dans la liste des suites de rapports.
 
-   Lors de la sélection de la suite de rapports, vous êtes susceptible de rencontrer deux erreurs possibles :
+   +++ Résolution des problèmes de sélection de suites de rapports
 
-   * Vous obtenez une erreur indiquant qu’aucune suite de rapports n’est disponible mais que votre compte est correctement configuré.
+   **Aucune suite de rapports n&#39;est disponible, bien que le compte soit correctement configuré.** Vérifiez la société [!DNL Analytics]. Si le compte [!DNL Adobe Experience Cloud] est lié à plusieurs sociétés [!DNL Analytics], déconnectez-vous de [!DNL Target] et connectez-vous à [!DNL Analytics] sous la bonne société. Revenez ensuite à [!DNL Target] pour charger les suites de rapports.
 
-     Vérifiez votre société [!DNL Analytics]. Si votre compte [!DNL Adobe Experience Cloud] est lié à plusieurs sociétés [!DNL Analytics], déconnectez-vous de [!DNL Target] et connectez-vous à [!DNL Analytics] sous la bonne société. Revenez ensuite à [!DNL Target] pour charger les suites de rapports.
+   **La suite de rapports attendue n&#39;est pas répertoriée.** Seules les suites de rapports configurées pour se connecter à [!DNL Target] peuvent être sélectionnées. Déconnectez-vous d’abord, reconnectez-vous à [!DNL Adobe Experience Cloud], puis réessayez. Si une ou plusieurs suites de rapports sont toujours absentes de la liste, [contactez l’assistance clientèle](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
 
-   * Vous ne voyez pas la suite de rapports attendue.
+   +++
 
-     Seules les suites de rapports configurées pour se connecter à [!DNL Target] peuvent être sélectionnées. Si vous ne voyez pas les suites de rapports attendues, essayez d’abord de vous déconnecter puis de vous reconnecter à [!DNL Adobe Experience Cloud] pour réessayer.
-
-   Si une ou plusieurs suites de rapports sont toujours absentes de la liste, [contactez l’assistance clientèle](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
-
-1. Spécifiez votre serveur de suivi.
-
-   Consultez [Utilisation d’un serveur de suivi Analytics](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md#task_72077BA7E93C4A65A715A18F32228823).
+1. Spécifiez le serveur de tracking. Voir [Utiliser un serveur de suivi Analytics](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md#analytics-tracking-server).
 
 1. Définissez l’expérience.
-1. Indiquez l’objectif de l’activité.
 
-   Vous devez sélectionner une mesure de succès à utiliser comme objectif pour chaque activité. L’objectif de l’activité est l’activité de conversion qui signale une activité réussie. La bonne pratique consiste à ne jamais exécuter un test sans avoir un objectif d’amélioration d’une manière spécifique. Vous pouvez choisir n’importe quelle mesure [!DNL Analytics] disponible dans le sélecteur de mesures [!DNL Analytics].
-
-   >[!NOTE]
-   >
-   >Vous pouvez envoyer une mesure personnalisée basée sur Target à [!DNL Analytics] au lieu de vous fier uniquement aux données [!DNL Analytics]. Par exemple, vous pouvez surveiller les clics sur une page, qui n’est généralement pas suivie par [!DNL Analytics]. Cette mesure personnalisée est envoyée automatiquement à [!DNL Analytics] à partir du serveur [!DNL Target] et apparaît comme la mesure « [!DNL Target] Conversion » dans le sélecteur de mesures dans [!DNL Analytics]. La mesure de conversion [!DNL Target] est vide si vous choisissez d’utiliser les mesures [!DNL Analytics].
-
-   Définir un objectif ne signifie pas que vous ne pouvez pas utiliser une autre mesure lors de l’évaluation des résultats de test. L’objectif est, néanmoins, un rappel de l’une des choses que l’activité permet d’améliorer.
-
-   Le visiteur reste dans l’activité après avoir atteint l’objectif. Le visiteur continue à voir le contenu de l’activité mais n’est pas comptabilisé comme une nouvelle entrée d’activité.
-
-   >[!NOTE]
-   >
-   >Lors de la configuration d’une activité après avoir configuré [!DNL Analytics] comme source de création de rapports, il n’existe aucune option permettant de configurer des audiences pour la création de rapports. [!DNL Analytics] segments sont disponibles dans le rapport d’activités [!DNL Target].
+1. Indiquez l’objectif de l’activité. Il est possible de choisir n’importe quelle mesure [!DNL Analytics] disponible dans le sélecteur de mesures [!DNL Analytics]. Pour plus d’informations, voir [Objectif de l’activité](#activity-goal).
 
 1. Cliquez sur **[!UICONTROL Enregistrer]**.
-
-## A4T et les activités d’affectation automatique et de ciblage automatique
-
-Pour plus d’informations, consultez Prise en charge de [A4T pour les activités d’affectation automatique et de ciblage automatique](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md).
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-campaign-creation.md}}

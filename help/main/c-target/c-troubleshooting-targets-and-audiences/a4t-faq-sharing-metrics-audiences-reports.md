@@ -1,7 +1,7 @@
 ---
 keywords: Faq,Questions Fréquentes,Analytics For Target,Segments,A4T,Partager Des Rapports
-description: Recherchez des questions fréquentes sur le partage de mesures, d’audiences et de rapports lors de l’utilisation d’Analytics for [!DNL Target] (A4T). A4T vous permet d’utiliser les rapports Analytics pour les activités Adobe [!DNL Target].
-title: Où trouver des questions fréquentes sur le partage de mesures, d’audiences et de rapports dans A4T ?
+description: Recherchez des questions fréquentes sur le partage de mesures, d’audiences et de rapports lors de l’utilisation d’Analytics for [!DNL Target] (A4T). A4T active la création de rapports Analytics pour les activités [!DNL Target].
+title: FAQ sur le partage de mesures, d’audiences et de rapports - A4T
 feature: Analytics for Target (A4T)
 role: User, Admin
 level: Intermediate
@@ -24,29 +24,33 @@ topic_v2:
     internal-label: Troubleshooting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '250'
-ht-degree: 65%
+source-wordcount: '249'
+ht-degree: 8%
 ---
-# FAQ sur le partage de mesures, d’audiences et de rapports - A4T
+# FAQ sur le partage de mesures, d’audiences et de rapports - A4T {#a4t-faq-sharing-metrics-audiences-reports}
 
-Cette rubrique contient des réponses aux questions fréquentes sur le partage de mesures, d’audiences et de rapports lors de l’utilisation d’Analytics comme source des rapports pour Target (A4T).
+>[!BEGINSHADEBOX]
 
-## Comment puis-je traiter un rapport pour mes utilisateurs ? {#section_24176388591A488C86F972213CD6A123}
+**Sur cette page :** découvrez les réponses aux questions fréquentes sur le partage de mesures, d’audiences et de rapports lorsque [!DNL Analytics] est utilisé comme source de création de rapports pour [!DNL Target] (A4T).
 
-+++Réponse
-Il est fréquent que vous souhaitiez créer un affichage de test pour différents groupes d’utilisateurs afin de leur permettre de consulter facilement les résultats du test. Dans Analytics, il est possible de créer un signet qui enregistre la vue actuelle d’un rapport, y compris les métriques, les périodes, les segments et d’autres données.
+>[!ENDSHADEBOX]
+
+Cette page répond aux questions fréquentes sur le partage de mesures, d’audiences et de rapports lorsque [!DNL Adobe Analytics] est utilisé comme source de création de rapports pour [!DNL Adobe Target] (A4T).
+
++++ Traitement d’un rapport pour différents groupes d’utilisateurs
+
+Une vue d’un test est souvent créée pour différents groupes d’utilisateurs et d’utilisatrices afin qu’il soit plus facile pour eux d’afficher les résultats du test. Dans [!DNL Analytics], un signet peut être créé pour enregistrer l’affichage actuel d’un rapport, y compris les mesures, les périodes, les segments et d’autres données.
 
 Pour plus d&#39;informations, consultez [Gestionnaire de signets](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=fr).
 
 +++
 
-## Comment puis-je m’assurer que les mesures et les segments sont partagés avec l’équipe en charge de l’optimisation ? {#section_38BCA134A2F64C21B670CBD4491B7099}
++++ Partage de mesures et de segments avec l’équipe d’optimisation
 
-+++Réponse
-Si vous utilisez des mesures et des segments spéciaux avec un test, vous pouvez créer un groupe d’utilisateurs pour votre équipe d’optimisation. Partagez ces mesures et ces segments avec le groupe à la place de membres individuels pour vous assurer qu’ils ont tous accès aux segments et aux mesures. Seuls les administrateurs peuvent partager des données avec des groupes.
+Lorsque des mesures et des segments spéciaux sont utilisés avec un test, pensez à créer un groupe d’utilisateurs pour l’équipe d’optimisation. Partagez ces mesures et segments avec le groupe plutôt qu’avec des membres individuels, afin de vous assurer que tous les membres ont accès aux segments et aux mesures. Seuls les administrateurs peuvent partager des données avec des groupes.
 
-Voir [Partage de segments](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=fr) et [Partage de mesures calculées](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=fr).
+Pour plus d’informations, voir [Partage de segments](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=fr) et [Partage de mesures calculées](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=fr).
 
 +++

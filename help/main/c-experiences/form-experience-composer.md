@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -100,7 +100,7 @@ Utilisez ces options pour diffuser du contenu existant dans [!DNL Target].
   1. Sélectionnez l’image, puis cliquez sur **[!UICONTROL Modifier les liens]**.
   1. Saisissez l&#39;URL ou sélectionnez la page du site, puis cliquez sur **[!UICONTROL Mettre à jour]**.
 
-* **[!UICONTROL Modifier le fragment d’expérience]** : sélectionnez un fragment d’expérience. Voir [Fragments D’Expérience](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+* **[!UICONTROL Modifier le fragment d’expérience]** : sélectionnez un fragment d’expérience. Voir [Fragments D’Expérience](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
 * **[!UICONTROL Modifier le fragment de contenu]** : sélectionnez un fragment de contenu. Voir [Fragments De Contenu](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md).
 * **[!UICONTROL Modifier l&#39;offre de redirection]** : sélectionnez une offre de redirection existante. Voir [Création d’offres de redirection](/help/main/c-experiences/c-manage-content/offer-redirect.md).
 * **[!UICONTROL Modifier l&#39;offre distante]** : sélectionnez une offre distante existante. Voir [Création d’offres distantes](/help/main/c-experiences/c-manage-content/about-remote-offers.md).

@@ -1,7 +1,7 @@
 ---
 keywords: faq;questions fréquentes;analytics for target;a4T;sitecatalyst;campaign>recette;test&target;intégration
 description: Trouvez des réponses aux questions fréquentes sur l’ancienne intégration de SiteCatalyst à Test&Target et l’utilisation d’Analytics for [!DNL Target] (A4T).
-title: Où puis-je trouver des questions fréquentes sur l’intégration de SiteCatalyst à Test&Target ?
+title: FAQ sur l’intégration héritée de SiteCatalyst à Test&Target - A4T
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate
@@ -20,22 +20,26 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '169'
-ht-degree: 39%
+source-wordcount: '155'
+ht-degree: 12%
 ---
-# FAQ sur l’intégration héritée de SiteCatalyst à Test&amp;Target - A4T
+# FAQ sur l’intégration héritée de SiteCatalyst à Test&amp;Target - A4T {#a4t-faq-old-integration}
 
-Cette rubrique contient les réponses aux questions fréquentes sur l’ancienne intégration de SiteCatalyst à Test&amp;Target et l’utilisation de [!DNL Adobe Analytics] comme source de création de rapports pour [!DNL Adobe Target] (A4T).
+>[!BEGINSHADEBOX]
 
-## Pourquoi est-ce que je vois un rapport Activités et un rapport Campagne > Recette dans Analytics ? {#section_ECF18A7E759A4E7F93553DB187A677E9}
+**Sur cette page :** Découvrez pourquoi un rapport Activités et un rapport Campagne>Recettes peuvent apparaître dans [!DNL Analytics] et comment désactiver le rapport hérité.
 
-+++Réponse
-L’intégration de SiteCatalyst à Test&amp;Target (l’ancienne intégration) et Analytics for Target (A4T) sont différents.
+>[!ENDSHADEBOX]
 
-Le rapport Activités est destiné à la nouvelle intégration A4T.
+L’intégration de SiteCatalyst à Test&amp;Target (l’ancienne intégration) et [!DNL Analytics for Target] (A4T) sont des intégrations différentes. Chacun a son propre rapport dans [!DNL Adobe Analytics].
 
-Le rapport Campagne > Recettes concerne l’ancienne intégration de SiteCatalyst à Test&amp;Target. Contactez le service à la clientèle si vous souhaitez désactiver ce rapport. Un conseiller peut désactiver le rapport immédiatement. Le rapport est masqué, mais les données sous-jacentes sont toujours disponibles si elles doivent être réactivées.
+| Rapport | Intégration |
+|---|---|
+| Activités | La nouvelle intégration A4T. |
+| Campagne>Recettes | L’ancienne intégration de SiteCatalyst à Test&amp;Target. |
 
-+++
+## Désactiver le rapport Campagne > Recettes
+
+Contactez le service clientèle pour désactiver le rapport Campagne > Recettes . Le service clientèle peut désactiver le rapport immédiatement. Le rapport est masqué, mais les données sous-jacentes sont toujours disponibles si le rapport doit être réactivé.

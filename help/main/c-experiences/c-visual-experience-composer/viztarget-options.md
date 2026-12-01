@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '2045'
 ht-degree: 3%
@@ -226,7 +226,7 @@ Le menu situé en haut de l’élément de texte effectue les opérations suivan
 * Configurez les attributs du texte (gras, italique, souligné ou barré) ( ![Icône Choisir les attributs de texte](/help/main/assets/icons/Text.svg) ).
 * Paramétrez l&#39;alignement du texte (gauche, centre, droite ou justify) ( ![Icône d&#39;alignement du texte](/help/main/assets/icons/TextAlignCenter.svg) ).
 * Insérez un lien ( ![Icône Insérer un lien](/help/main/assets/icons/Link.svg) ).
-* Remplacez le contenu par une offre HTML, un [fragment d’expérience](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md) ou une [recommandation](/help/main/c-recommendations/recommendations-as-an-offer.md).
+* Remplacez le contenu par une offre HTML, un [fragment d’expérience](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) ou une [recommandation](/help/main/c-recommendations/recommendations-as-an-offer.md).
 * Modifiez l’HTML ( ![Icône Insérer HTML](/help/main/assets/icons/Code.svg) ).
 * Ajoutez une personnalisation ( ![icône Ajouter Personalization](/help/main/assets/icons/PersonalizationField.svg) ).
 * Supprimez le texte ( ![Icône Supprimer](/help/main/assets/icons/Delete.svg) ).
