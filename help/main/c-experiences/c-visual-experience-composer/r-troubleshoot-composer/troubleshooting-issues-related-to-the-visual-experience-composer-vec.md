@@ -3,6 +3,8 @@ keywords: Ciblage;compositeur d’expérience visuelle;vec;dépannage du composi
 description: Découvrez comment résoudre les problèmes du [!UICONTROL Compositeur d’expérience visuelle] (VEC).
 title: Comment résoudre les problèmes liés au [!UICONTROL compositeur d’expérience visuelle] ?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: ca251025-25e8-4e56-9b59-81310fc763c1
 TQID: 'https://experienceleague.adobe.com/VNkydzzU-WRRAL0pqQPOs-sKrY8a6DS5Go764UGh0Hs'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 4%
@@ -64,7 +66,7 @@ Le message d’erreur suivant peut s’afficher dans la console :
 
 ![Message d&#39;erreur de la console du navigateur indiquant que la page a été refusée s&#39;affiche dans un cadre parce que X-Frame-Options est défini sur SAMEORIGIN](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/console_error_message.jpg)
 
-Lorsqu’aucun compositeur ne fonctionne, une extension de navigateur qui remplace l’en-tête X-Frame-Options du site, tel que [!DNL Requestly] ([!DNL Chrome] ou [!DNL Firefox]) ou Modifier les en-têtes de réponse ([!DNL Firefox]), permet au site de se charger dans les iFrames et active donc le compositeur d’expérience visuelle. Lorsque les extensions de navigateur ne peuvent pas être utilisées, utilisez le [compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md). L’extension [[!DNL Adobe Target] **[!UICONTROL Visual Editing Helper &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) pour [!DNL Google Chrome] peut également être utilisée, en plus des procédures qui suivent.
+Lorsqu’aucun compositeur ne fonctionne, une extension de navigateur qui remplace l’en-tête X-Frame-Options du site, tel que [!DNL Requestly] ([!DNL Chrome] ou [!DNL Firefox]) ou Modifier les en-têtes de réponse ([!DNL Firefox]), permet au site de se charger dans les iFrames et active donc le compositeur d’expérience visuelle. Lorsque les extensions de navigateur ne peuvent pas être utilisées, utilisez le [compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md). L’extension [[!DNL Adobe Target] **[!UICONTROL Visual Editing Helper ]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) pour [!DNL Google Chrome] peut également être utilisée, en plus des procédures qui suivent.
 
 >[!NOTE]
 >
@@ -130,7 +132,7 @@ La page doit maintenant se charger rapidement dans le **[!UICONTROL compositeur 
 
 Vérifiez les causes suivantes :
 
-* **Version de l’extension :** la dernière version de l’[[!DNL Adobe Experience Cloud] **[!UICONTROL extension Visual Editing Helper &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) offre la meilleure compatibilité avec le VEC. Pour vérifier la version installée, accédez à&#x200B;**[!UICONTROL &#x200B; Extensions &#x200B;]**>**[!UICONTROL &#x200B; Gérer les extensions &#x200B;]**, puis cliquez sur&#x200B;**[!UICONTROL &#x200B; Détails &#x200B;]**.
+* **Version de l’extension :** la dernière version de l’[[!DNL Adobe Experience Cloud] **[!UICONTROL extension Visual Editing Helper ]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) offre la meilleure compatibilité avec le VEC. Pour vérifier la version installée, accédez à**[!UICONTROL  Extensions ]**>**[!UICONTROL  Gérer les extensions ]**, puis cliquez sur**[!UICONTROL  Détails ]**.
 * **Création de bibliothèques :** le compositeur d’expérience visuelle a besoin de bibliothèques de création pour modifier la page web. Ils sont incorporés dans la bibliothèque at.js, que l’extension télécharge à partir des serveurs [!DNL Adobe] chaque fois que le VEC est utilisé, qu’at.js ou le [!DNL Adobe Experience Platform Web SDK] soit déjà sur la page ou non. Vérifiez que les en-têtes at.js configurés dans **[!UICONTROL Administration]** > **[!UICONTROL Implémentation]** ne contiennent aucune modification non valide.
 * **Requêtes bloquées :** la page ne doit pas bloquer les requêtes obligatoires pour le chargement lorsqu’elle est incorporée dans un iFrame. Ce blocage inclut `frame-ancestors` directives CSP, le code JavaScript personnalisé dans le site web, les balises meta HTML et l’en-tête `x-frame-options`.
 * **Noms de fichiers réservés :** le JavaScript de la page ne doit pas interférer avec les bibliothèques de création. N’utilisez pas et n’incluez pas de fichiers portant les noms réservés suivants :
@@ -165,3 +167,5 @@ Utilisez la nouvelle extension [Visual Editing Helper](/help/main/c-experiences/
 Vérifiez si des fichiers CSS affectent la visibilité lors du chargement de la page dans l’éditeur. Par exemple, la propriété `overflow: hidden` dans le corps de la page peut entraîner des problèmes de défilement ou déclencher des événements de clic qui interfèrent avec le menu de création.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-visual-experience-composer-vec.md}}

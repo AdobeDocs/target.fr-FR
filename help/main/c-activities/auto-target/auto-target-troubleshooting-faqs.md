@@ -2,8 +2,10 @@
 keywords: ciblage automatique;ciblage;affectation de trafic;questions fréquentes;faq;résolution de problèmes;dépannage;trafic
 description: Consultez les rubriques de dépannage et les questions fréquentes sur les activités de [!UICONTROL ciblage automatique].
 title: Comment Résoudre Les Problèmes Liés Aux Activités De [!UICONTROL Ciblage Automatique] ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Auto-Target
+role: User
+level: Intermediate, Experienced
 exl-id: 934f738e-560a-4847-9608-432ecfa2afe7
 TQID: 'https://experienceleague.adobe.com/LXOa1Ma0y8VbncCPN1Az33p-GDsd-bW-BDqJjSGbVQU'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 878df20c7fb08c893239135c20f358b5606d0c6f
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1841'
 ht-degree: 10%
@@ -200,3 +202,5 @@ Dans une activité de **[!UICONTROL ciblage automatique]**, une fois qu’une me
 Par exemple, il existe une activité avec une mesure de conversion (C1) et une autre mesure (A1). A1 dépend de C1. Lorsqu’un visiteur accède à l’activité pour la première fois et que les critères de conversion de A1 et C1 ne sont pas remplis, la mesure A1 n’est pas convertie en raison de la dépendance aux mesures de succès. Si le visiteur convertit C1, puis convertit A1, A1 n’est toujours pas converti, car lorsque C1 est converti, le visiteur est libéré.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-auto-target-troubleshooting-faqs.md}}

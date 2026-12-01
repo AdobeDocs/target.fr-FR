@@ -1,8 +1,10 @@
 ---
 keywords: limite de caractères;paramètres mbox;api de diffusion par lots;paramètres de profil;limites;profils intégrés;maximum;limite;contrainte;caractère;bonne pratique;orderid;orderTotal;mbox3rdPartyID;catégorie;categoryID;dépannage
-description: Affichez une liste des limites de caractères et d’autres limites qui affectent les activités et autres éléments dans [!DNL Adobe Target].
-title: Quelles sont les différentes limites de caractère, de taille et autres en [!DNL Adobe Target] ?
+description: Affichez une liste des limites de caractères et autres limites qui affectent les activités et autres éléments dans [!DNL Adobe Target].
+title: Quelles sont les différentes limites de caractère, de taille et autres dans [!DNL Adobe Target] ?
 feature: Troubleshooting
+role: Admin, Developer
+level: Intermediate
 mini-toc-levels: 3
 exl-id: b318ab16-1382-4f3a-8764-064adf384d6b
 TQID: 'https://experienceleague.adobe.com/C9NXf7sgqNPwX-vH5VmU-GhJApj-tHzQcf7t7w-P8i4'
@@ -34,7 +36,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 78675558699fbebbce7e203beabc4e97da6e2d0b
 workflow-type: tm+mt
 source-wordcount: '1772'
 ht-degree: 73%
@@ -107,15 +109,15 @@ Limites de caractères et autres limites (taille de l’offre, audiences, profil
 
 * **Limite** : 50 mbox par demande de mbox par lot de diffusion de contenu [!DNL Target].
 
-  Si la demande de mbox de diffusion par lots de contenu est supérieure à 50 mbox par [!DNL Target], un code d’erreur de réponse `HTTP 400` avec un message d’erreur `size must be between 0 and 50`.
+  Si la requête de mbox par lot de diffusion de contenu [!DNL Target] dépasse 50 mbox, un code d’erreur de réponse `HTTP 400` apparaît avec le message d’erreur `size must be between 0 and 50`.
 
   Les requêtes de mbox par lots sont traitées de manière séquentielle, ce qui augmente le temps de réponse global à chaque itération. Plus il y a de mbox sur la requête par lots, plus la latence de réponse attendue est importante et donc le risque de dépassement de délai est élevé. Si le rendu de l’expérience est bloqué sur ces requêtes par lots à latence élevée, la latence peut entraîner une dégradation de l’expérience utilisateur, car les utilisateurs et utilisatrices attendent que les expériences s’affichent.
 
-* **Limite** : taille de corps HTTP POST de 60 Mo pour les requêtes de diffusion de contenu [!DNL Target].
+* **Limite** : taille de corps HTTP POST de 60 Mo pour [!DNL Target] requêtes de diffusion de contenu.
 
-  Si la taille du corps HTTP POST d’une requête de diffusion de contenu [!DNL Target] dépasse 60 Mo, un code d’erreur de réponse `HTTP 413 Request Entity Too Large`.
+  Si la taille du corps HTTP POST d&#39;une requête de diffusion de contenu [!DNL Target] dépasse 60 Mo, un code d&#39;erreur de réponse `HTTP 413 Request Entity Too Large` est généré.
 
-* **Limite recommandée** : 50 notifications par demande de lot de diffusion [!DNL Target].
+* **Limite recommandée** : 50 notifications par requête de lot de diffusion [!DNL Target].
 
   Dépasser 50 notifications par demande de lot de diffusion [!DNL Target] entraîne probablement une latence de réponse et des délais accrus.
 
@@ -143,7 +145,7 @@ Limites de caractères et autres limites (taille de l’offre, audiences, profil
 
 * Le nombre maximum d’entités qu’il est possible de référencer dans une conception, que ce soit par le biais de boucles ou d’un codage en dur, est de 99.
 * La limite recommandée pour bénéficier de performances optimales consiste à conserver le catalogue à moins d’un million d’articles par environnement et à moins de dix millions d’articles dans tous les environnements.
-* La limite maximale est de dix millions d’articles par environnement et de 100 millions d’articles dans tous les environnements. Si vous avez entre un et dix millions d’articles par environnement, cela aura une incidence sur les performances de l’interface utilisateur [!UICONTROL Recherche catalogue]. Toutefois, [!DNL Target Recommendations] continue de générer et de fournir des recommandations.
+* La limite maximale est de dix millions d’articles par environnement et de 100 millions d’articles dans tous les environnements. Si vous avez entre un et dix millions d’articles par environnement, cela aura une incidence sur les performances de l’interface utilisateur de la [!UICONTROL recherche catalogue]. Toutefois, [!DNL Target Recommendations] continue de générer et de fournir des recommandations.
 
 ### Attributs d’entité personnalisés
 
@@ -182,7 +184,7 @@ Limites de caractères et autres limites (taille de l’offre, audiences, profil
 
 ### Expériences par activité
 
-* **Limite** : 2 000 expériences par activité [!UICONTROL Ciblage d’expérience] (XT), [!UICONTROL Test A/B], [!UICONTROL Test multivarié] (MVT) et [!UICONTROL Ciblage automatique].
+* **Limite** : 2 000 expériences par activité de [!UICONTROL ciblage d’expérience] (XT), [!UICONTROL test A/B], [!UICONTROL test multivarié] (MVT) et [!UICONTROL ciblage automatique].
 
   30 000 expériences par activité d’Automated Personalization (AP).
 
@@ -196,7 +198,7 @@ Limites de caractères et autres limites (taille de l’offre, audiences, profil
 
 * **Limite** : 256 caractères.
 
-  Les valeurs de plus de 256 caractères sont tronquées lors de l’utilisation d’at.js 1.*x*. Vous recevez un message d’erreur lors de l’envoi de valeurs de plus de 256 caractères lors de l’utilisation d’at.js 2.*x* ou de l’[!DNL Adobe Experience Platform Web SDK] . Les valeurs ne sont pas automatiquement tronquées.
+  Les valeurs de plus de 256 caractères sont tronquées lors de l’utilisation d’at.js 1.*x*. Vous recevez un message d’erreur lors de l’envoi de valeurs de plus de 256 caractères lors de l’utilisation d’at.js 2.*x* ou de [!DNL Adobe Experience Platform Web SDK]. Les valeurs ne sont pas automatiquement tronquées.
 
 ### Noms des profils internes à mbox
 
@@ -206,13 +208,13 @@ Limites de caractères et autres limites (taille de l’offre, audiences, profil
 
 * **Limite** : 250 caractères.
 
-  Par [!DNL Delivery API] (at.js 2.*x*), les intégrations Batch mbox V2 et [!DNL Adobe Experience Platform Web SDK] (alloy.js), les noms de mbox *peuvent* contenir des caractères alphanumériques (A-Z, a-z, 0-9) et l’un des caractères suivants :
+  Pour les intégrations [!DNL Delivery API] (at.js 2.*x*), de la mbox par lot V2 et [!DNL Adobe Experience Platform Web SDK] (alloy.js), les noms de mbox *peuvent* contenir des caractères alphanumériques (A-Z, a-z, 0-9) et l’un des caractères suivants :
 
   ```
   - , . _ / = ` : ; & ! @ # $ % ^ & * ( ) _ + | ? ~ [ ] { }
   ```
 
-  Pour les intégrations at.js 1.*x*, les noms de mbox *ne peuvent pas* contenir l’un des caractères suivants :
+  Pour les intégrations at.js 1.*x*, les noms de mbox *ne peuvent pas* contenir les caractères suivants :
 
   ```
   ' " %22 %27 < > %3C %3E 
@@ -278,7 +280,7 @@ Limites de caractères et autres limites (taille de l’offre, audiences, profil
 
 ### Nombre d’offres
 
-* **Limite** : 150 000 offres totales.
+* **Limite** : 150 000 offres au total.
 
   Les erreurs de synchronisation des activités se produisent si la limite de 150 000 offres est dépassée.
 
@@ -330,7 +332,7 @@ L’ID de session peut être n’importe quelle chaîne imprimable, à l’excep
 
 * **Limite recommandée** : 2 000 caractères.
 
-  Dépend de la taille de la chaîne codée, qui peut être beaucoup plus longue que la chaîne brute. Si la chaîne est trop volumineuse, elle échoue avant d’arriver à [!DNL Adobe Target].
+  Dépend de la taille de la chaîne codée, qui peut être beaucoup plus longue que la chaîne brute. Si la chaîne est trop grande, elle échoue avant d&#39;atteindre [!DNL Adobe Target].
 
 ## Profils de script
 
@@ -365,3 +367,5 @@ L’ID de session peut être n’importe quelle chaîne imprimable, à l’excep
 * **Limite recommandée** : 2 500 caractères par valeur de règle de ciblage.
 * **Limite recommandée** : 50 000 valeurs uniques par audience dans les règles de ciblage.
 * **Limite recommandée** : 100 000 valeurs de règle de ciblage uniques par activité.
+
+{{$include /help/_includes/do-not-localize/r-troubleshooting-target/ai-augmented-target-limits.md}}

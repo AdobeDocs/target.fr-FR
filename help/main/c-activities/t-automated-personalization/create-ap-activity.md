@@ -2,8 +2,10 @@
 keywords: automated personalization;ap
 description: Découvrez comment créer une activité [!UICONTROL Automated Personalization] (AP) à l’aide du [!UICONTROL compositeur d’expérience visuelle].
 title: Comment créer une activité [!UICONTROL Automated Personalization] ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: eadc2bbc-310b-479f-b75b-253e8d7aa812
 TQID: 'https://experienceleague.adobe.com/5eUFwob4BekIJP4SM2lrSDQam4h1AXIByJjM7-1RNL8'
 product_v2:
@@ -30,7 +32,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c86619f0c004279bf4d9b871c84bf2e37ba932b7
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1963'
 ht-degree: 18%
@@ -86,7 +88,7 @@ Démarrez l’activité et ouvrez la page que vous souhaitez personnaliser dans 
 
 1. Dans la zone **[!UICONTROL Saisir l’URL d’activité]**, spécifiez votre [URL d’activité](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-activity-url.md). Si votre compte est [configuré avec une URL par défaut](/help/main/administrating-target/visual-experience-composer-set-up.md), cette URL apparaît par défaut. Si nécessaire, vous pouvez remplacer l’URL par défaut par une autre URL.
 
-   Notez que [!DNL Target] ne fait pas de distinction entre les protocoles d&#39;URL ([!DNL https] et [!DNL http]). Par conséquent, [!DNL `http://www.adobe.com/fr`] et [!DNL `https://www.adobe.com/fr`] correspondent.
+   Notez que [!DNL Target] ne fait pas de distinction entre les protocoles d&#39;URL ([!DNL https] et [!DNL http]). Par conséquent, [!DNL `http://www.adobe.com`] et [!DNL `https://www.adobe.com`] correspondent.
 
 1. Cliquez ensuite sur **[!UICONTROL Créer]**. La page avec l’URL spécifiée s’ouvre dans le VEC.
 
@@ -244,10 +246,12 @@ Vérifiez l’aspect de vos expériences sur votre site avant de lancer l’acti
 
 1. Après avoir cliqué sur **[!UICONTROL Enregistrer et fermer]**, la page **[!UICONTROL Aperçu]** de l’activité s’affiche. Cliquez Sur **Aperçu Des Expériences**.
 
-1. Dans la fenêtre pop-up qui s’affiche, affichez et partagez des liens vers vos expériences AP sur votre site. Ces liens vous donnent un « véritable aperçu » des expériences en dehors du **[!UICONTROL compositeur d’expérience visuelle**&#x200B;[!UICONTROL &#x200B; de Target &#x200B;]&#x200B;**]** (VEC).
+1. Dans la fenêtre pop-up qui s’affiche, affichez et partagez des liens vers vos expériences AP sur votre site. Ces liens vous donnent un « véritable aperçu » des expériences en dehors du **[!UICONTROL compositeur d’expérience visuelle**[!UICONTROL  de Target ]**]** (VEC).
 
    >[!NOTE]
    >
    >Vous devez partager les liens provenant du message pour partager l’aperçu. Il n’est pas possible de cliquer sur un lien pour copier directement l’URL à partir du navigateur. La copie du lien entraîne la présence dans l’URL d’un paramètre qui affiche correctement la page uniquement lorsque vous accédez à la page à partir du lien du message.
 
 Pour plus d’informations sur la création de rapports, reportez-vous à la page [Rapports Automated Personalization](/help/main/c-reports/personalization-reports/reports-ap.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-create-ap-activity.md}}

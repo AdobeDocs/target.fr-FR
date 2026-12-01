@@ -3,6 +3,8 @@ keywords: script de profil;attributs de script de profil;bonnes pratiques de scr
 description: Découvrez les attributs spécifiques au visiteur, stockés dans le profil du visiteur, pour fournir des informations sur ce dernier, qui peuvent être utilisées dans vos activités Adobe [!DNL Target].
 title: Que sont les attributs de profil ?
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 6c689629-bbd3-461e-9a68-5b16d4eb4250
 TQID: https://experienceleague.adobe.com/jW4BCxf12N2GRN4ZsxNR1xBd0upkEc-FjuTEQ4KvKis
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '2523'
 ht-degree: 86%
@@ -37,11 +39,11 @@ Lorsqu’un visiteur parcourt votre site web ou revient pour une nouvelle sessio
 
 Pour configurer les attributs de profil :
 
-1. Cliquez sur **[!UICONTROL Audiences]** > **[!UICONTROL Scripts de profil.]**
+1. Cliquez Sur **[!UICONTROL Audiences]** > **[!UICONTROL Scripts De Profil.]**
 
    ![Onglet Scripts de profil](/help/main/c-target/c-visitor-profile/assets/create-script.png)
 
-1. Cliquez sur **[!UICONTROL Créer un script]**.
+1. Cliquez Sur **[!UICONTROL Créer Un Script]**.
 
    ![Boîte de dialogue Créer un script de profil](/help/main/c-target/c-visitor-profile/assets/profile-script.png)
 
@@ -49,7 +51,7 @@ Pour configurer les attributs de profil :
 
    | Type de paramètre | Description |
    |--- |--- |
-   | mbox | Transmis directement au moyen du code de page lors de la création de la mbox. Voir [Transférer les paramètres à une mbox globale](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=fr){target=_blank} dans le *Guide de développement de Target*..<P>**Remarque** : [!DNL Target] est limité à 50 attributs de profil uniques par appel de mbox. Si vous devez transmettre plus de 50 attributs de profil à [!DNL Target], transmettez-les à l’aide de la méthode [!UICONTROL Profile Update API]. Pour plus d’informations, consultez [Mise à jour de profils](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=fr){target=_blank} dans le *Guide du développeur de Target*. |
+   | mbox | Transmis directement au moyen du code de page lors de la création de la mbox. Voir [Transmettre des paramètres à une mbox globale](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=fr){target=_blank} dans le *Guide du développeur de Target*..<P>**Remarque** : [!DNL Target] est limité à 50 attributs de profil uniques par appel de mbox. Si vous devez transmettre plus de 50 attributs de profil à [!DNL Target], transmettez-les à l’aide de la méthode [!UICONTROL API de mise à jour du profil]. Pour plus d’informations, consultez [Mise à jour des profils](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=fr){target=_blank} dans le *Guide du développeur de Target*. |
    | Profil | Défini directement avec un extrait de code JavaScript. Ces extraits peuvent stocker les totaux en cours, tel que le total des dépenses d’un client ou d’une cliente. Ils sont exécutés pour chaque requête de mbox. Voir *Attributs de script de profil* ci-dessous. |
 
 ## Attributs de script de profil {#concept_8C07AEAB0A144FECA8B4FEB091AED4D2}
@@ -64,7 +66,7 @@ Les scripts de profil sont différents des paramètres de profil. Les paramètre
 
 Les scripts de profil sont disponibles sous l’onglet [!UICONTROL Audiences] dans l’interface [!DNL Target].
 
-Pour ajouter un script de profil, cliquez sur l’onglet **[!UICONTROL Scripts de profil]** **[!UICONTROL Créer un script]**, puis écrivez votre script.
+Pour ajouter un script de profil, cliquez sur l’onglet **[!UICONTROL Scripts de profil]**, **[!UICONTROL Créer un script]**, puis écrivez votre script.
 
 Ou
 
@@ -91,7 +93,7 @@ Gardez à l’esprit les informations suivantes :
 
   Ces valeurs persistent comme un script de profil, mais vous n’y avez accès que depuis le script dans lequel elles ont été définies.
 
-* Les paramètres et les valeurs sont sensibles à la casse. Respectez la casse des paramètres et valeurs que vous recevez durant l’activité ou le test.
+* Les paramètres et les valeurs respectent la casse. Respectez la casse des paramètres et valeurs que vous recevez durant l’activité ou le test.
 * Pour plus d’informations sur la syntaxe JavaScript, consultez la section « Référence JavaScript pour les paramètres de profil de script » ci-dessous.
 * Le paramètre reste dans le profil après désactivation du script. Les utilisateurs dont les profils contiennent déjà un paramètre utilisé dans une audience d’activité sont inclus dans cette activité.
 * Les scripts de profil ne peuvent pas être supprimés lorsqu’ils sont utilisés dans une activité.
@@ -101,9 +103,9 @@ Gardez à l’esprit les informations suivantes :
 
 Vous pouvez afficher des cartes pop-up d’informations de script de profil similaires aux cartes d’informations d’offre. Ces cartes d’informations de script de profil vous permettent d’afficher la liste des activités faisant référence au script de profil sélectionné, ainsi que d’autres métadonnées utiles.
 
-Par exemple, la carte d’informations de script de profil suivante est accessible en cliquant sur l’icône [!UICONTROL Info] pour le script de profil souhaité disponible dans la liste ([!UICONTROL Audiences] > [!UICONTROL Scripts de profil]).
+Par exemple, la carte d’informations de script de profil suivante est accessible en cliquant sur l’icône [!UICONTROL Info] pour le script de profil souhaité dans la liste ([!UICONTROL Audiences] > [!UICONTROL Scripts de profil]).
 
-L’onglet [!UICONTROL Informations du script] contient les informations suivantes : nom, description et code de script.
+L&#39;onglet [!UICONTROL Informations du script] contient les informations suivantes : nom, description et code de script.
 
 ![Carte d’informations du script de profil](assets/profile_script_info_card.png)
 
@@ -113,7 +115,7 @@ Cliquez sur **[!UICONTROL Afficher tous les détails]** pour afficher les audien
 
 >[!NOTE]
 >
->L’onglet [!UICONTROL &#x200B; Utilisation du script &#x200B;] n’affiche pas les activités qui font référence au script de profil sélectionné dans les situations suivantes :
+>L’onglet [!UICONTROL Utilisation du script] n’affiche pas les activités qui font référence au script de profil sélectionné dans les situations suivantes :
 >
 > * L’activité est à l’état [!UICONTROL Brouillon].
 > * Le contenu ou l’offre utilisé dans l’activité utilise des variables de script (une offre insérée au sein de l’activité ou une offre dans la bibliothèque d’offres).
@@ -289,7 +291,7 @@ Tous les opérateurs JavaScript standard sont présents et utilisables. Les opé
 | `>=` | Même que `>` sauf si les variables sont égales, elles seront évaluées sur vraies. |
 | `&&` | Applique « ET » de manière logique aux expressions à gauche et à droite - est uniquement vrai lorsque les deux côtés sont vrais (faux dans le cas contraire). |
 | `\|\|` | Applique « OU » de manière logique aux expressions à gauche et à droite - est uniquement vrai que si l’un des côtés est vrai (faux dans le cas contraire). |
-| `//` | Vérifie si la source contient tous les éléments provenant de la cible booléenne (source Array, cible Array).<br>`//` extrait la sous-chaîne de la cible (correspondant à regexp) et la décode `Array/*String*/ decode(String encoding, String regexp, String target)`.<br>La fonctionnalité prend également en charge l’utilisation de valeurs de chaîne constantes, de regroupement (`condition1 \|\| condition2) && condition3`) et d’expressions régulières (`/[^a-z]$/.test(landing.referring.url)`). |
+| `//` | Vérifie si la source contient tous les éléments provenant de la cible booléenne (source Array, cible Array).<br>`//` extrait la sous-chaîne de la cible (correspondant à regexp) et la décode `Array/*String*/ decode(String encoding, String regexp, String target)`.<br>La fonctionnalité prend également en charge l&#39;utilisation de valeurs de chaîne constantes, de regroupement (`condition1 \|\| condition2) && condition3`) et d&#39;expressions régulières (`/[^a-z]$/.test(landing.referring.url)`). |
 
 ## Vidéo de formation : Scripts de profil ![Badge du tutoriel](/help/main/assets/tutorial.png)
 
@@ -301,4 +303,6 @@ Cette vidéo fournit des informations sur l’utilisation et la création des sc
 * Utilisation du menu Jeton disponible pour accéder aux options disponibles
 * Activation et désactivation des scripts de profil
 
->[!VIDEO](https://video.tv.adobe.com/v/3507909?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17394)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

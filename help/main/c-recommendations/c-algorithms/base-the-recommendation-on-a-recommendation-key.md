@@ -3,6 +3,8 @@ keywords: clé de recommandation;logique de recommandation;catégorie actuelle;a
 description: Découvrez comment utiliser des recommandations basées sur des clés qui utilisent le contexte du comportement du visiteur pour afficher des résultats pertinents dans les activités [!UICONTROL Recommendations].
 title: Comment baser la [!UICONTROL recommandation] sur une [!UICONTROL clé de recommandation] ?
 feature: Recommendations
+role: User
+level: Intermediate
 mini-toc-levels: 2
 exl-id: 49764f18-88fb-41be-b2a0-e7ced9de742c
 TQID: 'https://experienceleague.adobe.com/1gI3rMMf9s5ogc4BvBz4fMUqxed1Nqad0XoaR8SlU58'
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 12%
@@ -49,7 +51,7 @@ Différents algorithmes s’adaptent à différents types de pages. Les sections
 
 ## Basé sur le panier {#cart-based}
 
-Le type d’algorithme **[!UICONTROL Basé sur le panier]** recommande des articles en fonction du contenu du panier actuel du visiteur. Les clés de recommandation sont fournies sous forme de valeurs séparées par des virgules dans le paramètre [mbox `cartIds`](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=fr){target=_blank}. Seules les 10 premières valeurs sont prises en compte.
+Le type d’algorithme **[!UICONTROL Basé sur le panier]** recommande des articles en fonction du contenu du panier actuel du visiteur. Les clés de recommandation sont fournies sous forme de valeurs séparées par des virgules dans le paramètre [mbox `cartIds`](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}. Seules les 10 premières valeurs sont prises en compte.
 
 La logique de recommandation basée sur le panier est similaire à l’algorithme basé sur l’utilisateur « **[!UICONTROL Recommandé pour vous]** » et aux algorithmes basés sur l’article « **[!UICONTROL Personnes qui ont consulté ceci, acheté cela]** » et « **[!UICONTROL Personnes qui ont acheté cela, acheté cela]** ».
 
@@ -121,7 +123,7 @@ Par exemple, l’affichage de la catégorie A puis de la catégorie B dans une s
 >title="Attribut de profil"
 >abstract="Vous pouvez créer un attribut de profil à l’aide de scripts de profil. Une fois qu’un script de profil est créé et activé, son attribut de profil correspondant peut être utilisé avec cet algorithme."
 
-**[!UICONTROL Les plus consultés par attribut de profil]** et **[!UICONTROL les plus vendus par attribut de profil]** dépendent d&#39;un script de profil pour renseigner l&#39;attribut. Le nom du script doit commencer par le préfixe `recsAttribute`, donc [!DNL Target] le stocke en tant que `user.recsAttribute<Name>`. Un script peut être écrit pour toute caractéristique de visiteur appropriée au cas d’utilisation. Pour plus d&#39;informations sur la définition des attributs de profil avec des scripts de profil, voir [Paramètres de profil](https://experienceleague.adobe.com/fr/docs/target/using/audiences/visitor-profiles/profile-parameters).
+**[!UICONTROL Les plus consultés par attribut de profil]** et **[!UICONTROL les plus vendus par attribut de profil]** dépendent d&#39;un script de profil pour renseigner l&#39;attribut. Le nom du script doit commencer par le préfixe `recsAttribute`, donc [!DNL Target] le stocke en tant que `user.recsAttribute<Name>`. Un script peut être écrit pour toute caractéristique de visiteur appropriée au cas d’utilisation. Pour plus d&#39;informations sur la définition des attributs de profil avec des scripts de profil, voir [Paramètres de profil](https://experienceleague.adobe.com/en/docs/target/using/audiences/visitor-profiles/profile-parameters).
 
 Par exemple, le script suivant, nommé `recsAttributeRegion`, base les recommandations sur la région du visiteur :
 
@@ -243,3 +245,5 @@ Autre exemple, un retailer en ligne peut recommander des éléments lors de visi
 Une faible affinité de site peut donner les meilleurs résultats pour les clients avec des collections de produits et des comportements de site divers.
 
 Cette logique peut être utilisée avec les clés de recommandation suivantes : **[!UICONTROL Article actuel]**, **[!UICONTROL Dernier article acheté]**, **[!UICONTROL Dernier article consulté]**, **[!UICONTROL Article le plus consulté]**.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-base-the-recommendation-on-a-recommendation-key.md}}

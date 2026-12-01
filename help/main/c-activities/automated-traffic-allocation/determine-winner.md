@@ -3,6 +3,8 @@ keywords: affectation automatisée du trafic;ciblage;gagnant;garantie statistiqu
 description: Découvrez comment interpréter les résultats de l’activité A/B [!UICONTROL Affectation automatique], en vous concentrant sur les indicateurs clés tels que l’effet élévateur et le degré de confiance.
 title: Comment Interpréter Les Rapports D’[!UICONTROL Affectation Automatique] ?
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 4ed00eee-8939-4958-9be6-b45a8c08afbc
 TQID: 'https://experienceleague.adobe.com/o4mFGMk-M5QUvJ57kYnfjMPvVZL8l6YegJQSJyHjAxc'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1357'
 ht-degree: 3%
@@ -72,7 +74,7 @@ Les tests A/B normaux calculent le degré de confiance en fonction de valeurs p,
 
 L’onglet **[!UICONTROL Rapports]** d’une activité **[!UICONTROL Affectation automatique]** affiche les chiffres suivants :
 
-| Image | Description |
+| Figure | Description |
 |---|---|
 | **Expérience de contrôle** | La première expérience (nommée Expérience A par défaut) est toujours définie comme expérience « Contrôle » sur l’onglet **[!UICONTROL Rapports]**. Cette expérience n’est pas traitée comme un véritable contrôle statistique dans la modélisation utilisée pour déterminer la performance des expériences, mais elle est traitée comme une référence ou une référence pour certains chiffres du rapport. |
 | **Croissance** | La valeur « Lift » et les limites de 95 % de chaque expérience sont toujours calculées par référence à l’expérience « Control » définie. L’expérience « Contrôle » ne peut pas avoir d’effet élévateur par rapport à elle-même. Par conséquent, le rapport affiche une valeur « — » vide pour cette expérience.<br>Contrairement aux tests A/B, dans les tests d’**[!UICONTROL affectation automatique]**, si une expérience est moins performante que le contrôle défini, aucune valeur d’effet élévateur négatif n’est signalée. À la place, « - » s’affiche. |
@@ -107,3 +109,5 @@ Les badges « Pas encore de gagnant » et « Gagnant » apparaissent dans le pop
 Pour plus d’informations à ce sujet et sur d’autres limites et notes, consultez [Affectation automatique](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa) dans la prise en charge de *A4T pour les activités d’[!UICONTROL Affectation automatique] et de [!UICONTROL Ciblage automatique]*.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-determine-winner.md}}

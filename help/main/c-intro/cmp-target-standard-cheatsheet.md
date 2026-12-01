@@ -3,6 +3,8 @@ keywords: Target Standard;faq;questions fréquentes;aide mémoire;aide-mémoire
 description: Explorez une liste de questions fréquentes sur l'utilisation des fonctionnalités de [!DNL Target], ainsi que des informations et des liens pour plus d'informations.
 title: Où puis-je trouver des réponses à mes questions sur l’optimisation et la personnalisation ?
 feature: Overview
+role: User
+level: Beginner, Intermediate
 exl-id: 75e29d2a-78e7-40aa-b134-36a7cc8b3ed8
 TQID: 'https://experienceleague.adobe.com/ZLjNWdMjyDhOM4i7SzNGKZ5izqeusWmDLLNWG1HBaFg'
 product_v2:
@@ -45,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2918'
 ht-degree: 48%
@@ -84,17 +86,17 @@ Restez à jour avec [!DNL Target] versions.
 
 +++
 
-**Existe-t-il une communauté/un forum dans lequel je peux trouver des réponses et plus d&#39;informations sur [!DNL Target] ?**&#x200B;[!DNL Adobe]
+**Existe-t-il une communauté/un forum dans lequel je peux trouver des réponses et plus d&#39;informations sur [!DNL Target] ?**[!DNL Adobe]
 
 +++Afficher les détails
-Communiquez avec d’autres [!DNL Target] utilisateurs et utilisatrices du [forum de la communauté Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=fr){target=_blank}. Partagez votre expertise, posez des questions et collaborez avec d’autres personnes qui utilisent [!DNL Target] pour stimuler la personnalisation et l’expérimentation. Une communauté prospère dépend d&#39;une participation active. Vos idées et vos expériences peuvent aider les autres à réussir. Intervenez, contribuez et trouvez les réponses dont vous avez besoin.
+Communiquez avec d’autres [!DNL Target] utilisateurs et utilisatrices du [forum de la communauté Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank}. Partagez votre expertise, posez des questions et collaborez avec d’autres personnes qui utilisent [!DNL Target] pour stimuler la personnalisation et l’expérimentation. Une communauté prospère dépend d&#39;une participation active. Vos idées et vos expériences peuvent aider les autres à réussir. Intervenez, contribuez et trouvez les réponses dont vous avez besoin.
 
 +++
 
 **Quels navigateurs [!DNL Target] prend-il en charge ?**
 
 +++Afficher les détails
-Veuillez lire notre grille [Navigateurs pris en charge](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=fr){target=_blank} pour plus d’informations. Notez qu’il existe deux aspects : la prise en charge de l’interface [!DNL Target Standard/Premium] et la prise en charge du navigateur de l’utilisateur final sur les ordinateurs de bureau/appareils.
+Veuillez lire notre grille [Navigateurs pris en charge](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} pour plus d’informations. Notez qu’il existe deux aspects : la prise en charge de l’interface [!DNL Target Standard/Premium] et la prise en charge du navigateur de l’utilisateur final sur les ordinateurs de bureau/appareils.
 
 [!DNL Safari] est pris en charge pour l’interface [!DNL Target]. Vous pouvez créer des activités basées sur des formulaires dans [!DNL Safari] et utiliser toutes les fonctionnalités, à l’exception du [!UICONTROL compositeur d’expérience visuelle] (VEC) et du [!UICONTROL compositeur d’expérience amélioré] (EEC), qui ne sont pas pris en charge dans [!DNL Safari]. Pour modifier des expériences dans le VEC ou l’EEC, utilisez [!DNL Google Chrome].
 
@@ -194,7 +196,7 @@ N’oubliez pas d’activer l’activité. Seules les activités actives respect
 **Puis-je apporter une modification à l’étape [!UICONTROL Ciblage] et ne pas passer par l’ensemble du workflow guidé en trois étapes pour la modification ?**
 
 +++Afficher les détails
-Pour ce faire, [&#x200B; accédez directement à l’étape de votre choix à partir de la page [!UICONTROL Aperçu de l’activité]](/help/main/c-activities/edit-activity.md#section_176180DAD17E40CEA441903F39E0AA1C), puis quittez cette étape à l’aide de l’option [!UICONTROL Enregistrer et fermer].
+Pour ce faire, [ accédez directement à l’étape de votre choix à partir de la page [!UICONTROL Aperçu de l’activité]](/help/main/c-activities/edit-activity.md#section_176180DAD17E40CEA441903F39E0AA1C), puis quittez cette étape à l’aide de l’option [!UICONTROL Enregistrer et fermer].
 
 +++
 
@@ -215,7 +217,7 @@ Utilisez notre [puissante fonctionnalité Mode de QA](/help/main/c-activities/c-
 **Comment puis-je utiliser le pouvoir de prise de décision de [!DNL Target] pour recevoir une expérience/offre qui peut être utilisée dans des applications monopages (SPA) ou des intégrations côté serveur ?**
 
 +++Afficher les détails
-Utilisez la puissance des [activités d’après les formulaires](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) avec les [offres JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) pour atteindre votre objectif.
+Utilisez la puissance des [activités d’après les formulaires](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) avec les [offres JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) pour atteindre votre objectif.
 
 +++
 
@@ -274,7 +276,7 @@ Utilisez les contrôles d&#39;allocation en pourcentage disponibles à l&#39;[É
 Consultez les aspects suivants du produit :
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
-* [Attributs du client](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=fr)
+* [Attributs du client](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [Audiences](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -309,7 +311,7 @@ Essayez de charger la page avec le [compositeur d’expérience avancé](/help/m
 +++Afficher les détails
 Essayez les [informations de dépannage](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer) décrites dans notre page d’aide. Contactez l’[assistance technique d’Adobe](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) si aucune de ces méthodes ne fonctionne.
 
-Nous disposons aussi d’une [approche basée sur les formulaires](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) qui peut permettre de vous débloquer.
+Nous disposons aussi d’une [approche basée sur les formulaires](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) qui peut permettre de vous débloquer.
 
 Consultez également les explications sur les cas ou les raisons pour lesquelles le [compositeur d’expérience avancé](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) peut être utile. Vous devrez peut-être contacter votre service informatique pour [placer sur la liste autorisée également les serveurs proxy Adobe](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices).
 
@@ -371,7 +373,7 @@ Utilisez les fonctionnalités [!UICONTROL Composer] et [!UICONTROL Parcourir] po
 **Je suis un ancien utilisateur de [!DNL Target Classic]. Puis-je utiliser mes mbox pour certains cas d’utilisation ?**
 
 +++Afficher les détails
-Utilisez [l’approche basée sur les formulaires](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) pour créer des activités.
+Utilisez [l’approche basée sur les formulaires](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) pour créer des activités.
 
 +++
 
@@ -409,7 +411,7 @@ Utilisez notre [débogueur](/help/main/c-activities/c-troubleshooting-activities
 **Puis-je utiliser le pouvoir de prise de décision de [!UICONTROL Target] pour recevoir une expérience/offre pouvant être utilisée dans des applications monopages (SPA) ou des intégrations côté serveur ?**
 
 +++Afficher les détails
-Utilisez la puissance des [activités d’après les formulaires](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) avec les [offres JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) pour atteindre votre objectif.
+Utilisez la puissance des [activités d’après les formulaires](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) avec les [offres JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) pour atteindre votre objectif.
 
 +++
 
@@ -421,7 +423,7 @@ Utilisez la puissance des [activités d’après les formulaires](/help/main/c-e
 Consultez les aspects suivants du produit :
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
-* [Attributs du client](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=fr)
+* [Attributs du client](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [Audiences](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -498,3 +500,5 @@ Nous sommes désolés d’apprendre que vous rencontrez des difficultés. Voir [
 Nous disposons d’une documentation exhaustive sur les API. Consultez la [Documentation sur les API de diffusion, le SDK NodeJS et les API Recommendations](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=fr){target=_blank}.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-cmp-target-standard-cheatsheet.md}}

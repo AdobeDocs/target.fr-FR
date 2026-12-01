@@ -1,8 +1,10 @@
 ---
 keywords: faq;questions fréquentes;analytics for target;a4t;provisionnement;provisionnement;Adobe Experience Cloud
-description: Trouvez des réponses aux questions fréquentes sur l’approvisionnement d’Analytics for [!DNL Target] (A4T), qui vous permet d’utiliser les rapports Analytics pour les activités [!DNL Target].
+description: Trouvez des réponses aux questions fréquentes sur l’approvisionnement d’Analytics pour [!DNL Target] (A4T), qui vous permet d’utiliser les rapports Analytics pour les activités [!DNL Target].
 title: Où puis-je trouver des informations sur l’approvisionnement initial d’A4T ?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate
 exl-id: 4b098444-3e5b-45e3-b635-1857c2c8d183
 TQID: 'https://experienceleague.adobe.com/O2NhhiytLUaXarno3zH4DHi4EechHxUCMr8QifbEltw'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 57%
@@ -43,9 +45,9 @@ Pour implémenter un cas d’utilisation A4T multipage de base :
 ## Comment puis-je savoir si A4T est activé sur mon compte [!DNL Target] ? {#section_4437D284448F4313BF953D4B6EDBACA6}
 
 +++Réponse
-Pour qu’une suite de rapports puisse être sélectionnée lors de la définition d’une activité Analytics, vous avez besoin d’un compte utilisateur Analytics et, également, d’un compte utilisateur Target. Les comptes d’utilisateur doivent être configurés comme décrit dans la documentation. Voir [Exigences d’autorisation des utilisateurs](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md#concept_4BC06CAB00BF46FF9362AFE98656B083).
+Pour qu’une suite de rapports puisse être sélectionnée lors de la définition d’une activité Analytics, vous avez besoin d’un compte utilisateur Analytics et, également, d’un compte utilisateur Target. Les comptes d’utilisateur doivent être configurés comme décrit dans la documentation. Voir [Exigences D’Autorisation De L’Utilisateur](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md#concept_4BC06CAB00BF46FF9362AFE98656B083).
 
-Une fois que vous êtes membre d’un ou plusieurs groupes Experience Cloud ayant accès à Analytics et Target, ainsi qu’à toutes les suites de rapports, l’option permettant de créer un test A/B à l’aide d’Analytics sous **[!UICONTROL Créer une activité]** s’affiche.
+Une fois que vous êtes membre d’un ou de plusieurs groupes Experience Cloud qui ont accès à Analytics et Target, ainsi qu’à toutes les suites de rapports, vous devriez voir l’option permettant de créer un test A/B à l’aide d’Analytics sous **[!UICONTROL Créer une activité]**.
 
 Si des problèmes de mise en service se produisent, vérifiez que A4T a été configuré correctement.
 
@@ -82,3 +84,5 @@ Voir « Pourquoi mes suites de rapports ne se chargent-elles pas ? » ci-dess
 Voir « Pourquoi mes suites de rapports ne se chargent-elles pas ? » ci-dessus. La cause à l’origine de ce problème est la même.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-initial-provisioning.md}}

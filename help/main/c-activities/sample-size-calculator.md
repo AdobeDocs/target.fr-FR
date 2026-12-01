@@ -3,8 +3,10 @@ keywords: calculateur de taille d’échantillon;A/B;Affectation automatique;sig
 description: Utilisez le Calculateur de taille d’échantillon d’Adobe Target pour estimer la durée de l’expérience, le volume de trafic ou l’effet détectable minimal.
 title: Calculateur de taille d’échantillon
 feature: Activities
+role: User
+level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
-source-git-commit: 39876928cad809220f39c0ffe104edf9422e2773
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1632'
 ht-degree: 37%
@@ -163,7 +165,7 @@ Estimez les entrées de planification pour une activité A/B qui repose sur des 
 
    * **[!UICONTROL Variance]** : répartition des valeurs de mesure. Un taux de clic publicitaire présente généralement un faible écart, le chiffre d’affaires par utilisateur peut être beaucoup plus élevé. Si vous ne savez pas, laissez la valeur par défaut de 1.
 
-     Découvrez comment calculer une **[!UICONTROL Variance]** dans la [documentation Analytics](https://experienceleague.adobe.com/fr/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)
+     Découvrez comment calculer une **[!UICONTROL Variance]** dans la [documentation Analytics](https://experienceleague.adobe.com/en/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)
 
      ![](assets/calculator-cja-analytics-2.png)
 
@@ -180,3 +182,5 @@ Le panneau **[!UICONTROL Résultat]** affiche l’estimation une fois que vous a
 ![](assets/calculator-cja-analytics-4.png)
 
 Le calculateur fournit une estimation pour la planification d’une expérience. Utilisez le résultat avec votre conception d’expérience, le trafic attendu, les performances de base et les exigences statistiques pour décider de la durée d’exécution de l’activité.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-sample-size-calculator.md}}

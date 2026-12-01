@@ -4,6 +4,7 @@ description: Découvrez comment utiliser [!DNL Adobe Admin Console] pour gérer 
 title: Comment ajouter des utilisateurs et gérer les autorisations pour un compte [!DNL Target Standard] ?
 feature: Administration & Configuration
 role: Admin
+level: Beginner, Intermediate
 exl-id: 535c28c7-179d-4edc-b140-880b9dfe1d59
 TQID: https://experienceleague.adobe.com/DdNQ81TpmyIRuPkmy4OIOq43CXwaMtm-uH2HtPjdx10
 product_v2:
@@ -33,7 +34,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '930'
 ht-degree: 57%
@@ -48,7 +49,7 @@ Ajoutez des utilisateurs et utilisatrices et gérez leurs autorisations dans [!D
 >
 >Vous pouvez déterminer si votre entreprise dispose d’une licence [!UICONTROL Standard] ou [!UICONTROL Premium] en cliquant sur le lien [!UICONTROL Administration] dans la partie supérieure de l’interface utilisateur de [!DNL Target].
 >
->* **[!DNL Target]&#x200B;[!UICONTROL Clients] standard** : si vous voyez l’onglet [!UICONTROL Utilisateurs] ([!UICONTROL Administration > Utilisateurs]) (et non l’onglet **[!UICONTROL Propriétés]**), votre organisation dispose d’une licence [!DNL Target] [!UICONTROL Standard]. [!DNL Target] Les clients [!UICONTROL Standard] doivent suivre les instructions de cet article pour ajouter des utilisateurs et attribuer des autorisations dans [!DNL Adobe Admin Console].
+>* **[!DNL Target][!UICONTROL Clients] standard** : si vous voyez l’onglet [!UICONTROL Utilisateurs] ([!UICONTROL Administration > Utilisateurs]) (et non l’onglet **[!UICONTROL Propriétés]**), votre organisation dispose d’une licence [!DNL Target] [!UICONTROL Standard]. [!DNL Target] Les clients [!UICONTROL Standard] doivent suivre les instructions de cet article pour ajouter des utilisateurs et attribuer des autorisations dans [!DNL Adobe Admin Console].
 >
 >* **[!DNL Target]Clients Premium** : si l’onglet [!UICONTROL Utilisateurs] et l’onglet [!UICONTROL Propriétés] s’affichent ([!UICONTROL Administration > Propriétés]), votre entreprise dispose d’une licence Premium [!DNL Target]. [!DNL Target] Les clients Premium doivent suivre les instructions des sections [Autorisations des utilisateurs de l’entreprise](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) et [Configurer les autorisations de l’entreprise](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md) pour ajouter des utilisateurs et attribuer des autorisations dans [!DNL Adobe Admin Console].
 >
@@ -139,4 +140,6 @@ Objectifs de la formation :
 >
 >L’interface utilisateur du menu [!DNL Target] [!UICONTROL Administration] (anciennement [!UICONTROL Configuration]) a été repensée afin d’améliorer les performances, de réduire le temps de maintenance requis lors de la publication de nouvelles fonctionnalités et d’améliorer l’expérience utilisateur sur l’ensemble du produit. Les informations de la vidéo suivante sont généralement correctes. Toutefois, les options peuvent se trouver à des emplacements légèrement différents. Des vidéos mises à jour seront bientôt publiées.
 
->[!VIDEO](https://video.tv.adobe.com/v/3421731?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/19463/)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-c-user-management-user-management.md}}

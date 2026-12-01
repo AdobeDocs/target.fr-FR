@@ -1,8 +1,10 @@
 ---
 keywords: ciblage;a4t;géo;géociblage;précision du géociblage;pays;état;ville;code postal;dma;opérateur de téléphonie mobile;codes ville;codes région;codes pays;codes métro;scripts de profil;scripts de profil de géociblage;géociblage mobile
-description: Découvrez comment créer des audiences dans  [!DNL Adobe Target]  cibler les utilisateurs en fonction de leur emplacement géographique.
+description: Découvrez comment créer des audiences dans [!DNL Adobe Target] pour cibler les utilisateurs et utilisatrices en fonction de leur emplacement géographique.
 title: Puis-je cibler les visiteurs en fonction de leur emplacement ?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 solution: Target,Analytics
 exl-id: e4a71a4d-e8f3-4f94-a1a7-fd250f4d5095
 TQID: https://experienceleague.adobe.com/1ksd0-jtTMia-wqAfr6SxPqGVgd9t17dKSEyYrfYp1U
@@ -19,39 +21,37 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1078
+source-wordcount: '1079'
 ht-degree: 40%
-
 ---
-
 # Géo
 
-Utilisez les audiences dans [!DNL Adobe Target] pour cibler les utilisateurs et utilisatrices en fonction de leur emplacement géographique.
+Utilisez les audiences dans [!DNL Adobe Target] pour cibler les utilisateurs en fonction de leur emplacement géographique.
 
-Les paramètres de géolocalisation vous permettent de cibler des activités et des expériences en fonction de la géographie de vos visiteurs. Vous pouvez inclure ou exclure des visiteurs en fonction de leur pays, état/province/département, ville, code postal, latitude, longitude, zone desservie ou opérateur de téléphonie mobile. Ces données sont envoyées avec chaque requête [!DNL Target] et sont basées sur l’adresse IP du visiteur. Sélectionnez ces paramètres comme pour une autre valeur de ciblage.
+Les paramètres de géolocalisation vous permettent de cibler des activités et des expériences en fonction de la géographie de vos visiteurs. Vous pouvez inclure ou exclure des visiteurs en fonction de leur pays, état/province/département, ville, code postal, latitude, longitude, zone desservie ou opérateur de téléphonie mobile. Ces données sont envoyées avec chaque demande [!DNL Target] et sont basées sur l&#39;adresse IP du visiteur. Sélectionnez ces paramètres comme pour une autre valeur de ciblage.
 
 ## Création d’une audience avec ciblage géographique {#section_49CBFFAAC8694C4AAD3DE4B2DB7B05DE}
 
 1. Dans l’interface [!DNL Target], cliquez sur **[!UICONTROL Audiences]** > **[!UICONTROL Créer une audience]**.
 1. Nommez l’audience et ajoutez une description facultative.
-1. Effectuez un glisser-déposer de **[!UICONTROL Géo]** dans le volet du créateur d’audiences.
+1. Glissez-déposez **[!UICONTROL Géolocalisation]** dans le volet du créateur d’audiences.
 
 1. Cliquez sur **[!UICONTROL Sélectionner]**, puis sélectionnez l’une des options suivantes :
 
-   * [!UICONTROL Pays/zone géographique]
+   * [!UICONTROL Pays/Région]
    * [!UICONTROL État]
    * [!UICONTROL Ville]
-   * [!UICONTROL &#x200B; Code postal &#x200B;]
-   * [!UICONTROL &#x200B; Longitude &#x200B;]
-   * [!UICONTROL &#x200B; Latitude &#x200B;]
-   * [!UICONTROL &#x200B; DMA &#x200B;]
-   * [!UICONTROL Opérateur mobile]
+   * [!UICONTROL Code Postal]
+   * [!UICONTROL Longitude]
+   * [!UICONTROL Latitude]
+   * [!UICONTROL DMA]
+   * [!UICONTROL Opérateur Mobile]
 
    Les informations géographiques d’un visiteur ou d’une visiteuse sont déterminées à partir de l’adresse IP d’origine d’une requête d’emplacement [!DNL Target] (requête de mbox). La résolution IP/zone géographique est effectuée pour le premier appel d’une nouvelle session. En d’autres termes, si l’adresse IP d’un visiteur ou d’une visiteuse change en milieu de session d’une visite, les informations géographiques sont toujours basées sur l’adresse IP du premier appel.
 
-   Pour [!UICONTROL Opérateur mobile], [!DNL Target] utilise les données d’enregistrement des adresses IP (à qui appartient le bloc d’adresses IP) pour déterminer l’opérateur mobile approprié à l’aide des [Codes de pays mobiles (MCC) et Codes de réseau mobile (MNC)](https://www.mcc-mnc.com).
+   Pour [!UICONTROL Opérateur mobile], [!DNL Target] utilise les données d&#39;enregistrement des adresses IP (qui détient le bloc d&#39;adresses IP) pour déterminer l&#39;opérateur mobile approprié à l&#39;aide de [Mobile Country Codes (MCC) et Mobile Network Codes (MNC)](https://www.mcc-mnc.com).
 
 1. Spécifiez un opérateur et la valeur appropriée.
 1. (Facultatif) Configurez des règles supplémentaires pour l’audience.
@@ -102,7 +102,7 @@ Vous pouvez alors écrire une expression cible appelée « A partir des États-
 
 ## Utilisation des valeurs de géociblage comme jetons {#section_E7F7FDF62C3B4934A6565D04B24655F6}
 
-Vous pouvez utiliser `profile.geolocation` valeurs directement comme jetons dans les offres, les modules externes, etc.
+Vous pouvez utiliser les valeurs `profile.geolocation` directement comme jetons dans les offres, les modules externes, etc.
 
 Par exemple, utilisez :
 
@@ -135,14 +135,14 @@ Les questions suivantes sont fréquemment posées à propos du géociblage :
 ### Comment fonctionne le géociblage pour les appareils mobiles ?
 
 +++Afficher les détails
-La plupart des utilisateurs d’appareils mobiles accèdent au contenu via WiFi, ce qui signifie que le ciblage géographique basé sur les adresses IP d’[!DNL Target] est aussi précis que sur un ordinateur de bureau. Les connexions basées sur un relais de téléphonie mobile peuvent être moins précises car l’adresse IP du visiteur est basée sur le relais qui capture le signal. Certains problèmes de géolocalisation mobile peuvent être résolus à l’aide de l’[API de géolocalisation](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API).
+La plupart des utilisateurs d&#39;appareils mobiles accèdent au contenu via WiFi, ce qui signifie que le ciblage géographique basé sur les adresses IP de [!DNL Target] est aussi précis que sur un ordinateur de bureau. Les connexions basées sur un relais de téléphonie mobile peuvent être moins précises car l’adresse IP du visiteur est basée sur le relais qui capture le signal. Certains problèmes de géolocalisation mobile peuvent être résolus à l’aide de l’[API de géolocalisation](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API).
 
 +++
 
 ### Comment les fonctionnalités géographiques gèrent-elles les visiteurs d’AOL ?
 
 +++Afficher les détails
-En raison de la manière dont AOL traite son trafic par proxy, [!DNL Target] ne pouvez le cibler qu&#39;au niveau du pays. Par exemple, une campagne ciblée sur la France cible avec succès tous les utilisateurs en France. Mais une campagne ciblée sur Paris ne cible pas correctement tous les utilisateurs de Paris. Si vous envisagez de cibler des utilisateurs d’AOL, vous pouvez affecter au champ Région la valeur « aol ». En fait, vous pouvez cibler des utilisateurs d’AOL aux États-Unis en spécifiant deux conditions de ciblage : Pays correspond exactement à « états-unis » et Région correspond exactement à « aol ».
+En raison de la manière dont AOL traite son trafic par proxy, [!DNL Target] ne peut le cibler qu&#39;au niveau du pays. Par exemple, une campagne ciblée sur la France cible avec succès tous les utilisateurs en France. Mais une campagne ciblée sur Paris ne cible pas correctement tous les utilisateurs de Paris. Si vous envisagez de cibler des utilisateurs d’AOL, vous pouvez affecter au champ Région la valeur « aol ». En fait, vous pouvez cibler des utilisateurs d’AOL aux États-Unis en spécifiant deux conditions de ciblage : Pays correspond exactement à « états-unis » et Région correspond exactement à « aol ».
 
 +++
 
@@ -161,7 +161,7 @@ En raison de la manière dont AOL traite son trafic par proxy, [!DNL Target] ne 
 ### Comment puis-je tester mes activités si je ne me trouve pas dans mon lieu habituel ?
 
 +++Afficher les détails
-* **at.js 1.*x*** : vous pouvez remplacer votre adresse IP par une adresse IP provenant d’un autre emplacement et utiliser le paramètre `mboxOverride.browserIp url` . Par exemple, si votre entreprise se trouve au Royaume-Uni, mais que votre campagne mondiale cible les visiteurs d’Auckland, en Nouvelle-Zélande, utilisez ce style d’URL en supposant que `60.234.0.39` est une adresse IP d’Auckland :
+* **at.js 1.*x*** : vous pouvez remplacer votre adresse IP par une adresse IP provenant d’un autre emplacement et utiliser le paramètre `mboxOverride.browserIp url`. Par exemple, si votre entreprise se trouve au Royaume-Uni, mais que votre campagne mondiale cible les visiteurs d’Auckland, en Nouvelle-Zélande, utilisez ce style d’URL en supposant que `60.234.0.39` est une adresse IP d’Auckland :
 
   `https://www.mycompany.com?mboxOverride.browserIp=60.234.0.39`
 
@@ -182,7 +182,7 @@ Porto Rico, Hong Kong, ainsi que les autres territoires sont traités comme de
 
 +++
 
-### Le [!DNL Target] capture-t-il (et stocke-t-il) des informations telles que le code postal lorsque l’activité est ciblée avec des fonctionnalités de ciblage de géolocalisation ?
+### [!DNL Target] capture-t-il (et stocke-t-il) des informations telles que le code postal lorsque l’activité est ciblée avec des fonctionnalités de ciblage de géolocalisation ?
 
 +++Afficher les détails
 Non, [!DNL Target] utilise des données géographiques pendant la session uniquement, puis les données sont ignorées.
@@ -196,4 +196,6 @@ Cette vidéo fournit des informations sur l’utilisation des catégories d’au
 * Créer des audiences
 * Définir des catégories d’audiences
 
->[!VIDEO](https://video.tv.adobe.com/v/3507772?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}

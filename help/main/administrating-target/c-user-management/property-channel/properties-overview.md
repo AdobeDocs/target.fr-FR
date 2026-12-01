@@ -2,9 +2,10 @@
 keywords: ajouter un utilisateur;projet;groupe d’utilisateurs;propriétés;espace de travail;gérer la propriété;propriété;at_property;rôles;autorisations
 description: Découvrez comment ajouter des utilisateurs à Adobe Target, créer des espaces de travail, des groupes d’utilisateurs et des propriétés, mettre à jour votre implémentation et spécifier des rôles et des autorisations.
 title: Comment Configurer Les Autorisations D’Enterprise ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: 6494fc86-d2d3-4382-9d2e-63be435ba935
 TQID: https://experienceleague.adobe.com/hMnPeT5NMMeNPLRdTtgcikwXWxcEjuMtycy1RNBi0Q4
 product_v2:
@@ -40,7 +41,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '1513'
 ht-degree: 53%
@@ -61,23 +62,23 @@ Le tableau suivant répertorie les tâches nécessaires pour créer des proprié
 | &#x200B;2. Créer un espace de travail (profil de produit) | [!DNL Adobe Admin Console for Enterprise] |
 | &#x200B;3. Créer des groupes d’utilisateurs (facultatif) | [!DNL Adobe Admin Console for Enterprise] |
 | &#x200B;4. Création de propriétés | Interface utilisateur [!DNL Target] |
-| 5 : mettez à jour votre implémentation pour inclure le paramètre `at_property` . | [!DNL Target] l’interface utilisateur, les fonctions at.js ou les balises dans [!DNL Adobe Experience Platform] |
+| 5 : mettez à jour votre implémentation pour inclure le paramètre `at_property` | Interface utilisateur [!DNL Target], fonctions at.js ou balises dans [!DNL Adobe Experience Platform] |
 | &#x200B;6. Spécification des rôles et autorisations | [!DNL Adobe Admin Console for Enterprise] |
 
-Pour les tâches effectuées dans le [!DNL Adobe Admin Console for Enterprise], accédez à la console en procédant comme suit :
+Pour les tâches effectuées dans [!DNL Adobe Admin Console for Enterprise], accédez à la console en procédant comme suit :
 
 1. Dans Adobe Target, cliquez sur **[!UICONTROL Administration]** > **[!UICONTROL Propriétés]** > **[!UICONTROL Attribuer des propriétés aux espaces de travail]**.
 
    Ou
 
-   Accédez à [&#128279;](https://adminconsole.adobe.com/enterprise/) > Connectez-vous à l’aide de votre Adobe ID, si ce n’est pas déjà fait.
+   Accédez à [https://adminconsole.adobe.com/enterprise](https://adminconsole.adobe.com/enterprise/) > Connectez-vous à l’aide de votre Adobe ID, si ce n’est pas déjà fait.
 
 
 1. (Conditionnel) Si vous avez accès à [!DNL Admin Console for Enterprise] pour plusieurs organisations, cliquez sur l’avatar en haut à droite de l’écran ou dans la barre de navigation supérieure, puis sélectionnez l’organisation appropriée.
 
 ## Étape 1. Ajouter des utilisateurs (facultatif) {#section_A92AF0F921B743FEB9E9033433BD816A}
 
-Lorsque vous commencez à utiliser la nouvelle fonctionnalité [!UICONTROL Properties], toute la gestion des utilisateurs doit être effectuée dans le [!DNL Adobe Admin Console for Enterprise]. Néanmoins, tous les utilisateurs existants de [!DNL Target] sont déplacés de [!DNL Target] vers [!DNL Admin Console for Enterprise].
+Lorsque vous commencez à utiliser la nouvelle fonctionnalité [!UICONTROL Propriétés], toute la gestion des utilisateurs doit être effectuée dans [!DNL Adobe Admin Console for Enterprise]. Néanmoins, tous les utilisateurs existants de [!DNL Target] sont déplacés de [!DNL Target] vers [!DNL Admin Console for Enterprise].
 
 1. [Dans Admin Console](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_79796E0227D048F59BAE0AB02E544EBE), cliquez sur l’onglet **[!UICONTROL Utilisateurs]** en haut de la page > **[!UICONTROL Ajouter des utilisateurs]** pour créer des utilisateurs ou modifier des utilisateurs existants.
 1. Suivez les instructions des articles [Gestion des utilisateurs et des groupes dans Experience Cloud](https://helpx.adobe.com/fr/enterprise/using/users.html) dans le *Guide d’utilisation d’Enterprise*.
@@ -86,13 +87,13 @@ Lorsque vous commencez à utiliser la nouvelle fonctionnalité [!UICONTROL Prope
 
 Un espace de travail (profil de produit) permet à une organisation d’affecter un ensemble spécifique d’utilisateurs à un ensemble spécifique de propriétés. Un espace de travail peut être comparé à une suite de rapports dans [!DNL Analytics].
 
-Les entreprises peuvent commencer à tirer parti de la fonctionnalité Autorisations d’Enterprise en créant de nouveaux espaces de travail dans [!DNL Admin Console], en attribuant des propriétés [!DNL Target] à ces espaces de travail et en déplaçant les utilisateurs de la configuration « Workspace par défaut » vers ces nouveaux espaces de travail à accès limité.
+Les organisations peuvent commencer à tirer parti de la fonctionnalité Autorisations d’Enterprise en créant de nouveaux espaces de travail dans [!DNL Admin Console], en attribuant des propriétés [!DNL Target] à ces espaces de travail et en déplaçant les utilisateurs de la configuration « Workspace par défaut » vers ces nouveaux espaces de travail à accès limité.
 
 Les clients peuvent utiliser ces espaces de travail pour séparer l’accès à différentes équipes par région, unité opérationnelle, section de site ou par toute autre méthode de leur choix.
 
 Les utilisateurs peuvent appartenir à plusieurs espaces de travail et différents rôles peuvent même leur être attribués dans chaque espace de travail.
 
-1. Dans la [!DNL Admin Console], cliquez sur **[!UICONTROL Produits]**, puis sélectionnez le nom du produit souhaité.
+1. Dans [!DNL Admin Console], cliquez sur **[!UICONTROL Produits]**, puis sélectionnez le nom du produit souhaité.
 
    ![espace de travail](/help/main/administrating-target/c-user-management/c-user-management/assets/workspace-new.png)
 
@@ -109,30 +110,30 @@ Les utilisateurs peuvent appartenir à plusieurs espaces de travail et différen
 
    Utilisez ces espaces de travail pour répartir l’accès entre différentes équipes par région, unité opérationnelle, section du site ou par toute autre méthode de votre choix. Les utilisateurs peuvent appartenir à plusieurs espaces de travail et différents rôles peuvent leur être attribués dans chaque espace de travail.
 
-1. Suivez les instructions de la page [Gestion de produits et de configurations](https://helpx.adobe.com/fr/enterprise/help/manage-products-and-configurations.html) du *Guide d’utilisation Enterprise*.
+1. Suivez les instructions de la page [Gestion de produits et de configurations](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html) du *Guide d’utilisation Enterprise*.
 
 >[!NOTE]
 >Pour plus d’informations sur la configuration des espaces de travail, consultez la vidéo de formation ci-dessous.
 
 ### Obtention de l’identifiant de votre espace de travail {#workspace-id}
 
-Vous devez transmettre l’identifiant de l’espace de travail pour tirer parti des autorisations d’Enterprise dans les [API Target](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=fr){target=_blank}.
+Vous devrez transmettre l’ID de l’espace de travail pour tirer parti des autorisations d’Enterprise dans les [API Target](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=fr){target=_blank}.
 
-1. Dans [&#128279;](https://adminconsole.adobe.com), cliquez sur l&#39;onglet [!UICONTROL Products], puis cliquez sur le produit dans le menu de gauche pour afficher la liste PLC(workspace).
+1. Dans [Adobe Admin Console](https://adminconsole.adobe.com), cliquez sur l’onglet [!UICONTROL Produits], puis cliquez sur le produit dans le menu de gauche pour afficher la liste PLC (espace de travail).
 1. Cliquez sur le PLC de votre choix (espace de travail), puis localisez l’identifiant « profils » dans l’URL, comme illustré ci-dessous.
 
    ![workspaceID](/help/main/administrating-target/c-user-management/property-channel/assets/workspace-id-newest.png)
 
 ## Étape 3. Créer des groupes d’utilisateurs (facultatif) {#section_5F5CB9AA7A9F4D26953E22016DA59605}
 
-Vous pouvez créer des groupes d’utilisateurs (développeurs, analystes, responsables du marketing, directeurs, etc.) et leur allouer des droits d’accès à l’échelle de plusieurs produits et espaces de travail Adobe. Il peut être aussi facile d’affecter à un nouveau membre d’équipe tous les droits d’accès appropriés à différents produits Adobe que de les affecter à un groupe d’utilisateurs spécifique.
+Vous pouvez créer des groupes d’utilisateurs (développeurs, analystes, responsables du marketing, directeurs, etc.) et leur allouer des droits d’accès à l’échelle de plusieurs produits et espaces de travail Adobe. Il peut être aussi facile d’affecter à un nouveau membre d’équipe tous les droits d’accès appropriés à différents produits Adobe que de les affecter à un groupe de personnes spécifique.
 
 1. Dans Admin Console, cliquez sur l’onglet **[!UICONTROL Utilisateurs]** en haut de la page > **[!UICONTROL Groupes d’utilisateurs]** pour créer des groupes d’utilisateurs ou modifier des groupes existants.
-1. Suivez les instructions de la page [Gestion de produits et de configurations](https://helpx.adobe.com/fr/enterprise/help/manage-products-and-configurations.html) du *Guide d’utilisation Enterprise*.
+1. Suivez les instructions de la page [Gestion de produits et de configurations](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html) du *Guide d’utilisation Enterprise*.
 
 ## Étape 4. Création de propriétés {#section_E8F2C92BE0F4466AB87604059C9CF3FD}
 
-Les propriétés sont activées en ajoutant une paire nom/valeur spécifique en tant que paramètre avec n’importe quel appel (appel de [!DNL Target], appel d’api, etc.) à [!DNL Target].
+Les propriétés sont activées en ajoutant une paire nom/valeur spécifique en tant que paramètre avec tout appel ([!DNL Target] appel, appel d’api, etc.) à [!DNL Target].
 
 Les propriétés appartiennent à des canaux spécifiques (Web, Mobile, E-mail et API/Autre).
 
@@ -147,7 +148,7 @@ Les propriétés appartiennent à des canaux spécifiques (Web, Mobile, E-mail e
    * **Description** : décrivez la propriété (facultatif).
    * **Canal** : Sélectionnez le canal souhaité pour la propriété : web, application mobile, courrier électronique ou autre/API (un décodeur ou une console PlayStation, par exemple).
 
-1. Cliquez sur **[!UICONTROL Copier]** pour copier dans le presse-papiers le code que vous utiliserez lors de l’exécution des étapes de la section [5 : Mettre à jour votre implémentation pour inclure le paramètre at_property](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_9B17A59807A94712BE642942442EBBC8).
+1. Cliquez sur **[!UICONTROL Copier]** pour copier dans le presse-papiers le code que vous utiliserez lors des étapes de la section [5 : Mettre à jour votre implémentation pour inclure le paramètre at_property](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_9B17A59807A94712BE642942442EBBC8).
 1. Cliquez ensuite sur **[!UICONTROL Enregistrer]**.
 
 >[!NOTE]
@@ -165,7 +166,7 @@ Pour utiliser la fonctionnalité d’autorisations d’utilisateur [!DNL Target]
 
    Dans [!DNL Target], cliquez sur **[!UICONTROL Administration]** > **[!UICONTROL Propriétés]** pour afficher la liste [!UICONTROL Propriétés].
 
-   1. Placez le pointeur de la souris sur la colonne [!UICONTROL Dernière mise à jour] de la propriété souhaitée pour l’afficher, puis cliquez sur l’icône [!UICONTROL Code] ( ![Icône Code](/help/main/assets/icons/Code.svg) ).
+   1. Placez le pointeur de la souris sur la colonne [!UICONTROL Dernière mise à jour] de la propriété souhaitée à afficher, puis cliquez sur l’icône [!UICONTROL Code] (![Icône Code](/help/main/assets/icons/Code.svg) ).
 
       ![Code de survol de propriété](/help/main/administrating-target/c-user-management/property-channel/assets/code_property_new.png)
 
@@ -175,11 +176,11 @@ Pour utiliser la fonctionnalité d’autorisations d’utilisateur [!DNL Target]
 
    La mise en œuvre [!DNL Target] peut être mise à jour de plusieurs façons. Par exemple, utilisez les méthodes suivantes pour les pages web :
 
-   * **Via un « paramètre personnalisé » dans les balises dans [!DNL Adobe Experience Platform]:**
+   * **Via un « paramètre personnalisé » dans les balises dans [!DNL Adobe Experience Platform] :**
 
-     Pour plus d’informations, voir [Ajouter des paramètres de mbox](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=fr#add-mbox-params) dans la documentation *Présentation des balises*.
+     Pour plus d’informations, voir [Ajouter des paramètres de mbox](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=en#add-mbox-params) dans la documentation de *Présentation des balises*.
 
-   * **Via la fonction targetPageParamsAll() :** placez le code suivant dans les balises `<head>`, au-dessus de la référence at.js.
+   * **Via la fonction targetPageParamsAll() :** Placez le code suivant dans les balises `<head>`, au-dessus de la référence at.js.
 
      ```javascript
      <script>
@@ -191,7 +192,7 @@ Pour utiliser la fonctionnalité d’autorisations d’utilisateur [!DNL Target]
      </script>
      ```
 
-     Pour plus d’informations sur la manière de procéder avec at.js, voir [targetPageParamsAll](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparamsall.html?lang=en){target=_blank}.
+     Pour plus d’informations sur la façon de procéder avec at.js, consultez [targetPageParamsAll](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparamsall.html?lang=en){target=_blank}.
 
 ## Étape 6 : spécifier les rôles et autorisations {#section_8C425E43E5DD4111BBFC734A2B7ABC80}
 
@@ -209,7 +210,7 @@ Pour utiliser la fonctionnalité d’autorisations d’utilisateur [!DNL Target]
 
    ![configuration des utilisateurs](/help/main/administrating-target/c-user-management/c-user-management/assets/configuration_users-new-publisher.png)
 
-1. Sélectionnez le rôle d’autorisations souhaité (approbateur, éditeur, observateur ou éditeur) à l’aide de la liste déroulante pour chaque utilisateur de la colonne [!UICONTROL Rôle du produit].
+1. Sélectionnez le rôle d’autorisations souhaité (approbateur, éditeur, observateur ou éditeur) à l’aide de la liste déroulante pour chaque utilisateur de la colonne [!UICONTROL Rôle de produit].
 
    ![Liste déroulante Rôle du produit](/help/main/administrating-target/c-user-management/c-user-management/assets/product-role-new.png)
 
@@ -228,7 +229,7 @@ Les vidéos suivantes contiennent davantage d’informations sur les concepts ab
 
 >[!NOTE]
 >
->L’interface utilisateur du menu [!DNL Target] [!UICONTROL Administration] (anciennement [!UICONTROL Configuration]) a été repensée afin d’améliorer les performances, de réduire le temps de maintenance requis lors de la publication de nouvelles fonctionnalités et d’améliorer l’expérience utilisateur. Les informations contenues dans les vidéos suivantes sont généralement correctes. Toutefois, les options peuvent se trouver à des emplacements légèrement différents. Des vidéos mises à jour seront bientôt publiées.
+>L’interface utilisateur du menu [!DNL Target] [!UICONTROL Administration] (anciennement [!UICONTROL Configuration]) a été repensée afin d’améliorer les performances, de réduire le temps de maintenance requis lors de la publication de nouvelles fonctionnalités et d’améliorer l’expérience utilisateur sur l’ensemble du produit. Les informations contenues dans les vidéos suivantes sont généralement correctes. Toutefois, les options peuvent se trouver à des emplacements légèrement différents. Des vidéos mises à jour seront bientôt publiées.
 
 ### Configuration des espaces de travail Adobe Target (6:55) ![Badge de tutoriel](/help/main/assets/tutorial.png)
 
@@ -242,7 +243,7 @@ Cette vidéo explique comment créer des espaces de travail.
 
 * Utilisation des espaces de travail par défaut
 
->[!VIDEO](https://video.tv.adobe.com/v/3421731?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/19463/)
 
 ### Création de propriétés dans Adobe Target (3:05) ![Badge de tutoriel](/help/main/assets/tutorial.png)
 
@@ -255,3 +256,5 @@ Cette vidéo explique comment créer des espaces de travail.
   * E-mail, décodeur ou appels API
 
 >[!VIDEO](https://video.tv.adobe.com/v/18990/)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-property-channel-properties-overview.md}}

@@ -1,9 +1,11 @@
 ---
 keywords: expérience;contrôle;personnalisation automatisée;ciblage automatique
-description: Découvrez comment sélectionner une expérience à utiliser en tant que contrôle lors de la création d’une activité de [!UICONTROL ciblage automatique] dans Automated Personalization (AP) ou ciblage automatique[!DNL Adobe Target].
+description: Découvrez comment sélectionner une expérience à utiliser en tant que contrôle lors de la création d’une activité de [!UICONTROL ciblage automatique] dans Automated Personalization] (AP) ou [!UICONTROL ciblage automatique[!DNL Adobe Target].
 title: Comment puis-je utiliser une expérience spécifique en tant que contrôle dans une activité [!UICONTROL Automated Personalization] ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Automated Personalization, Auto-Target
+role: User
+level: Intermediate, Experienced
 solution: Target,Analytics
 exl-id: a0a36ace-3cba-4d8d-9bbd-e35204ff6453
 TQID: 'https://experienceleague.adobe.com/a-lIVDWxeAi-VCp7-lLD-zaClCDCKJGfa25XMKF0vZA'
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '801'
 ht-degree: 3%
@@ -79,7 +81,7 @@ Gardez les points suivants à l’esprit lorsque vous utilisez une expérience s
 
 La spécification d’une expérience spécifique en tant que contrôle donne au trafic personnalisé une expérience connue à comparer, telle que votre expérience par défaut actuelle, dans les rapports de l’activité.
 
-1. Lors de la création ou de la modification d’une activité [**[!UICONTROL Automated Personalization &#x200B;]**](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity) ou d’une activité de [**[!UICONTROL ciblage automatique]**](/help/main/c-activities/auto-target/create-auto-target.md#create-auto-target-activity), configurez les expériences selon vos besoins.
+1. Lors de la création ou de la modification d’une activité [**[!UICONTROL Automated Personalization ]**](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity) ou d’une activité de [**[!UICONTROL ciblage automatique]**](/help/main/c-activities/auto-target/create-auto-target.md#create-auto-target-activity), configurez les expériences selon vos besoins.
 
 1. Sur la page **[!UICONTROL Ciblage]** (étape 2 du workflow en trois parties), cliquez sur l’expérience de contrôle pour afficher les options **[!UICONTROL Contrôle]** dans le volet de droite.
 
@@ -96,3 +98,5 @@ La spécification d’une expérience spécifique en tant que contrôle donne au
 1. Continuez avec la page **[!UICONTROL Objectifs et paramètres]**.
 
 Une fois l’activité activée, ses rapports comparent le trafic personnalisé à l’expérience de contrôle que vous avez sélectionnée. Passez en revue les [considérations](#considerations) avant de modifier une activité active, car certaines modifications réinitialisent automatiquement le contrôle sur des expériences diffusées de manière aléatoire.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-experience-as-control.md}}

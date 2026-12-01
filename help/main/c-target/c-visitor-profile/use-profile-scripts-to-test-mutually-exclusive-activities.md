@@ -1,8 +1,10 @@
 ---
 keywords: Script de profil;attributs de script de profil;activités s’excluant mutuellement
-description: Découvrez comment utiliser les attributs de profil pour configurer des tests dans  [!DNL Target] qui comparent plusieurs activités sans permettre aux mêmes visiteurs de participer à chacune d’elles.
+description: Découvrez comment utiliser les attributs de profil pour configurer, dans Adobe [!DNL Target], des tests qui comparent plusieurs activités sans permettre aux mêmes visiteurs de participer à chacune d’elles.
 title: Puis-je utiliser des scripts de profil pour tester des activités s’excluant mutuellement ?
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: b0b23887-3339-411e-9f5c-64f9d1ba778c
 TQID: https://experienceleague.adobe.com/9BA1U7UXUyrBWjUohZpXj-v-O-DepEISMFgkaDnVuPU
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 708
+source-wordcount: '709'
 ht-degree: 66%
-
 ---
-
 # Utilisation des scripts de profil pour le test des activités s’excluant mutuellement
 
 Vous pouvez utiliser les attributs de profil dans [!DNL Adobe Target] pour configurer des tests qui comparent deux activités ou plus, mais ne permettent pas aux mêmes visiteurs de participer à chaque activité.
@@ -51,7 +51,7 @@ if (!user.get('twogroups')) {
 
 * `if (!user.get('twogroups'))` détermine si l’attribut de profil *twogroups* est défini pour le visiteur actif. Si ce n’est pas le cas, aucune autre action n’est nécessaire.
 
-* `var ran_number=Math.floor(Math.random() *100)` déclare une nouvelle variable appelée ran_number, définit sa valeur sur une décimale aléatoire comprise entre 0 et 1, puis la multiplie par 100 et l’arrondit à l’unité inférieure pour créer une plage de 100 (0 à 100), ce qui est utile pour spécifier un pourcentage de visiteurs qui voient l’activité.
+* `var ran_number=Math.floor(Math.random() *100)` déclare une nouvelle variable appelée ran_number, définit sa valeur sur une décimale aléatoire comprise entre 0 et 1, puis la multiplie par 100 et l’arrondit à une plage inférieure de 100 (0 à 100), ce qui est utile pour spécifier un pourcentage de visiteurs qui voient l’activité.
 
 * `if (ran_number <= 49)` commence une routine qui détermine le groupe auquel le visiteur appartient. Si le nombre renvoyé est compris entre 0 et 49, le visiteur est affecté au GroupeA. Si le nombre est compris entre 50 et 100, le visiteur est affecté au groupe B. Le groupe détermine l’activité que voit le visiteur.
 
@@ -108,3 +108,5 @@ if (!user.get('threegroups')) {
     } 
 }
 ```
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-use-profile-scripts-to-test-mutually-exclusive-activities.md}}

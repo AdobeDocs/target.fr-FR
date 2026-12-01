@@ -1,8 +1,10 @@
 ---
 keywords: vec;compositeur d’expérience visuelle;vec;iframe;extension;navigateur
 description: Découvrez pourquoi certains sites web ne s’ouvrent pas de manière fiable dans le [!UICONTROL Compositeur d’expérience visuelle] (VEC). L’extension de navigateur Assistant du VEC vous permet de charger des sites web de manière fiable dans le VEC.
-title: Comment utiliser l’extension d’assistance du compositeur d’expérience visuelle  (VEC) ?
+title: Comment utiliser l’extension d’assistance du compositeur d’expérience visuelle [!UICONTROL ] (VEC) ?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 3f38db69-046d-42c9-8c09-eca11d404b12
 TQID: 'https://experienceleague.adobe.com/lqZGGWG1NVtKDzNGPq5k2bDPzxDfNWqPtJ-bYfLCr3Q'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%
@@ -42,7 +44,7 @@ ht-degree: 5%
 
 >[!ENDSHADEBOX]
 
-L’extension de navigateur d’assistance du compositeur d’expérience visuelle **(VEC) [!DNL Adobe Target]** pour [!DNL Google Chrome] charge les sites web de manière fiable dans le VEC, ce qui accélère la création et la vérification d’expériences web. L&#39;extension n&#39;est pas nécessaire dans [!DNL Mozilla Firefox].
+L’extension de navigateur d’assistance du compositeur d’expérience visuelle ]**(VEC) [!DNL Adobe Target]**[!UICONTROL  pour [!DNL Google Chrome] charge les sites web de manière fiable dans le VEC, ce qui accélère la création et la vérification d’expériences web. L&#39;extension n&#39;est pas nécessaire dans [!DNL Mozilla Firefox].
 
 >[!IMPORTANT]
 >
@@ -67,7 +69,7 @@ L’extension de navigateur Assistant du compositeur d’expérience visuelle po
 
 Un service worker (SW) est une technologie web qu’une page web installe pour intercepter les requêtes concernant son domaine. Le SW survit à la visite de la page et s’active lors de visites ultérieures. Il décide quelles requêtes passent et lesquelles sont interceptées et diffusées à partir d’un cache.
 
-Un SW peut mettre en cache la page web elle-même, les ressources statiques telles que les requêtes JS, CSS, IMG et AJAX, leur contenu et leurs en-têtes de réponse. Ces en-têtes incluent ceux que l’extension d’assistance du VEC de Target [&#x200B; tente de supprimer &#x200B;](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/vec-helper-browser-extension.md), tels que `X-Frame-Options: SAMEORIGIN`, CSP (`Content-Security-Policy`) et `Set-Cookie`.
+Un SW peut mettre en cache la page web elle-même, les ressources statiques telles que les requêtes JS, CSS, IMG et AJAX, leur contenu et leurs en-têtes de réponse. Ces en-têtes incluent ceux que l’extension d’assistance du VEC de Target [ tente de supprimer ](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/vec-helper-browser-extension.md), tels que `X-Frame-Options: SAMEORIGIN`, CSP (`Content-Security-Policy`) et `Set-Cookie`.
 
 Les API d&#39;extension [!DNL Chrome] qui interceptent les requêtes web ne reçoivent pas les requêtes qu&#39;un SW a interceptées et traitées. Lorsqu’un SW diffuse la requête de page web à partir d’un cache, l’extension ne peut donc pas corriger les en-têtes et les cookies, et la page ne se charge pas dans le VEC en raison des en-têtes `X-Frame-Options` ou CSP mis en cache.
 
@@ -118,3 +120,5 @@ L’installation de l’extension dans [!DNL Chrome] permet de charger des sites
   * Le chargement d’un site web échoue dans le VEC. Le message suggère d’installer l’extension de navigateur Assistant VEC.
   * at.js n’est pas encore implémenté sur le site web. Le message suggère d’installer l’extension.
   * L’extension est activée et alimente le chargement. Les messages s’affichent lorsque l’extension injecte la bibliothèque at.js, si nécessaire, ou permet d’ouvrir le site web de manière fiable dans le VEC.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-vec-helper-browser-extension.md}}

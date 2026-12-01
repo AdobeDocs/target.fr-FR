@@ -3,6 +3,8 @@ keywords: activités;activité;tableau de bord insights
 description: Le [!UICONTROL tableau de bord Adobe Target] donne une vue d’ensemble de la manière dont votre organisation utilise [!DNL Target] au fil du temps, en faisant apparaître en un coup d’œil l’adoption, le volume d’activités et l’utilisation des expériences.
 title: Tableau de bord des informations Adobe Target
 feature: Activities
+role: User, Leader
+level: Beginner
 exl-id: 042befcd-025b-4592-a6b2-5dc0b952b031
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 6efa6b7a-8062-5c41-aef4-b4853cc306ae
     internal-label: Activities
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '858'
 ht-degree: 1%
@@ -122,3 +124,4 @@ Utilisez ces mesures pour comprendre la fréquence d’utilisation des tests A/B
 
 Le graphique **[!UICONTROL Activités au fil du temps]** effectue le suivi du nombre d’activités créées, modifiées et publiées sur la période sélectionnée, afin que vous puissiez identifier les tendances, les pics ou les périodes calmes dans votre programme d’expérimentation.
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-insights-dashboard.md}}

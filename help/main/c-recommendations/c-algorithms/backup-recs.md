@@ -2,8 +2,10 @@
 keywords: recommandation, sauvegarde, sauvegarde
 description: Découvrez comment utiliser les recommandations de sauvegarde dans Adobe [!DNL Target Recommendations].
 title: Utilisation d’une recommandation de sauvegarde
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 070aa8ef-5691-4106-b5cf-45eb9f6f334c
 TQID: 'https://experienceleague.adobe.com/TziWJoAuEdCqa7uMTpX0O0InnlnjtbPXP-0wzQ-FCM0'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 18%
@@ -62,3 +64,5 @@ Les recommandations de sauvegarde sont activées par défaut et remplissent les 
 L’utilisation des recommandations de sauvegarde fait généralement partie des discussions avec l’équipe d’implémentation lors de la configuration initiale. Pour modifier le paramètre de recommandation de sauvegarde après l’implémentation, contactez le gestionnaire de compte.
 
 Lorsque le **[!UICONTROL Rendu de conception partiel]** (voir [Contenu de sauvegarde](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)) n’est pas activé et que la conception ne peut pas être remplie, les recommandations de sauvegarde (lorsqu’elles sont activées) ou le contenu par défaut s’affichent à la place.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-backup-recs.md}}

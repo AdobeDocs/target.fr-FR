@@ -3,6 +3,8 @@ keywords: kit de bienvenue;kit de bienvenue target;présentation;introduction;pr
 description: Où puis-je trouver des idées et de l’inspiration pour mes activités de test et de personnalisation en utilisant Adobe Target ?
 title: Où puis-je trouver de l’inspiration pour mes efforts de test et de personnalisation ?
 feature: Overview
+role: User
+level: Beginner
 exl-id: ac4eb710-3f8b-417f-ad8a-ebe48771170d
 TQID: 'https://experienceleague.adobe.com/8pCTZy1NR9Pt-TEWZFDinlS66fxhlYybFe69QrpMyT4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1077'
 ht-degree: 91%
@@ -96,3 +98,5 @@ Considérez les idées suivantes avant de passer au chapitre suivant : « Piè
 * Niveau de confiance minimal des résultats : exécutez une activité de test jusqu’à ce que les résultats atteignent un degré de confiance minimum de 90 %.
 * Conversion minimale par expérience : exécutez une activité de test jusqu’à ce qu’il y ait au moins 500 conversions par expérience.
 * Cohérence des résultats : vérifiez que les résultats sont cohérents et stables en les consultant dans l’affichage graphique de [!DNL Target].
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-5.md}}

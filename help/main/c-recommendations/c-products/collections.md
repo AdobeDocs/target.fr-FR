@@ -2,8 +2,10 @@
 keywords: collection, ciblage
 description: Découvrez comment utiliser des collections de produits ou d'éléments dans [!DNL Target Recommendations].
 title: Comment utiliser les collections dans les activités Recommendations ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: e62f501b-3521-4456-9ea1-e4b8a2b478c6
 TQID: 'https://experienceleague.adobe.com/kdjl2cpjaRWYZRqHFqARHvbTaTuu0iAH7ZWbD2Lrs7o'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 8%
@@ -54,7 +56,7 @@ Les collections sont disponibles sur l’ensemble du compte. Par conséquent, un
 
    >[!NOTE]
    >
-   >Le « Nombre d’éléments » signalé pour chaque collection sur la vue de liste **[!UICONTROL Collections]** correspond au nombre de produits correspondant aux règles de cette collection dans le [groupe hôte](/help/main/administrating-target/hosts.md) de Recommendations par défaut configuré (environnement). Consultez les [Paramètres](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=fr){target=_blank} pour modifier le groupe d’hôtes par défaut.
+   >Le « Nombre d’éléments » signalé pour chaque collection sur la vue de liste **[!UICONTROL Collections]** correspond au nombre de produits correspondant aux règles de cette collection dans le [groupe hôte](/help/main/administrating-target/hosts.md) de Recommendations par défaut configuré (environnement). Consultez les [Paramètres](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} pour modifier le groupe d’hôtes par défaut.
 
 1. Cliquez Sur **[!UICONTROL Créer Une Collection]**.
 
@@ -103,3 +105,5 @@ Une collection est sélectionnée pour chaque expérience d’une activité [!DN
 1. Après avoir sélectionné un critère et une conception, sélectionnez la collection souhaitée sur la page **[!UICONTROL Options]**.
 
 1. (Conditionnel) Pour modifier la collection d’une activité existante, cliquez sur un emplacement de recommandations sur les pages **[!UICONTROL Expériences]**, cliquez sur **[!UICONTROL Modifier la collection]**, puis sélectionnez la collection souhaitée.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-collections.md}}

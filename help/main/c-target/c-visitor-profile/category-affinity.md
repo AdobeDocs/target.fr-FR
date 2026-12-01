@@ -1,8 +1,10 @@
 ---
 keywords: affinité, affinité catégorielle
-description: Découvrez l’affinité catégorielle dans  [!DNL Adobe Target]  qui capture automatiquement les catégories visitées par un utilisateur, puis calcule l’affinité de l’utilisateur pour la catégorie afin qu’elle puisse être ciblée et segmentée sur .
+description: Découvrez l’affinité catégorielle dans [!DNL Adobe Target] qui capture automatiquement les catégories visitées par un utilisateur, puis calcule l’affinité de l’utilisateur pour la catégorie afin qu’elle puisse être ciblée et segmentée sur .
 title: Qu’Est-Ce Que L’Affinité Catégorielle ?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 9478a7fb-e4b5-46d9-be73-b72cb99c3e5e
 TQID: https://experienceleague.adobe.com/B5H-MhD005gmDbRErDOmfifwk-WIsOubWUYpQagRKgU
 product_v2:
@@ -14,20 +16,18 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 880
+source-wordcount: '881'
 ht-degree: 57%
-
 ---
-
 # Affinité catégorielle
 
-La fonctionnalité d’affinité par catégorie d’[!DNL Adobe Target] capture automatiquement les catégories de votre site visitées par un utilisateur, puis calcule l’affinité de l’utilisateur pour chaque catégorie afin qu’elle puisse être ciblée et segmentée. L’affinité catégorielle permet de s’assurer que le contenu est ciblé sur les visiteurs les plus susceptibles d’agir sur ces informations.
+La fonctionnalité d&#39;affinité de catégorie dans [!DNL Adobe Target] capture automatiquement les catégories de votre site visitées par un utilisateur, puis calcule l&#39;affinité de l&#39;utilisateur pour chaque catégorie afin qu&#39;elle puisse être ciblée et segmentée sur. L’affinité catégorielle permet de s’assurer que le contenu est ciblé sur les visiteurs les plus susceptibles d’agir sur ces informations.
 
-## Transmettre des informations d’affinité de catégorie dans [!DNL Target] {#section_B0C8E46EEBAC4549AD90352A47787D04}
+## Transmettre des informations d&#39;affinité de catégorie dans [!DNL Target] {#section_B0C8E46EEBAC4549AD90352A47787D04}
 
-Chaque fois qu’un utilisateur se rend sur votre site, ses paramètres de profil sont enregistrés dans la base de données de [!DNL Target]. Ces données sont associées au cookie de l’utilisateur. Un paramètre utile est `user.categoryId`, un paramètre mbox affecté à une page de produit. Quand le visiteur continue sa navigation sur le site ou revient pour une nouvelle session, les catégories de produits qu’il consulte peuvent être enregistrées. Vous pouvez également enregistrer des informations de catégorie en les transmettant en tant que `user.categoryId` de paramètre mbox dans n’importe quelle mbox (y compris une mbox imbriquée), en tant que `user.categoryId` de paramètre d’URL ou dans [!DNL Target] paramètres de page avec une mbox globale. Pour plus d’informations, consultez votre gestionnaire de compte.
+Chaque fois qu’un utilisateur se rend sur votre site, ses paramètres de profil sont enregistrés dans la base de données de [!DNL Target]. Ces données sont associées au cookie de l’utilisateur. Un paramètre utile est `user.categoryId`, un paramètre mbox affecté à une page de produit. Quand le visiteur continue sa navigation sur le site ou revient pour une nouvelle session, les catégories de produits qu’il consulte peuvent être enregistrées. Vous pouvez également enregistrer des informations de catégorie en les transmettant en tant que paramètre de mbox `user.categoryId` dans n’importe quelle mbox (y compris une mbox imbriquée), en tant que paramètre d’URL `user.categoryId` ou dans [!DNL Target] paramètres de page avec une mbox globale. Pour plus d’informations, consultez votre gestionnaire de compte.
 
 Séparez les catégories par une virgule pour inclure un élément dans plusieurs catégories. Par exemple :
 
@@ -35,11 +35,11 @@ Séparez les catégories par une virgule pour inclure un élément dans plusieur
 
 D’après la fréquence et la récence des visites effectuées sur vos catégories de produits, les affinités catégorielles (le cas échéant) d’un utilisateur sont enregistrées. Les affinités catégorielles permettent de cibler des populations pour vos activités.
 
-Vous pouvez utiliser `user.categoryAffinities[]` dans un script de profil pour renvoyer un tableau des affinités renseignées par un visiteur. Pour plus d’informations, voir [user.categoryAffinities sous Objets et méthodes dans Attributs de profil](/help/main/c-target/c-visitor-profile/profile-parameters.md#objects).
+Vous pouvez utiliser `user.categoryAffinities[]` dans un script de profil pour renvoyer un tableau des affinités renseignées par un visiteur. Pour plus d&#39;informations, voir [user.categoryAffinities sous Objets et méthodes dans Attributs de profil](/help/main/c-target/c-visitor-profile/profile-parameters.md#objects).
 
 >[!IMPORTANT]
 >
->L’attribut `user.categoryId` utilisé pour l’algorithme d’affinité catégorielle est distinct de l’attribut `entity.categoryId` utilisé pour les recommandations de produits et de contenus de [!DNL Adobe Target Recommendations]. `user.categoryId` est requis pour effectuer le suivi de la catégorie préférée d’un utilisateur. `entity.categoryId` est requis pour baser les recommandations sur la catégorie de l’élément actuel ou de la page en cours. Transmettez les deux valeurs à [!DNL Target] si vous souhaitez utiliser les deux fonctionnalités.
+>L’attribut `user.categoryId` utilisé pour l’algorithme d’affinité de catégorie est distinct de l’attribut `entity.categoryId` utilisé pour les recommandations de produit et de contenu [!DNL Adobe Target Recommendations]&#39;. `user.categoryId` est requis pour effectuer le suivi de la catégorie préférée d’un utilisateur. `entity.categoryId` est requis pour baser les recommandations sur la catégorie de l’élément actuel ou de la page en cours. Transmettez les deux valeurs à [!DNL Target] si vous souhaitez utiliser les deux fonctionnalités.
 
 ## Business case pour l&#39;affinité catégorielle {#section_D6FF913E88E6486B8FBCE117CA8B253B}
 
@@ -153,3 +153,5 @@ Les sections suivantes contiennent des informations pour vous aider à utiliser 
 ### Utiliser l&#39;audience d&#39;affinité catégorielle dans une activité {#section_91526B942D1B4AEBB8FCDF4EBFF931CF}
 
 Vous pouvez utiliser des audiences d’affinité catégorielle dans n’importe quelle activité. Au cours du workflow guidé en trois étapes, à l’étape [!UICONTROL Cible], choisissez l’audience souhaitée.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-category-affinity.md}}

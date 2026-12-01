@@ -3,6 +3,8 @@ keywords: priorité;création d’expérience;priorité;expérience;audience;exp
 description: Découvrez comment les visiteurs peuvent basculer entre les expériences dans une activité de [!DNL Adobe Target] [!UICONTROL Ciblage d’expérience] (XT) au fur et à mesure de l’évolution de leurs profils.
 title: Les visiteurs peuvent-ils changer d’expérience dans une activité de [!UICONTROL ciblage d’expérience] ?
 feature: Experience Targeting
+role: User
+level: Intermediate
 exl-id: 8d931764-8ba7-4eac-99db-60659086b8be
 TQID: 'https://experienceleague.adobe.com/4bBukCristluFUClhewMcSsNMTPjLjXEqM1QyyropKU'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aaa094f4f36b6088ca180637d8054b6d5ff59d60
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 20%
@@ -94,3 +96,5 @@ Si cela n’est pas souhaitable, vous pouvez créer une audience explicitement d
 Avec une activité de **[!UICONTROL ciblage d’expérience]** à expérience unique, les visiteurs restent dans une expérience même s’ils ne remplissent plus les critères de l’audience qui les a placés dans cette expérience. Si cela n’est pas souhaitable, vous pouvez créer une autre expérience ciblée sur l’audience inverse (par exemple, « Pas aux États-Unis » par opposition à « États-Unis »). Une autre option consiste à créer une activité de **[!UICONTROL test A/B]** ciblée sur l’audience souhaitée avec une affectation de 100 % du trafic, comme illustré dans l’exemple suivant :
 
 ![Priorité d’une expérience](/help/main/c-activities/t-experience-target/t-xt-create/assets/xt_priority_one_experience-refresh.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-switching-experiences.md}}

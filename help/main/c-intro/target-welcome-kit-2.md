@@ -3,6 +3,8 @@ keywords: kit de bienvenue;kit de bienvenue target;présentation;introduction;pr
 description: Obtenez un aperçu d’Adobe Target. Découvrez les activités, les canaux, l’implémentation et les intégrations disponibles, et bien plus encore.
 title: Où puis-je obtenir un aperçu de Target ?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 19238d4c-b7e1-418d-96e5-c46a3769f7bf
 TQID: 'https://experienceleague.adobe.com/nPXW07lMjkfeUeuElqoTVYd7-JG7N7uVVZ-m9cOKE8w'
 product_v2:
@@ -49,18 +51,18 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2620'
 ht-degree: 72%
 ---
 # Chapitre 2 : Principales caractéristiques d’Adobe [!DNL Target]
 
-Avant de commencer à utiliser [!DNL Adobe Target], il peut être utile d’obtenir un aperçu de la solution. Dans ce chapitre, découvrez les fonctionnalités clés de la solution, les points de contact de la marque sur lesquels vous pouvez l’utiliser, les options d’implémentation, les fonctionnalités et workflows importants de l’interface utilisateur, les fonctionnalités de gouvernance et son rôle dans l’[!DNL Adobe Experience Cloud] globale. Sauf s’ils sont présentés comme une fonctionnalité d’[!DNL Adobe Target Premium], les éléments décrits dans ce chapitre sont disponibles avec [!DNL Adobe Target Premium] et [!DNL Adobe Target Standard]. Pour plus d’informations, consultez [Présentation de Target](/help/main/c-intro/intro.md).
+Avant de commencer à utiliser [!DNL Adobe Target], il peut être utile d’obtenir un aperçu de la solution. Dans ce chapitre, découvrez les fonctionnalités clés de la solution, les points de contact de la marque sur lesquels vous pouvez l&#39;utiliser, les options d&#39;implémentation, les fonctionnalités et workflows importants de l&#39;interface utilisateur, les fonctionnalités de gouvernance et son rôle dans [!DNL Adobe Experience Cloud]. Sauf s’ils sont présentés comme une fonctionnalité d’[!DNL Adobe Target Premium], les éléments décrits dans ce chapitre sont disponibles avec [!DNL Adobe Target Premium] et [!DNL Adobe Target Standard]. Pour plus d’informations, consultez [Présentation de Target](/help/main/c-intro/intro.md).
 
 ## Capacités et activités
 
-Les tests et la personnalisation sont les deux grands types de fonctionnalités qu’[!DNL Target] offre et que vous pouvez utiliser lors de la création d’une « activité » dans [!DNL Target]. Il se peut que le terme « test » soit utilisé de manière interchangeable avec « optimisation » et « personnalisation » avec « ciblage ».
+Les tests et la personnalisation sont les deux grands types de fonctionnalités que [!DNL Target] offre et que vous pouvez utiliser lors de la création d’une « activité » dans [!DNL Target]. Il se peut que le terme « test » soit utilisé de manière interchangeable avec « optimisation » et « personnalisation » avec « ciblage ».
 
 Dans une activité de test, vous comparez une variation d’une expérience digitale à une ou plusieurs autres variations afin de découvrir celle qui mène le plus de visiteurs à effectuer l’action souhaitée. [!DNL Target] offre les fonctionnalités de test suivantes : test A/B, Multivariate testing (MVT) et affectation automatique.
 
@@ -72,9 +74,9 @@ Pour mieux comprendre quand et comment utiliser chaque fonctionnalité, consulte
 | --- | --- |
 | Tests A/B | Comparez plusieurs variations de vos expériences ou offres sur votre site web ou autres points de contact numériques avec le client pour identifier celle qui améliore le plus les mesures commerciales clés au cours d’une période de test prédéfinie. Les tests A/B sont adaptés aux modifications importantes, telles que les nouvelles dispositions de page web, les différentes approches de navigation sur le site ou les traitements radicalement différents des éléments individuels d’une expérience digitale, telles que les copies, les images et les boutons d’appel à l’action. [En savoir plus](/help/main/c-activities/t-test-ab/test-ab.md). |
 | Affectation automatique | Identifiez l’expérience la plus performante parmi plusieurs expériences et réaffectez automatiquement du trafic supplémentaire vers la meilleure afin d’augmenter les conversions pendant que le test se poursuit et apprend. Utilise l’intelligence artificielle proposée par [!DNL Adobe Adobe AI]. [En savoir plus](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md). |
-| Ciblage automatique<br> (Premium) | Tirez parti d’Adobe AI dans [!DNL Target] pour déterminer et fournir à chaque visiteur la meilleure expérience, parmi plusieurs, en fonction de son profil client individuel et du comportement des visiteurs précédents dotés de profils similaires. Le ciblage automatique permet une personnalisation à grande échelle. [En savoir plus](/help/main/c-activities/auto-target/auto-target-to-optimize.md). |
+| Ciblage automatique<br> (Premium) | Tirez parti d&#39;Adobe AI dans [!DNL Target] pour déterminer et fournir à chaque visiteur la meilleure expérience, parmi plusieurs, en fonction de son profil client individuel et du comportement des visiteurs précédents dotés de profils similaires. Le ciblage automatique permet une personnalisation à grande échelle. [En savoir plus](/help/main/c-activities/auto-target/auto-target-to-optimize.md). |
 | Automated Personalization<br> (Premium) | Utilisez les algorithmes de machine learning et l’automatisation avancés proposés par [!DNL Adobe Adobe AI] pour examiner différentes combinaisons d’images, de copies et d’autres éléments dans une offre et fournir la meilleure combinaison à chaque visiteur en fonction de ceux qui atteignent le mieux les objectifs commerciaux, tels que l’augmentation des conversions ou les recettes par visiteur. [En savoir plus](/help/main/c-activities/t-automated-personalization/automated-personalization.md). |
-| Ciblage d’expérience (XT) | Diffusez du contenu à une audience spécifique selon un ensemble de règles et de critères définis par l’utilisateur. Le **[!UICONTROL ciblage d’expérience]** s’avère utile pour cibler une expérience ou un contenu spécifique sur une audience particulière lorsque vous comprenez qu’une audience est précieuse et que vous connaissez les expériences qui fonctionnent avec elle. [En savoir plus](/help/main/c-activities/t-experience-target/experience-target.md). |
+| Ciblage d’expérience (XT) | Diffusez du contenu à une audience spécifique selon un ensemble de règles et de critères définis par l’utilisateur. Le **[!UICONTROL ciblage d’expérience]** est utile pour cibler une expérience ou un contenu spécifique sur une audience particulière lorsque vous comprenez qu’une audience est précieuse et que vous connaissez les expériences qui fonctionnent avec elle. [En savoir plus](/help/main/c-activities/t-experience-target/experience-target.md). |
 | Multivariate Testing (MVT) | Comparez toutes les combinaisons possibles de variations d’éléments sur votre page ou votre expérience digitale (par exemple, trois images d’arrière-plan différentes, deux variations de copie et deux couleurs de bouton différentes). Le test multivarié détermine la combinaison la plus performante pour une audience spécifique et les éléments qui influencent le plus les résultats. [En savoir plus](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md). |
 | Recommandations<br> (Premium) | Utilisez Adobe AI pour suggérer automatiquement des produits ou du contenu susceptibles d’intéresser vos clients en fonction de leur activité précédente et de celle des autres clients. [En savoir plus](/help/main/c-recommendations/recommendations.md). |
 
@@ -91,11 +93,11 @@ Vous pouvez utiliser [!DNL Target] pour tester et personnaliser des expériences
 
 ## Implémentations
 
-Beaucoup d’entre vous souhaitent peut-être utiliser [!DNL Target] pour tester et personnaliser vos nombreux points de contact numériques, y compris les points de contact web et mobiles traditionnels, mais aussi les points de contact qui ne disposent pas de navigateur ou n’utilisent pas de code JavaScript. Dans certains cas, la politique interne ou externe exige que vous disposiez de niveaux supplémentaires de contrôle et de sécurité. Vous pouvez également disposer de processus qui doivent s’exécuter sur un serveur principal pour des raisons de performances. Pour répondre à cette grande variété d’utilisations, nous vous donnons la possibilité d’implémenter [!DNL Target] de différentes manières : côté client, côté serveur ou une combinaison des deux.
+Beaucoup d&#39;entre vous souhaitent peut-être utiliser [!DNL Target] pour tester et personnaliser vos nombreux points de contact numériques, y compris les points de contact web et mobiles traditionnels, mais aussi les points de contact qui ne disposent pas de navigateur ou n&#39;utilisent pas de code JavaScript. Dans certains cas, la politique interne ou externe exige que vous disposiez de niveaux supplémentaires de contrôle et de sécurité. Vous pouvez également disposer de processus qui doivent s’exécuter sur un serveur principal pour des raisons de performances. Pour répondre à cette grande variété d’utilisations, nous vous donnons la possibilité d’implémenter [!DNL Target] de différentes manières : côté client, côté serveur ou une combinaison des deux.
 
 | Type d’implémentation | Détails |
 | --- | --- |
-| Côté client | Dans cette implémentation de [!DNL Target], [!DNL Target] fournit les expériences directement associées à une activité dans le navigateur client. Le navigateur décide de l’expérience à afficher et l’affiche. Avec un côté client, vous pouvez utiliser un éditeur WYSIWYG, le **[!UICONTROL compositeur d’expérience visuelle]** (VEC) ou une interface non visuelle, le **[!UICONTROL compositeur d’expérience basé sur les formulaires]**, pour créer vos expériences de test et de personnalisation. [En savoir plus](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=fr){target=_blank}. |
+| Côté client | Dans cette implémentation de [!DNL Target], [!DNL Target] fournit les expériences directement associées à une activité dans le navigateur client. Le navigateur décide de l’expérience à afficher et l’affiche. Avec un côté client, vous pouvez utiliser un éditeur WYSIWYG, le **[!UICONTROL compositeur d’expérience visuelle]** (VEC) ou une interface non visuelle, le **[!UICONTROL compositeur d’expérience basé sur les formulaires]**, pour créer vos expériences de test et de personnalisation. [En savoir plus](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}. |
 | Côté serveur | Dans ce type d’implémentation [!DNL Target], un appareil client émet une demande d’expérience par l’intermédiaire de votre serveur. Votre serveur envoie cette demande à [!DNL Target]. [!DNL Target] renvoie la réponse à votre serveur et celui-ci décide de l’expérience à fournir à l’appareil client pour qu’il la restitue. L’expérience n’a pas besoin de s’afficher dans un navigateur. Elle peut être affichée dans un e-mail ou kiosque, par l’intermédiaire d’un assistant vocal ou via une autre expérience non visuelle ou un appareil non basé sur un navigateur. Étant donné que votre serveur se trouve entre le client et [!DNL Target], ce type d’implémentation est également idéal si vous avez besoin de plus de contrôle et de sécurité ou si vous avez des processus complexes de serveur principal, que vous souhaitez exécuter sur votre serveur. [En savoir plus](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=fr){target=_blank}. |
 | Implémentation hybride | Dans cette implémentation, vous choisissez l’approche d’implémentation qui fonctionne le mieux pour un cas d’utilisation donné. Par exemple, vous pouvez utiliser une implémentation côté client pour tester une offre A/B dans une bannière principale sur la page d’accueil, mais également utiliser une implémentation côté serveur pour déterminer les résultats de la recherche interne à afficher sur un navigateur client, l’expérience à afficher sur un tableau de bord de voiture intelligente ou la réponse vocale à fournir à partir d’un assistant vocal. |
 
@@ -113,7 +115,7 @@ Dans [!DNL Target], vous pouvez créer une activité de personnalisation, une ac
 
 ## Outils de création d’activités
 
-[!DNL Target] vous propose trois méthodes principales pour configurer vos activités de test et de personnalisation : le [!UICONTROL compositeur d’expérience visuelle] (VEC), le [!UICONTROL compositeur d’expérience basé sur les formulaires] et le [!UICONTROL compositeur d’expérience visuelle pour application à page unique (SPA)]. Tous deux vous guident à travers le processus de configuration des activités en trois étapes : la définition des expériences, la sélection ou la définition des audiences et la sélection des mesures de succès principales et secondaires grâce auxquelles vous mesurerez les résultats de votre activité.
+[!DNL Target] vous propose trois méthodes principales pour configurer vos activités de test et de personnalisation : le [!UICONTROL compositeur d’expérience visuelle] (VEC), le [!UICONTROL compositeur d’expérience basé sur les formulaires] et le [!UICONTROL compositeur d’expérience visuelle pour application d’une seule page (SPA)]. Tous deux vous guident à travers le processus de configuration des activités en trois étapes : la définition des expériences, la sélection ou la définition des audiences et la sélection des mesures de succès principales et secondaires grâce auxquelles vous mesurerez les résultats de votre activité.
 
 | Outil | Détails |
 | --- | --- |
@@ -123,13 +125,13 @@ Dans [!DNL Target], vous pouvez créer une activité de personnalisation, une ac
 
 ## Gouvernance et contrôle
 
-Notre console d’administration permet de fournir aux personnes appropriées les rôles adéquats et les niveaux d’accès et d’autorisations associés à [!DNL Target]. Pour les utilisateurs de , nous proposons une gouvernance et un contrôle plus détaillés
-avec les [!UICONTROL autorisations d’Enterprise].
+Notre console d’administration permet de fournir aux personnes appropriées les rôles adéquats et les niveaux d’accès et d’autorisations associés à [!DNL Target]. Pour les utilisateurs de [!UICONTROL Target Premium], nous proposons une gouvernance et un contrôle plus détaillés
+avec [!UICONTROL Autorisations d’Enterprise].
 
 | Outil | Détails |
 | --- | --- |
 | [!UICONTROL Adobe Admin Console for Enterprise] | Ajoutez des utilisateurs à Adobe Target et affectez des autorisations à partir d’Adobe Admin Console. [En savoir plus](/help/main/administrating-target/c-user-management/c-user-management/user-management.md). |
-| [!UICONTROL Autorisations d]Enterprise<br>(Premium) | Moyen d’administrer formellement l’accès utilisateur à [!DNL Target] à l’échelle de l’entreprise. Ajoutez des utilisateurs à [!DNL Target], attribuez des autorisations en fonction de leur rôle et créez des espaces de travail pour les équipes en fonction de différents services, lieux globaux, canaux et autres regroupements logiques. Vous pouvez affecter aux utilisateurs les rôles d’observateur, d’éditeur, ou d’approbateur. [En savoir plus](/help/main/administrating-target/c-user-management/property-channel/property-channel.md). |
+| [!UICONTROL Autorisation d’Enterprise]s<br>(Premium) | Moyen d’administrer formellement l’accès utilisateur à [!DNL Target] à l’échelle de l’entreprise. Ajoutez des utilisateurs à [!DNL Target], attribuez des autorisations en fonction de leur rôle et créez des espaces de travail pour les équipes en fonction de différents services, lieux globaux, canaux et autres regroupements logiques. Vous pouvez affecter aux utilisateurs les rôles d’observateur, d’éditeur, ou d’approbateur. [En savoir plus](/help/main/administrating-target/c-user-management/property-channel/property-channel.md). |
 
 ## Intégrations
 
@@ -165,3 +167,5 @@ Considérez les idées suivantes avant de passer au chapitre suivant : « Dév
 * Supposons que nous sachions pourquoi quelque chose fonctionne ou ne fonctionne pas. Supposons que nous n’ayons pas besoin de tester quelque chose. Par exemple : nous avons toujours listé, par défaut, les chambres d’hôtel du prix le plus élevé au prix le plus bas.
 * Agissez-vous en fonction de vos suppositions ? Nous n’avons pas besoin de tester cela, nous avons vérifié les analyses. (Oui, mais il y a peut-être des informations que l’analyse ne révèle pas.)
 * Ou avez-vous un état d’esprit d’optimisation ? Nous testons tout.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-2.md}}

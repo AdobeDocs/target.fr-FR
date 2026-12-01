@@ -2,8 +2,10 @@
 keywords: résolution de problèmes;questions fréquentes;FAQ;FAQ;automated personalization;contrôle;expérience par défaut;bonnes pratiques
 description: Explorez une liste de questions fréquentes (FAQ) et de réponses sur les activités [!UICONTROL Automated Personalization] (AP) dans [!UICONTROL Adobe Target].
 title: Comment puis-je trouver des questions fréquentes sur les activités [!UICONTROL Automated Personalization] ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate, Experienced
 exl-id: 2bf62cc1-1781-4021-a400-2884e0bae893
 TQID: 'https://experienceleague.adobe.com/cYdFwvkJDlfGYdcxql9iWGwNiTed4Lb2kC7JdN7xgdo'
 product_v2:
@@ -30,7 +32,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2088'
 ht-degree: 6%
@@ -50,7 +52,7 @@ Les questions et réponses suivantes portent sur la configuration des activités
 +++ Quelles sont les bonnes pratiques pour configurer une activité [!UICONTROL Automated Personalization] ?
 
 * Surveillez de près la *forme d’activité* (nombre d’emplacements × nombre d’offres), et pas seulement le nombre total d’expériences. Les combinaisons cartésiennes d’emplacements et d’offres affectent plus les performances au moment de la création que le nombre brut d’expériences. Pour des performances et une gérabilité optimales, limitez les activités de **[!UICONTROL Automated Personalization]** et de **[!UICONTROL ciblage automatique]** à 4 à 6 emplacements avec 4 à 6 offres par emplacement, comme décrit dans la question « Quelles sont les limites d’Automated Personalization ? » dans cette section. Des configurations plus volumineuses ne sont pas recommandées et peuvent ralentir le chargement ou la modification du **[!UICONTROL compositeur d’expérience visuelle]**.
-* Pour personnaliser une page à faible trafic ou apporter des modifications structurelles à l’expérience que vous personnalisez, pensez à utiliser une [**[!UICONTROL activité de ciblage automatique &#x200B;]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) au lieu de&#x200B;**[!UICONTROL &#x200B; Automated Personalization &#x200B;]**.
+* Pour personnaliser une page à faible trafic ou apporter des modifications structurelles à l’expérience que vous personnalisez, pensez à utiliser une [**[!UICONTROL activité de ciblage automatique ]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) au lieu de**[!UICONTROL  Automated Personalization ]**.
 * Envisagez d’exécuter une activité de **[!UICONTROL Test A/B]** entre les offres et les emplacements que vous prévoyez d’utiliser dans votre activité **[!UICONTROL Automated Personalization]**, afin de confirmer que les emplacements et les offres ont un impact sur l’objectif d’optimisation. Si l’activité de test **[!UICONTROL A/B]** ne parvient pas à démontrer une différence significative, **[!UICONTROL Automated Personalization]** ne parviendra probablement pas non plus à générer un effet élévateur.
 
   Si un test A/B...N ne montre aucune différence statistiquement significative entre les expériences, une ou plusieurs des situations suivantes sont probablement responsables :
@@ -204,3 +206,5 @@ Cette recommandation s’applique aux activités d’**[!UICONTROL affectation a
 Les activités **[!UICONTROL Automated Personalization]** sont évaluées une fois par session. Si des sessions actives se sont qualifiées pour une expérience particulière et que de nouvelles offres y ont été ajoutées depuis, les visiteurs voient le nouveau contenu ainsi que les offres précédemment affichées. Ces visiteurs étaient précédemment qualifiés pour ces expériences. Ils voient donc toujours ces expériences au cours de la session. Pour évaluer l’activité à chaque visite de page, modifiez le type d’activité **[!UICONTROL Ciblage d’expérience]** (XT).
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization-faq.md}}

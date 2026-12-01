@@ -3,6 +3,8 @@ keywords: exclusions
 description: Découvrez comment créer des exclusions dans [!DNL Target Recommendations] pour empêcher que des produits ou du contenu ne soient recommandés aux visiteurs.
 title: Comment utiliser les exclusions dans les activités [!UICONTROL Recommendations] ?
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: e41487c7-6d47-4958-8e4b-616a2ad56b3c
 TQID: 'https://experienceleague.adobe.com/6-PWkqq5eXAwyLcGGbSqSZmFdJa85yU3x7FPNEt8-2o'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 3883dc9752db0a2427f70cb3036fe060c440361a
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '496'
 ht-degree: 6%
@@ -56,7 +58,7 @@ Les règles d’exclusion sont définies une seule fois, puis s’appliquent à 
 
    >[!NOTE]
    >
-   >Le « Nombre d’éléments » signalé pour chaque exclusion sur la vue de liste **[!UICONTROL Exclusions]** correspond au nombre de produits correspondant aux règles de cette exclusion dans le [groupe d’hôtes](/help/main/administrating-target/hosts.md) de Recommendations par défaut configuré (environnement). Voir [Planification et implémentation [!DNL Recommendations]](https://experienceleague.adobe.com/fr/docs/target-dev/developer/recommendations){target=_blank} dans le *Guide du développeur d’Adobe Target* pour plus d’informations sur la modification du groupe d’hôtes par défaut.
+   >Le « Nombre d’éléments » signalé pour chaque exclusion sur la vue de liste **[!UICONTROL Exclusions]** correspond au nombre de produits correspondant aux règles de cette exclusion dans le [groupe d’hôtes](/help/main/administrating-target/hosts.md) de Recommendations par défaut configuré (environnement). Voir [Planification et implémentation [!DNL Recommendations]](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank} dans le *Guide du développeur d’Adobe Target* pour plus d’informations sur la modification du groupe d’hôtes par défaut.
 
 
 1. Cliquez sur l’icône **[!UICONTROL Afficher les filtres]** ( ![Afficher l’icône des filtres](/help/main/assets/icons/Filter.svg) ), puis choisissez l’environnement [souhaité](/help/main/administrating-target/environments.md) dans la liste déroulante **[!UICONTROL Environnement]** pour prévisualiser le contenu de l’exclusion dans cet environnement. Par défaut, les résultats du groupe d’hôtes par défaut s’affichent.
@@ -101,4 +103,6 @@ Cette vidéo traite des sujets suivants :
 * Créer une collection
 * Créer une exclusion
 
->[!VIDEO](https://video.tv.adobe.com/v/29332?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/27689)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-exclusions.md}}

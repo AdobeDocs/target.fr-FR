@@ -3,6 +3,8 @@ keywords: contenu mixte;sécurisé;non sécurisé;chrome;dépannage;vec;composit
 description: Découvrez comment activer le contenu mixte dans [!DNL Chrome], [!DNL Firefox] et [!DNL Edge].
 title: Comment activer le contenu mixte dans mon navigateur ?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Beginner
 exl-id: a2209af6-65e5-427e-b2cb-53b803728ef3
 TQID: 'https://experienceleague.adobe.com/6Q1UvNmU-vSr9sp3pe2JN-wkjFUMWFxtPkgQegArrVw'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '624'
 ht-degree: 11%
@@ -92,3 +94,5 @@ Par défaut, [!DNL Firefox] bloque les pages qui mélangent du contenu sécuris�
 1. Faites défiler jusqu’à **[!UICONTROL Contenu non sécurisé]** et cliquez dessus.
 1. En regard de **[!UICONTROL Autoriser]**, cliquez sur **[!UICONTROL Ajouter]**, saisissez le site sur lequel autoriser le contenu non sécurisé, puis cliquez sur **[!UICONTROL Ajouter]**.
 1. Chargez à nouveau la page du compositeur d’expérience visuelle.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-mixed-content.md}}

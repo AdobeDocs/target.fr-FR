@@ -3,7 +3,9 @@ keywords: Automated Personalization;ap;charger des données;données hors ligne;
 description: Découvrez comment charger des données hors ligne lors de la création de modèles de personnalisation dans les activités [!DNL Adobe Target] [!UICONTROL Automated Personalization] (AP) et [!UICONTROL Ciblage automatique].
 title: Comment télécharger des données pour les algorithmes de Personalization ?
 feature: Automated Personalization, Auto-Target
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+role: Developer, User
+level: Intermediate, Experienced
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 exl-id: c750e0e5-8ebd-49a2-9705-05f593aaf0b9
 TQID: 'https://experienceleague.adobe.com/B1vwWrii4DfQzXftwcmgzbhBkDAZFo5mDRn3a7dULj0'
 product_v2:
@@ -36,7 +38,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '365'
 ht-degree: 7%
@@ -65,3 +67,5 @@ Suivez ces bonnes pratiques lorsque vous chargez des données pour les algorithm
 * Vérifiez quelles données [!DNL Target] collectent automatiquement ([Collecte de données pour les algorithmes Personalization cibles](/help/main/c-activities/t-automated-personalization/ap-data.md)) afin de ne pas envoyer d&#39;informations en double. Par exemple, [!DNL Target] utilise des adresses IP pour déterminer les codes postaux des visiteurs. Il n’est pas nécessaire de transmettre ces informations sous la forme d’une variable distincte.
 * Ne transmettez pas plusieurs valeurs dans le même attribut ou la même variable. Si plusieurs variables sont concaténées, les algorithmes de personnalisation [!DNL Target] traitent chaque chaîne comme une valeur unique, ce qui réduit la valeur des informations à personnaliser.
 * Utilisez une convention de nommage mémorisable et significative pour rendre vos [rapports Personalization Insights](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md) plus compréhensibles.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-uploading-data-for-the-target-personalization-algorithms.md}}

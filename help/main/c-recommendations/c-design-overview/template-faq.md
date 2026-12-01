@@ -2,8 +2,10 @@
 keywords: recommandations;foire aux questions;faq
 description: Questions fréquentes (FAQ) sur les conceptions [!DNL Target Recommendations] et réponses.
 title: Questions fréquentes sur la conception
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: e970f734-9bc7-43b8-af1b-75e527d6353c
 TQID: 'https://experienceleague.adobe.com/xRu0XEnc8wX8PZngba7CO67mFdja7HALL-1OSnhAmuY'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: d5030abcda38bbc6d33b88ce3bb5d64f69e4e492
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 19%
@@ -82,3 +84,5 @@ L’envoi d’un espace insécable JavaScript semble réaliser l’opération. L
 Oui. Pour utiliser un script de profil dans une conception [!DNL Recommendations], encapsulez le nom dans `\${...}`. Par exemple, si le script de profil s’appelle `user.basket`, faites-lui référence en tant que `\${user.basket}` dans la conception. La barre oblique inverse implique que le script de profil n’est pas rendu par Velocity, de sorte qu’aucune opération ne peut être effectuée sur le script de profil dans un modèle Velocity. La valeur est imprimée directement sur la page.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-template-faq.md}}

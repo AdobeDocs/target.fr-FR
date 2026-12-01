@@ -3,6 +3,8 @@ keywords: multi-valeur;attributs;recommendations;multi-valeur;multi-valeur;multi
 description: Découvrez comment utiliser un champ à plusieurs valeurs dans [!DNL Target Recommendations] à l’aide d’opérateurs spéciaux à plusieurs valeurs.
 title: Utilisation des attributs à plusieurs valeurs
 feature: Recommendations
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 82018a9a-0983-458c-9387-3602dab4409b
 TQID: 'https://experienceleague.adobe.com/FrjVxvYfGh2o-qomXRbVh6WS6f65Mja41gBMhejEPlE'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '502'
 ht-degree: 2%
@@ -169,3 +171,5 @@ Cet appel est associé à JavaScript sur la page qui transmet le contenu des fav
    mboxCreate('myMbox','entity.id=<key>','favorites=["a","b","c"]');
 </script>
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-work-with-multi-value-attributes.md}}

@@ -2,8 +2,10 @@
 keywords: données environnementales;données de session;données géographiques;données géographiques;données d’appareil;données mobiles;attributs;attributs de profil;algorithmes de personnalisation;algorithmes de machine learning;algorithmes de machine learning
 description: Découvrez les données que [!DNL Adobe Target] collecte et utilise pour créer ses algorithmes de machine learning.
 title: Quelles données sont collectées pour créer des algorithmes de machine learning ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Automated Personalization
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 7114a6d6-4779-471e-9b91-646aa49e102a
 TQID: 'https://experienceleague.adobe.com/eXEeFKovZmtYqcIe0dNda7f0J-nWgfW5mB1Mxv9Zp6U'
 product_v2:
@@ -32,7 +34,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2038'
 ht-degree: 48%
@@ -69,17 +71,17 @@ Le tableau suivant présente les données fournies par le client collectées par
 | --- | --- | --- | --- |
 | Paramètres de page | BOX | Paramètres de page personnalisés (« paramètres mbox ») transmis dans l’appel à [!DNL Target]. | Personnalisé - Paramètre de mbox - [nom du paramètre] |
 | Profil [!DNL Target] | PRO | Les attributs de profil personnalisés sont directement chargés sur le profil [!DNL Target] via l’API ou le paramètre de page et les scripts de profil [!DNL Target]. | Personnalisé - Profil du visiteur - [nom de l’attribut] |
-| Attributs du client | CRS | Attributs du client chargés dans le profil [!DNL Target] via le [[!DNL Adobe Experience Cloud Customer Attributes Service]](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html?lang=fr){target=_blank}. | Personnalisé - Profil du visiteur - [nom de l’attribut] |
+| Attributs du client | CRS | Attributs du client chargés dans le profil [!DNL Target] via le [[!DNL Adobe Experience Cloud Customer Attributes Service]](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html){target=_blank}. | Personnalisé - Profil du visiteur - [nom de l’attribut] |
 | paramètres d’URL | URL | URL et tout paramètre d’URL pour la page actuellement consultée. | Personnalisé - Paramètre d’URL - [Paramètre d’URL] |
 | URL de référence | RÉF | l’URL de référence et les paramètres d’URL correspondants ; | Personnalisé - [Paramètre d’URL de renvoi] - [Valeur du paramètre] |
-| [!DNL Adobe Experience Cloud] audiences partagées | AAM | Toutes les audiences partagées avec [!DNL Target] à partir d&#39;autres solutions [!DNL Adobe Experience Cloud] (par exemple, [!DNL Adobe Audience Manager] et [!DNL Adobe Analytics], via [[!DNL Experience Cloud Audience Library]](https://experienceleague.adobe.com/docs/core-services/interface/services/audiences/audience-library.html?lang=fr){target=_blank}). | Personnalisé - Audience Experience Cloud - [Nom De L’Audience] |
+| [!DNL Adobe Experience Cloud] audiences partagées | AAM | Toutes les audiences partagées avec [!DNL Target] à partir d&#39;autres solutions [!DNL Adobe Experience Cloud] (par exemple, [!DNL Adobe Audience Manager] et [!DNL Adobe Analytics], via [[!DNL Experience Cloud Audience Library]](https://experienceleague.adobe.com/docs/core-services/interface/services/audiences/audience-library.html){target=_blank}). | Personnalisé - Audience Experience Cloud - [Nom De L’Audience] |
 | [!DNL Adobe Experience Platform Real-time CDP] audiences | UPS | Audiences de Platform Real-time CDP partagées avec [!DNL Target] via **[!UICONTROL Destinations]**. |  |
 
 ## Blocage des fonctionnalités des algorithmes de machine learning [!DNL Target]
 
 Les fonctionnalités peuvent être bloquées à partir des algorithmes de machine learning [!DNL Target], ce qui empêche leur utilisation dans n’importe quel modèle ou activité **[!UICONTROL Automated Personalization]** ou **[!UICONTROL Ciblage automatique]**.
 
-Pour plus d&#39;informations, consultez [Présentation de l&#39;API Modèles (qui Place sur la liste bloquée)](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=fr){target=_blank} dans le *[!DNL Adobe Target]Guide du développeur*.
+Pour plus d&#39;informations, consultez [Présentation de l&#39;API Modèles (qui Place sur la liste bloquée)](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html){target=_blank} dans le *[!DNL Adobe Target]Guide du développeur*.
 
 ## Appareil et données mobiles {#device-mobile}
 
@@ -156,3 +158,5 @@ Pour plus d&#39;informations, consultez [Présentation de l&#39;API Modèles (qu
 | Visitor Profile - Total Visits to Activity | Indique le nombre de visites sur une activité particulière. En l’absence de visite précédente, renvoie 0 (zéro). | Double (nombre entier positif uniquement) 1, 2, 3, etc. | SES_PREVIOUS_VISIT_COUNT |
 | Visitor Profile - Total Visits to Activity with Conversion | Indique le nombre de visites/sessions sur une activité particulière en cas d’au moins une conversion durant la visite. | Double | SES_CUMULATIVE_SUCCESSES |
 | Visitor Profile - Visits to Activity with No Conversion | Nombre de visites/sessions sans conversion sur une activité particulière. Cette valeur est réinitialisée à zéro après la conversion ou -1 si la conversion n’a jamais eu lieu. | Double (nombre entier positif uniquement) 1, 2, 3, etc. | SES_SUCCESS_RECENCY |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-data.md}}

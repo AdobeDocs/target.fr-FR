@@ -3,6 +3,8 @@ keywords: modèle d’expérience;code personnalisé;bannière;cadre lumineux;ca
 description: Découvrez comment utiliser les modèles d’expérience, qui sont des exemples précodés avec des entrées configurables à utiliser pour exécuter des cas d’utilisation courants de spécialistes marketing dans Adobe Target.
 title: Quels modèles d’expérience sont disponibles dans Target ?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate
 exl-id: 83bee583-656f-47d4-8892-e41b6629696f
 TQID: 'https://experienceleague.adobe.com/0FXZ1swtrMyiz9mT8tvb9VIQxIIXsBrW0HelZ3sygm8'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '701'
 ht-degree: 21%
@@ -78,3 +80,5 @@ Le [modèle d’expérience Lightbox](https://github.com/Adobe-Marketing-Cloud/t
 Le [modèle d’expérience du ruban](https://github.com/Adobe-Marketing-Cloud/target-experience-templates/tree/master/ribbon) est un ruban de 100 % de largeur inséré tout en haut de la page web. Il est généralement utilisé pour indiquer une vente flash, la livraison gratuite, un événement lié à la sécurité ou à la météo, ou une autre annonce importante.
 
 ![Modèle de ruban : un ruban pleine largeur en haut de la page avec le texte Voir la promotion que nous exécutons](assets/exp-template-ribbon.png)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-c-vec-code-editor-experience-templates.md}}

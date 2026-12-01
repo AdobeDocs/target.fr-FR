@@ -1,9 +1,10 @@
 ---
 keywords: jetons de réponse;jetons;modules externes;plug-ins;at.js;réponse;sdk web platform;google analytics
-description: Découvrez comment utiliser des jetons de réponse dans  [!DNL Adobe Target]  informations spécifiques à la sortie pour le débogage et l’intégration à des outils tiers.
+description: Découvrez comment utiliser des jetons de réponse dans [!DNL Adobe Target] pour obtenir des informations spécifiques à la sortie à des fins de débogage et d’intégration à des outils tiers.
 title: Que sont les jetons de réponse et comment les utiliser ?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: d0c1e914-3172-466d-9721-fe0690abd30b
 TQID: https://experienceleague.adobe.com/Fm2VW0HmAPjf0ZCDawI-s1nPl3c-wjU-evhq-tSAKqA
 product_v2:
@@ -43,18 +44,16 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
-source-wordcount: 1767
+source-wordcount: '1768'
 ht-degree: 22%
-
 ---
-
 # Jetons de réponse
 
-Les jetons de réponse vous permettent de générer automatiquement des informations spécifiques aux [!DNL Adobe Target] sur la page web de votre marque. Ces informations peuvent inclure des détails sur l’activité, l’offre, l’expérience, le profil utilisateur, des informations géographiques, etc. Ces détails fournissent des données de réponse supplémentaires à partager avec des outils internes ou tiers ou à utiliser pour le débogage.
+Les jetons de réponse vous permettent de générer automatiquement des informations spécifiques à [!DNL Adobe Target] sur la page web de votre marque. Ces informations peuvent inclure des détails sur l’activité, l’offre, l’expérience, le profil utilisateur, des informations géographiques, etc. Ces détails fournissent des données de réponse supplémentaires à partager avec des outils internes ou tiers ou à utiliser pour le débogage.
 
-Les jetons de réponse vous permettent de choisir les variables (dans les paires clé-valeur) à utiliser, puis de les autoriser à être envoyées dans le cadre d’une réponse [!DNL Target]. Vous activez une variable à l’aide du commutateur et la variable est envoyée avec des réponses [!DNL Target], qui peuvent être validées dans les appels réseau. Les jetons de réponse fonctionnent également en mode [!UICONTROL Aperçu].
+Les jetons de réponse vous permettent de choisir les variables (dans les paires clé-valeur) à utiliser, puis de les autoriser à être envoyées dans le cadre d’une réponse [!DNL Target]. Vous activez une variable à l’aide du commutateur et la variable est envoyée avec [!DNL Target] réponses, qui peuvent être validées dans les appels réseau. Les jetons de réponse fonctionnent également en mode [!UICONTROL Aperçu].
 
 Une différence essentielle entre les plug-ins et les jetons de réponse réside dans le fait que les plug-ins diffusent JavaScript vers la page qui s’exécute lors de la diffusion. Toutefois, les jetons de réponse fournissent un objet qui peut ensuite être lu et sur lequel il est possible d’agir à l’aide d’écouteurs d’événement. L’approche des jetons de réponse est plus sûre et permet un développement et une maintenance plus faciles des intégrations tierces.
 
@@ -66,8 +65,8 @@ Une différence essentielle entre les plug-ins et les jetons de réponse réside
 
 | SDK Target | Actions suggérées |
 |--- |--- |
-| [SDK web Adobe Experience Platform](https://experienceleague.corp.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=fr){target=_blank} | Assurez-vous d’utiliser la version 2.6.0 ou ultérieure de Platform Web SDK. Pour plus d’informations sur le téléchargement de la dernière version de Platform Web SDK, consultez [Installation de SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=fr){target=_blank} dans le guide *Présentation de Platform Web SDK*. Pour plus d’informations sur les nouvelles fonctionnalités de chaque version de Platform Web SDK, consultez [Notes de mise à jour](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=fr) dans le guide *Présentation de Platform Web SDK*. |
-| [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=fr){target=_blank} | Assurez-vous que vous utilisez at.js version 1.1 ou ultérieure. Pour plus d’informations sur le téléchargement de la dernière version d’at.js, voir [Télécharger at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=en){target=_blank}. Pour plus d’informations sur les nouvelles fonctionnalités de chaque version d’at.js, voir [Informations détaillées sur les versions du fichier at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=fr){target=_blank}.<br>Nous recommandons aux clients qui utilisent at.js d’utiliser des jetons de réponse et de quitter les modules externes. Certains plug-ins qui reposent sur des méthodes internes qui existaient dans mbox.js (désormais obsolète), mais pas dans at.js, sont diffusés, mais échouent. |
+| [SDK web Adobe Experience Platform](https://experienceleague.corp.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=fr){target=_blank} | Assurez-vous d’utiliser la version 2.6.0 ou ultérieure de Platform Web SDK. Pour plus d’informations sur le téléchargement de la dernière version de Platform Web SDK, consultez [Installer le SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html){target=_blank} dans le guide *Présentation de Platform Web SDK*. Pour plus d’informations sur les nouvelles fonctionnalités de chaque version de Platform Web SDK, consultez les [notes de mise à jour](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=fr) du guide *Présentation de Platform Web SDK*. |
+| [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank} | Assurez-vous que vous utilisez at.js version 1.1 ou ultérieure. Pour plus d’informations sur le téléchargement de la dernière version d’at.js, voir [Télécharger at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=en){target=_blank}. Pour plus d’informations sur les nouvelles fonctionnalités de chaque version d’at.js, voir [Informations détaillées sur les versions du fichier at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=fr){target=_blank}.<br>Les clients qui utilisent at.js sont invités à utiliser des jetons de réponse et à quitter les modules externes. Certains plug-ins qui reposent sur des méthodes internes qui existaient dans mbox.js (désormais obsolète), mais pas dans at.js, sont diffusés, mais échouent. |
 
 ## Utilisation de jetons de réponse {#section_A9E141DDCBA84308926E68D05FD2AC62}
 
@@ -75,8 +74,8 @@ Une différence essentielle entre les plug-ins et les jetons de réponse réside
 
    Pour plus d’informations :
 
-   * **Platform Web SDK** : consultez la section [Installation de SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=fr) dans le guide *Présentation de Platform Web SDK*.
-   * **at.js** : consultez la section [Téléchargement d’at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html){target=_blank}.
+   * **Platform Web SDK** : consultez la section [Installer le SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html) dans le guide *Présentation de Platform Web SDK*.
+   * **at.js** : voir [Télécharger at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html){target=_blank}.
 
 1. Dans [!DNL Target], cliquez sur **[!UICONTROL Administration]** > **[!UICONTROL Jetons de réponse]**.
 
@@ -95,9 +94,9 @@ Une différence essentielle entre les plug-ins et les jetons de réponse réside
    |  | `profile.thirdPartyId` | Renvoie l’identifiant tiers du visiteur. |
    |  | `profile.categoryAffinity` | Renvoie la catégorie préférée du visiteur. |
    |  | `profile.categoryAffinities` | Renvoie un tableau des 5 catégories favorites du visiteur sous la forme de chaînes. |
-   | Activité | `activity.name`<br>`activity.id`<br>`experience.name`<br>`experience.id`<br>`offer.name`<br>`offer.id` | Détails de l&#39;activité courante.<br> Notez que les valeurs des paramètres d’offre sont évaluées au niveau de l’expérience. |
+   | Activité | `activity.name`<br>`activity.id`<br>`experience.name`<br>`experience.id`<br>`offer.name`<br>`offer.id` | Détails de l&#39;activité en cours.<br> Notez que les valeurs des paramètres d’offre sont évaluées au niveau de l’expérience. |
    | Géo | `geo.country`<br>`geo.countryCode`<br>`geo.state`<br>`geo.city`<br>`geo.zip`<br>`geo.dma`<br>`geo.domainName`<br>`geo.ispName`<br>`geo.connectionSpeed`<br>`geo.mobileCarrier` | Pour plus d’informations sur l’utilisation du géociblage dans les activités, voir [Géociblage](/help/main/c-target/c-audiences/c-target-rules/geo.md). |
-   | Méthode d’affectation du trafic <br>(s’applique uniquement aux activités de [!UICONTROL ciblage automatique] et [!UICONTROL Automated Personalization].) | `experience.trafficAllocationId` | Renvoie 0 si un visiteur a bénéficié d’une expérience en se trouvant dans le trafic « de contrôle » et 1 si un visiteur a bénéficié d’une expérience dans la distribution du trafic « ciblé ». |
+   | Méthode d’affectation du trafic<br>(s’applique uniquement aux activités de [!UICONTROL ciblage automatique] et [!UICONTROL Automated Personalization].) | `experience.trafficAllocationId` | Renvoie 0 si un visiteur a bénéficié d’une expérience en se trouvant dans le trafic « de contrôle » et 1 si un visiteur a bénéficié d’une expérience dans la distribution du trafic « ciblé ». |
    |  | `experience.trafficAllocationType` | Renvoie « contrôle » ou « ciblé ». |
 
    Les attributs de profil utilisateur et les attributs du client s’affichent également dans la liste.
@@ -106,7 +105,7 @@ Une différence essentielle entre les plug-ins et les jetons de réponse réside
    >
    >Les paramètres dotés de caractères spéciaux ne s’affichent pas dans la liste. Seuls les caractères alphanumériques et les traits de soulignement sont pris en charge.
 
-1. (Conditionnel) Pour utiliser un paramètre de profil comme jeton de réponse, mais comme le paramètre n’a pas été transmis par une requête [!DNL Target] et n’a donc pas été chargé dans l’interface utilisateur de [!DNL Target], vous pouvez utiliser le bouton [!UICONTROL Ajouter un jeton de réponse] pour ajouter le profil à l’interface utilisateur.
+1. (Conditionnel) Pour utiliser un paramètre de profil comme jeton de réponse, mais le paramètre n’a pas été transmis par une requête [!DNL Target] et n’a donc pas été chargé dans l’interface utilisateur [!DNL Target], vous pouvez utiliser le bouton [!UICONTROL Ajouter un jeton de réponse] pour ajouter le profil à l’interface utilisateur.
 
    Cliquez sur **[!UICONTROL Ajouter un jeton de réponse]**, indiquez le nom du jeton, puis cliquez sur **[!UICONTROL Activer]**.
 
@@ -114,13 +113,13 @@ Une différence essentielle entre les plug-ins et les jetons de réponse réside
 
 ## Écoute des réponses et lecture des jetons de réponse
 
-Le processus que vous utilisez pour écouter les réponses [!DNL Target] et lire les jetons de réponse diffère selon que vous disposez d’une implémentation [!DNL Platform Web SDK] ou at.js.
+Le processus que vous utilisez pour écouter [!DNL Target] réponses et lire des jetons de réponse diffère selon que vous disposez d’une implémentation [!DNL Platform Web SDK] ou at.js.
 
 ### ![Badge Adobe Experience Platform Web SDK](/help/main/assets/platform.png) [!DNL Platform Web SDK] à l’aide de la classe d’objet Handle {#platform-web-sdk}
 
-Utilisez la classe d’objet Handle , qui comporte un objet de métadonnées et un objet de données pour écouter les réponses [!DNL Target] et lire les jetons de réponse.
+Utilisez la classe d’objet Handle , qui comporte un objet de métadonnées et un objet de données pour écouter [!DNL Target] réponses et lire les jetons de réponse.
 
-L’exemple de réponse suivant ajoute un gestionnaire d’événements personnalisé [!DNL Platform Web SDK] directement à la page HTML (le tableau explique les objets utilisés dans le code) :
+L&#39;exemple de réponse suivant ajoute un gestionnaire d&#39;événements personnalisé [!DNL Platform Web SDK] directement à la page HTML (le tableau explique les objets utilisés dans le code) :
 
 | Objet | Informations |
 | --- | --- |
@@ -183,9 +182,9 @@ L’exemple de réponse suivant ajoute un gestionnaire d’événements personna
 </html>
 ```
 
-### ![badge at.js](/help/main/assets/atjs.png) at.js avec des événements personnalisés
+### ![badge at.js](/help/main/assets/atjs.png) at.js à l’aide d’événements personnalisés
 
-Utilisez des événements personnalisés [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/atjs-custom-events.html?lang=en){target=_blank} pour écouter la réponse [!DNL Target] et lire les jetons de réponse.
+Utilisez [des événements personnalisés at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/atjs-custom-events.html?lang=en){target=_blank} pour écouter la réponse [!DNL Target] et lire les jetons de réponse.
 
 L’échantillon de code suivant ajoute un gestionnaire d’événements personnalisés [!DNL at.js] directement dans la page HTML :
 
@@ -212,7 +211,7 @@ L’échantillon de code suivant ajoute un gestionnaire d’événements personn
 
 Les jetons de réponse ne peuvent être activés ou désactivés que par les utilisateurs dotés du rôle [!DNL Target] [!UICONTROL Administrateur].
 
-**Que se passe-t-il si j’exécute [!DNL Platform Web SDK] 2.6.0 (ou une version antérieure) ?**
+**Que se passe-t-il si j’exécute [!DNL Platform Web SDK] version 2.6.0 (ou antérieure) ?**
 
 Vous n’avez pas accès aux jetons de réponse.
 
@@ -220,21 +219,21 @@ Vous n’avez pas accès aux jetons de réponse.
 
 Les jetons de réponse s’affichent, mais at.js ne peut pas les utiliser.
 
-**Puis-je avoir à la fois [!DNL Target Classic] modules externes et des jetons de réponse actifs en même temps ?**
+**Puis-je avoir [!DNL Target Classic] plug-ins et jetons de réponse actifs en même temps ?**
 
 Les plug-ins et les jetons de réponse sont disponibles en parallèle. Cependant, les plug-ins seront abandonnés à l’avenir.
 
-**Les jetons de réponse sont-ils délivrés par le biais de toutes les réponses [!DNL Target] ou uniquement par le biais de réponses [!DNL Target] délivrant une activité ?**
+**Les jetons de réponse sont-ils délivrés par l’intermédiaire de toutes les réponses [!DNL Target] ou uniquement par l’intermédiaire de [!DNL Target] réponses délivrant une activité ?**
 
-Les jetons de réponse ne sont délivrés que par le biais de réponses [!DNL Target] qui diffusent une activité.
+Les jetons de réponse sont diffusés uniquement par le biais de [!DNL Target] réponses qui diffusent une activité.
 
 **Mon plug-in [!DNL Target Classic] incluait JavaScript. Comment puis-je reproduire ses fonctionnalités à l’aide des jetons de réponse ?**
 
-Lors de la migration vers des jetons de réponse, ce type de JavaScript doit être conservé dans votre base de code ou votre solution de gestion des balises. Vous pouvez déclencher ce code à l’aide d’événements personnalisés [!DNL Platform Web SDK] ou [!DNL at.js] et transmettre les valeurs du jeton de réponse à vos fonctions JavaScript.
+Lors de la migration vers des jetons de réponse, ce type de JavaScript doit être conservé dans votre base de code ou votre solution de gestion des balises. Vous pouvez déclencher ce code à l’aide de [!DNL Platform Web SDK] ou [!DNL at.js] événements personnalisés et transmettre les valeurs du jeton de réponse à vos fonctions JavaScript.
 
 **Pourquoi mon paramètre d’attribut de profil/client ne s’affiche-t-il pas dans la liste des jetons de réponse ?**
 
-[!DNL Target] actualise normalement les paramètres toutes les 15 minutes. Cette actualisation dépend de l’action de l’utilisateur et les données sont actualisées uniquement lorsque vous affichez la page des jetons de réponse. Si vos paramètres ne s’affichent pas dans la liste des jetons de réponse, [!DNL Target] n’a pas encore actualisé les données.
+[!DNL Target] actualise normalement les paramètres toutes les 15 minutes. Cette actualisation dépend de l’action de l’utilisateur et les données sont actualisées uniquement lorsque vous affichez la page des jetons de réponse. Si vos paramètres ne s&#39;affichent pas dans la liste des jetons de réponse, [!DNL Target] n&#39;a pas encore actualisé les données.
 
 En outre, si votre paramètre ne contient pas de caractères non alphanumériques ou de symboles autres que des traits de soulignement, il n’apparaît pas dans la liste. Actuellement, seuls les caractères alphanumériques et les traits de soulignement sont pris en charge.
 
@@ -256,13 +255,13 @@ Comme mentionné ci-dessus, les jetons de réponse fonctionnent selon les inform
 
 Les sections suivantes décrivent comment envoyer des données [!DNL Target] à Google Analytics 4. Les données envoyées par les jetons de réponse peuvent également être envoyées à d’autres intégrations tierces.
 
-### ![Badge AEP &#x200B;](/help/main/assets/platform.png) envoi de données à Google Analytics via Platform Web SDK
+### ![Badge AEP](/help/main/assets/platform.png) Envoi de données à Google Analytics via Platform Web SDK
 
 Il est possible d’envoyer des données à Google Analytics via la version 2.6.0 (ou ultérieure) de Platform Web SDK en ajoutant le code suivant dans la page HTML.
 
 >[!NOTE]
 >
->Assurez-vous que la paire clé-valeur du jeton de réponse se trouve sous l’objet `alloy("sendEvent"` .
+>Assurez-vous que la paire clé-valeur du jeton de réponse se trouve sous l’objet `alloy("sendEvent"`.
 
 ```javascript
 <script async src="https://www.googletagmanager.com/gtag/js?id=TAG_ID"></script>
@@ -460,8 +459,10 @@ La vidéo suivante explique comment utiliser les jetons de réponse et les évé
 
 >[!NOTE]
 >
->L’interface utilisateur du menu [!DNL Target] [!UICONTROL Administration] (anciennement [!UICONTROL Configuration]) a été repensée afin d’améliorer les performances, de réduire le temps de maintenance requis lors de la publication de nouvelles fonctionnalités et d’améliorer l’expérience utilisateur. Les informations de la vidéo suivante sont correctes. Toutefois, les options se trouvent à des emplacements légèrement différents.
+>L’interface utilisateur du menu [!DNL Target] [!UICONTROL Administration] (anciennement [!UICONTROL Configuration]) a été repensée afin d’améliorer les performances, de réduire le temps de maintenance requis lors de la publication de nouvelles fonctionnalités et d’améliorer l’expérience utilisateur sur l’ensemble du produit. Les informations de la vidéo suivante sont correctes. Toutefois, les options se trouvent à des emplacements légèrement différents.
 >
 >La vidéo mentionne `option.name` et `option.id`, qui ont été remplacées par `offer.name` et `offer.id`, respectivement.
 
->[!VIDEO](https://video.tv.adobe.com/v/33875?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/23253/)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-response-tokens.md}}

@@ -3,6 +3,8 @@ keywords: conception recommandations;modèle;créer une conception;diffusion;sor
 description: Découvrez comment utiliser des conceptions dans Adobe [!DNL Target] Recommendations pour définir la manière dont les recommandations apparaissent sur une page (1X4, 1X6, 2X2, etc.).
 title: Prise en main des conceptions
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: 348b1d77-49c9-4a6b-ba85-7ba051713d5b
 TQID: 'https://experienceleague.adobe.com/08jboJLkp6MhgXiISjkVzh2kVze5DRrxO8BbQBFLeA4'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: f9c9c7b2b78ec020fcabae420686b8955e350a0e
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '224'
 ht-degree: 9%
@@ -45,3 +47,5 @@ Les conceptions déterminent :
 * Nombre d’éléments affichés dans une recommandation
 * Affichage des éléments (dans une ligne, une colonne, une grille ou un tableau)
 * Indique si les visiteurs voient uniquement le nombre d’éléments spécifié ou s’ils peuvent faire défiler plusieurs éléments.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-design-overview.md}}

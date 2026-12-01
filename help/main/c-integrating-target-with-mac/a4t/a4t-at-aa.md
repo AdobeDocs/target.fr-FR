@@ -3,6 +3,8 @@ keywords: a4t;A4T;Analytics comme source de création de rapports pour Target;An
 description: Découvrez comment créer des activités d’[!UICONTROL affectation automatique] et de [!UICONTROL ciblage automatique] dans [!DNL Target] qui utilisent [!DNL Analytics] comme source de création de rapports (A4T).
 title: A4T prend-il en charge les activités d’[!UICONTROL affectation automatique] et de [!UICONTROL ciblage automatique] ?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: 3302f26d-c445-4779-8435-be142d5cea8c
 TQID: 'https://experienceleague.adobe.com/VVbjMp7jYDyslZ8ubn8ntPufLK8nKGI9k3ZGh1DLWWs'
 product_v2:
@@ -35,7 +37,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 5f78680bff6489e51d7f0afb6db1c9360f5cb6d1
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1511'
 ht-degree: 6%
@@ -49,11 +51,11 @@ L’intégration A4T vous permet d’effectuer les opérations suivantes :
 * Utilisez la fonctionnalité de bandit à plusieurs bras [Affectation automatique](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) pour orienter le trafic vers des expériences gagnantes.
 * Utilisez l’algorithme de machine learning d’ensemble de [ciblage automatique](/help/main/c-activities/auto-target/auto-target-to-optimize.md) pour choisir la meilleure expérience pour chaque visiteur. Le [!UICONTROL ciblage automatique] choisit la meilleure expérience en fonction du profil, du comportement et du contexte de chaque utilisateur, tout en utilisant une mesure d’objectif [!DNL Adobe Analytics] et les riches fonctionnalités de création de rapports et d’analyse de [!DNL Adobe Analytics].
 
-Vérifiez que vous avez [implémenté A4T pour l’utiliser avec les activités de test A/B et de ciblage d’expérience](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Si vous utilisez `analyticsLogging = client_side`, vous devez également transmettre la valeur `sessionId` à [!DNL Analytics]. Pour plus d’informations, consultez [Rapports Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=fr){target=_blank} dans le *Guide de développement d’Adobe Target*.
+Vérifiez que vous avez [implémenté A4T pour l’utiliser avec les activités de test A/B et de ciblage d’expérience](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Si vous utilisez `analyticsLogging = client_side`, vous devez également transmettre la valeur `sessionId` à [!DNL Analytics]. Pour plus d’informations, consultez [Rapports Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank} dans le *Guide de développement d’Adobe Target*.
 
 Pour démarrer :
 
-1. Lors de la création d’une [activité de test A/B](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md) sur la page **[!UICONTROL Ciblage]**, cliquez sur la commande **[!UICONTROL Affectation du trafic]**, puis choisissez la méthode d’affectation du trafic souhaitée dans le volet de droite.
+1. Lors de la création d’une [activité de test A/B]](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md) sur la page **[!UICONTROL Ciblage]**, cliquez sur la commande **[!UICONTROL Affectation du trafic]**, puis choisissez la méthode d’affectation du trafic souhaitée dans le volet de droite.[!UICONTROL 
 
    ![Paramètres de la méthode d&#39;affectation du trafic](/help/main/c-activities/assets/auto-target.png)
 
@@ -149,9 +151,9 @@ Certaines limites et notes s’appliquent à la fois aux activités d’[!UICONT
 ### Affectation automatique {#aa}
 
 * **Fréquence d’entraînement** : [!UICONTROL L’affectation automatique] des modèles continue de s’entraîner toutes les heures, comme d’habitude.
-* **Modèles d’attribution** : [!DNL Target] utilise le modèle d’attribution par défaut [!DNL Adobe Analytics] pour les [!UICONTROL &#x200B; activités d’affectation automatique] qui utilisent A4T.
+* **Modèles d’attribution** : [!DNL Target] utilise le modèle d’attribution par défaut [!DNL Adobe Analytics] pour les [!UICONTROL  activités d’affectation automatique] qui utilisent A4T.
 * **Confiance** : la formule de confiance utilisée par les activités [!UICONTROL Affectation automatique] est différente de la formule affichée par défaut dans le panneau [!DNL Adobe Analytics] [!UICONTROL A4T]. [Comme décrit ici](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md), l’[!UICONTROL affectation automatique] utilise des intervalles de confiance plus conservateurs que les activités de [!UICONTROL test A/B] normales. Ces niveaux de confiance conservateurs compensent les évaluations répétées (aperçus) des données. Par conséquent, le rapport par défaut dans [!DNL Adobe Analytics] affiche des intervalles de confiance plus étroits que ceux utilisés par l’algorithme [!UICONTROL Affectation automatique]. Néanmoins, vous pouvez déterminer quelle expérience est favorisée par les algorithmes en fonction de quelle expérience reçoit le plus de visiteurs uniques.
-* **Statut du gagnant** : actuellement, les badges [&#x200B; « Pas encore de gagnant » et « Gagnant »](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) ne sont pas disponibles dans le panneau [!UICONTROL A4T] dans [!DNL Analysis Workspace]. Ces badges ne sont pas disponibles non plus si le même rapport est affiché dans [!DNL Target]. Le badge « étoile » gagnant affiché dans un rapport [!DNL Target] pour une activité [!UICONTROL Affectation automatique] à l’aide d’A4T doit être ignoré. Ce badge reflète les calculs de confiance standard, et non les calculs utilisés par l’[!UICONTROL affectation automatique].
+* **Statut du gagnant** : actuellement, les badges [ « Pas encore de gagnant » et « Gagnant »](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) ne sont pas disponibles dans le panneau [!UICONTROL A4T] dans [!DNL Analysis Workspace]. Ces badges ne sont pas disponibles non plus si le même rapport est affiché dans [!DNL Target]. Le badge « étoile » gagnant affiché dans un rapport [!DNL Target] pour une activité [!UICONTROL Affectation automatique] à l’aide d’A4T doit être ignoré. Ce badge reflète les calculs de confiance standard, et non les calculs utilisés par l’[!UICONTROL affectation automatique].
 
 ### Ciblage automatique {#at}
 
@@ -161,7 +163,7 @@ Certaines limites et notes s’appliquent à la fois aux activités d’[!UICONT
 
 * Lors de l’utilisation de [!DNL Analytics] comme source de données pour une activité de [!UICONTROL ciblage automatique], les sessions se terminent après six heures. Les conversions survenant après six heures ne sont pas comptabilisées.
 
-Pour plus d’informations, consultez [Modèles d’attribution et intervalles de recherche en amont](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=fr) dans le *Guide des outils Analytics*.
+Pour plus d’informations, consultez [Modèles d’attribution et intervalles de recherche en amont](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html) dans le *Guide des outils Analytics*.
 
 ## Tutoriels
 
@@ -180,3 +182,4 @@ Ce tutoriel vous guide tout au long des modifications recommandées pour analyse
 Pour plus d’informations, consultez [Comment configurer des rapports A4T dans Analysis Workspace pour les activités de ciblage automatique](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=fr){target=_blank} dans *Tutoriels Adobe Target*.
 
 
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4t-at-aa.md}}

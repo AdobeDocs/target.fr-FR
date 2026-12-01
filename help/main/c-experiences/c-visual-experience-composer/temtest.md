@@ -3,6 +3,8 @@ keywords: tests de modèle;modèle;même expérience sur des pages similaires;te
 description: Découvrez comment utiliser le compositeur d’expérience visuelle (VEC) [!DNL Target] d’Adobe pour inclure la même expérience sur plusieurs pages structurées de manière similaire ou contenant les mêmes éléments de modèle.
 title: Puis-je inclure la même expérience sur des pages similaires ?
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 4ea95794-496c-4eff-96ec-8a9d1f732c4a
 TQID: 'https://experienceleague.adobe.com/zk7U6g7gk7XkpWsEFQbwuCm7xbpIb1lCaZefxjn-39g'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '569'
 ht-degree: 17%
@@ -104,3 +106,5 @@ Les règles de modèle peuvent générer la même activité sur l’ensemble du 
 1. Dans la liste déroulante **[!UICONTROL Choisir l&#39;évaluateur]**, sélectionnez **[!UICONTROL Contient]**, puis spécifiez le domaine.
 
    ![Activités](assets/vec_edit_3.png)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-temtest.md}}

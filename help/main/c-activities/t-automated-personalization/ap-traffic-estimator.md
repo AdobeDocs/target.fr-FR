@@ -2,8 +2,10 @@
 keywords: estimateur de trafic;automated personalization;ap;estimer le trafic
 description: Utilisez l’[!UICONTROL estimateur de trafic] pour évaluer si vous avez suffisamment de trafic pour qu’une activité [!UICONTROL Automated Personalization] réussisse.
 title: Quelle est la quantité de trafic nécessaire pour réussir une activité [!UICONTROL Automated Personalization] ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: 11f9e239-700b-45cd-bf77-39f7f8967a2e
 TQID: 'https://experienceleague.adobe.com/rLjNgDlAWK-r9Zv7083vo-PdWTPy3aHGS4fXEGeTdnY'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%
@@ -35,7 +37,7 @@ ht-degree: 8%
 
 >[!ENDSHADEBOX]
 
-L’[!DNL Adobe Target]&#x200B;**[!UICONTROL estimateur de trafic]** fournit des commentaires qui vous permettent de savoir si vous disposez d’un trafic suffisant pour que votre activité **[!UICONTROL Automated Personalization]** (AP) réussisse. Les activités AP utilisent plusieurs combinaisons d’offres. Il est donc important de connaître la quantité de trafic requise pour fournir des résultats significatifs. L’**[!UICONTROL estimateur de trafic]** utilise des statistiques sur votre page et le nombre d’expériences testées afin d’estimer la quantité de trafic et la durée de test nécessaires pour que l’activité réussisse.
+L’[!DNL Adobe Target]**[!UICONTROL estimateur de trafic]** fournit des commentaires qui vous permettent de savoir si vous disposez d’un trafic suffisant pour que votre activité **[!UICONTROL Automated Personalization]** (AP) réussisse. Les activités AP utilisent plusieurs combinaisons d’offres. Il est donc important de connaître la quantité de trafic requise pour fournir des résultats significatifs. L’**[!UICONTROL estimateur de trafic]** utilise des statistiques sur votre page et le nombre d’expériences testées afin d’estimer la quantité de trafic et la durée de test nécessaires pour que l’activité réussisse.
 
 L’**[!UICONTROL estimateur de trafic]** détermine s’il y a suffisamment de trafic pour générer des modèles personnalisés en comparant l’estimation des impressions de page et le taux de conversion type des pages. Idéalement, pour une activité réussie, la taille d’échantillon appropriée garantit que le contenu personnalisé est prêt au bout de 50 % de la durée de l’activité ou 14 jours, selon la durée la plus courte. Ce processus laisse suffisamment de temps pour obtenir du contenu personnalisé et apprendre quel contenu diffuser.
 
@@ -59,7 +61,7 @@ Lorsque vous créez une activité **[!UICONTROL Automated Personalization]**, l�
 
 1. Spécifiez le taux de conversion type (ou le taux de conversion attendu de cette activité), les impressions d’activité estimées par jour et la durée du test.
 
-   L’estimateur de trafic **&#x200B;**&#x200B;utilise ces mesures pour déterminer les ajustements nécessaires à l’exécution réussie d’un test.
+   L’estimateur de trafic **** utilise ces mesures pour déterminer les ajustements nécessaires à l’exécution réussie d’un test.
 
    | Mesure | Description |
    | --- | --- |
@@ -87,3 +89,5 @@ Lorsque vous créez une activité **[!UICONTROL Automated Personalization]**, l�
    Si le trafic est suffisant, l’icône **[!UICONTROL Trafic]** affiche une vérification verte. S’il est insuffisant, l’icône affiche une étiquette d’avertissement rouge.
 
    ![Estimateur de trafic affichant un message de trafic suffisant](assets/ap-est-yes.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-traffic-estimator.md}}

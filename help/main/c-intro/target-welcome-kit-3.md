@@ -3,6 +3,8 @@ keywords: kit de bienvenue;kit de bienvenue target;présentation;introduction;pr
 description: Découvrez les six étapes d’un processus éprouvé pour améliorer vos idées de test et de personnalisation avant de créer des activités dans Adobe Target.
 title: Comment puis-je développer mes idées de test et de personnalisation ?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 1f1af086-70bf-43ab-80aa-36d98d8d8d8f
 TQID: 'https://experienceleague.adobe.com/jjs7B9nDwYBr7b6TYl2mG3f7wfO1pmgJSfV8NY5-UfU'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '726'
 ht-degree: 88%
@@ -110,3 +112,5 @@ Instructions :
 * Définissez et exécutez le plan pour mettre en œuvre l’expérience gagnante.
 
 Par exemple, si votre activité de boîte lumineuse a permis d’augmenter les achats des nouveaux visiteurs, vous souhaiterez peut-être poursuivre cette activité. Assurez-vous de communiquer la valeur du test aux parties prenantes et aux cadres à l’aide du modèle de résumé exécutif inclus dans le kit de bienvenue. Réfléchissez à la façon dont vous pouvez appliquer ces connaissances. Vous pouvez peut-être cibler les nouveaux clients avec une deuxième offre afin de rentabiliser davantage chaque client.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-3.md}}

@@ -3,6 +3,8 @@ keywords: vec;compositeur d’expérience visuelle;vec;iframe;extension;navigate
 description: Découvrez pourquoi certains sites web ne s’ouvrent pas de manière fiable dans le [!UICONTROL Compositeur d’expérience visuelle] (VEC). L’extension de navigateur [!UICONTROL Visual Editing Helper] vous permet de charger des sites web de manière fiable dans le VEC.
 title: Comment utiliser l’extension [!UICONTROL Visual Editing Helper] ?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: e5aeb8b9-fab5-4ad4-882e-2106d2c9daab
 TQID: 'https://experienceleague.adobe.com/wUWUT-FvVIAo52PDaBMfmT7vxv8VOR71hSGhxFvylus'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 5%
@@ -70,7 +72,7 @@ L’extension résout ces problèmes de chargement du site, pour lesquels les cl
 
 L’installation de l’extension dans [!DNL Chrome] permet de charger des sites web de manière fiable dans le VEC, y compris les sites web qui bloquent les iFrames ou pour lesquels at.js n’est pas encore implémenté.
 
-1. Accédez à l’extension de navigateur [[!DNL Adobe Experience Cloud] **[!UICONTROL Visual Editing Helper &#x200B;]**&#x200B;dans la boutique en ligne Chrome](https://chrome.google.com/webstore/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca){target=_blank}.
+1. Accédez à l’extension de navigateur [[!DNL Adobe Experience Cloud] **[!UICONTROL Visual Editing Helper ]**dans la boutique en ligne Chrome](https://chrome.google.com/webstore/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca){target=_blank}.
 1. Cliquez sur **[!UICONTROL Ajouter à Chrome]** > **[!UICONTROL Ajouter une extension]**.
 1. Ouvrez le VEC dans [!DNL Target].
 1. En mode VEC ou QA, cliquez sur l’icône d’extension de navigateur **[!UICONTROL Visual Editing Helper]** (![icône Visual Editing Helper](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/visual-editing-helper.png) ) dans la barre d’outils de [!DNL Chrome].
@@ -107,3 +109,5 @@ L’extension s’active uniquement lorsque le site web est chargé dans un iFra
 Lorsqu’un site web est chargé dans un iFrame dans [!DNL Adobe] produits ([!DNL Target], [!DNL AJO]), l’extension injecte du code fourni avec l’extension dans le site web et télécharge les fichiers d’assistance à partir du réseau CDN [!DNL Adobe] pour activer la création visuelle.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-visual-editing-helper-extension.md}}

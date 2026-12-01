@@ -3,6 +3,8 @@ keywords: a4t;analytics;analytics for target;source de création analytics;adobe
 description: Utilisez [!DNL Analytics] pour [!DNL Target] (A4T) afin de créer des activités basées sur [!DNL Analytics] mesures de conversion et segments d’audience. Utilisez ensuite les rapports [!DNL Analytics] pour examiner les résultats.
 title: Qu’est-ce que [!DNL Analytics] pour [!DNL Target] (A4T) ?
 feature: Analytics for Target (A4T)
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 5bb80b03-8209-4932-a838-0e11c5865133
 TQID: 'https://experienceleague.adobe.com/KZaqBS6BDJwdXJ3x1ltBoRS6eeCr4POuSp9Bkhqt1-8'
 product_v2:
@@ -33,7 +35,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1129'
 ht-degree: 75%
@@ -75,7 +77,7 @@ Gardez ce qui suit à l’esprit lorsque vous envisagez d’utiliser Analytics f
 
 ## Implémenter A4T
 
-Pour plus d’informations sur l’implémentation d’A4T avec at.js et [!DNL Adobe Experience Platform Web SDK], consultez la page [Implémentation d’Analytics for  [!DNL Target] &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md).
+Pour plus d’informations sur l’implémentation d’A4T avec at.js et [!DNL Adobe Experience Platform Web SDK], consultez la page [Implémentation d’Analytics for  [!DNL Target] ](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md).
 
 ## Types d’activité pris en charge {#section_F487896214BF4803AF78C552EF1669AA}
 
@@ -134,7 +136,7 @@ Cette vidéo explique de quelle façon utiliser [!DNL Analytics] comme source de
 * Explication du fonctionnement d’A4T
 * Compréhension des conditions préalables requises pour pouvoir utiliser A4T
 
->[!VIDEO](https://video.tv.adobe.com/v/3421725?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17384)
 
 ### Intégration d’Analytics/d’Adobe Target (A4T) (40:33) ![Badge du tutoriel](/help/main/assets/tutorial.png)
 
@@ -149,7 +151,9 @@ Cette vidéo est un enregistrement de « [Office Hours](/help/main/cmp-resource
 
 >[!MORELIKETHIS]
 >
->* Implémentation d’[Analytics for  [!DNL Target] &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md) : contient des informations d’implémentation pour at.js et le SDK Web Platform.
+>* Implémentation d’[Analytics for  [!DNL Target] ](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md) : contient des informations d’implémentation pour at.js et le SDK Web Platform.
 >* [FAQ sur les offres de redirection - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)
 >* [Qu’est-ce que SDK Web Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html?lang=fr) : contient des informations générales sur le SDK Web Platform.
 >* [Présentation de Target](https://experienceleague.adobe.com/docs/experience-platform/edge/personalization/adobe-target/target-overview.html?lang=fr) : contient des informations spécifiques à [!DNL Target] et au [!DNL Platform Web SDK].
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4t.md}}

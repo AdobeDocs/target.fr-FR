@@ -3,6 +3,8 @@ keywords: compositeur d’expérience visuelle;vec;wysiwyg
 description: Découvrez les modifications introduites dans le Compositeur d’expérience visuelle (VEC) dans la version Adobe Target 25.2.1 (17 février 2025).
 title: Quelles modifications ont été introduites dans le nouveau Compositeur d’expérience visuelle (VEC) ?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 4c7a5657-93d9-4355-9d2b-c992b36bcb50
 TQID: 'https://experienceleague.adobe.com/PZaKHKs1-GPnR1U-E0d3YQVNWhinmt9ctjOSnIbNrE0'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '938'
 ht-degree: 0%
@@ -31,7 +33,7 @@ La version [!DNL Adobe Target Standard/Premium] 25.2.1 (17 février 2025) introd
 
 >[!IMPORTANT]
 >
->Le [!UICONTROL compositeur d’expérience visuelle] mis à jour nécessite l’extension [!DNL Adobe Experience Cloud] [**[!UICONTROL Visual Editing Helper &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) disponible dans [!DNL Chrome Web Store].
+>Le [!UICONTROL compositeur d’expérience visuelle] mis à jour nécessite l’extension [!DNL Adobe Experience Cloud] [**[!UICONTROL Visual Editing Helper ]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) disponible dans [!DNL Chrome Web Store].
 
 Le compositeur d’expérience visuelle s’affiche lorsqu’une activité est créée ou qu’une activité existante est modifiée.
 
@@ -140,3 +142,5 @@ L’illustration suivante présente les modifications de haut niveau de l’inte
 * [[!UICONTROL Options du compositeur d’expérience visuelle]](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md) : explique l’interface utilisateur du compositeur d’expérience visuelle mise à jour et ses options.
 
 * [[!DNL Target] FAQ sur la mise à jour de l’interface utilisateur](/help/main/c-intro/updated-ui-faq.md) : répond aux questions courantes sur la nouvelle interface utilisateur [!DNL Target] et le [!UICONTROL compositeur d’expérience visuelle] (VEC), y compris les modifications de navigation, l’emplacement des fonctionnalités et l’obsolescence du bouton (bascule) de la version temporaire de l’interface utilisateur.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-changes.md}}

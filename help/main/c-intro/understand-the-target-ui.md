@@ -1,8 +1,10 @@
 ---
 keywords: interface utilisateur de target;interface utilisateur;iu;annonces;événements;notifications
-description: Familiarisez-vous avec l’interface utilisateur et trouvez des liens vers des informations plus détaillées pour tirer le meilleur parti de [!DNL Target].
-title: Comment utiliser l’interface utilisateur de [!DNL Target] ?
+description: Familiarisez-vous avec l'interface utilisateur et trouvez des liens vers des informations plus détaillées pour tirer le meilleur parti de [!DNL Target].
+title: Comment utiliser l’interface utilisateur [!DNL Target] ?
 feature: Overview
+role: User
+level: Beginner
 exl-id: ce4c72b2-b635-406b-9830-650816445a64
 TQID: 'https://experienceleague.adobe.com/oO4N94r8-ZP3Et-P0b-31zl3apkEhqlJLJUUOQmFGAg'
 product_v2:
@@ -27,20 +29,20 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1443'
 ht-degree: 23%
 ---
 # Présentation de l’interface utilisateur de [!DNL Target]
 
-L’interface utilisateur suit un format logique et convivial pour vous aider à tirer le meilleur parti d’[!DNL Adobe Target]. Le bref aperçu suivant vous permet de vous familiariser avec les [!DNL Target] et fournit des liens vers des informations plus détaillées et des instructions détaillées.
+L’interface utilisateur suit un format logique et convivial pour vous aider à tirer le meilleur parti d’[!DNL Adobe Target]. Le bref aperçu suivant vous aide à vous familiariser avec [!DNL Target] et fournit des liens vers des informations plus détaillées et des instructions détaillées.
 
 {{updated-ui}}
 
-## En-tête de l’interface utilisateur de [!DNL Target]
+## En-tête de l’interface utilisateur [!DNL Target]
 
-L’en-tête situé en haut de l’interface utilisateur de [!DNL Target] contient des onglets et des options qui vous permettent de parcourir les différentes fonctionnalités de la solution. Vous pouvez également changer d’organisation et de solution de [!DNL Adobe Experience Cloud], fournir des commentaires si vous faites partie d’un programme Beta, accéder à l’assistant AI, obtenir de l’aide et des notifications, gérer votre profil de [!DNL Adobe] et vous déconnecter de [!DNL Target].
+L’en-tête situé en haut de l’interface utilisateur [!DNL Target] contient des onglets et des options qui vous permettent de parcourir les différentes fonctionnalités de la solution. Vous pouvez également changer d&#39;organisation et de solution [!DNL Adobe Experience Cloud], fournir des commentaires si vous faites partie d&#39;un programme Beta, accéder à l&#39;assistant AI, obtenir de l&#39;aide et des notifications, gérer votre profil [!DNL Adobe] et vous déconnecter de [!DNL Target].
 
 ![En-tête de Target](/help/main/c-intro/assets/target-header.png)
 
@@ -54,33 +56,33 @@ Sélectionnez l’organisation souhaitée dans la liste déroulante [!UICONTROL 
 
 ![Liste déroulante Organisation](/help/main/c-intro/assets/organizations.png)
 
-### [!UICONTROL Commentaires &#x200B;]
+### [!UICONTROL Beta Feedback]
 
-(Sous condition) Si vous faites partie d’un programme [!DNL Target] Beta officiel, l’icône [!UICONTROL Beta Feedback] s’affichera peut-être.
+(Sous condition) Si vous faites partie d’un programme Beta [!DNL Target] officiel, l’icône [!UICONTROL Commentaires sur Beta] s’affichera peut-être.
 
-![Icône Commentaires &#x200B;](/help/main/c-intro/assets/beta-feedback.png)
+![Icône de retour d’informations Beta](/help/main/c-intro/assets/beta-feedback.png)
 
-Fournissez une description pour vos commentaires, incluez les fichiers ou les captures d’écran applicables et tout autre détail supplémentaire, si nécessaire, puis cliquez sur **[!UICONTROL Envoyer]**.
+Fournissez une description pour vos commentaires, incluez les fichiers ou les captures d&#39;écran applicables et tous les détails supplémentaires, si nécessaire, puis cliquez sur **[!UICONTROL Soumettre]**.
 
 ### [!DNL Coworker]
 
 (Conditionnel) Si votre organisation vous a accordé les droits d’utilisation de [!DNL Coworker], cliquez sur l’icône [!DNL Coworker].
 
-Pour plus d’informations, voir [Compétences de collègue pour Adobe Target](/help/main/c-intro/coworker-skills.md).
+Pour plus d&#39;informations, voir [Compétences de collègues pour Adobe Target](/help/main/c-intro/coworker-skills.md).
 
 ### Aide
 
-Cliquer sur l’icône [!UICONTROL Aide] ( ![icône Aide](/help/main/assets/icons/HelpOutline.svg) ) vous permet d’accéder à des informations, des vidéos, des blogs et bien plus encore pour vous aider à utiliser les [!DNL Target] plus efficacement. Vous pouvez créer un ticket d’assistance, trouver des numéros de téléphone d’assistance, poser des questions sur Twitter ou laisser des commentaires sur [!DNL Target] pour nous faire part de l’état de l’équipe d’[!DNL Target].
+Cliquer sur l’icône [!UICONTROL Aide] ( ![Icône Aide](/help/main/assets/icons/HelpOutline.svg) ) vous permet d’accéder à des informations, des vidéos, des blogs et bien plus encore pour vous aider à utiliser [!DNL Target] plus efficacement. Vous pouvez créer un ticket d’assistance, trouver des numéros de téléphone d’assistance, poser des questions sur Twitter ou fournir des commentaires sur [!DNL Target] pour nous faire part de l’état de l’équipe [!DNL Target].
 
 ![Aide](/help/main/c-intro/assets/help.png)
 
 ### Demandes, notifications et annonces {#notifications-announcements}
 
-Les panneaux [!UICONTROL Demandes], [!UICONTROL Notifications] et [!UICONTROL Annonces] vous permettent de rester informé sur tout ce qui se [!DNL Adobe Target]. Les notifications proactives vous permettent de connaître l’état des solutions [!DNL Adobe Experience Cloud] et des événements [!DNL Target]. Les annonces proactives vous avertissent des événements de panne et de maintenance.
+Les panneaux [!UICONTROL Demandes], [!UICONTROL Notifications] et [!UICONTROL Annonces] vous permettent de rester informé sur tout ce qui concerne [!DNL Adobe Target]. Les notifications proactives vous permettent de connaître l’état des solutions [!DNL Adobe Experience Cloud] et des événements [!DNL Target]. Les annonces proactives vous avertissent des événements de panne et de maintenance.
 
 Cliquez sur l’icône [!UICONTROL Notifications] ( ![Icône Notifications](/help/main/assets/icons/Bell.svg) ) dans l’en-tête pour afficher les notifications :
 
-Le panneau contient des onglets pour [!UICONTROL Demandes], [!UICONTROL Notifications] et [!UICONTROL Annonces].
+Le panneau contient des onglets pour [!UICONTROL demandes], [!UICONTROL notifications] et [!UICONTROL annonces].
 
 ![Notifications](assets/notifications.png)
 
@@ -88,7 +90,7 @@ Les sections suivantes contiennent des informations sur chaque onglet et sur la 
 
 #### [!UICONTROL Demandes]
 
-Recevez des informations importantes sur les produits et solutions [!DNL Adobe], votre collaboration avec d’autres utilisateurs et utilisatrices, ainsi que d’autres mises à jour pertinentes dans le panneau [!UICONTROL Demandes].
+Recevez des informations importantes sur les produits et solutions [!DNL Adobe], votre collaboration avec d&#39;autres utilisateurs et autres mises à jour pertinentes dans le panneau [!UICONTROL Demandes].
 
 Lorsqu’une personne vous envoie une demande pour approuver un objet ou pour accorder l’accès à un objet, cette demande s’affiche dans le panneau [!UICONTROL Demandes].
 
@@ -115,9 +117,9 @@ Les notifications d’événement [!DNL Target] incluent les éléments suivants
   * `Profile Script {target.profileScript.name} has been activated`
   * `Profile Script {target.profileScript.name} has been deactivated`
 
-* **Flux de recommandations** : notifications lorsqu’un flux de [!DNL Recommendations] est activé ou désactivé, manuellement ou par [!DNL Target]. Des notifications sont également envoyées lorsqu’un flux de [!DNL Recommendations] échoue.
+* **Flux de recommandations** : notifications lorsqu’un flux de [!DNL Recommendations] est activé ou désactivé, manuellement ou par [!DNL Target]. Des notifications sont également envoyées lorsqu’un flux [!DNL Recommendations] échoue.
 
-  Les notifications sont configurables et sont reçues, par défaut, par les administrateurs et les approbateurs de produit pour les comptes [!DNL Target Premium]. [!DNL Recommendations] est une fonctionnalité [!DNL Target Premium] et n’est pas disponible dans [!DNL Target Standard].
+  Les notifications sont configurables et sont reçues, par défaut, par les administrateurs et les approbateurs de produit pour les comptes [!DNL Target Premium]. [!DNL Recommendations] est une fonctionnalité [!DNL Target Premium] et n&#39;est pas disponible dans [!DNL Target Standard].
 
   Les notifications sont formatées comme suit :
 
@@ -126,24 +128,24 @@ Les notifications d’événement [!DNL Target] incluent les éléments suivants
   * `Feed {target.feed.name} has failed`
   * `Feed {target.feed.name} has failed to import from source`
 
-Vous pouvez marquer des notifications individuelles comme lues en pointant sur la notification souhaitée, puis en cliquant sur l’icône [!UICONTROL Marquer comme lu] ( ![Marquer comme lu](/help/main/assets/icons/CheckmarkCircle.svg) ). Vous pouvez marquer toutes les notifications comme lues ou les afficher en cliquant sur [!UICONTROL Marquer comme lues] ou [!UICONTROL Afficher tout] au bas du panneau.
+Vous pouvez marquer des notifications individuelles comme lues en pointant sur la notification souhaitée, puis en cliquant sur l’icône [!UICONTROL Marquer comme lu] ( ![Marquer comme lu](/help/main/assets/icons/CheckmarkCircle.svg) ). Vous pouvez marquer toutes les notifications comme lues ou afficher toutes les notifications en cliquant sur [!UICONTROL Marquer comme lues] ou [!UICONTROL Afficher tout] au bas du panneau.
 
-Vous pouvez également définir un rappel pour recevoir une nouvelle notification en pointant sur une notification et en cliquant sur l’icône [!UICONTROL Répéter] ( ![Icône Répéter](/help/main/assets/icons/Clock.svg) ). Vous pouvez ensuite choisir le moment où vous souhaitez être averti : 5 minutes, 15 minutes, une heure ou demain.
+Vous pouvez également définir un rappel pour recevoir une nouvelle notification en pointant sur une notification, puis en cliquant sur l’icône [!UICONTROL Répéter] ( ![Icône Répéter](/help/main/assets/icons/Clock.svg) ). Vous pouvez ensuite choisir le moment où vous souhaitez être averti : 5 minutes, 15 minutes, une heure ou demain.
 
 #### Annonces
 
 Les annonces proactives vous avertissent des événements de panne et de maintenance.
 
-Vous trouverez des informations plus détaillées sur la page [&#128279;](https://status.adobe.com/fr).
+Vous trouverez des informations plus détaillées sur la page [Adobe Status](https://status.adobe.com/fr).
 
 ### Configuration des notifications et des annonces
 
 Pour modifier vos préférences de notifications :
 
-1. Cliquez sur l’icône [!UICONTROL &#x200B; Modifier les préférences &#x200B;] ( ![icône Modifier les préférences](/help/main/assets/icons/Setting.svg) ), puis sur **[!UICONTROL Notifications]** dans le rail de gauche.
+1. Cliquez sur l’icône [!UICONTROL Modifier les préférences] ( ![Icône Modifier les préférences](/help/main/assets/icons/Setting.svg) ), puis cliquez sur **[!UICONTROL Notifications]** dans le rail de gauche.
 1. Sous **[!UICONTROL Target]**, sélectionnez le mode de notification souhaité :
 
-   * [!UICONTROL &#x200B; In-app &#x200B;]
+   * [!UICONTROL In-app]
    * [!UICONTROL Courriel]
    * [!DNL Slack]
 
@@ -151,7 +153,7 @@ Pour modifier vos préférences de notifications :
 
    >[!NOTE]
    >
-   >« [!UICONTROL Nouvelles versions] » et « [!UICONTROL Mises à jour sur le contenu] » sont les seules catégories de notification qui s’appliquent aux [!DNL Target]. Les autres catégories s’appliquent aux autres solutions [!DNL Adobe].
+   >« [!UICONTROL Nouvelles versions] » et « [!UICONTROL Mises à jour sur le contenu] » sont les seules catégories de notification qui s’appliquent à [!DNL Target]. Les autres catégories s&#39;appliquent aux autres solutions [!DNL Adobe].
 
 1. Sélectionnez les notifications pour lesquelles vous souhaitez afficher des alertes dans votre navigateur.
 
@@ -159,10 +161,10 @@ Pour modifier vos préférences de notifications :
 
 1. Sélectionnez la fréquence à laquelle vous souhaitez recevoir les e-mails de notification :
 
-   * [!UICONTROL Ne pas envoyer d’e-mails]
-   * [!UICONTROL Notifications instantanées &#x200B;]
+   * [!UICONTROL Ne pas envoyer d&#39;e-mails]
+   * [!UICONTROL Notifications instantanées]
    * [!UICONTROL Envoi quotidien]
-   * [!UICONTROL Envoi hebdomadaire]
+   * [!UICONTROL Synthèse hebdomadaire]
 
 1. Configuration des notifications Slack pour un espace de travail.
 
@@ -178,7 +180,7 @@ Cliquez sur l’avatar de votre profil pour modifier vos préférences [!DNL Ado
 
 ![Avatar du profil](/help/main/c-intro/assets/change-language.png)
 
-Examinons maintenant les onglets situés sur le côté gauche de l’en-tête [!DNL Target] .
+Examinons maintenant les onglets situés sur le côté gauche de l’en-tête [!DNL Target].
 
 ## Activités
 
@@ -190,9 +192,9 @@ Consultez [Activités](/help/main/c-activities/activities.md) pour obtenir des i
 
 Cliquez sur l’onglet **[!UICONTROL Audiences]** pour afficher la liste [!UICONTROL Audiences] dans laquelle vous pouvez créer des audiences et gérer les audiences existantes.
 
-Une audience est un groupe de participants à une activité similaire qui voient une activité ciblée. Une audience est un groupe de personnes ayant les mêmes caractéristiques, telles qu’un nouveau visiteur, un visiteur récurrent ou des visiteurs récurrents du Midwest. La fonctionnalité [!UICONTROL Audience] vous permet de cibler différents contenus et expériences selon les audiences, afin d’optimiser votre marketing numérique en affichant les messages adéquats aux personnes appropriées et au moment opportun. Si un visiteur est identifié comme faisant partie d’une audience cible, [!DNL Target] détermine l’expérience à afficher, en fonction des critères définis lors de la création de l’activité.
+Une audience est un groupe de participants à une activité similaire qui voient une activité ciblée. Une audience est un groupe de personnes ayant les mêmes caractéristiques, telles qu’un nouveau visiteur, un visiteur récurrent ou des visiteurs récurrents du Midwest. La fonctionnalité [!UICONTROL Audience] vous permet de cibler différents contenus et expériences vers des audiences spécifiques afin d’optimiser votre marketing numérique en affichant les bons messages aux bonnes personnes au bon moment. Si un visiteur est identifié comme faisant partie d’une audience cible, [!DNL Target] détermine l’expérience à afficher, en fonction des critères définis lors de la création de l’activité.
 
-Voir [Création d’audiences](/help/main/c-target/c-audiences/create-audience.md) pour obtenir des informations détaillées sur les types d’audiences dans [!DNL Target] et pour en savoir plus sur l’interface utilisateur de la liste [!UICONTROL Audience].
+Consultez [Créer des audiences](/help/main/c-target/c-audiences/create-audience.md) pour obtenir des informations détaillées sur les types d’audiences dans [!DNL Target] et pour en savoir plus sur l’interface utilisateur de la liste [!UICONTROL Audience].
 
 ## Offres
 
@@ -204,24 +206,26 @@ Consultez [Offres](/help/main/c-experiences/c-manage-content/manage-content.md) 
 
 ## Recommandations
 
-Cliquez sur l’onglet **[!UICONTROL Recommendations]** pour accéder aux [!DNL Target Recommendations].
+Cliquez sur l’onglet **[!UICONTROL Recommendations]** pour accéder à [!DNL Target Recommendations].
 
 >[!NOTE]
 >
->Les activités [!UICONTROL Recommendations] sont disponibles dans le cadre de la solution [!DNL Target Premium]. Les activités [!UICONTROL Recommendations] ne sont pas disponibles dans [!DNL Target Standard] sans une licence [!DNL Target Premium]. Pour plus d’informations, consultez [Target Premium](/help/main/c-intro/intro.md#premium) dans *Présentation de Target*.
+>Les activités [!UICONTROL Recommendations] sont disponibles dans le cadre de la solution [!DNL Target Premium]. Les activités [!UICONTROL Recommendations] ne sont pas disponibles dans [!DNL Target Standard] sans licence [!DNL Target Premium]. Pour plus d’informations, consultez [Target Premium](/help/main/c-intro/intro.md#premium) dans *Présentation de Target*.
 
 Les activités de [!UICONTROL Recommandations] affichent automatiquement les produits ou le contenu susceptibles d’intéresser vos clients selon l’activité précédente de l’utilisateur ou d’autres algorithmes. La fonction Recommandations permet d’orienter les clientes et clients vers des éléments pertinents qu’ils ne connaîtraient pas autrement.
 
-Consultez [Recommendations](/help/main/c-recommendations/recommendations.md) pour obtenir des informations détaillées sur [!UICONTROL Recommendations] dans [!DNL Target] et pour en savoir plus sur l’interface utilisateur [!UICONTROL Recommendations].
+Consultez [Recommendations](/help/main/c-recommendations/recommendations.md) pour obtenir des informations détaillées sur [!UICONTROL Recommendations] dans [!DNL Target] et pour en savoir plus sur l’interface utilisateur de [!UICONTROL Recommendations].
 
 ## Administration
 
-Cliquez sur l’onglet **[!UICONTROL Administration]** pour accéder aux pages [!UICONTROL &#x200B; Administration &#x200B;].
+Cliquez sur l’onglet **[!UICONTROL Administration]** pour accéder aux pages [!UICONTROL Administration].
 
-Les pages [!UICONTROL Administration] vous permettent d’administrer des [!DNL Target], y compris les paramètres de configuration du [!UICONTROL compositeur d’expérience visuelle] (VEC), les rapports, la configuration [!DNL Scene7], l’implémentation, les hôtes, les environnements, les jetons de réponse, les utilisateurs et les recommandations.
+Les pages [!UICONTROL Administration] vous permettent d’administrer [!DNL Target], y compris les paramètres de configuration du [!UICONTROL compositeur d’expérience visuelle] (VEC), les rapports, la configuration de [!DNL Scene7], l’implémentation, les hôtes, les environnements, les jetons de réponse, les utilisateurs et les recommandations.
 
 Consultez [Aperçu de l’administration dans Target](/help/main/administrating-target/administrating-target.md) pour obtenir des informations détaillées et en savoir plus sur l’interface utilisateur.
 
 ## Compositeur d’expérience visuelle (VEC)
 
-Outre l’interface utilisateur [!DNL Target], vous devez vous familiariser avec l’interface utilisateur du compositeur d’expérience visuelle. Pour plus d’informations, voir [[!DNL Visual Experience Composer] options](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md).
+Outre l’interface utilisateur [!DNL Target], vous devez vous familiariser avec l’interface utilisateur du compositeur d’expérience visuelle. Pour plus d&#39;informations, voir [[!DNL Visual Experience Composer] options](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md).
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-understand-the-target-ui.md}}

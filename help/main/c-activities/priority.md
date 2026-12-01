@@ -3,6 +3,8 @@ keywords: paramètres, priorité
 description: Découvrez comment [!DNL Adobe Target] détermine différemment la ou les activités à diffuser sur une page en fonction de l’interface [!DNL Target] et de la fonction de création d’activité que vous utilisez.
 title: Comment [!DNL Target] Attribue-T-Il La Priorité À Différentes Activités ?
 feature: Activities
+role: User
+level: Intermediate, Experienced
 exl-id: c32f1699-e564-40dd-8ff1-7c75a672c6ef
 TQID: 'https://experienceleague.adobe.com/KSkJ1CDkd4hgwnLQ1RKn8l8r2MDIO-6flcHcdN0c0oQ'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1043'
 ht-degree: 22%
@@ -126,4 +128,6 @@ Cette vidéo comporte des informations sur les paramètres d’activité.
 * Ajouter des audiences pour la création de rapport afin de créer des filtres de rapport
 * Saisir des notes pour vos activités
 
->[!VIDEO](https://video.tv.adobe.com/v/3507945?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17381)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-priority.md}}

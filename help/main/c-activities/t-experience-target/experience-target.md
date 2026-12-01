@@ -3,6 +3,8 @@ keywords: Ciblage;ciblage d’expérience;xt;page de destination;campagne de pag
 description: Découvrez comment utiliser les activités de [!UICONTROL ciblage d’expérience] (XT) dans [!DNL Adobe Target] pour diffuser du contenu à une audience spécifique en fonction d’un ensemble de règles et de critères définis par les spécialistes marketing.
 title: Qu’Est-Ce Qu’Une Activité De [!UICONTROL Ciblage D’Expérience] (XT) ?
 feature: Experience Targeting
+role: User
+level: Beginner
 exl-id: 416d8941-d4de-487f-8fd2-27806b73a63c
 TQID: 'https://experienceleague.adobe.com/PCTBCP2tGaNZSIAScWLR84B6an42E-2PJ1Ijm0tHrn4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 2%
@@ -54,6 +56,8 @@ Une activité de [!UICONTROL ciblage d’expérience] vous permet de cibler ces 
 * Diffusez du contenu propre à un emplacement aux audiences de différentes zones géographiques, en créant des expériences ciblées sur les deux États et une troisième expérience destinée aux amateurs de vélo.
 * Réorganisez les trois expériences pour vous assurer que le contenu approprié est diffusé à la bonne audience.
 
->[!VIDEO](https://video.tv.adobe.com/v/38301?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/22418/)
 
 Après avoir visionné la vidéo, continuez avec [Créer une activité de ciblage d’expérience](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-experience-target.md}}

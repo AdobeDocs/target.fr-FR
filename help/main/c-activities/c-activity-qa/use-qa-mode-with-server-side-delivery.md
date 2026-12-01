@@ -3,6 +3,8 @@ keywords: assurance qualité;côté serveur;côté serveur;aperçu;liens d’ape
 description: Découvrez comment utiliser les URL d’assurance qualité [!DNL Target] d’Adobe avec diffusion côté serveur pour exécuter facilement une assurance qualité de bout en bout de l’activité, avec des liens d’aperçu qui ne changent jamais, un ciblage d’audience facultatif et un compte rendu des performances d’assurance qualité qui reste segmenté à partir des données d’activité en direct.
 title: Utiliser Puis-je effectuer un contrôle qualité d’activité avec la diffusion côté serveur ?
 feature: Activities
+role: Developer
+level: Experienced
 exl-id: eb6965be-92a6-452d-ac01-7ae1533239cc
 TQID: 'https://experienceleague.adobe.com/zZJmFqpXtAigTiEWMZhRqXBJqvG3ANLussSPE3-NoDA'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a683f6e68bb7481b9e45c91a275a46b84a1ffd8
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '429'
 ht-degree: 18%
@@ -85,3 +87,5 @@ Le tableau suivant décrit les paramètres d’une requête côté serveur :
 | evaluateAsFalseAudienceIds | Liste des ID | Liste vide | Liste des ID d’audience toujours évalués comme faux dans la portée de la requête [!DNL Target]. |
 | activityIndex | Entier | Null. Ne peut pas être vide. | Index des activités dans le jeton chiffré. Si `activityIndex` est nul ou hors des limites des activités dans le jeton, il est ignoré. L&#39;index commence par 1.<br>Règles de validation : au moins un index d&#39;activité est requis et il doit référencer une activité spécifiée dans le jeton. |
 | experienceIndex | Entier | Null | Lorsque celle-ci en contient, sélectionne une expérience par index dans la définition de l’activité. Si elle n’est pas spécifiée ou dépasse les limites, elle revient à la stratégie du sélecteur d’expérience de l’activité. L’index commence par 1.<br>Règles de validation : la valeur peut être nulle ou elle doit référencer une expérience dans l’activité. |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-use-qa-mode-with-server-side-delivery.md}}

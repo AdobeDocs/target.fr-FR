@@ -3,6 +3,8 @@ keywords: Ciblage;audiences
 description: Découvrez comment utiliser les audiences dans [!DNL Adobe Target] pour cibler un contenu et des expériences différents vers des audiences spécifiques afin d’optimiser vos efforts de marketing web.
 title: Comment utiliser les [!UICONTROL audiences] pour cibler un contenu différent sur des segments spécifiques ?
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 5c52ddf1-11e1-4b99-9f74-1af03190136a
 TQID: https://experienceleague.adobe.com/SWnY6R7U3OXq9cVN5CHruKswSDX-z6fX51QSmBIfWDw
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 38%
@@ -46,4 +48,6 @@ Cette vidéo fournit des informations sur la configuration du ciblage et des aud
 * Sélectionner votre méthode d’affectation du trafic
 * Affecter du trafic entre différentes expériences
 
->[!VIDEO](https://video.tv.adobe.com/v/3507591?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17385)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-target.md}}

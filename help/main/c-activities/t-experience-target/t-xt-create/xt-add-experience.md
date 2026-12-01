@@ -3,6 +3,8 @@ keywords: créer une expérience;création d’une expérience;priorité;audienc
 description: Découvrez comment utiliser le [!DNL Adobe Target] [!UICONTROL compositeur d’expérience visuelle] (VEC) pour créer et modifier des expériences sur votre page dans une activité de [!UICONTROL ciblage d’expérience] (XT).
 title: Comment créer des expériences dans une activité de [!UICONTROL ciblage d’expérience] ?
 feature: Experience Targeting
+role: User
+level: Intermediate
 exl-id: ec3fcd93-5557-4f69-8f9c-4d00569188ad
 TQID: 'https://experienceleague.adobe.com/neRp-1hK4qnksT5dJA-A3HD-ShbbpuL2bjkB4He8qPQ'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '900'
 ht-degree: 16%
@@ -123,3 +125,5 @@ Cette vidéo fournit des informations sur l’utilisation des options de **[!UIC
 * Modification de la mise en page d’une page
 
 >[!VIDEO](https://video.tv.adobe.com/v/17399)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-add-experience.md}}

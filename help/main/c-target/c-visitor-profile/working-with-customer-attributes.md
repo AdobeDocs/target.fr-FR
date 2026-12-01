@@ -1,8 +1,10 @@
 ---
 keywords: gestion de la relation client;service d’enregistrement client;crm;mbox3rdpartyid;attributs du client;ciblage;csv;crm;personnes adobe experience cloud
-description: Découvrez comment utiliser les données client d’entreprise d’une base de données de gestion de la relation client (GRC) pour le ciblage de contenu dans  [!DNL Adobe Target].
+description: Découvrez comment utiliser les données client d'entreprise d'une base de données de gestion de la relation client (CRM) pour le ciblage de contenu dans [!DNL Adobe Target].
 title: Que sont les attributs du client et comment les utiliser ?
 feature: Audiences
+role: User, Admin, Developer
+level: Intermediate, Experienced
 exl-id: 4a36230a-ae86-42a2-b6fe-60e7ab45e1a8
 TQID: https://experienceleague.adobe.com/Ahg5FSw4ugzcnpccVs6s5r5JMe37Oet4lEbC8CS21u4
 product_v2:
@@ -26,40 +28,38 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1617
+source-wordcount: '1617'
 ht-degree: 30%
-
 ---
-
 # Attributs du client
 
 Informations sur l’utilisation des données client d’entreprise des bases de données de gestion de la relation client (CRM) pour le ciblage de contenu dans [!DNL Adobe Target] à l’aide des attributs du client dans le service [!DNL Adobe Experience Cloud People].
 
-Les données client d’entreprise collectées à l’aide de plusieurs sources et stockées dans des bases de données CRM peuvent être utilisées de [!DNL Target] pour fournir stratégiquement aux clients le contenu le plus pertinent, en se concentrant spécifiquement sur les clients récurrents. Audiences et attributs du client dans le service [!DNL People] (anciennement Profils et audiences) associe la collecte et l’analyse des données aux tests et à l’optimisation, ce qui rend les données et les informations exploitables.
+Les données client d&#39;entreprise collectées par le biais de plusieurs sources et stockées dans des bases de données CRM peuvent être utilisées dans [!DNL Target] pour fournir stratégiquement le contenu le plus pertinent aux clients, en se concentrant spécifiquement sur les clients récurrents. Les audiences et les attributs du client dans le service [!DNL People] (anciennement Profils et audiences) associent la collecte et l’analyse des données aux tests et à l’optimisation, rendant les données et les informations exploitables.
 
 ## Présentation des attributs du client {#section_B4099971FA4B48598294C56EAE86B45A}
 
-[Attributs du client](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html?lang=fr) dans le service [!DNL People] fait partie du [!DNL Adobe Experience Cloud] et fournit aux entreprises un outil pour transmettre leurs données client à la plateforme [!DNL Experience Cloud].
+[Les attributs du client](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html) dans le service [!DNL People] font partie de [!DNL Adobe Experience Cloud] et fournissent aux entreprises un outil pour transmettre leurs données client à la plateforme [!DNL Experience Cloud].
 
 Les données intégrées à [!DNL Experience Cloud] sont accessibles par tous les workflows [!DNL Experience Cloud]. [!DNL Target] utilise ces données pour cibler les clients récurrents en fonction d’attributs. [!DNL Adobe Analytics] utilise ces attributs. Ils peuvent être utilisés pour l’analyse et la segmentation.
 
 ![exemple crs](/help/main/c-target/c-visitor-profile/assets/crs.png)
 
-Tenez compte des informations suivantes dans votre travail avec les attributs et les [!DNL Target] du client :
+Tenez compte des informations suivantes dans votre travail avec les attributs du client et [!DNL Target] :
 
-* Vous devez respecter certaines conditions préalables avant de pouvoir utiliser la fonctionnalité [!UICONTROL Attributs du client] dans le service [!DNL People]. Pour plus d’informations, voir « Conditions préalables pour le chargement des attributs du client » dans [Attributs du client](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=fr#section_BD38693AFBF34926BA28E964963B4EA0) dans le guide *Interface et administration d’Experience Cloud*.
+* Vous devez respecter certaines conditions préalables avant de pouvoir utiliser la fonctionnalité [!UICONTROL Attributs du client] dans le service [!DNL People]. Pour plus d’informations, consultez la section « Conditions préalables pour le chargement des attributs du client » dans [Attributs du client](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html#section_BD38693AFBF34926BA28E964963B4EA0) dans le guide *Interface et administration d’Experience Cloud*.
 * Gardez à l’esprit les limites relatives aux chargements de fichiers, comme indiqué dans la section [Fichiers et sources de données des attributs du client](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=fr) du guide *Interface et administration d’Experience Cloud*. Bonne pratique :
 
-   * Chargez uniquement des fichiers volumineux (dans les [limites spécifiées](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=fr)). Les fichiers volumineux uniques sont préférés à plusieurs fichiers plus petits.
-   * Si vous devez diviser le chargement en plusieurs fichiers, assurez-vous que les fichiers sont entièrement traités avant d’envoyer de nouveaux fichiers. Assurez-vous que chaque fichier d’un lot est entièrement traité avant d’envoyer le fichier suivant du lot.
+  * Chargez un seul fichier volumineux (dans les [limites spécifiées](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=fr)). Les fichiers volumineux uniques sont préférés à plusieurs fichiers plus petits.
+  * Si vous devez diviser le chargement en plusieurs fichiers, assurez-vous que les fichiers sont entièrement traités avant d’envoyer de nouveaux fichiers. Assurez-vous que chaque fichier d’un lot est entièrement traité avant d’envoyer le fichier suivant du lot.
 
-* [!DNL Adobe] ne garantit pas que 100 % des données d’attributs du client (profil du visiteur) provenant des bases de données CRM seront intégrées à la [!DNL Experience Cloud] et pourront ainsi être utilisées pour le ciblage dans [!DNL Target]. Dans la conception actuelle, il est possible qu’un petit pourcentage de données (jusqu’à 0,1 % des grands lots de production) ne soient pas intégré.
+* [!DNL Adobe] ne garantit pas que 100 % des données d’attributs du client (profil du visiteur) provenant des bases de données CRM seront intégrées à [!DNL Experience Cloud] et pourront ainsi être utilisées pour le ciblage dans [!DNL Target]. Dans la conception actuelle, il est possible qu’un petit pourcentage de données (jusqu’à 0,1 % des grands lots de production) ne soient pas intégré.
 * La durée de vie des données d’attributs du client importées de [!DNL Experience Cloud] vers [!DNL Target] dépend de la durée de vie du profil du visiteur, qui est de 14 jours par défaut. Pour plus d’informations, voir [Durée de vie du profil du visiteur](/help/main/c-target/c-visitor-profile/visitor-profile-lifetime.md#concept_D9F21B416F1F49159F03036BA2DD54FD).
-* Si les paramètres `vst.*` sont les seuls éléments identifiant le visiteur, le profil « authentifié » existant ne sera pas récupéré tant que `authState` n’est PAS AUTHENTIFIÉ (0). Le profil n’entre en jeu que si `authState` est remplacé par AUTHENTIFIÉ (1).
+* Si les paramètres `vst.*` sont les seuls éléments identifiant le visiteur, le profil « authentifié » existant ne sera pas récupéré tant que `authState` est NON AUTHENTIFIÉ (0). Le profil n&#39;entre en jeu que si `authState` est remplacé par AUTHENTIFIÉ (1).
 
-  Par exemple, si le paramètre `vst.myDataSource.id` est utilisé pour identifier le visiteur (où `myDataSource` est l’alias de la source de données) et qu’il n’existe aucun MCID ou ID tiers, l’utilisation du paramètre `vst.myDataSource.authState=0` ne récupère pas le profil qui a pu être créé lors d’une importation d’attributs du client. Si le comportement souhaité consiste à récupérer le profil authentifié, la valeur du `vst.myDataSource.authState` doit être 1 (AUTHENTICATED).
+  Par exemple, si le paramètre `vst.myDataSource.id` est utilisé pour identifier le visiteur (où `myDataSource` est l’alias de la source de données) et qu’il n’existe aucun MCID ou ID tiers, l’utilisation du paramètre `vst.myDataSource.authState=0` ne récupère pas le profil qui a pu être créé lors d’une importation d’attributs du client. Si le comportement souhaité est de récupérer le profil authentifié, la valeur de `vst.myDataSource.authState` doit être 1 (AUTHENTICATED).
 
 * Vous ne pouvez pas envoyer les caractères suivants dans `mbox3rdPartyID` : signe plus (+) et barre oblique (/).
 
@@ -69,7 +69,7 @@ Tenez compte des informations suivantes dans votre travail avec les attributs et
 
    ![Personnes](/help/main/c-target/c-visitor-profile/assets/people.png)
 
-1. Cliquez sur **[!UICONTROL Attributs du client]**.
+1. Cliquez Sur **[!UICONTROL Attributs Du Client]**.
 
    ![Onglet Attributs du client](/help/main/c-target/c-visitor-profile/assets/customer-attributes-tab.png)
 
@@ -79,7 +79,7 @@ Exécutez les étapes illustrées ci-dessous pour utiliser les données CRM dans
 
 ![workflow crm](/help/main/c-target/c-visitor-profile/assets/crm_workflow.png)
 
-Vous trouverez des instructions détaillées pour effectuer chacune des tâches suivantes dans [Création d’une source d’attributs du client et chargement du fichier de données](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=fr) dans le guide *Interface et administration d’Experience Cloud*.
+Vous trouverez des instructions détaillées pour effectuer chacune des tâches suivantes dans [Création d’une source d’attributs du client et chargement du fichier de données](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html) dans le guide *Interface et administration d’Experience Cloud*.
 
 1. Création d’un fichier de données.
 
@@ -95,7 +95,7 @@ Vous trouverez des instructions détaillées pour effectuer chacune des tâches 
 
 1. Créez une source d’attributs et transférez le fichier de données.
 
-   Spécifiez un nom et une description de la source de données ainsi que l’ID d’alias. L’ID d’alias est un ID unique à utiliser dans le code d’attributs du client dans `VisitorAPI.js`.
+   Spécifiez un nom et une description de la source de données ainsi que l’ID d’alias. L’ID d’alias est un ID unique à utiliser dans votre code d’attributs du client dans `VisitorAPI.js`.
 
    >[!IMPORTANT]
    >
@@ -103,8 +103,8 @@ Vous trouverez des instructions détaillées pour effectuer chacune des tâches 
 
    Votre fichier de données doit être conforme aux exigences de chargement de fichier et ne doit pas dépasser 100 Mo. Si votre fichier est trop volumineux ou que vous disposez de données qui doivent être chargées de manière récurrente, vous pouvez utiliser le FTP pour vos fichiers à la place.
 
-   * **HTTPS :** faites glisser et déposez le fichier de données .csv ou cliquez sur **[!UICONTROL Parcourir]** pour effectuer un chargement à partir de votre système de fichiers.
-   * **FTP :** cliquez sur le lien FTP pour [télécharger le fichier par FTP](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-upload-attributes-ftp.html?lang=fr). La première étape consiste à fournir un mot de passe pour le serveur FTP fourni par Adobe. Indiquez le mot de passe, puis cliquez sur **[!UICONTROL Terminé]**.
+   * **HTTPS:** Faites glisser et déposez le fichier de données .csv ou cliquez sur **[!UICONTROL Parcourir]** pour effectuer le chargement à partir de votre système de fichiers.
+   * **FTP :** Cliquez sur le lien FTP pour [télécharger le fichier par FTP](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-upload-attributes-ftp.html). La première étape consiste à fournir un mot de passe pour le serveur FTP fourni par Adobe. Indiquez le mot de passe, puis cliquez sur **[!UICONTROL Terminé]**.
 
    Transférez maintenant le fichier CSV/ZIP/GZIP vers le serveur FTP. Une fois ce transfert de fichier réussi, créez un fichier portant le même nom et une extension `.fin`. Transférez ce fichier vide vers le serveur. Cela indique la fin du transfert et le [!DNL Experience Cloud] commence à traiter le fichier de données.
 
@@ -114,13 +114,13 @@ Vous trouverez des instructions détaillées pour effectuer chacune des tâches 
 
    Cliquez sur **[!UICONTROL Enregistrer]** une fois la validation du schéma terminée. La durée de transfert du fichier varie en fonction de sa taille.
 
-   ![Validation du schéma](/help/main/c-target/c-visitor-profile/assets/SchemaValidate.png)
+   ![Valider le schéma](/help/main/c-target/c-visitor-profile/assets/SchemaValidate.png)
 
    ![Charger le schéma](/help/main/c-target/c-visitor-profile/assets/upload1.png)
 
 1. Configurez les abonnements et activez la source d’attributs.
 
-   Cliquez sur **[!UICONTROL Ajouter un abonnement]**, puis sélectionnez la solution pour abonner ces attributs. [Configurer les abonnements](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/subscription.html?lang=fr) configure le flux de données entre le [!DNL Experience Cloud] et les solutions. Activez la source d’attributs pour que les données circulent vers les solutions abonnées. Les enregistrements de client que vous avez transférés sont mis en correspondance avec les signaux d’identifiants entrants issus de votre site web ou de votre application.
+   Cliquez sur **[!UICONTROL Ajouter un abonnement]**, puis sélectionnez la solution pour abonner ces attributs. [Configurer les abonnements](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/subscription.html) configure le flux de données entre [!DNL Experience Cloud] et les solutions. Activez la source d’attributs pour que les données circulent vers les solutions abonnées. Les enregistrements de client que vous avez transférés sont mis en correspondance avec les signaux d’identifiants entrants issus de votre site web ou de votre application.
 
    ![Configurer la solution](/help/main/c-target/c-visitor-profile/assets/solution.png)
 
@@ -132,7 +132,7 @@ Vous trouverez des instructions détaillées pour effectuer chacune des tâches 
    * La taille maximale du fichier pour chaque transfert à l’aide de la méthode FTP est de 4 Go.
    * Nombre d’attributs autorisés à s’abonner : 5 pour [!DNL Target Standard] et 200 pour [!DNL Target Premium].
 
-## Utilisation des attributs du client dans [!DNL Target] {#section_107E3A0F0EC7478E82E6DBD17B30B756}
+## Utiliser les attributs du client dans [!DNL Target] {#section_107E3A0F0EC7478E82E6DBD17B30B756}
 
 Vous pouvez utiliser les attributs du client dans [!DNL Target] comme suit :
 
@@ -150,7 +150,7 @@ Vous pouvez utiliser ce script de profil directement dans des offres pour fourni
 
 ### Utilisez mbox3rdPartyID dans votre site web pour une implémentation et une utilisation réussies
 
-Transmettez le `mbox3rdPartyId` en tant que paramètre à la mbox globale dans la méthode `targetPageParams()`. La valeur de `mbox3rdPartyId` doit être définie sur l’ID de client présent dans le fichier de données CSV.
+Transmettez `mbox3rdPartyId` comme paramètre à la mbox globale dans la méthode `targetPageParams()`. La valeur de `mbox3rdPartyId` doit être définie sur l’ID client présent dans le fichier de données CSV.
 
 ```javascript
 <script type="text/javascript">
@@ -162,15 +162,15 @@ Transmettez le `mbox3rdPartyId` en tant que paramètre à la mbox globale dans l
 
 ### Utilisation du service Experience Cloud ID
 
-Si vous utilisez le service Experience Cloud ID, vous devez définir un ID de client et un état d’authentification pour utiliser les attributs du client dans le ciblage. Pour plus d’informations, voir [ID de client et état d’authentification](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=fr) dans le guide *Service Experience Cloud ID*.
+Si vous utilisez le service Experience Cloud ID, vous devez définir un ID de client et un état d’authentification pour utiliser les attributs du client dans le ciblage. Pour plus d’informations, voir [ID de client et état d’authentification](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html) dans le guide *Service Experience Cloud ID*.
 
 Pour plus d’informations sur l’utilisation des attributs du client dans [!DNL Target], consultez les ressources suivantes :
 
-* [Création et chargement de données d’attributs du client](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=fr) dans le guide *interface et administration d’Experience Cloud*
+* [Créer et charger des données d’attributs du client](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html) dans le guide *Interface et administration d’Experience Cloud*
 
 ## Problèmes fréquemment rencontrés par les clients {#section_BE0F70E563F64294B17087DE2BC1E74C}
 
-Vous pouvez rencontrer les problèmes suivants lors de l’utilisation des attributs et des [!DNL Target] du client.
+Vous pouvez rencontrer les problèmes suivants lors de l’utilisation des attributs du client et de [!DNL Target].
 
 >[!NOTE]
 >
@@ -180,7 +180,7 @@ Vous pouvez rencontrer les problèmes suivants lors de l’utilisation des attri
 
 Il n’existe pas de limite de caractères pour un champ particulier du profil de l’utilisateur, mais si le profil dépasse 64 Ko, il est tronqué en supprimant les attributs les plus anciens jusqu’à ce que le profil soit à nouveau inférieur à 64 Ko.
 
-### Problème 2 : attributs ne figurant pas dans la bibliothèque d’audiences d’[!DNL Target], même après plusieurs jours
+### Problème 2 : attributs non répertoriés dans la bibliothèque d’audiences dans [!DNL Target], même après plusieurs jours
 
 Il s’agit généralement d’un problème de connexion de canal. Comme résolution, demandez à l’équipe chargée des attributs du client de republier le flux.
 
@@ -192,20 +192,22 @@ Le profil n’a pas encore été mis à jour dans Edge. Comme résolution, deman
 
 Notez les problèmes de mise en œuvre suivants :
 
-* L’identifiant visiteur n’a pas été transmis correctement. L’identifiant a été transmis dans `mboxMCGVID` au lieu de `setCustomerId`.
+* L’identifiant visiteur n’a pas été transmis correctement. L&#39;ID a été transmis dans `mboxMCGVID` au lieu de `setCustomerId`.
 * L’identifiant du visiteur a été transmis correctement, mais l’état AUTHENTIFICATION n’a pas été défini sur Authentifié.
 * `mbox3rdPartyId` n’a pas été correctement transmis.
 
-### Problème 5 : `mboxUpdate` non effectué correctement
+### Problème 5 : `mboxUpdate` n&#39;a pas été effectué correctement
 
-`mboxUpdate` n’a pas été correctement effectuée avec `mbox3rdPartyId`.
+`mboxUpdate` n&#39;a pas été effectué correctement avec `mbox3rdPartyId`.
 
 ### Problème 6 : les attributs du client ne sont pas importés dans [!DNL Target]
 
-Si vous ne trouvez pas de données d’attributs du client dans Target, assurez-vous que l’importation s’est produite au cours des *x* derniers jours, où *x* est la valeur de Target [durée de vie du profil du visiteur](/help/main/c-target/c-visitor-profile/visitor-profile-lifetime.md) (14 jours par défaut).
+Si vous ne trouvez pas de données d’attributs du client dans Target, assurez-vous que l’importation s’est produite au cours des *x* derniers jours, où *x* correspond à la valeur [Durée de vie du profil du visiteur](/help/main/c-target/c-visitor-profile/visitor-profile-lifetime.md) de Target (14 jours par défaut).
 
-## Vidéo de formation : charger des données hors ligne à l’aide des attributs du client ![Badge du tutoriel](/help/main/assets/tutorial.png) {#section_9A4E0FA0D0934D06BD8D5BFA673E9BD8}
+## Vidéo de formation : charger des données hors ligne à l’aide des attributs du client ![Badge de tutoriel](/help/main/assets/tutorial.png) {#section_9A4E0FA0D0934D06BD8D5BFA673E9BD8}
 
-Cette vidéo vous explique comment importer des données de gestion de la relation client (CRM) hors ligne, de bureau d’aide, de point de vente et d’autres données marketing dans le service [!DNL Experience Cloud People] et les associer aux visiteurs à l’aide de leurs identifiants connus.
+Cette vidéo vous explique comment importer des données de gestion de la relation client (CRM) hors ligne, de bureau d&#39;aide, de point de vente et d&#39;autres données marketing dans le service [!DNL Experience Cloud People] et les associer aux visiteurs à l&#39;aide de leurs identifiants connus.
 
 >[!VIDEO](https://video.tv.adobe.com/v/17802t1/)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-working-with-customer-attributes.md}}

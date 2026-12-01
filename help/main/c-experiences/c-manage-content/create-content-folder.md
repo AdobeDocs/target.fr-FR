@@ -1,8 +1,10 @@
 ---
 keywords: contenu;créer un dossier;ressources;déplacer le dossier;copier le dossier;supprimer le dossier;télécharger le dossier;dossier
-description: Comment créer des dossiers dans la bibliothèque [!UICONTROL Offres] ?
-title: Découvrez comment créer des dossiers dans la bibliothèque [!UICONTROL Offres] pour contenir des offres de code et d’image, ainsi que d’autres dossiers.
+description: Découvrez comment créer des dossiers dans la bibliothèque [!UICONTROL Offres] pour contenir des offres de code, des offres d’image et d’autres dossiers.
+title: Création de dossiers d’offres
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 64d1a24a-5ce1-4f64-9ff2-1c2f13a112bb
 TQID: 'https://experienceleague.adobe.com/Z-iggfiOB-GEAhHr-J-IpK6qD9T-TGoASkVwcVMP3oY'
 product_v2:
@@ -17,51 +19,57 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
-source-wordcount: '291'
-ht-degree: 6%
+source-wordcount: '321'
+ht-degree: 4%
 ---
-# Création de dossiers d’offres
+# Création de dossiers d’offres {#create-offer-folders}
 
-Créez des dossiers dans la bibliothèque [!DNL Adobe Target] [!UICONTROL Offre] pour contenir des offres de code et des offres d’image. Vous pouvez également créer des dossiers pour créer une structure de sous-dossiers.
+>[!BEGINSHADEBOX]
 
-Le processus de création de dossiers pour les offres de code et les offres d’image diffère légèrement. Pour plus d’informations, reportez-vous aux sections suivantes.
+**Sur cette page :** Découvrez comment créer des dossiers dans la bibliothèque [!UICONTROL Offres] de [!DNL Adobe Target] pour organiser les offres de code, les offres d’image et d’autres dossiers.
 
-## Dossiers [!UICONTROL &#x200B; Code Offer &#x200B;]
+>[!ENDSHADEBOX]
 
-1. Cliquez sur **[!UICONTROL Offres]** > **[!UICONTROL Offres de code]**.
+Les dossiers de la bibliothèque [!UICONTROL Offres] contiennent des offres de code et des offres d’image. Un dossier peut également contenir d’autres dossiers, ce qui crée une structure de sous-dossiers.
 
-1. Cliquez sur **[!UICONTROL Créer un dossier]**.
+Les offres de code et les offres d’image utilisent des étapes légèrement différentes, décrites dans les sections suivantes.
 
-1. Attribuez un nom explicite au dossier.
+## [!UICONTROL Dossiers d’offres de code]
 
-1. (Conditionnel) Si vous disposez d’un compte [&#128279;](/help/main/c-intro/intro.md#premium) et que vous utilisez [espaces de travail](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md##section_B82EB409B67C4D9D9D20CE30E48DB1DC), sélectionnez un espace de travail.
+Les dossiers d’offres de code organisent les offres de code de l’onglet [!UICONTROL Offres de code]. Pour en créer un :
 
+1. Cliquez Sur **[!UICONTROL Offres]** > **[!UICONTROL Offres De Code]**.
+1. Cliquez Sur **[!UICONTROL Créer Un Dossier]**.
+
+![Page Offres](assets/offers-1.png)
+
+1. Saisissez un nom qui décrit le dossier.
+1. (Conditionnel) Lorsque le compte est [Target Premium](/help/main/c-intro/intro.md#premium) et utilise [espaces de travail](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC), sélectionnez l’espace de travail du dossier.
 1. Cliquez sur **[!UICONTROL Créer]**.
 
-Pour plus d’informations sur les tâches que vous pouvez effectuer sur les offres et les dossiers, voir [&#x200B; Utiliser du contenu dans la bibliothèque de ressources](/help/main/c-experiences/c-manage-content/assets-working.md).
+Pour connaître les tâches disponibles sur les offres et les dossiers, consultez [Utilisation du contenu de la bibliothèque](/help/main/c-experiences/c-manage-content/assets-working.md).
 
-## Dossiers [!UICONTROL Offre d’image]
+## [!UICONTROL Dossiers d’offres d’images]
 
-1. Cliquez sur **[!UICONTROL Offres]** > **[!UICONTROL Offres Image]**.
+Les dossiers d’offres d’images organisent les offres d’images de l’onglet [!UICONTROL Offres d’image]. Pour en créer un :
 
-1. Cliquez sur **[!UICONTROL Créer]** > **[!UICONTROL Dossier]**.
+1. Cliquez Sur **[!UICONTROL Offres]** > **[!UICONTROL Offres D’Image]**.
+1. Cliquez Sur **[!UICONTROL Créer]** > **[!UICONTROL Dossier]**.
+1. Saisissez un **[!UICONTROL Titre]** qui décrit le dossier, par exemple le type de contenu qu’il contient.
 
-1. Spécifiez un **[!UICONTROL titre]** descriptif pour le dossier.
+   Le titre ne peut pas contenir les caractères suivants : signe de pourcentage `%`, barre oblique `/`, barre oblique inverse `\`, deux-points `:`, astérisque `*`, point d’interrogation `?`, guillemets doubles `"`, crochets `[` et `]`, signe plus `+`, barre verticale `|`, point `.`, signe numérique `#`, accolades `{` et `}`, signe signe signe signe signe signe signe signe insertion `^` ou point-virgule `;`. Un trait d&#39;union ( `-` ) peut remplacer n&#39;importe lequel de ces caractères.
 
-   Par exemple, vous pouvez inclure le type de contenu qu’il contient.
-
-   Le nom ne peut pas contenir les caractères suivants : symbole de pourcentage `%`, barre oblique `/`, barre oblique inverse `\`, deux-points `:`, astérisque `*`, point d’interrogation `?`, guillemets doubles `"`, crochet `[`, crochet `]`, signe plus : `+`, barre oblique `|`, période : `.`, signe nombre : `#`, crochet : `{`, crochet `}`, Caret `^` ou point-virgule `;`. Vous pouvez utiliser un trait d’union ( `- `) à la place de ces caractères.
-
-1. (Facultatif) Spécifiez un **[!UICONTROL Nom]** descriptif.
-1. (Facultatif) Sélectionnez **[!UICONTROL Privé]** pour spécifier que le dossier est privé afin que seul vous puissiez le voir et son contenu.
-1. (Facultatif) Sélectionnez **[!UICONTROL Réorganiser dans la vue Liste]** pour indiquer que vous pouvez, ainsi que d’autres personnes, réorganiser la position du dossier dans la vue [!UICONTROL Liste].
-
+1. (Facultatif) Saisissez un **[!UICONTROL Nom]** pour le dossier.
+1. (Facultatif) Sélectionnez **[!UICONTROL Privé]** pour que le dossier et son contenu ne soient visibles que par son créateur.
+1. (Facultatif) Sélectionnez **[!UICONTROL Réorganisable dans la vue Liste]** pour laisser son créateur et d’autres personnes modifier la position du dossier dans la vue [!UICONTROL Liste].
 1. Cliquez sur **[!UICONTROL Créer]**.
 
 >[!NOTE]
 >
->Les offres d’image ne font pas partie du modèle [Autorisations des utilisateurs d’Enterprise](/help/main/administrating-target/c-user-management/property-channel/property-channel.md).
+>Les offres d’image ne font pas partie du modèle [Autorisations des utilisateurs d’entreprise](/help/main/administrating-target/c-user-management/property-channel/property-channel.md).
 
-Pour plus d’informations sur les tâches que vous pouvez effectuer sur les offres et les dossiers, voir [&#x200B; Utiliser du contenu dans la bibliothèque de ressources](/help/main/c-experiences/c-manage-content/assets-working.md).
+Pour connaître les tâches disponibles sur les offres et les dossiers, consultez [Utilisation du contenu de la bibliothèque](/help/main/c-experiences/c-manage-content/assets-working.md).
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-create-content-folder.md}}

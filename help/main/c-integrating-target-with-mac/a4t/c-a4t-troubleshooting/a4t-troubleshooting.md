@@ -3,6 +3,8 @@ keywords: serveur de suivi analytics;A4T;segments analytics;suites de rapports;d
 description: Explorez les problèmes courants rencontrés par les clients lors de l’utilisation d’Analytics for [!DNL Target] (A4T).
 title: Comment résoudre les problèmes d’intégration d’Analytics et de [!DNL Target] (A4T) ?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 7d155cbe-e799-43b5-afc2-1aea43f432ba
 TQID: 'https://experienceleague.adobe.com/R-gDENE45OcDN1OmptsqpH3iMF9f2pllHJbJl2Vmk2o'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '972'
 ht-degree: 80%
@@ -38,7 +40,7 @@ Cette rubrique aborde certains problèmes courants qui se produisent lors de l�
 
 Il existe plusieurs raisons pour lesquelles les données s’affichent comme « non spécifiées » :
 
-* La classification dans [!DNL Target] n’a pas été entièrement traitée.
+* La classification dans [!DNL Target] n&#39;a pas été entièrement traitée.
 
   La classification prend généralement entre 24 et 72 heures pour classer les rapports après le premier enregistrement.
 
@@ -60,13 +62,13 @@ Si vous ventilez la ligne « non spécifié » par la dimension « Analytics 
 
 ## Les rapports d’activité A4T comprennent une ligne avec de nombreux événements « non spécifiés ». {#added_unspecified_events}
 
-Votre rapport peut contenir une ligne d’événements « [!UICONTROL &#x200B; Non spécifiés &#x200B;], selon la mesure que vous utilisez pour afficher vos données.
+Votre rapport peut contenir une ligne d’événements « [!UICONTROL Non spécifiés] », selon la mesure que vous utilisez pour afficher vos données.
 
-En règle générale, cette ligne s’affiche si vous choisissez une mesure commune dans le rapport qui n’est pas spécifique au [!DNL Target] (par exemple, [!UICONTROL &#x200B; Pages vues], [!UICONTROL &#x200B; Visites], [!UICONTROL &#x200B; Visiteurs uniques], etc.). Dans ce cas, la ligne [!UICONTROL &#x200B; « Non spécifié »] comprend tous les [!UICONTROL Pages vues], [!UICONTROL Visites] et [!UICONTROL Visiteurs uniques] qui ne sont pas associés aux activités [!DNL Target].
+En règle générale, cette ligne s’affiche si vous choisissez une mesure commune dans le rapport qui n’est pas spécifique à [!DNL Target] (par exemple, [!UICONTROL Pages vues], [!UICONTROL Visites], [!UICONTROL Visiteurs uniques], etc.). Dans ce cas, la ligne [!UICONTROL  « Non spécifié »] inclut tous les [!UICONTROL Pages vues], [!UICONTROL Visites] et [!UICONTROL Visiteurs uniques] qui ne sont pas associés aux activités [!DNL Target].
 
-Cette ligne ne contient aucune information relative au [!DNL Target] (par exemple, aucun visiteur, aucune visite ou impression). Pour plus d’informations, consultez la section [« Non spécifié », « Aucun », « Autre » et « Inconnu » dans les rapports](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=fr) dans les *notes techniques d’Analytics*.
+Cette ligne ne contiendra aucune information associée à [!DNL Target] (par exemple, aucun visiteur, aucune visite ou impression). Pour plus d’informations, consultez la section [« Non spécifié », « Aucun », « Autre » et « Inconnu » dans les rapports](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=fr) dans les *notes techniques d’Analytics*.
 
-Si vous choisissez une mesure spécifique à [!DNL Target] dans le rapport, cette ligne [!UICONTROL &#x200B; « Non spécifié »] ne s’affiche pas. La seule façon d’éviter de l’avoir dans le rapport consiste à définir un appel à [!DNL Target] à chaque requête envoyée à partir de cette page, ce qui n’est ni courant ni nécessaire.
+Si vous choisissez une mesure spécifique à [!DNL Target] dans le rapport, cette ligne [!UICONTROL « Non spécifié »] ne s’affiche pas. La seule façon d’éviter de l’avoir dans le rapport consiste à définir un appel à [!DNL Target] à chaque requête envoyée à partir de cette page, ce qui n’est ni courant ni nécessaire.
 
 ## L’effet élévateur estimé dans les recettes ne présente pas les données appropriées. {#section_35D766E5E4D347C39E15D08AA883FBB0}
 
@@ -100,7 +102,7 @@ La liste des suites de rapports qui apparaît dans [!DNL Target Standard/Premium
 
 Si vous utilisez plusieurs sources de rapports, les suites de rapports doivent aussi être présentes dans la source de rapports par défaut définie dans [!DNL Target]. Si les suites de rapports ne figurent pas dans la source de rapports par défaut, elles ne s’affichent pas.
 
-Si la suite de rapports que vous recherchez ne s’affiche toujours pas, contactez le [service clientèle](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) pour qu’elle soit activée.
+Si la suite de rapports que vous recherchez ne s’affiche toujours pas, contactez le [service clientèle](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) pour l’activer.
 
 ## Je ne vois pas autant de données que prévu dans les rapports. {#section_75002584FA63456D8D9086172925DD8D}
 
@@ -118,3 +120,5 @@ Si vous n’avez pas installé le débogueur, consultez la page [Présentation d
 Si aucun ID de données supplémentaire n’est présent dans l’appel à [!DNL Target], vérifiez que le fichier [!DNL VisitorAPI.js] est chargé avant [!DNL at.js]. S’il aucun ID de données supplémentaire n’est présent dans l’appel à [!DNL Analytics], vérifiez que l’appel à [!DNL Target] se déclenche avant l’appel à [!DNL Analytics].
 
 Pour plus d’informations, voir [Analytics pour implémentation de Target](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#concept_CE78750AC2A4487D8ACD9369B3EAC85A) ou contactez le [Service d’assistance clientèle](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-a4t-troubleshooting.md}}

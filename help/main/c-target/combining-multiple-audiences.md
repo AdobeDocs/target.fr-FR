@@ -3,6 +3,8 @@ keywords: audience;règles d’audience;combiner des audiences;exclusion;ajouter
 description: Découvrez comment combiner plusieurs audiences (y compris des audiences Adobe Experience Cloud et [!DNL Target] audiences) à la volée pour créer des audiences ad hoc.
 title: Puis-je combiner plusieurs audiences pour créer une nouvelle audience ?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 1d9bff9c-f63b-4e15-9809-71b046158b71
 TQID: https://experienceleague.adobe.com/Y46Mlx-YgD1-N5U9tC4stYJeS0SfOpTJ87TAhTrSPQc
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '965'
 ht-degree: 58%
@@ -27,7 +29,7 @@ Combinez plusieurs audiences (y compris [!DNL Adobe Experience Cloud], [!DNL Ado
 
 >[!NOTE]
 >
->La source [!DNL Adobe Experience Platform] est disponible pour tous les clients [!DNL Target] qui utilisent le [SDK Web Adobe Experience Platform](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=fr){target=_blank}. Les audiences disponibles à partir de [!DNL Adobe Experience Platform] peuvent être utilisées telles quelles ou combinées avec des audiences existantes, comme expliqué dans cette rubrique.
+>La source [!DNL Adobe Experience Platform] est disponible pour tous les clients [!DNL Target] qui utilisent le [SDK Web Adobe Experience Platform](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=en){target=_blank}. Les audiences disponibles à partir de [!DNL Adobe Experience Platform] peuvent être utilisées telles quelles ou combinées avec des audiences existantes, comme expliqué dans cette rubrique.
 >
 >Pour plus d&#39;informations, consultez [Utilisation des audiences de Adobe Experience Platform](/help/main/c-target/c-audiences/audiences.md#aep).
 
@@ -75,7 +77,7 @@ Vous pouvez créer une audience combinée ad hoc sur la page [!UICONTROL Target
 
    1. Pour ajouter une exclusion à une règle, cliquez sur **[!UICONTROL Exclure]**.
 
-      ![image &lbrace;combine_multiple_audiences3a](assets/combine_multiple_audiences3a.png)
+      ![image {combine_multiple_audiences3a](assets/combine_multiple_audiences3a.png)
 
       Glissez-déposez une audience.
 
@@ -134,3 +136,5 @@ Vous pouvez créer une audience combinée ad hoc lors de la modification d’une
    ![Changer l’audience](assets/combine_multiple_audiences8.png)
 
 1. Passez à l’[étape 2](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77) de la section Créer une audience combinée lors de la création d’une activité afin de créer l’audience combinée.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-combining-multiple-audiences.md}}

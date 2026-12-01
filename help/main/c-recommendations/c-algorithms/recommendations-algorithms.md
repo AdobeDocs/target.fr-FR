@@ -2,8 +2,10 @@
 keywords: algorithmes de recommandations;entraînement de modèles;diffusion de modèles;diffusion de contenu;basé sur les éléments;basé sur l’utilisateur;basé sur la popularité;basé sur le panier;critères personnalisés
 description: Découvrez les algorithmes utilisés dans [!DNL Target Recommendations], y compris l’entraînement de modèles et la diffusion de modèles.
 title: La science derrière les algorithmes de recommandations de Target
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
+role: User
+level: Experienced
 mini-toc-levels: 2
 exl-id: c156952b-8eda-491d-a68e-d3d09846f640
 TQID: 'https://experienceleague.adobe.com/goYsorjFUweT4Aw0XvzQSeiqON7orDcLntZaJliqGl4'
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -92,7 +94,7 @@ Le schéma suivant illustre le flux logique de l’implémentation de l’algori
 
 Les étapes sont les suivantes :
 
-* **Données d’entrée** : données comportementales sous la forme d’achats et d’affichages des visiteurs, collectées lorsque vous [implémentez Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=fr){target=_blank} ou à partir de [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
+* **Données d’entrée** : données comportementales sous la forme d’achats et d’affichages des visiteurs, collectées lorsque vous [implémentez Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} ou à partir de [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
 
 * **Modèle de formation** :
 
@@ -116,7 +118,7 @@ La diffusion de modèles et la diffusion de contenu pour les algorithmes de simi
 
 Les étapes sont les suivantes :
 
-* **Données d’entrée** : cet algorithme utilise uniquement les données de catalogue, ingérées dans [!DNL Target] par le biais d’un [flux de catalogue, de l’API Entities ou de mises à jour sur la page](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=fr){target=_blank}.
+* **Données d’entrée** : cet algorithme utilise uniquement les données de catalogue, ingérées dans [!DNL Target] par le biais d’un [flux de catalogue, de l’API Entities ou de mises à jour sur la page](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}.
 
 * **Modèle de formation** :
 
@@ -154,7 +156,7 @@ Le diagramme suivant illustre la logique des étapes d’entraînement et de not
 
 Les étapes sont les suivantes :
 
-* **Données d’entrée** : identique aux méthodes de filtrage collaboratif (CF) élément-élément. Les algorithmes **[!UICONTROL Recommandé pour vous]** et Basé sur le panier utilisent tous deux des données comportementales sous la forme d’affichages et d’achats des utilisateurs, collectées lorsque vous [implémentez Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=fr){target=_blank} ou à partir d’[Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
+* **Données d’entrée** : identique aux méthodes de filtrage collaboratif (CF) élément-élément. Les algorithmes **[!UICONTROL Recommandé pour vous]** et Basé sur le panier utilisent tous deux des données comportementales sous la forme d’affichages et d’achats des utilisateurs, collectées lorsque vous [implémentez Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} ou à partir d’[Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
 
 * **Modèle de formation** :
 
@@ -208,4 +210,6 @@ L’algorithme « récemment consulté » fournit une personnalisation des recom
 
 ## Critères personnalisés
 
-Les critères personnalisés permettent aux clients de [&#x200B; charger leurs propres recommandations dans Target](/help/main/c-recommendations/c-algorithms/recommendations-csv.md), ce qui offre une certaine flexibilité et permet d’« apporter votre propre modèle ». Les critères personnalisés remplacent la partie formation hors ligne des recommandations **[!UICONTROL Basées sur un élément]**. Lors de la diffusion de contenu en ligne, ils se comportent comme les algorithmes basés sur les éléments : une seule clé est utilisée pour récupérer les recommandations et les règles et filtres métier sont ensuite appliqués.
+Les critères personnalisés permettent aux clients de [ charger leurs propres recommandations dans Target](/help/main/c-recommendations/c-algorithms/recommendations-csv.md), ce qui offre une certaine flexibilité et permet d’« apporter votre propre modèle ». Les critères personnalisés remplacent la partie formation hors ligne des recommandations **[!UICONTROL Basées sur un élément]**. Lors de la diffusion de contenu en ligne, ils se comportent comme les algorithmes basés sur les éléments : une seule clé est utilisée pour récupérer les recommandations et les règles et filtres métier sont ensuite appliqués.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-algorithms.md}}

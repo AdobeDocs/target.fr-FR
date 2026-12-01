@@ -3,6 +3,8 @@ keywords: audience;sélection de l’audience;choix de l’audience;sélecteurs
 description: Définissez les visiteurs du site qui rejoignent votre activité Adobe [!DNL Target] en fonction des critères d’audience.
 title: Comment sélectionner une audience dans une activité A/B [!DNL Target] ?
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 281ae227-c593-4b71-ad12-865430b332be
 TQID: 'https://experienceleague.adobe.com/7W8BrRxk4mKlYlgGb-GSOuc0kRMRWBvSochz9STYrTs'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 2%
@@ -88,3 +90,5 @@ L’audience contrôle qui voit votre activité. Seuls les visiteurs corresponda
 >[!NOTE]
 >
 >Les audiences sont automatiquement importées en arrière-plan lorsque vous ouvrez la liste **[!UICONTROL Audience]** et que les audiences importées datent de plus de 10 minutes.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-audience.md}}
