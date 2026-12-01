@@ -43,7 +43,7 @@ Cette page répond aux questions fréquentes sur le partage de mesures, d’audi
 
 Une vue d’un test est souvent créée pour différents groupes d’utilisateurs et d’utilisatrices afin qu’il soit plus facile pour eux d’afficher les résultats du test. Dans [!DNL Analytics], un signet peut être créé pour enregistrer l’affichage actuel d’un rapport, y compris les mesures, les périodes, les segments et d’autres données.
 
-Pour plus d&#39;informations, consultez [Gestionnaire de signets](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html).
+Pour plus d&#39;informations, consultez [Gestionnaire de signets](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=fr).
 
 +++
 
@@ -51,6 +51,6 @@ Pour plus d&#39;informations, consultez [Gestionnaire de signets](https://experi
 
 Lorsque des mesures et des segments spéciaux sont utilisés avec un test, pensez à créer un groupe d’utilisateurs pour l’équipe d’optimisation. Partagez ces mesures et segments avec le groupe plutôt qu’avec des membres individuels, afin de vous assurer que tous les membres ont accès aux segments et aux mesures. Seuls les administrateurs peuvent partager des données avec des groupes.
 
-Pour plus d’informations, voir [Partage de segments](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html) et [Partage de mesures calculées](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html).
+Pour plus d’informations, voir [Partage de segments](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=fr) et [Partage de mesures calculées](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=fr).
 
 +++

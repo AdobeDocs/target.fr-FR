@@ -98,7 +98,7 @@ Non. Le serveur MCP est conçu pour les personnes spécialisées dans le marketi
 
 +++Les données [!DNL Adobe Target] sont-elles envoyées au fournisseur client MCP ?
 
-Lorsqu’une invite est envoyée, le client MCP peut envoyer le contexte approprié, y compris les données [!DNL Adobe Target] renvoyées par le serveur MCP, à son modèle pour traitement. Consultez les politiques de confidentialité et de gestion des données du fournisseur client MCP avant de vous connecter aux données de production. La gestion des données d’Adobe est régie par la [Politique de confidentialité d’Adobe](https://www.adobe.com/privacy.html) et les [Conditions de protection des données](https://www.adobe.com/go/dpt-ww).
+Lorsqu’une invite est envoyée, le client MCP peut envoyer le contexte approprié, y compris les données [!DNL Adobe Target] renvoyées par le serveur MCP, à son modèle pour traitement. Consultez les politiques de confidentialité et de gestion des données du fournisseur client MCP avant de vous connecter aux données de production. La gestion des données d’Adobe est régie par la [Politique de confidentialité d’Adobe](https://www.adobe.com/fr/privacy.html) et les [Conditions de protection des données](https://www.adobe.com/go/dpt-ww).
 +++
 
 +++Les opérations d’écriture peuvent-elles entraîner des modifications involontaires des activités en direct ?

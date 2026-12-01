@@ -54,7 +54,7 @@ Pour plus d’informations sur RTCDP, consultez [Présentation de Real-Time Cust
 
 >[!NOTE]
 >
->Cette page porte sur l’intégration [!DNL Target]/RTCDP. Depuis août 2026, la destination **[!UICONTROL Adobe Target]** sous-jacente dans le catalogue des destinations Experience Platform est également disponible pour les organisations qui disposent de [!DNL Adobe Journey Optimizer] sans Real-Time CDP. Pour plus d’informations sur les fonctionnalités disponibles pour chaque type de droit, consultez [Droit](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html#entitlement){target=_blank}.
+>Cette page porte sur l’intégration [!DNL Target]/RTCDP. Depuis août 2026, la destination **[!UICONTROL Adobe Target]** sous-jacente dans le catalogue des destinations Experience Platform est également disponible pour les organisations qui disposent de [!DNL Adobe Journey Optimizer] sans Real-Time CDP. Pour plus d’informations sur les fonctionnalités disponibles pour chaque type de droit, consultez [Droit](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=fr#entitlement){target=_blank}.
 
 Les principales fonctionnalités sont les suivantes :
 
@@ -134,7 +134,7 @@ Pour plus d’informations, voir les rubriques suivantes :
 * [Configurer des destinations de personnalisation pour la personnalisation de la même page et de la page suivante](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/configure-personalization-destinations.html?lang=fr){target=_blank}
 * [Connexion Adobe Target](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=fr){target=_blank}
 * [Attributs de mappage](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-profile-request-destinations.html?lang=fr#map-attributes){target=_blank}
-* [Activer les audiences vers des destinations de personnalisation Edge](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html){target=_blank}
+* [Activer les audiences vers des destinations de personnalisation Edge](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html?lang=fr){target=_blank}
 * [Personnalisation de la même page et de la page suivante via les destinations  [!DNL Adobe Target]  et Custom Personalization](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=fr#same-next-page-personalization){target=_blank}
 
 ## Vidéos et articles de blog {#videos-blogs}

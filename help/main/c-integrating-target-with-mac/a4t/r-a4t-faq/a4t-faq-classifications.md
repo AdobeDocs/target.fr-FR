@@ -37,7 +37,7 @@ Une fois que l’[!UICONTROL importateur de classifications] a été utilisé po
 
 ## Télécharger les classifications
 
-Les classifications pour la chaîne A4T/TNT peuvent être téléchargées à partir des outils d’administration [Importateur de classifications](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html). La variable est appelée « TNT » dans la liste d’exportation. Les données téléchargées incluent les noms conviviaux des activités, des expériences, etc.
+Les classifications pour la chaîne A4T/TNT peuvent être téléchargées à partir des outils d’administration [Importateur de classifications](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=fr). La variable est appelée « TNT » dans la liste d’exportation. Les données téléchargées incluent les noms conviviaux des activités, des expériences, etc.
 
 Ce fichier de recherche est utile pour les clients qui reçoivent le flux de données de parcours de navigation de [!DNL Adobe]. Le fichier fournit des noms conviviaux pour les colonnes `post_tnt` et `post_tnt_action`.
 
@@ -65,6 +65,6 @@ La valeur `event` est l&#39;une des suivantes :
 
 ## Importer le fichier de classification
 
-Le fichier de classification peut être importé fréquemment à partir de l’interface utilisateur à l’aide d’une [importation de navigateur](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en) ou d’une [importation FTP](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en). Il est également possible de faire appel aux services d’ingénierie pour obtenir le fichier sous forme de table de recherche avec un flux de données de parcours de navigation.
+Le fichier de classification peut être importé fréquemment à partir de l’interface utilisateur à l’aide d’une [importation de navigateur](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=fr) ou d’une [importation FTP](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=fr). Il est également possible de faire appel aux services d’ingénierie pour obtenir le fichier sous forme de table de recherche avec un flux de données de parcours de navigation.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

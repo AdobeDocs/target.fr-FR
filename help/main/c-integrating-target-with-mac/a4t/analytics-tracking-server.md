@@ -64,7 +64,7 @@ Affichez le serveur de suivi sur une page où l’activité est diffusée pour v
 
 1. Ouvrez le [!DNL Adobe Experience Platform Debugger] à partir de la page sur laquelle l’activité est créée.
 
-   Si le débogueur n’est pas installé, consultez [Présentation d’Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html).
+   Si le débogueur n’est pas installé, consultez [Présentation d’Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html?lang=fr).
 
 1. Cliquez sur **[!UICONTROL Analytics]** dans le menu de navigation de gauche. Le serveur de suivi [!DNL Analytics] se trouve dans la section **[!UICONTROL Nom d&#39;hôte]** du débogueur.
 
