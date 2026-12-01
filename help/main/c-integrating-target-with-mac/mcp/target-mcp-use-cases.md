@@ -5,7 +5,6 @@ title: 'Serveur Adobe Target MCP : cas d’utilisation et procédures pas à pas
 description: Explorez les cas d’utilisation courants et les procédures pas à pas des invites pour le serveur Adobe Target MCP.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: User, Developer
 level: Beginner, Intermediate
 product_v2:
@@ -24,18 +23,18 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
 workflow-type: tm+mt
-source-wordcount: '896'
+source-wordcount: '895'
 ht-degree: 0%
 ---
-# Serveur MCP [!DNL Adobe Target] - cas d’utilisation et procédures pas à pas {#target-mcp-use-cases}
+# Serveur MCP [!DNL Adobe Target] - cas d&#39;utilisation et procédures pas à pas {#target-mcp-use-cases}
 
 >[!AVAILABILITY]
 >
 >Le serveur MCP [!DNL Adobe Target] est disponible pour tous les clients dans **Public Beta**. Il est actuellement pris en charge dans **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** et **ChatGPT**.
 
-Cette page vous explique tout ce que vous pouvez accomplir avec le serveur MCP [!DNL Adobe Target] à l’aide d’invites en langage naturel, depuis les recherches rapides jusqu’aux tâches d’analyse et de création de rapports en plusieurs étapes.
+Cette page vous montre ce que vous pouvez accomplir avec le serveur MCP [!DNL Adobe Target] à l&#39;aide d&#39;invites en langage naturel, des recherches rapides aux tâches d&#39;analyse et de création de rapports en plusieurs étapes.
 
 >[!IMPORTANT]
 >
@@ -47,32 +46,32 @@ Cette page vous explique tout ce que vous pouvez accomplir avec le serveur MCP [
 
 ## Cas d’utilisation {#mcp-use-cases}
 
-Les exemples suivants montrent comment interagir avec le serveur MCP [!DNL Adobe Target] à l’aide du langage naturel :
+Les exemples suivants montrent comment interagir avec le serveur MCP [!DNL Adobe Target] en utilisant le langage naturel :
 
 | Objectif | Exemple d’invite |
 |---|---|
 | **Audit du statut de l’expérience** | « Quels tests A/B sont actuellement actifs sur la page d’accueil ? Indiquez-moi le statut, l’affectation du trafic et la durée d’exécution de chacun d’eux. » |
 | **Révision des performances** | « Montrez-moi tous les tests actifs qui ont atteint une signification statistique : quelles expériences gagnent ? » |
-| **Analyse des revenus** | « Obtenez le rapport des commandes et des recettes pour les AT4821 d’activité et résumez quelle expérience génère le plus de recettes par visiteur. » |
+| **Analyse du chiffre d’affaires** | « Obtenez le rapport des commandes et des recettes pour les AT4821 d’activité et résumez quelle expérience génère le plus de recettes par visiteur. » |
 | **Rapports A4T** | « Extrayez le rapport A4T pour mon test d’optimisation du passage en caisse et résumez les données de conversion côté Analytics. » |
 | **Informations sur l’activité** | « Obtenez des informations pour mon test &#39;Summer Sale Banner&#39; — à quoi ressemble la performance et y a-t-il des anomalies ? » |
-| **Gestion des audiences** | « Répertoriez toutes les audiences ciblant les utilisateurs mobiles et montrez-moi à quelles activités elles sont associées. » |
-| **QA et prévisualisation** | « Générer des URL d’aperçu d’AQ pour les 12345 d’activité afin que je puisse examiner toutes les variantes avant l’activation. » |
+| **Gestion de l’audience** | « Répertoriez toutes les audiences ciblant les utilisateurs mobiles et montrez-moi à quelles activités elles sont associées. » |
+| **QA et aperçu** | « Générer des URL d’aperçu d’AQ pour les 12345 d’activité afin que je puisse examiner toutes les variantes avant l’activation. » |
 <!-- | **Recommendations review** | "List all Recommendations criteria configured in this account and summarize the algorithm types in use." | -->
 | **Audit de l’implémentation** | « Quelle version d’at.js est configurée et quels jetons de réponse sont actuellement actifs ? » |
-| **Audit des modifications** | « Afficher toutes les modifications apportées aux 98765 d’activité au cours des 30 derniers jours et qui les a effectuées. » |
+| **Audit des modifications** | « Afficher toutes les modifications apportées à l’activité 98765 au cours des 30 derniers jours et qui les a effectuées. » |
 | **Créer un test A/B** | « Créez un test A/B appelé « Test d’image du héros de la page d’accueil » avec deux expériences : « Contrôle » et « Variante » ciblant la mbox du héros de la page d’accueil. » |
-| **Création d’une offre** | « Création d’une offre HTML appelée « Bannière de vente d’été » avec une bannière promotionnelle « 20 % de réduction sur tous les articles d’été ». » |
-| **Créer une audience** | « Créer une audience appelée « Visiteurs mobiles de Californie » ciblant les utilisateurs mobiles en Californie. » |
-| **Création d’une activité XT** | « Création d’une activité de ciblage d’expérience appelée « Geo Personalization » qui présente différentes bannières principales aux visiteurs de différentes régions. » |
-| **Planifier une activité** | « Mettez à jour le planning des 12345 d’activité pour qu’elles commencent le 1er juin et se terminent le 30 juin. » |
-| **Activer ou mettre en pause** | « Activer le 12345 d’activité » ou « Mettre en pause le test héros de la page d’accueil ». |
-| **Mettre à jour la répartition du trafic** | « Modifier la répartition du trafic pour l’activité 12345 à 70 % Contrôle et 30 % Variante A. » |
-| **Ajouter une variante** | « Ajouter une nouvelle variante appelée « Thème des vacances » à l’activité A/B à l’12345 de l’offre 67890. » |
+| **Créer une offre** | « Créez une offre HTML appelée « Bannière de vente d’été » avec une bannière promotionnelle « 20 % de réduction sur tous les articles d’été ». » |
+| **Créer une audience** | « Créez une audience appelée « Visiteurs mobiles de Californie » ciblant les utilisateurs mobiles en Californie. » |
+| **Créer une activité XT** | « Créez une activité de ciblage d’expérience appelée « Geo Personalization » qui présente différentes bannières principales aux visiteurs de différentes régions. » |
+| **Planifier une activité** | « Mettez à jour le planning de l’activité 12345 pour qu’elle commence le 1er juin et se termine le 30 juin. » |
+| **Activer ou mettre en pause** | « Activer l’activité 12345 » ou « Mettre en pause le test héros de la page d’accueil ». |
+| **Mettre à jour la répartition du trafic** | « Modifier la répartition du trafic pour l’activité 12345 en 70 % de contrôle et 30 % de variante A. » |
+| **Ajouter une variante** | « Ajoutez une nouvelle variante appelée « Thème des vacances » à l’activité A/B 12345 utilisant le 67890 d’offres. » |
 
 ## Cas d’utilisation : présentation {#mcp-use-case-walkthroughs}
 
-Les procédures pas à pas suivantes montrent comment effectuer des tâches courantes à l’aide d’invites en langage naturel avec le serveur MCP [!DNL Adobe Target].
+Les procédures pas à pas suivantes montrent comment effectuer des tâches courantes à l&#39;aide d&#39;invites en langage naturel avec le serveur MCP [!DNL Adobe Target].
 
 +++Création d’un test A/B
 
@@ -124,7 +123,7 @@ L’assistant d’IA utilise l’outil `preview_activity` pour générer des URL
 **Invite :**
 « Créez une activité de ciblage d’expérience appelée « Geo Personalization » qui présente différentes bannières principales aux visiteurs de différentes régions. »
 
-L’assistant d’IA utilise `create_xt_activity` pour créer l’activité avec un mappage d’expérience basé sur les audiences en fonction des régions que vous décrivez.
+L’assistant d’IA utilise `create_xt_activity` pour créer l’activité avec un mappage d’expérience basé sur l’audience en fonction des régions que vous décrivez.
 
 +++
 
@@ -143,4 +142,6 @@ L’assistant d’IA utilise l’outil `update_activity_schedule` pour appliquer
 * [Prise en main](target-mcp-get-started.md)
 * [Référence des outils du serveur MCP](target-mcp-tools-reference.md)
 * [Documentation du protocole ModelContext](https://modelcontextprotocol.io/introduction){target="_blank"}
-* [Référence de l’API [!DNL Adobe Target] Admin](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+* [Référence de l’API d’administration [!DNL Adobe Target]](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-use-cases.md}}

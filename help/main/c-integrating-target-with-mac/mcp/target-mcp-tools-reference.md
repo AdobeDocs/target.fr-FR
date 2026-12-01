@@ -5,7 +5,6 @@ title: Référence sur les outils du serveur MCP Adobe Target
 description: Référence complète des paramètres pour tous les outils exposés par le serveur MCP Adobe Target, y compris les opérations de lecture et d’écriture.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: Developer, User
 level: Intermediate, Experienced
 product_v2:
@@ -24,18 +23,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
 workflow-type: tm+mt
-source-wordcount: '3805'
+source-wordcount: '3804'
 ht-degree: 14%
 ---
-# Référence des outils du serveur [!DNL Adobe Target] MCP {#target-mcp-tools-reference}
+# Référence des outils du serveur MCP [!DNL Adobe Target] {#target-mcp-tools-reference}
 
 >[!AVAILABILITY]
 >
 >Le serveur MCP [!DNL Adobe Target] est disponible pour tous les clients dans **Public Beta**. Il est actuellement pris en charge dans **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** et **ChatGPT**.
 
-Cette page est une référence complète pour tous les outils exposés par le serveur MCP [!DNL Adobe Target]. Pour chaque outil, vous trouverez une description, les détails du paramètre, la valeur renvoyée et un exemple d’invite en langage naturel. Pour obtenir des instructions de configuration et des cas d’utilisation, consultez [Prise en main](target-mcp-get-started.md) et [Cas d’utilisation et procédures pas à pas](target-mcp-use-cases.md).
+Cette page est une référence complète pour tous les outils exposés par le serveur MCP [!DNL Adobe Target]. Pour chaque outil, vous trouverez une description, les détails du paramètre, la valeur renvoyée et un exemple d’invite en langage naturel. Pour obtenir des instructions de configuration et des cas d&#39;utilisation, consultez [Prise en main](target-mcp-get-started.md) et [Cas d&#39;utilisation et procédures pas à pas](target-mcp-use-cases.md).
 
 >[!IMPORTANT]
 >
@@ -49,17 +48,17 @@ Cette page est une référence complète pour tous les outils exposés par le se
 
 Votre rôle [!DNL Adobe Target] détermine les outils disponibles :
 
-* **Observateur** rôle ou supérieur : accès à tous les outils en lecture seule
-* **Éditeur** rôle ou supérieur : accès aux outils de lecture et d’écriture (création, mise à jour)
-* **Approbateur** rôle : accès à tous les outils, y compris l&#39;activation et la désactivation
+* Rôle **Observateur** ou supérieur : accès à tous les outils en lecture seule
+* **Éditeur** ou version ultérieure : accès aux outils de lecture et aux outils d’écriture (création, mise à jour)
+* Rôle **Approbateur** : accès à tous les outils, y compris l&#39;activation et la désactivation
 
-Pour obtenir des instructions de configuration complètes, voir [Prise en main](target-mcp-get-started.md).
+Pour obtenir des instructions de configuration complètes, consultez [Prise en main](target-mcp-get-started.md).
 
 ## Outils d’activité {#tools-activities}
 
 >[!NOTE]
 >
->Les opérations de lecture et d’écriture ont une portée différente. `get_activity` récupère les activités de tous les types (test A/B, ciblage d’expérience, Automated Personalization, affectation automatique, test multivarié, recommandations). `update_activity` prend en charge les tests A/B, le ciblage d’expérience et Automated Personalization. Les activités d’affectation automatique, de test multivarié et de recommandations sont en lecture seule via le serveur MCP.
+>Les opérations de lecture et d’écriture ont une portée différente. `get_activity` récupère les activités de tous les types (test A/B, ciblage d’expérience, Automated Personalization, affectation automatique, test multivarié, recommandations). `update_activity` prend en charge les activités de test A/B, de ciblage d’expérience et d’Automated Personalization. Les activités d’affectation automatique, de test multivarié et de recommandations sont en lecture seule via le serveur MCP.
 
 | Fonction | Test A/B | Ciblage d’expérience | Automated Personalization | Affectation automatique | Test multivarié | Recommandations |
 |---|---|---|---|---|---|---|
@@ -76,17 +75,17 @@ Pour obtenir des instructions de configuration complètes, voir [Prise en main](
 
 **Outil :** `list_target_activities`
 
-Liste [!DNL Adobe Target] activités avec filtrage et tri côté serveur.
+Répertorier les activités [!DNL Adobe Target] avec filtrage et tri côté serveur.
 
-Récupère une liste paginée d’activités. Tous les filtres sont appliqués côté serveur par l’API [!DNL Target] Admin. Le serveur renvoie au maximum 200 activités par page.
+Récupère une liste paginée d’activités. Tous les filtres sont appliqués côté serveur par l’API d’administration [!DNL Target]. Le serveur renvoie au maximum 200 activités par page.
 
 | Paramètre | Type | Requis | Description |
 |---|---|---|---|
 | `limit` | Entier | Non | Nombre maximum d’activités à retourner (serveur max : 200) |
 | `offset` | Entier | Non | Nombre d’activités à ignorer pour la pagination |
-| `sort_by` | string | Non | Champ par lequel trier. Préfixe avec `-` pour l’ordre décroissant (par exemple, `-modifiedAt`). Options : `id`, `name`, `state`, `priority`, `startsAt`, `endsAt`, `lifetimeStart`, `lifetimeEnd`, `createdAt`, `createdBy`, `modifiedAt`, `modifiedBy`, `type`, `thirdPartyId` |
+| `sort_by` | string | Non | Champ par lequel trier. Préfixe avec `-` pour l&#39;ordre décroissant (par exemple, `-modifiedAt`). Options : `id`, `name`, `state`, `priority`, `startsAt`, `endsAt`, `lifetimeStart`, `lifetimeEnd`, `createdAt`, `createdBy`, `modifiedAt`, `modifiedBy`, `type`, `thirdPartyId` |
 | `state` | string | Non | Filtrer par état d’activité : `approved` (actif/actif), `deactivated` (inactif), `paused`, `saved` (brouillon) |
-| `activity_type` | string | Non | Filtrer par type : `ab` (test A/B), `xt` (ciblage d’expérience), `abt` (Automated Personalization), `auto_allocate` (affectation automatique), `mvt` (test multivarié), `recs` (recommandations) |
+| `activity_type` | string | Non | Filtrer par type : `ab` (test A/B), `xt` (ciblage d’expérience), `abt` (Automated Personalization), `auto_allocate` (affectation automatique), `mvt` (test multivarié), `recs` (Recommendations) |
 | `name_contains` | string | Non | Filtrer les activités dont le nom contient cette chaîne (non-respect de la casse) |
 | `starts_after` | string | Non | Date ISO 8601 — activités commençant après cette date |
 | `starts_before` | string | Non | Date ISO 8601 — activités commençant avant cette date |
@@ -101,9 +100,9 @@ Récupère une liste paginée d’activités. Tous les filtres sont appliqués c
 | `offer_id` | string | Non | Filtrer par identifiant d’offre |
 | `view_id` | string | Non | Filtrer par ID de vue SPA |
 
-**Renvoie :** objet JSON avec `activities` (liste d’objets comprenant `id`, `name`, `state`, `type`, `priority`, `modifiedAt`, `startsAt`, `endsAt`) et `total` (nombre total pouvant dépasser la taille de page renvoyée).
+**Renvoie :** objet JSON avec `activities` (liste d’objets comprenant `id`, `name`, `state`, `type`, `priority`, `modifiedAt`, `startsAt`, `endsAt`) et `total` (nombre total, peut dépasser la taille de page renvoyée).
 
-**Exemple d’invite :** « Répertorie tous les tests A/B actifs triés en fonction de la dernière modification ».
+**Exemple d’invite :** « Répertoriez tous les tests A/B actifs triés selon la modification la plus récente. »
 
 +++
 
@@ -121,7 +120,7 @@ Récupère la configuration complète d’une activité spécifique en détectan
 
 **Renvoie :** les détails complets de l’activité, y compris les métadonnées (nom, état, priorité, dates), les expériences, les emplacements et les offres, les objectifs et mesures, ainsi que les règles de ciblage.
 
-**Exemple d’invite :** « Obtenir des détails sur les 12345 d’activité ».
+**Exemple d&#39;invite :** « Obtenir des détails sur l&#39;activité 12345. »
 
 +++
 
@@ -136,7 +135,7 @@ Crée un test A/B avec la configuration spécifiée comprenant les expériences,
 | Paramètre | Type | Requis | Description |
 |---|---|---|---|
 | `name` | string | Oui | Nom de l’activité |
-| `state` | string | Non | État initial : `approved`, `deactivated` ou `saved` (valeur par défaut : `saved`) |
+| `state` | string | Non | État initial : `approved`, `deactivated` ou `saved` (par défaut : `saved`) |
 | `priority` | Entier | Non | Priorité des activités (0-999, valeur par défaut : 0) |
 | `starts_at` | string | Non | Date de début (ISO 8601) |
 | `ends_at` | string | Non | Date de fin de l&#39;activité (ISO 8601) |
@@ -146,7 +145,7 @@ Crée un test A/B avec la configuration spécifiée comprenant les expériences,
 | `audiences` | tableau | Non | Configurations de l’audience cible |
 | `workspace_id` | string | Non | Identifiant Workspace de l’activité |
 
-**Renvoie :** objet d’activité créé avec l’ID qui lui est affecté.
+**Renvoie :** L&#39;objet d&#39;activité créé avec son ID affecté.
 
 **Exemple d’invite :** « Créez un test A/B appelé « Test du héros de la page d’accueil » avec deux expériences testant différentes images principales sur la mbox du héros de la page d’accueil. »
 
@@ -163,7 +162,7 @@ Crée une activité XT qui diffuse différentes expériences à différentes aud
 | Paramètre | Type | Requis | Description |
 |---|---|---|---|
 | `name` | string | Oui | Nom de l’activité |
-| `state` | string | Non | État initial : `approved`, `deactivated` ou `saved` (valeur par défaut : `saved`) |
+| `state` | string | Non | État initial : `approved`, `deactivated` ou `saved` (par défaut : `saved`) |
 | `priority` | Entier | Non | Priorité des activités (0-999, valeur par défaut : 0) |
 | `starts_at` | string | Non | Date de début (ISO 8601) |
 | `ends_at` | string | Non | Date de fin de l&#39;activité (ISO 8601) |
@@ -172,7 +171,7 @@ Crée une activité XT qui diffuse différentes expériences à différentes aud
 | `goals` | objet | Non | Mesures d’objectif Principal et secondaire |
 | `workspace_id` | string | Non | Identifiant Workspace de l’activité |
 
-**Renvoie :** objet d’activité créé avec l’ID qui lui est affecté.
+**Renvoie :** L&#39;objet d&#39;activité créé avec son ID affecté.
 
 **Exemple d’invite :** « Créez une activité de ciblage d’expérience appelée « Geo Personalization » qui présente un contenu différent aux visiteurs de différentes régions. »
 
@@ -184,16 +183,16 @@ Crée une activité XT qui diffuse différentes expériences à différentes aud
 
 Mettez à jour un test A/B, un ciblage d’expérience ou une activité Automated Personalization existants.
 
-Utilise un modèle de lecture-modification-écriture : récupère l’état actuel, fusionne vos modifications, valide et envoie la mise à jour. Prend en charge les activités de test A/B, de ciblage d’expérience et d’Automated Personalization. Les activités d’affectation automatique, de test multivarié et de recommandations sont en lecture seule. Les paramètres `goal`, `audience_ids` et `additional_metrics` structurés sont pris en charge uniquement pour les tests A/B et le ciblage d’expérience ; les activités Automated Personalization acceptent les mises à jour de fusion de champs simples.
+Utilise un modèle de lecture-modification-écriture : récupère l’état actuel, fusionne vos modifications, valide et envoie la mise à jour. Prend en charge les activités de test A/B, de ciblage d’expérience et d’Automated Personalization. Les activités d’affectation automatique, de test multivarié et de recommandations sont en lecture seule. Les paramètres structurés `goal`, `audience_ids` et `additional_metrics` sont pris en charge uniquement pour le test A/B et le ciblage d’expérience ; les activités Automated Personalization acceptent les mises à jour de fusion de champs simples.
 
 | Paramètre | Type | Requis | Description |
 |---|---|---|---|
 | `activity_id` | Entier | Oui | Identifiant unique de l’activité à mettre à jour |
 | `activity` | objet | Oui | Champs à mettre à jour (nom, priorité, expériences, emplacements, objectifs, etc.) |
 
-**Renvoie :** objet Activity mis à jour.
+**Renvoie :** L’objet d’activité mis à jour.
 
-**Exemple d’invite :** « Mettez à jour les 12345 d’activité pour modifier l’affectation du trafic sur 70/30. »
+**Exemple d’invite :** « Mettez à jour l’activité 12345 pour modifier l’affectation du trafic sur 70/30. »
 
 +++
 
@@ -211,9 +210,9 @@ Met à jour le planning d’une activité sans modifier les autres paramètres.
 | `starts_at` | string | Non | Nouvelle date de début (ISO 8601) |
 | `ends_at` | string | Non | Nouvelle date de fin (ISO 8601) |
 
-**Renvoie :** confirmation de la mise à jour du planning.
+**Renvoie :** Confirmation de la mise à jour du planning.
 
-**Exemple d’invite :** « Mettez à jour le planning des 12345 d’activité A/B à exécuter du 1er au 31 mai. »
+**Exemple d&#39;invite :** « Mettez à jour le planning de l&#39;activité A/B 12345 pour qu&#39;elle s&#39;exécute du 1er au 31 mai. »
 
 +++
 
@@ -230,7 +229,7 @@ Modifier le statut de l’activité (activer, désactiver ou mettre en pause).
 
 **Renvoie :** l’état d’activité mis à jour.
 
-**Exemple d’invite :** « Activer le 12345 d’activité » ou « Suspendre le test du héros de la page d’accueil ».
+**Exemple d’invite :** « Activer l’activité 12345 » ou « Suspendre le test du héros de la page d’accueil ».
 
 +++
 
@@ -247,9 +246,9 @@ Met à jour uniquement le nom sans modifier la configuration complète.
 | `activity_id` | Entier | Oui | Identifiant unique de l’activité |
 | `name` | string | Oui | Nom de la nouvelle activité |
 
-**Renvoie :** objet Activity mis à jour.
+**Renvoie :** L’objet d’activité mis à jour.
 
-**Exemple d’invite :** « Renommez le 12345 d’activité en « Test du héros de la campagne d’été ».
+**Exemple d’invite :** « Renommez l’activité 12345 en « Test du héros Summer Campaign ». »
 
 +++
 
@@ -266,9 +265,9 @@ Les activités à priorité élevée sont prioritaires lorsque plusieurs activit
 | `activity_id` | Entier | Oui | Identifiant unique de l’activité |
 | `priority` | Entier | Oui | Nouvelle valeur de priorité (0-999 ; plus élevée = priorité plus élevée) |
 
-**Renvoie :** objet Activity mis à jour.
+**Renvoie :** L’objet d’activité mis à jour.
 
-**Exemple d’invite :** « Définissez la priorité du 12345 d’activité sur 100. »
+**Exemple d&#39;invite :** « Définissez la priorité de l&#39;activité 12345 sur 100. »
 
 +++
 
@@ -291,9 +290,9 @@ Gère toute la coordination structurelle, y compris la création d’options, le
 | `audience_id` | Entier | Non | Identifiant de l’audience pour la variante (activités XT) |
 | `modifications` | tableau | Non | (VEC) Liste des modifications basées sur le sélecteur CSS |
 
-**Renvoie :** objet Activity mis à jour.
+**Renvoie :** L’objet d’activité mis à jour.
 
-**Exemple d’invite :** « Ajoutez une nouvelle variante appelée « Thème des vacances » aux 12345 d’activité A/B à l’aide du 67890 d’offre. »
+**Exemple d’invite :** « Ajoutez une nouvelle variante appelée « Thème des vacances » aux 12345 d’activité A/B à l’aide du 67890 d’offres. »
 
 +++
 
@@ -311,9 +310,9 @@ Les pourcentages doivent totaliser exactement 100.
 | `activity_type` | string | Oui | Type d’activité : `ab` ou `abt` (XT non pris en charge - ciblé sur l’audience) |
 | `splits` | objet | Oui | Nom de l’expérience de mappage du dictionnaire au pourcentage. Doit inclure toutes les expériences et une somme de 100 |
 
-**Renvoie :** objet Activity mis à jour.
+**Renvoie :** L’objet d’activité mis à jour.
 
-**Exemple d’invite :** « Remplacez la répartition du trafic pour l’activité 12345 par 70 % Contrôle et 30 % Variante A ».
+**Exemple d’invite :** « Modifiez la répartition du trafic pour l’activité 12345 en 70 % de contrôle et 30 % de variante A. »
 
 +++
 
@@ -323,7 +322,7 @@ Les pourcentages doivent totaliser exactement 100.
 
 Modifiez l’offre pour une variante spécifique.
 
-Fonctionne pour les activités basées sur des formulaires (à l’aide de `offer_id`) et les activités du compositeur d’expérience visuelle (à l’aide de `modifications`).
+Fonctionne pour les activités basées sur des formulaires (avec `offer_id`) et les activités du compositeur d’expérience visuelle (avec `modifications`).
 
 | Paramètre | Type | Requis | Description |
 |---|---|---|---|
@@ -334,9 +333,9 @@ Fonctionne pour les activités basées sur des formulaires (à l’aide de `offe
 | `offer_content` | string | Non | (Basé sur des formulaires) Contenu HTML pour une nouvelle offre en ligne |
 | `modifications` | tableau | Non | (VEC) Nouvelle liste de modifications basées sur le sélecteur CSS |
 
-**Renvoie :** objet Activity mis à jour.
+**Renvoie :** L’objet d’activité mis à jour.
 
-**Exemple d’invite :** « Mettez à jour l’expérience « Variante A » dans le 12345 d’activité pour utiliser les 99999 d’offre. »
+**Exemple d’invite :** « Mettez à jour l’expérience « Variante A » dans l’activité 12345 pour utiliser l’offre 99999. »
 
 +++
 
@@ -354,9 +353,9 @@ Supprime l’expérience, nettoie les options orphelines et rééquilibre unifor
 | `activity_type` | string | Oui | Type d’activité : `ab`, `xt` ou `abt` |
 | `variant_name` | string | Oui | Nom de l’expérience/variante à supprimer |
 
-**Renvoie :** objet Activity mis à jour.
+**Renvoie :** L’objet d’activité mis à jour.
 
-**Exemple d’invite :** « Supprimez l’expérience « Variante de test » du 12345 d’activité A/B. »
+**Exemple d’invite :** « Supprimez l’expérience « Variante de test » de l’activité A/B 12345. »
 
 +++
 
@@ -366,7 +365,7 @@ Supprime l’expérience, nettoie les options orphelines et rééquilibre unifor
 
 **Outil :** `list_target_offers`
 
-Répertoriez toutes les offres de votre client [!DNL Target].
+Répertorier toutes les offres de votre client [!DNL Target].
 
 Récupère une liste paginée d’offres de contenu avec un filtrage facultatif.
 
@@ -374,7 +373,7 @@ Récupère une liste paginée d’offres de contenu avec un filtrage facultatif.
 |---|---|---|---|
 | `limit` | Entier | Non | Nombre maximum d&#39;offres à retourner |
 | `offset` | Entier | Non | Nombre d’offres à ignorer pour la pagination |
-| `type` | string | Non | Filtrez par type d’offre : `content` (HTML), `json` ou `redirect` |
+| `type` | string | Non | Filtrer par type d’offre : `content` (HTML), `json` ou `redirect` |
 | `name` | string | Non | Filtrer par nom d&#39;offre (correspondance partielle) |
 
 **Renvoie :** objet JSON avec `offers` (liste d’objets comprenant `id`, `name`, `type`, `content`, `modifiedAt`) et `total`.
@@ -393,9 +392,9 @@ Obtenez des informations détaillées sur une offre spécifique.
 |---|---|---|---|
 | `offer_id` | Entier | Oui | Identifiant unique de l’offre |
 
-**Renvoie :** détails complets de l’offre, y compris `id`, `name`, `type`, `content`, `workspace` et `modifiedAt`.
+**Renvoie :** les détails complets de l’offre, y compris `id`, `name`, `type`, `content`, `workspace` et `modifiedAt`.
 
-**Exemple d’invite :** « Obtenir les détails de l’67890 de l’offre ».
+**Exemple d&#39;invite :** « Obtenir les détails de l&#39;offre 67890. »
 
 +++
 
@@ -411,7 +410,7 @@ Créez une offre de contenu HTML.
 | `content` | string | Oui | HTML ou contenu texte de l’offre |
 | `workspace_id` | string | Non | Identifiant Workspace de l’offre |
 
-**Renvoie :** l’offre créée avec son identifiant attribué.
+**Renvoie :** l’offre créée avec son ID affecté.
 
 **Exemple d’invite :** « Créez une offre HTML appelée « Bannière de vente d’été » avec une bannière promotionnelle. »
 
@@ -429,7 +428,7 @@ Créez une offre JSON pour diffuser des données structurées.
 | `content` | objet | Oui | Contenu JSON de l’offre |
 | `workspace_id` | string | Non | Identifiant Workspace de l’offre |
 
-**Renvoie :** l’offre créée avec son identifiant attribué.
+**Renvoie :** l’offre créée avec son ID affecté.
 
 **Exemple d’invite :** « Créez une offre JSON appelée « Configuration des indicateurs de fonctionnalité » avec les paramètres de basculement de fonctionnalité. »
 
@@ -447,9 +446,9 @@ Mettez à jour une offre existante.
 | `name` | string | Non | Nom d’offre mis à jour |
 | `content` | chaîne ou objet | Non | Contenu de l’offre mis à jour |
 
-**Renvoie :** objet d’offre mis à jour.
+**Renvoie :** Objet Offer mis à jour.
 
-**Exemple d’invite :** « Mettre à jour le 67890 d’offre avec du nouveau contenu promotionnel ».
+**Exemple d’invite :** « Mettez à jour l’offre 67890 avec le nouveau contenu promotionnel. »
 
 +++
 
@@ -484,9 +483,9 @@ Récupère la configuration complète d’une audience spécifique, y compris se
 |---|---|---|---|
 | `audience_id` | Entier | Oui | Identifiant unique de l’audience |
 
-**Renvoie :** détails complets de l’audience, y compris les `id`, `name`, `description`, `origin`, règles de ciblage et le nombre d’activités associées.
+**Renvoie :** les détails complets de l’audience, y compris `id`, `name`, `description`, `origin`, les règles de ciblage et le nombre d’activités associées.
 
-**Exemple d’invite :** « Obtenez des détails sur les 12345 d’audience et affichez-moi leurs règles de ciblage. »
+**Exemple d’invite :** « Obtenez des détails sur l’audience 12345 et affichez-moi ses règles de ciblage. »
 
 +++
 
@@ -503,7 +502,7 @@ Créez une audience avec des règles de ciblage.
 | `targetRule` | objet | Non | Règles de ciblage (zone géographique, navigateur, attributs personnalisés, etc.) |
 | `workspace_id` | string | Non | Identifiant Workspace de l’audience |
 
-**Renvoie :** audience créée avec son identifiant attribué.
+**Renvoie :** l’audience créée avec son ID affecté.
 
 **Exemple d’invite :** « Créez une audience appelée « Visiteurs mobiles de Californie » ciblant les utilisateurs mobiles en Californie. »
 
@@ -515,7 +514,7 @@ Créez une audience avec des règles de ciblage.
 
 **Outil :** `list_target_mboxes`
 
-Répertoriez toutes les mbox de votre client [!DNL Target].
+Répertorier toutes les mbox de votre client [!DNL Target].
 
 | Paramètre | Type | Requis | Description |
 |---|---|---|---|
@@ -526,7 +525,7 @@ Répertoriez toutes les mbox de votre client [!DNL Target].
 
 **Renvoie :** objet JSON avec `mboxes` (liste d’objets comprenant `name`, `status`, `lastRequestTime`) et `total`.
 
-**Exemple d’invite :** « Répertorier toutes les mbox contenant « homepage ». »
+**Exemple d’invite :** « Répertoriez toutes les mbox contenant « homepage ». »
 
 +++
 
@@ -540,9 +539,9 @@ Obtenez des informations détaillées sur une mbox spécifique.
 |---|---|---|---|
 | `mbox_name` | string | Oui | Nom de la mbox |
 
-**Renvoie :** les détails de la mbox, notamment la `name`, la `status` et la liste des activités utilisant la mbox.
+**Renvoie :** les détails de la mbox, y compris `name`, `status` et la liste des activités utilisant la mbox.
 
-**Exemple d’invite :** « Obtention des détails sur la mbox « homepage-hero ». »
+**Exemple d’invite :** « Obtenez des détails sur la mbox &#39;homepage-hero&#39;. »
 
 +++
 
@@ -566,13 +565,13 @@ Aucun paramètre requis.
 
 **Outil :** `list_target_properties`
 
-Répertoriez toutes les propriétés de votre client [!DNL Target].
+Répertorier toutes les propriétés de votre client [!DNL Target].
 
 Les propriétés organisent des activités et contrôlent l’accès.
 
 Aucun paramètre requis.
 
-**Renvoie :** liste des objets de propriété, y compris `id`, `name`, `description` et `channel`.
+**Renvoie :** liste des objets de propriété comprenant `id`, `name`, `description` et `channel`.
 
 **Exemple d’invite :** « Répertorier toutes les propriétés Target ».
 
@@ -593,9 +592,9 @@ Récupère les taux de conversion, l’effet élévateur et les niveaux de confi
 | `activity_id` | Entier | Oui | Identifiant unique de l’activité |
 | `report_interval` | string | Non | Période du rapport (par exemple, `last7days`, `last30days` ou une période personnalisée) |
 
-**Retours :** mesures au niveau de l’expérience (visiteurs, conversions, taux de conversion), calculs de l’effet élévateur, niveaux de confiance statistiques et mesures de recettes (si elles sont configurées).
+**Renvoie :** les mesures au niveau de l’expérience (visiteurs, conversions, taux de conversion), les calculs de l’effet élévateur, les niveaux de confiance statistiques et les mesures de chiffre d’affaires (si elles sont configurées).
 
-**Exemple d’invite :** « Affichez-moi le rapport de performances des 12345 d’activité au cours des 30 derniers jours ».
+**Exemple d&#39;invite :** « Affichez-moi le rapport de performances des 12345 d&#39;activité au cours des 30 derniers jours. »
 
 +++
 
@@ -612,9 +611,9 @@ Prend en charge les activités de test A/B, de ciblage d’expérience, d’Auto
 | `activity_id` | Entier | Oui | Identifiant unique de l’activité |
 | `report_interval` | string | Non | Période du rapport |
 
-**Retours : nombre de commandes** chiffre d’affaires et valeur de commande moyenne par expérience.
+**Renvoie :** nombre de commandes, chiffre d’affaires et valeur de commande moyenne par expérience.
 
-**Exemple d’invite :** « Obtenir l’état des commandes pour les 12345 d’activité ».
+**Exemple d&#39;invite :** « Obtenir le rapport des commandes pour l&#39;activité 12345. »
 
 +++
 
@@ -631,7 +630,7 @@ Utile lorsque vous connaissez le nom de l’activité, mais pas son identifiant.
 | `activity_name` | string | Oui | Nom de l’activité à rechercher |
 | `report_interval` | string | Non | Période du rapport |
 
-**Retours :** détails de l’activité et mesures de performances.
+**Renvoie :** les détails de l’activité et les mesures de performances.
 
 **Exemple d’invite :** « Obtenez le rapport de performances de mon activité « Test du héros de la page d’accueil ». »
 
@@ -641,16 +640,16 @@ Utile lorsque vous connaissez le nom de l’activité, mais pas son identifiant.
 
 **Outil :** `get_a4t_report`
 
-Récupérer un rapport Analytics for Target (A4T) pour une activité [!DNL Target].
+Récupérez un rapport Analytics for Target (A4T) pour une activité [!DNL Target].
 
-Valide la configuration A4T de l’activité, puis exécute des requêtes GraphQL sur [!DNL Adobe Analytics] pour récupérer des mesures côté Analytics. Disponible uniquement pour les activités pour lesquelles les rapports A4T sont configurés.
+Valide la configuration A4T de l’activité, puis exécute des requêtes GraphQL sur [!DNL Adobe Analytics] pour récupérer les mesures côté Analytics. Disponible uniquement pour les activités pour lesquelles les rapports A4T sont configurés.
 
 | Paramètre | Type | Requis | Description |
 |---|---|---|---|
-| `activity_id` | Entier | Oui | Identifiant unique de l’activité [!DNL Target] |
+| `activity_id` | Entier | Oui | Identifiant unique de l&#39;activité [!DNL Target] |
 | `report_interval` | string | Non | Période du rapport (par exemple, `last7days`, `last30days` ou une période personnalisée) |
 
-**Retours :** mesures côté Analytics pour l’activité, y compris le nombre de visiteurs, les conversions, le chiffre d’affaires et l’effet élévateur par expérience, provenant directement de l’[!DNL Adobe Analytics].
+**Retours :** mesures côté Analytics pour l’activité, y compris le nombre de visiteurs, les conversions, le chiffre d’affaires et l’effet élévateur par expérience, provenant directement de [!DNL Adobe Analytics].
 
 **Exemple d’invite :** « Extrayez le rapport A4T pour mon test d’optimisation du passage en caisse et résumez les données de conversion côté Analytics. »
 
@@ -668,13 +667,13 @@ Crée des liens d’aperçu cliquables qui forcent l’affichage d’expérience
 
 | Paramètre | Type | Requis | Description |
 |---|---|---|---|
-| `activity_id` | Entier | Oui | ID d’activité [!DNL Target] à prévisualiser |
+| `activity_id` | Entier | Oui | L&#39;identifiant d&#39;activité [!DNL Target] à prévisualiser |
 | `experience_index` | Entier | Non | Index d’expérience basé sur 0. Si cet attribut est omis, renvoie des URL pour toutes les expériences |
 | `url` | string | Non | URL de la page pour l’aperçu. Requis pour les activités basées sur des formulaires. Pour les activités du compositeur d’expérience visuelle, remplace l’emplacement créé, le cas échéant. |
 
 **Renvoie :** les informations d’activité (nom, type, état), les URL d’aperçu pour chaque expérience, ainsi que les noms et index d’expérience.
 
-**Exemple d’invite :** « Générer des URL d’aperçu pour les 12345 d’activité afin que je puisse tester chaque expérience dans mon navigateur ».
+**Exemple d’invite :** « Générez des URL d’aperçu pour l’activité 12345 afin que je puisse tester chaque expérience dans mon navigateur. »
 
 +++
 
@@ -707,7 +706,7 @@ Créez un jeton de réponse personnalisé pour collecter des données supplémen
 | `token_name` | string | Oui | Nom du jeton de réponse |
 | `token_type` | string | Oui | Type de jeton : `SCRIPT`, `ACTIVITY`, `MBOX`, `GEO` ou `CRS` |
 
-**Renvoie :** objet jeton de réponse créé.
+**Renvoie :** Objet jeton de réponse créé.
 
 **Exemple d’invite :** « Créez un jeton de réponse personnalisé appelé « campaign_id » de type ACTIVITY. »
 
@@ -730,9 +729,9 @@ Récupère les modifications apportées aux ressources [!DNL Target] avec le fil
 | `limit` | Entier | Non | Nombre maximal de révisions à renvoyer |
 | `offset` | Entier | Non | Nombre de révisions à ignorer pour la pagination |
 
-**Renvoie :** historique des révisions avec horodatages, utilisateurs et descriptions des modifications.
+**Renvoie :** l’historique des révisions avec les horodatages, les utilisateurs et les descriptions des modifications.
 
-**Exemple d’invite :** « Afficher le journal d’audit pour les modifications d’activité ».
+**Exemple d&#39;invite :** « Affichez-moi le journal d&#39;audit des modifications d&#39;activité ».
 
 +++
 
@@ -749,7 +748,7 @@ Récupère toutes les révisions d’une entité spécifique par ID.
 
 **Renvoie :** tableau JSON de toutes les révisions pour l’entité spécifiée.
 
-**Exemple d’invite :** « Afficher toutes les modifications apportées aux 12345 d’activité ».
+**Exemple d&#39;invite :** « Affichez-moi toutes les modifications apportées à l&#39;activité 12345. »
 
 +++
 
@@ -773,7 +772,7 @@ Aucun paramètre requis.
 
 >[!NOTE]
 >
->* Les outils de recommandations nécessitent un client compatible avec Recommendations avec **&#x200B;**. Sur les comptes non Premium, ces outils ne sont pas affichés dans la liste d’outils du client et l’API sous-jacente renvoie une erreur 403.
+>* Les outils de recommandations nécessitent un client compatible avec Recommendations avec **Target Premium**. Sur les comptes non Premium, ces outils ne sont pas affichés dans la liste d’outils du client et l’API sous-jacente renvoie une erreur 403.
 >* Ces outils prennent en charge les opérations de liste, d’obtention, de création et de mise à jour pour les critères, collections, conceptions, promotions et exclusions. Les opérations de suppression ne sont pas exposées via le serveur MCP.
 
 +++Critères
@@ -790,16 +789,16 @@ Les critères sont des règles qui déterminent quels éléments recommander, en
 | `name` | string | Oui (créer) | Nom unique du critère |
 | `criteriaTitle` | string | Non | Afficher le titre utilisé dans la conception via `$criteria.title` |
 | `description` | string | Non | Description des critères |
-| `key` | string | Oui (créer/mettre à jour, la plupart des types) | Clé de recommandation (par exemple, `CURRENT`, `LAST_VIEWED`, `LAST_PURCHASED`, `MOST_VIEWED`, `PROFILE_ATTRIBUTE`) |
-| `type` | string | Oui (créer/mettre à jour, la plupart des types) | Logique de recommandation (par exemple, `VIEWED_BOUGHT`, `BOUGHT_CF`, `VIEWED_CF`, `SITE_AFFINITY`, `SIMILARITY`) |
+| `key` | string | Oui (créer/mettre à jour, la plupart des types) | Clé de recommandation (par exemple `CURRENT`, `LAST_VIEWED`, `LAST_PURCHASED`, `MOST_VIEWED`, `PROFILE_ATTRIBUTE`) |
+| `type` | string | Oui (créer/mettre à jour, la plupart des types) | Logique de recommandation (par exemple `VIEWED_BOUGHT`, `BOUGHT_CF`, `VIEWED_CF`, `SITE_AFFINITY`, `SIMILARITY`) |
 | `configuration` | objet | Oui (créer/mettre à jour) | Règles d’inclusion, pondération des attributs, filtre de prix et autres paramètres spécifiques à la famille |
 | `daysCount` | string | Variable | Période historique prise en compte (par exemple, `ONE_DAY` à `TWO_MONTHS`) |
 
-`list_target_criteria` et `get_target_criteria` renvoient des métadonnées minimales inter-familles (`id`, `name`, `criteriaTitle`, `criteriaGroup`). Utilisez `list_target_criteria_by_type` / `get_target_criteria_by_type` (ou `create_target_criteria` / `update_target_criteria`) avec un `criteria_type` pour travailler avec la configuration complète spécifique au type. Les exigences des champs diffèrent selon la famille. Consultez la [!DNL Adobe] [Référence de l’API Recommendations](https://developer.adobe.com/target/administer/recommendations-api/){target="_blank"} pour obtenir le schéma complet par type.
+`list_target_criteria` et `get_target_criteria` renvoient des métadonnées minimales inter-familles (`id`, `name`, `criteriaTitle`, `criteriaGroup`). Utilisez `list_target_criteria_by_type` / `get_target_criteria_by_type` (ou `create_target_criteria` / `update_target_criteria`) avec un `criteria_type` pour travailler avec la configuration complète spécifique au type. Les exigences de champ diffèrent selon la famille. Consultez la [!DNL Adobe] [Référence de l’API Recommendations](https://developer.adobe.com/target/administer/recommendations-api/){target="_blank"} pour obtenir le schéma complet par type.
 
-**Renvoie :** objet criteria ou liste paginée avec `offset`, `limit`, `total` et `list`.
+**Renvoie :** l’objet criteria ou une liste paginée avec `offset`, `limit`, `total` et `list`.
 
-**Exemple d’invite :** « Répertoriez tous les critères de recommandations configurés dans ce compte et résumez les types d’algorithmes utilisés ».
+**Exemple d’invite :** « Répertoriez tous les critères de recommandations configurés dans ce compte et résumez les types d’algorithmes utilisés. »
 
 +++
 
@@ -817,7 +816,7 @@ Les collections regroupent les entités de catalogue en fonction de règles corr
 | `description` | string | Non | Description de la collection (1000 caractères max.) |
 | `rules` | tableau | Oui | 1-1 000 règles (`attribute` + opérateur/opérande) qui déterminent l’appartenance au catalogue |
 
-**Renvoie :** objet de collection, y compris les métadonnées `id`, `name`, `description`, `rules` et modifiées en dernier.
+**Renvoie :** l’objet de collection, y compris `id`, `name`, `description`, `rules` et les métadonnées modifiées en dernier.
 
 **Exemple d’invite :** « De quelles collections dispose-t-on et sur quels attributs de catalogue filtrez-vous ? »
 
@@ -838,7 +837,7 @@ Les conceptions sont des modèles Velocity ou HTML qui contrôlent le rendu des 
 | `script` | string | Oui | Modèle Velocity référençant au moins un objet entité (65 000 caractères max.) |
 | `type` | string | Non | Type de contenu du script : `HTML`, `JSON` ou `OTHER` (par défaut) |
 
-**Renvoie :** objet de conception, y compris `id`, `name`, `script` et `type`.
+**Renvoie :** l’objet de conception, y compris `id`, `name`, `script` et `type`.
 
 **Exemple d’invite :** « Quelles conceptions et collections ai-je configurées pour Recommendations ? »
 
@@ -860,10 +859,10 @@ Les promotions forcent des entités spécifiques à entrer dans les résultats d
 | `attribute` | string | Non | Nom de l’attribut de profil, applicable lorsque `key` est `PROFILE_ATTRIBUTE` |
 | `schedule` | objet | Non | Fenêtre temporelle de début/fin pendant laquelle la promotion s&#39;applique |
 | `order` | objet | Non | Paramétrage de l&#39;ordonnancement des entités promues |
-| `configuration` | objet | Non | Référence de collection pour les éléments convertis (utilisée lorsque `rules` est vide) |
+| `configuration` | objet | Non | Référence de collection pour les éléments promus (utilisée lorsque `rules` est vide) |
 | `rules` | tableau | Non | Règles d&#39;inclusion identifiant les entités à promouvoir |
 
-**Renvoie :** objet promotion.
+**Renvoie :** L’objet de promotion.
 
 **Exemple d’invite :** « Créez une promotion externe qui comporte la collection &#39;Backpacking Tents&#39; jusqu’à la fin du mois d’août. »
 
@@ -880,9 +879,9 @@ Les exclusions suppriment les entités correspondantes des résultats de la reco
 | `exclusion_id` | Entier | Pour get/update | Identifiant unique de l’exclusion |
 | `name` | string | Oui | Nom unique de l’exclusion (250 caractères max.) |
 | `description` | string | Non | Description de l&#39;exclusion (1000 caractères max.) |
-| `rule` | objet | Non | Une règle unique (`attribute` + opérateur/opérande) identifiant les entités à exclure |
+| `rule` | objet | Non | Une seule règle (`attribute` + opérateur/opérande) identifiant les entités à exclure |
 
-**Renvoie :** objet d’exclusion.
+**Renvoie :** L’objet d’exclusion.
 
 **Exemple d’invite :** « Des exclusions à l’échelle du compte sont-elles actuellement configurées et sur quoi filtrent-elles ? »
 
@@ -890,7 +889,7 @@ Les exclusions suppriment les entités correspondantes des résultats de la reco
 
 +++Catalogue
 
-**Outils:** `get_target_entity`, `search_target_catalog`
+**Outils :** `get_target_entity`, `search_target_catalog`
 
 Outils en lecture seule pour inspecter le catalogue de produits/contenu de Recommendations. Il n’existe aucun outil de création, de mise à jour ou de suppression pour les entités de catalogue via le serveur MCP.
 
@@ -898,11 +897,11 @@ Outils en lecture seule pour inspecter le catalogue de produits/contenu de Recom
 |---|---|---|---|
 | `catalog_entity_id` | string | Oui (get) | Identifiant de l’entité de catalogue (par exemple, SKU) |
 | `environment_id` | string | Non | Environnement dans lequel rechercher l’entité |
-| `query` | objet | Oui (recherche) | Un bloc `meta` (nécessite `environmentId`, `displayFields` facultative) plus un bloc `query` (`simple` ou `compound`) ; les requêtes simples utilisent `queryFields`, un `operator` (`eq`, `lt`, `gt`, `le`, `ge`) et a `contains` `matchValue` |
+| `query` | objet | Oui (recherche) | Un bloc `meta` (nécessite `environmentId`, facultatif `displayFields`) plus un bloc `query` (`simple` ou `compound`) ; les requêtes simples utilisent `queryFields`, un `operator` (`eq`, `lt`, `gt`, `le`, `ge`, `contains`) et un `matchValue` |
 
 **Renvoie :** `get_target_entity` renvoie les attributs de catalogue de l’entité. `search_target_catalog` renvoie des correspondances dans un tableau `entities`. Les noms de champ dans `query` doivent être des attributs de catalogue réels configurés pour le client.
 
-**Exemple d’invite :** « Recherchez dans le catalogue des produits dont l’inventaire est inférieur à 1 000. »
+**Exemple d&#39;invite :** « Recherchez dans le catalogue des produits dont l&#39;inventaire est inférieur à 1 000 ».
 
 +++
 
@@ -927,4 +926,6 @@ Outils en lecture seule pour inspecter le catalogue de produits/contenu de Recom
 ## Ressources connexes {#tools-related}
 
 * [Utiliser les clients MCP](target-mcp.md)
-* [Référence de l’API [!DNL Adobe Target] Admin](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+* [Référence de l’API d’administration [!DNL Adobe Target]](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-tools-reference.md}}
