@@ -4,6 +4,7 @@ description: Informations concernant la résolution des problèmes liés à la g
 title: Comment résoudre les problèmes liés à la gestion des utilisateurs ?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 4848b811-04f8-4857-8309-f5d3f9086197
 TQID: 'https://experienceleague.adobe.com/EnqgqdxG6QiRrLCzhgq2oErL-PNsHBcXRfMbp094cxI'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 085b75c108111c88655413dfa343979e1e1483ff
 workflow-type: tm+mt
 source-wordcount: '84'
 ht-degree: 64%
@@ -34,3 +35,4 @@ Informations concernant la résolution des problèmes liés à la gestion des ut
 ## J’ai invité une personne à rejoindre Target, mais son nom n’apparaît pas dans la liste des utilisateurs (Administration > Utilisateurs). {#section_13A1A9697BA44537BA569C81CF136160}
 
 Le nouvel utilisateur apparaîtra sur la page [!UICONTROL Utilisateurs] uniquement lorsqu’il se sera connecté à l’aide de son compte Adobe Experience Cloud et aura accédé à [!DNL Target Standard/Premium].
+

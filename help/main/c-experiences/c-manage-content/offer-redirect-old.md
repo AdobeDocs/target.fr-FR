@@ -1,8 +1,10 @@
 ---
 keywords: offre de redirection;créer une offre de redirection;ajouter une offre html;transférer tous les paramètres d’URL dans une offre de redirection;transférer mboxSessionId dans une offre de redirection (disponible uniquement lorsque la redirection est effectuée vers un domaine différent)
-description: Découvrez comment créer des offres de redirection dans Adobe [!DNL Target] de provoquer la redirection d’un navigateur vers une nouvelle page.
+description: Découvrez comment créer des offres de redirection dans Adobe [!DNL Target] pour qu’un navigateur redirige vers une nouvelle page.
 title: Comment Créer Des Offres De Redirection ?
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: b7b960cb-5057-455b-8fab-86dd37343a04
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1212'
 ht-degree: 44%
@@ -26,7 +28,7 @@ Vous pouvez avoir deux pages complètement différentes à tester au lieu de mod
 
 >[!NOTE]
 >
-> * Les offres de redirection peuvent être créées sur la page [!UICONTROL Offres] > [!UICONTROL Offres de code] ou dans le compositeur d’expérience basé sur [Forms](/help/main/c-experiences/form-experience-composer.md). Vous ne pouvez pas créer ni appliquer d’offres de redirection dans le Compositeur d’expérience visuelle (VEC). Le contenu sera injecté dans les emplacements de requête [!DNL Target]. Il est donc peu probable qu’ils soient appropriés pour une requête de [!DNL Target] globale.
+> * Les offres de redirection peuvent être créées sur la page [!UICONTROL Offres] > [!UICONTROL Offres de code] ou dans le [Compositeur d’expérience basé sur Forms](/help/main/c-experiences/form-experience-composer.md). Vous ne pouvez pas créer ni appliquer d’offres de redirection dans le Compositeur d’expérience visuelle (VEC). Le contenu sera injecté dans les [!DNL Target] emplacements de requête. Ils ne sont donc probablement pas appropriés pour une requête [!DNL Target] globale.
 >
 >* Vous ne pouvez pas utiliser d’offres de redirection dans les mbox ajax (`mboxUpdate`).
 >
@@ -46,9 +48,9 @@ L’offre de redirection exécute un code JavaScript pour rediriger le navigateu
 
    ![Onglet Offres de code](/help/main/c-experiences/c-manage-content/assets/offers-code-offers.png)
 
-1. Cliquez sur **[!UICONTROL Créer]** > **[!UICONTROL Rediriger l’offre]**.
+1. Cliquez Sur **[!UICONTROL Créer]** > **[!UICONTROL Offre De Redirection]**.
 
-   ![&#x200B; Boîte de dialogue Créer une offre de redirection &#x200B;](/help/main/c-experiences/c-manage-content/assets/create-redirect-offer.png)
+   ![Boîte de dialogue Créer une offre de redirection](/help/main/c-experiences/c-manage-content/assets/create-redirect-offer.png)
 
 1. Attribuez un nom explicite à l’offre.
 
@@ -62,11 +64,11 @@ L’offre de redirection exécute un code JavaScript pour rediriger le navigateu
 
 1. Sélectionnez les options pour personnaliser votre offre de redirection :
 
-   * **Inclure tous les paramètres d’URL :** faites glisser le bouton pour activer cette option si vous souhaitez que tous les paramètres d’URL présents sur la page précédente soient propagés à la page redirigée.
+   * **Inclure tous les paramètres d’URL :** Faites glisser le bouton pour activer cette option si vous souhaitez que tous les paramètres d’URL présents sur la page précédente soient propagés à la page redirigée.
 
-     Par exemple : vous souhaitez rediriger directement les visiteurs d’une page destinée aux hommes vers une page de catégorie de chemises pour homme. Vous voulez également que les paramètres dynamiques de l’URL soient transmis, car c’est de cette façon que vous déterminez comment les utilisateurs ont eu accès à votre site : par courrier électronique, bannière publicitaire, publicité de recherche ou de manière organique. En activant cette option, votre offre de redirection sur la page `https://www.mycompany.com/mens.html?emailId=123` sera automatiquement `https://www.mycompany.com/mensShirts.html?emailId=123` lorsque tout ce que vous avez saisi dans la zone URL aura été `https://www.mycompany.com/mensShirts.html`.
+     Par exemple : vous souhaitez rediriger directement les visiteurs d’une page destinée aux hommes vers une page de catégorie de chemises pour homme. Vous voulez également que les paramètres dynamiques de l’URL soient transmis, car c’est de cette façon que vous déterminez comment les utilisateurs ont eu accès à votre site : par courrier électronique, bannière publicitaire, publicité de recherche ou de manière organique. En activant cette option, votre offre de redirection sur la page `https://www.mycompany.com/mens.html?emailId=123` deviendra automatiquement `https://www.mycompany.com/mensShirts.html?emailId=123` lorsque tout ce que vous avez saisi dans la zone d’URL était `https://www.mycompany.com/mensShirts.html`.
 
-   * **Transmettre l’ID de session mbox :** requis pour la redirection vers un autre domaine. Faites glisser le bouton (bascule) pour activer cette option si vous souhaitez que le `sessionId` soit automatiquement inclus dans la redirection. Cela n’est nécessaire que lorsque vous testez des clics depuis un e-mail ou des clics d’un domaine à un autre. Le paramètre `sessionId` est comparé au cookie du visiteur afin que le visiteur puisse être toujours suivi et que le contenu approprié s’affiche.
+   * **Transmettez l’ID de session mbox :** Obligatoire pour la redirection vers un autre domaine. Faites glisser le bouton (bascule) pour activer cette option si vous souhaitez que `sessionId` soit automatiquement inclus dans la redirection. Cela n’est nécessaire que lorsque vous testez des clics depuis un e-mail ou des clics d’un domaine à un autre. Le paramètre `sessionId` est comparé au cookie du visiteur afin que le visiteur puisse être toujours suivi et que le contenu approprié s’affiche.
 
      Si vous utilisez la configuration des cookies propriétaires et tiers, il n’est pas nécessaire de transmettre l’ID de session mbox lors du changement de domaine. Comme il est persistant sur le cookie tiers, il n’est pas nécessaire dans l’URL.
 
@@ -80,15 +82,15 @@ L’offre de redirection exécute un code JavaScript pour rediriger le navigateu
 
 1. Lors de la création d’une activité à l’aide du [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md), sélectionnez l’emplacement d’affichage de la section **[!UICONTROL Contenu]**.
 
-   ![Section Contenu du compositeur d’expérience d’après les formulaires](/help/main/c-experiences/c-manage-content/assets/form-based-content.png)
+   ![Section de contenu dans le compositeur d’expérience d’après les formulaires](/help/main/c-experiences/c-manage-content/assets/form-based-content.png)
 
 1. Cliquez sur la liste déroulante **[!UICONTROL Contenu par défaut]**, puis sur **[!UICONTROL Modifier l&#39;offre de redirection]**.
 
-   ![Option Modifier l’offre de redirection](/help/main/c-experiences/c-manage-content/assets/change-redirect-offer-option.png)
+   ![Modifier l’option d’offre de redirection](/help/main/c-experiences/c-manage-content/assets/change-redirect-offer-option.png)
 
-1. Cliquez sur **[!UICONTROL Créer]** > **[!UICONTROL Rediriger l’offre]**.
+1. Cliquez Sur **[!UICONTROL Créer]** > **[!UICONTROL Offre De Redirection]**.
 
-   ![&#x200B; Boîte de dialogue Créer une offre de redirection &#x200B;](/help/main/c-experiences/c-manage-content/assets/create-redirect-offer.png)
+   ![Boîte de dialogue Créer une offre de redirection](/help/main/c-experiences/c-manage-content/assets/create-redirect-offer.png)
 
 1. Attribuez un nom explicite à l’offre.
 
@@ -102,11 +104,11 @@ L’offre de redirection exécute un code JavaScript pour rediriger le navigateu
 
 1. Sélectionnez les options pour personnaliser votre offre de redirection :
 
-   * **Inclure tous les paramètres d’URL :** faites glisser le bouton pour activer cette option si vous souhaitez que tous les paramètres d’URL présents sur la page précédente soient propagés à la page redirigée.
+   * **Inclure tous les paramètres d’URL :** Faites glisser le bouton pour activer cette option si vous souhaitez que tous les paramètres d’URL présents sur la page précédente soient propagés à la page redirigée.
 
-     Par exemple : vous souhaitez rediriger directement les visiteurs d’une page destinée aux hommes vers une page de catégorie de chemises pour homme. Vous voulez également que les paramètres dynamiques de l’URL soient transmis, car c’est de cette façon que vous déterminez comment les utilisateurs ont eu accès à votre site : par courrier électronique, bannière publicitaire, publicité de recherche ou de manière organique. En activant cette option, votre offre de redirection sur la page `https://www.mycompany.com/mens.html?emailId=123` sera automatiquement `https://www.mycompany.com/mensShirts.html?emailId=123` lorsque tout ce que vous avez saisi dans la zone URL aura été `https://www.mycompany.com/mensShirts.html`.
+     Par exemple : vous souhaitez rediriger directement les visiteurs d’une page destinée aux hommes vers une page de catégorie de chemises pour homme. Vous voulez également que les paramètres dynamiques de l’URL soient transmis, car c’est de cette façon que vous déterminez comment les utilisateurs ont eu accès à votre site : par courrier électronique, bannière publicitaire, publicité de recherche ou de manière organique. En activant cette option, votre offre de redirection sur la page `https://www.mycompany.com/mens.html?emailId=123` deviendra automatiquement `https://www.mycompany.com/mensShirts.html?emailId=123` lorsque tout ce que vous avez saisi dans la zone d’URL était `https://www.mycompany.com/mensShirts.html`.
 
-   * **Transmettre l’ID de session mbox :** requis pour la redirection vers un autre domaine. Faites glisser le bouton (bascule) pour activer cette option si vous souhaitez que le `sessionId` soit automatiquement inclus dans la redirection. Cela n’est nécessaire que lorsque vous testez des clics depuis un e-mail ou des clics d’un domaine à un autre. Le paramètre `sessionId` est comparé au cookie du visiteur afin que le visiteur puisse être toujours suivi et que le contenu approprié s’affiche.
+   * **Transmettez l’ID de session mbox :** Obligatoire pour la redirection vers un autre domaine. Faites glisser le bouton (bascule) pour activer cette option si vous souhaitez que `sessionId` soit automatiquement inclus dans la redirection. Cela n’est nécessaire que lorsque vous testez des clics depuis un e-mail ou des clics d’un domaine à un autre. Le paramètre `sessionId` est comparé au cookie du visiteur afin que le visiteur puisse être toujours suivi et que le contenu approprié s’affiche.
 
      Si vous utilisez la configuration des cookies propriétaires et tiers, il n’est pas nécessaire de transmettre l’ID de session mbox lors du changement de domaine. Comme il est persistant sur le cookie tiers, il n’est pas nécessaire dans l’URL.
 
@@ -120,7 +122,7 @@ L’offre de redirection exécute un code JavaScript pour rediriger le navigateu
 
 Vous devez appliquer les offres de redirection à l’aide du [!UICONTROL compositeur d’expérience d’après les formulaires]. Vous ne pouvez actuellement pas appliquer d’offres de redirection à l’aide du VEC.
 
-Le [!DNL Adobe Target] [!UICONTROL compositeur d’expérience d’après les formulaires] est une interface de création d’offres et d’expériences non visuelles utile pour créer des expériences à utiliser dans les activités [!UICONTROL Tests A/B], [!UICONTROL Ciblage d’expérience] (XT), [!UICONTROL Automated Personalization] (AP) et [!UICONTROL Recommandations] lorsque le compositeur d’expérience visuelle n’est pas disponible ou pratique à utiliser. Par exemple, vous pouvez utiliser le [!UICONTROL compositeur d’expérience d’après les formulaires] pour créer des expériences qui utilisent des offres de redirection.
+Le [!DNL Adobe Target] [!UICONTROL compositeur d’expérience d’après les formulaires] est une interface de création d’offres et d’expériences non visuelles qui est utile pour créer des expériences à utiliser dans des activités de [!UICONTROL tests A/B], [!UICONTROL ciblage d’expérience] (XT), [!UICONTROL Automated Personalization] (AP) et [!UICONTROL recommandations] lorsque le compositeur d’expérience visuelle n’est pas disponible ou pratique à utiliser. Par exemple, vous pouvez utiliser le [!UICONTROL Compositeur d’expérience d’après les formulaires] pour créer des expériences qui utilisent des offres de redirection.
 
 1. Créez ou modifiez une activité dans le [!UICONTROL Compositeur d’expérience d’après les formulaires].
 
@@ -130,7 +132,7 @@ Le [!DNL Adobe Target] [!UICONTROL compositeur d’expérience d’après les fo
 
 1. Cliquez sur la liste déroulante de la section **[!UICONTROL Contenu]**, puis sur **[!UICONTROL Modifier l&#39;offre de redirection]**.
 
-   ![Option Modifier l’offre de redirection](/help/main/c-experiences/c-manage-content/assets/change-redirect-offer-option2.png)
+   ![Modifier l’option d’offre de redirection](/help/main/c-experiences/c-manage-content/assets/change-redirect-offer-option2.png)
 
 1. Sélectionnez l’offre de redirection souhaitée dans la boîte de dialogue [!UICONTROL Sélectionner l’offre distante], puis cliquez sur **[!UICONTROL Terminé]**.
 
@@ -144,4 +146,4 @@ Cette vidéo présente une démonstration du compositeur basé sur les formulair
 * Comprendre à quel moment utiliser le compositeur d’expérience d’après les formulaires et le compositeur d’expérience visuelle
 * Utilisation des ajustements pour cibler un emplacement
 
->[!VIDEO](https://video.tv.adobe.com/v/3507882?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)
