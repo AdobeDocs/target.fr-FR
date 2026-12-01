@@ -3,10 +3,10 @@ user-guide-title: Guide du spécialiste d’Adobe Target
 breadcrumb-title: Guide de Target
 user-guide-description: Découvrez comment personnaliser les expériences clientèle sur les sites web, les applications et les canaux sociaux pour augmenter le chiffre d’affaires.
 feature-set: Target
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
 workflow-type: tm+mt
-source-wordcount: '1314'
-ht-degree: 72%
+source-wordcount: '1334'
+ht-degree: 71%
 ---
 
 # Guide du spécialiste d’Adobe Target {#using}
@@ -249,7 +249,10 @@ ht-degree: 72%
     + [Redirection vers une URL](c-experiences/c-visual-experience-composer/redirect-offer.md)
     + [Création de carrousels qui fonctionnent dans le compositeur d’expérience visuelle](c-experiences/c-visual-experience-composer/vec-carousels.md)
   + [Compositeur d’expérience d’après les formulaires](c-experiences/form-experience-composer.md)
-  + [Compositeur d’expérience visuelle pour application d’une seule page](c-experiences/spa-visual-experience-composer.md)
+  + Compositeur d’expérience visuelle pour application d’une seule page {#spa-vec-group}
+    + [Prise en main du compositeur d’expérience visuelle pour SPA](c-experiences/spa-visual-experience-composer.md)
+    + [Implémenter des vues pour le VEC SPA](c-experiences/spa-implement-views.md)
+    + [Rubriques avancées du VEC SPA](c-experiences/spa-advanced-topics.md)
   + Offres {#offers}
     + [Prise en main des offres](c-experiences/c-manage-content/manage-content.md)
     + [Création d’un dossier d’offres](c-experiences/c-manage-content/create-content-folder.md)
@@ -331,4 +334,4 @@ ht-degree: 72%
   + [Limites](r-troubleshooting-target/target-limits.md)
 + API de Target {#apis}
   + [Prise en main des SDK et API d’Adobe Target](/help/main/api/api-overview.md)
-+ [Informations sur les ressources et les contacts &#x200B;](cmp-resources-and-contact-information.md)
++ [Informations sur les ressources et les contacts ](cmp-resources-and-contact-information.md)
