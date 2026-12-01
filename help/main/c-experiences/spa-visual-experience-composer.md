@@ -151,7 +151,7 @@ Le VEC SPA ne prend pas en charge le ciblage automatique, mais les activités A/
 
 ## Vidéo de formation : utilisation du compositeur d’expérience visuelle pour les applications monopages dans Adobe Target
 
->[!VIDEO](https://video.tv.adobe.com/v/26249)
+>[!VIDEO](https://video.tv.adobe.com/v/34769?captions=fre_fr)
 
 Pour plus d’informations, consultez [Utilisation du compositeur d’expérience visuelle pour les applications monopages (SPA VEC) dans Adobe Target](https://helpx.adobe.com/target/kt/using/visual-experience-composer-for-single-page-applications-feature-video-use.html).
 
