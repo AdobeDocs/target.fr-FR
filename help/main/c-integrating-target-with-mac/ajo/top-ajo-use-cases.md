@@ -2,7 +2,7 @@
 keywords: optimisation;personnalisation;adobe parcours optimizer;ajo;cas d’utilisation;scénarios;web;basé sur le code
 description: Découvrez comment mettre en œuvre les meilleurs cas d’utilisation d’optimisation dans Adobe Journey Optimizer pour un impact maximal.
 title: Cas d’utilisation d’optimisation les plus courants dans [!DNL Adobe Journey Optimizer] - canaux web et basés sur du code
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html#beta newtab=true?lang=fr" tooltip="Quelles sont les fonctionnalités de Beta dans [!DNL Adobe Target] ?"
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#beta newtab=true?lang=fr" tooltip="Quelles sont les fonctionnalités de Beta dans [!DNL Adobe Target] ?"
 feature: Integrations
 role: User
 level: Beginner, Intermediate
@@ -36,7 +36,7 @@ Découvrez comment mettre en œuvre les principaux cas d’utilisation d’optim
 
 Pour réaliser les cas pratiques suivants, vous avez besoin des éléments suivants :
 
-* [Adobe Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/get-started/get-started){target=_blank}.
+* [Adobe Journey Optimizer](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/get-started/get-started){target=_blank}.
 * Ces cas pratiques ne nécessitent pas de licence [!DNL Adobe Target]. Ces cas pratiques montrent comment effectuer des tâches familières dans [!DNL Target] en utilisant [!DNL Journey Optimizer], ce qui vous permet d&#39;explorer et d&#39;obtenir les mêmes résultats avec [!DNL Journey Optimizer].
 
 ## Cas d’utilisation
