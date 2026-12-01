@@ -64,7 +64,7 @@ Toutes les mesures [!DNL Analytics], y compris les mesures personnalisées et ca
 
 Une fois la période de classification écoulée, les données apparaissent dans ces rapports environ une heure après avoir été collectées sur le site web. Toutes les mesures, segments et valeurs des rapports proviennent de la suite de rapports sélectionnée lors de la configuration de l’activité.
 
-L’implémentation d’A4T avec at.js et [!DNL Adobe Experience Platform Web SDK] est décrite dans [Analytics pour l’implémentation [!DNL Target] 3}.](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)
+L’implémentation d’A4T avec at.js et [!DNL Adobe Experience Platform Web SDK] est décrite dans [Analytics pour l’implémentation [!DNL Target] 3&rbrace;.](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)
 
 ## Considérations {#a4t-considerations}
 
@@ -151,7 +151,7 @@ Cette vidéo est un enregistrement de « [Office Hours](/help/main/cmp-resources
 
 >[!MORELIKETHIS]
 >
->* Implémentation d’[Analytics for  [!DNL Target] ](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md) : contient des informations d’implémentation pour at.js et le SDK Web Platform.
+>* Implémentation d’[Analytics for  [!DNL Target] &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md) : contient des informations d’implémentation pour at.js et le SDK Web Platform.
 >* [FAQ sur les offres de redirection - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)
 >* [Qu’est-ce que SDK Web Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html?lang=fr) : contient des informations générales sur le SDK Web Platform.
 >* [Présentation de Target](https://experienceleague.adobe.com/docs/experience-platform/edge/personalization/adobe-target/target-overview.html?lang=fr) : contient des informations spécifiques à [!DNL Target] et au [!DNL Platform Web SDK].

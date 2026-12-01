@@ -49,7 +49,7 @@ Un cas d’utilisation de base de A4T multi-pages est implémenté comme suit :
 
 +++ Vérifier si A4T est activé sur un compte Target {#section_4437D284448F4313BF953D4B6EDBACA6}
 
-Pour pouvoir sélectionner une suite de rapports lorsqu’une activité [!DNL Analytics] est définie, un compte d’utilisateur [!DNL Analytics] et un compte d’utilisateur [!DNL Target] sont requis. Les comptes utilisateur doivent être configurés comme décrit dans Autorisations pour A4T](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md#a4t-permissions).[
+Pour pouvoir sélectionner une suite de rapports lorsqu’une activité [!DNL Analytics] est définie, un compte d’utilisateur [!DNL Analytics] et un compte d’utilisateur [!DNL Target] sont requis. Les comptes utilisateur doivent être configurés comme décrit dans Autorisations pour A4T[&#128279;](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md#a4t-permissions).
 
 Une fois que l’utilisateur est membre d’un ou de plusieurs groupes [!DNL Experience Cloud] ayant accès à [!DNL Analytics] et [!DNL Target], et qu’il a accès à toutes les suites de rapports, l’option de création d’un test A/B qui utilise [!DNL Analytics] doit apparaître sous **[!UICONTROL Créer une activité]**.
 

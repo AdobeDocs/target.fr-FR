@@ -43,7 +43,7 @@ ht-degree: 2%
 
 [!DNL Adobe Target] avec [!DNL Adobe Journey Optimizer] décisions d’offre détermine et diffuse la meilleure offre suivante aux visiteurs sur le web et les appareils mobiles.
 
-Les décisions d’offre créées dans [!DNL Adobe Journey Optimizer] peuvent être ajoutées aux activités [!DNL Target] (test A/B manuel **[!UICONTROL 3} ou**[!UICONTROL  Ciblage d’expérience ]**) à l’aide du**[!UICONTROL  compositeur d’expérience visuelle ]**(VEC) ou du**[!UICONTROL  compositeur basé sur les formulaires ]**, pour tester et diffuser des offres personnalisées aux visiteurs sur les canaux entrants optimisés par [!DNL Target].]**
+Les décisions d’offre créées dans [!DNL Adobe Journey Optimizer] peuvent être ajoutées aux activités [!DNL Target] (test A/B manuel **[!UICONTROL 3&rbrace; ou**&#x200B;[!UICONTROL &#x200B; Ciblage d’expérience &#x200B;]&#x200B;**) à l’aide du**&#x200B;[!UICONTROL &#x200B; compositeur d’expérience visuelle &#x200B;]&#x200B;**(VEC) ou du**&#x200B;[!UICONTROL &#x200B; compositeur basé sur les formulaires &#x200B;]&#x200B;**, pour tester et diffuser des offres personnalisées aux visiteurs sur les canaux entrants optimisés par [!DNL Target].]**
 
 Pour plus d’informations sur [!DNL Adobe Journey Optimizer] et les décisions d’offre, voir [Prise en main de Journey Optimizer](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html) et [À propos de la gestion des décisions](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/get-started-decision/starting-offer-decisioning.html).
 
