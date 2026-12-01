@@ -184,7 +184,7 @@ Des points bleus sur le panneau principal et en regard de chaque option sur les 
   * [!UICONTROL Flou]
   * [!UICONTROL Opacité]
   * [!UICONTROL Inverser]
-    *[!UICONTROL  Rotation de la teinte]
+    *[!UICONTROL &#x200B; Rotation de la teinte]
   * [!UICONTROL Saturer]
 
 * **[!UICONTROL Éditeur CSS]**

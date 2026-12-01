@@ -54,7 +54,7 @@ Lors de l’affichage de la page [!UICONTROL Offres de code], vous pouvez effect
 
 Lors de l’affichage de la page [!UICONTROL Offres d’image], vous pouvez effectuer les actions suivantes sur un élément en pointant sur une offre ou un dossier, puis en sélectionnant l’icône appropriée.
 
-L’illustration suivante présente les icônes de survol lors de l’affichage de la vue Carte [!UICONTROL 1}.]
+L’illustration suivante présente les icônes de survol lors de l’affichage de la vue Carte [!UICONTROL 1&rbrace;.]
 
 ![Survoler les icônes de l’onglet Offres d’image en mode Carte](/help/main/c-experiences/c-manage-content/assets/image-offers-hover-icons.png)
 
