@@ -84,7 +84,7 @@ Le rapport [!UICONTROL Détails de la commande] affiche des informations sur vos
 >[!NOTE]
 >
 >* Le rapport de commande comprend quatre semaines de données pour l’environnement par défaut (groupe d’hôtes) et deux semaines de données pour tous les autres environnements qui ne sont pas des environnements par défaut.
->* Les mesures de revenus qui sont définies sur « [!UICONTROL Incrémenter le décompte et maintenir l’utilisateur dans les détails de commande de journal ] » uniquement pour la première commande effectuée par le même visiteur. Toutes les commandes suivantes augmentent le nombre de conversions, mais n&#39;ajoutent pas de chiffre d&#39;affaires à RPV/AOV/Sales, et ne sont pas incluses dans le rapport [!UICONTROL Détails de commande].
+>* Les mesures de revenus qui sont définies sur « [!UICONTROL Incrémenter le décompte et maintenir l’utilisateur dans les détails de commande de journal &#x200B;] » uniquement pour la première commande effectuée par le même visiteur. Toutes les commandes suivantes augmentent le nombre de conversions, mais n&#39;ajoutent pas de chiffre d&#39;affaires à RPV/AOV/Sales, et ne sont pas incluses dans le rapport [!UICONTROL Détails de commande].
 
 ## Bonnes pratiques
 

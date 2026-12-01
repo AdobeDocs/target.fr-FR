@@ -130,7 +130,7 @@ Dans certains cas, vous souhaiterez peut-être mieux contrôler quand et comment
 
 ## Audiences partagées
 
-Lors du remplissage du formulaire de configuration des intégrations Marketing Cloud [1}, tenez compte des informations importantes suivantes concernant l’option [!UICONTROL Audiences partagées] répertoriée sous « [!UICONTROL Pour quelles fonctionnalités demandez-vous la configuration] ? »](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}
+Lors du remplissage du formulaire de configuration des intégrations Marketing Cloud [1&rbrace;, tenez compte des informations importantes suivantes concernant l’option [!UICONTROL Audiences partagées] répertoriée sous « [!UICONTROL Pour quelles fonctionnalités demandez-vous la configuration] ? »](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}
 
 ![Formulaire de demande](/help/main/c-integrating-target-with-mac/a4t/assets/request-form.png)
 

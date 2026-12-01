@@ -37,7 +37,7 @@ ht-degree: 2%
 
 Utilisez [!DNL Adobe Target] avec [!DNL Adobe Journey Optimizer] décisions d’offre pour déterminer et diffuser la meilleure offre pour vos visiteurs sur le web et les appareils mobiles.
 
-Ajoutez les décisions d’offre créées dans [!DNL Adobe Journey Optimizer] aux activités [!DNL Target] (test A/B manuel ] ou [!UICONTROL Ciblage d’expérience]) à l’aide du [!UICONTROL Compositeur d’expérience visuelle] (VEC) ou du [!UICONTROL Compositeur basé sur les formulaires] pour tester et diffuser des offres personnalisées aux visiteurs sur vos canaux entrants optimisés par [!DNL Target].[!UICONTROL 
+Ajoutez les décisions d’offre créées dans [!DNL Adobe Journey Optimizer] aux activités [!DNL Target] (test A/B manuel  ou [!UICONTROL Ciblage d’expérience]) à l’aide du [!UICONTROL Compositeur d’expérience visuelle] (VEC) ou du [!UICONTROL Compositeur basé sur les formulaires] pour tester et diffuser des offres personnalisées aux visiteurs sur vos canaux entrants optimisés par [!DNL Target].
 
 Pour plus d’informations sur [!DNL Adobe Journey Optimizer] et les décisions d’offre, consultez les rubriques suivantes de la documentation de *[!DNL Journey Optimizer]* :
 
