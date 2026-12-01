@@ -29,23 +29,23 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 32d9f9b0ebb37f558bce5ea327eba5c7388cfd20
+source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
 workflow-type: tm+mt
-source-wordcount: '689'
+source-wordcount: '673'
 ht-degree: 24%
 ---
 # Notes de mise à jour [!DNL Target] (actuelles)
 
 Découvrez les dernières fonctionnalités, améliorations et correctifs de [!DNL Adobe Target]. Ces notes de mise à jour couvrent également les mises à jour des API [!DNL Target], des SDK, de [!DNL Adobe Experience Platform Web SDK], d’at.js et d’autres composants de plateforme, le cas échéant.
 
-[!BADGE Nouveau]{type=Positive} marque une nouvelle fonctionnalité ou une amélioration. Les numéros de problème, tels que TGT-12345, sont destinés à une utilisation interne à [!DNL Adobe].
+Les numéros de problème, tels que TGT-12345, sont destinés à une utilisation interne à [!DNL Adobe].
 
 ## [!DNL Target Standard/Premium] 26.11.1 (12 Novembre 2026)
 
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>Points d’entrée de collègues ajoutés à la liste Activités</strong><br/></th>
+<th><strong>Points d’entrée du collègue ajoutés à la liste des Activités</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -65,7 +65,7 @@ Découvrez les dernières fonctionnalités, améliorations et correctifs de [!DN
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>Ajout de la prise en charge de Safari dans Adobe Target</strong><br/></th>
+<th><strong>Ajout de la prise en charge de Safari dans Adobe Target</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -80,15 +80,15 @@ Découvrez les dernières fonctionnalités, améliorations et correctifs de [!DN
 </tbody>
 </table>
 
-| Zone | Correction de l’affichage inapproprié comme titre de la valeur | Problème |
+| Zone | Changement | Problème |
 |---|---|---|
-| [!UICONTROL Activités] | **Paramètres d’objectif incorrects affichés dans l’aperçu de l’activité**<br> Correction d’un problème en raison duquel les paramètres d’objectif affichés sur la page d’aperçu **[!UICONTROL 3&rbrace; d’une activité étaient incorrects.]** Par exemple, `https://` a été ajouté à l’URL de la page et la condition **[!UICONTROL L’URL contient]** n’a pas été affichée, même si la configuration de l’objectif réel était correcte. | TGT-56326 |
+| [!UICONTROL Activités] | **Paramètres d’objectif incorrects affichés dans l’aperçu de l’activité**<br> Correction d’un problème en raison duquel les paramètres d’objectif affichés sur la page d’aperçu **[!UICONTROL 3} d’une activité étaient incorrects.]** Par exemple, `https://` a été ajouté à l’URL de la page et la condition **[!UICONTROL L’URL contient]** n’a pas été affichée, même si la configuration de l’objectif réel était correcte. | TGT-56326 |
 | [!UICONTROL Recommandations] | **Recommandations de sauvegarde affichées après la mise à jour d’une promotion dans une activité active**<br> Correction d’un problème en raison duquel la modification d’une promotion dans une activité active [!DNL Recommendations] entraînait la création par [!DNL Target] de nouvelles promotions et unités de recommandation même si leur définition n’avait pas changé. | TGT-56369 |
 | [!UICONTROL Rapports] | **Paramètres prédéfinis de création de rapports supprimés après deux semaines**<br> Correction d’un problème en raison duquel les paramètres prédéfinis de création de rapports enregistrés par les utilisateurs pour une activité étaient automatiquement supprimés après environ deux semaines. | TGT-56374 |
 
 ## [!DNL Target Standard/Premium] 26.10.1 (13 Octobre 2026)
 
-| Zone | Correction de l’affichage inapproprié comme titre de la valeur | Problème |
+| Zone | Changement | Problème |
 |---|---|---|
 | [!UICONTROL Analytics for Target] | **Échec des rapports A4T avec une erreur « Un problème s’est produit »**<br> Correction d’un problème en raison duquel les activités [!DNL A4T] utilisant une suite de rapports nouvellement ajoutée affichaient une erreur « Un problème s’est produit » dans le rapport [!DNL Target] au lieu des résultats. Cliquer sur **[!UICONTROL Afficher dans Analytics]** affichait également un message « Suite de rapports incompatible » avec des informations de classification [!DNL Analytics for Target] manquantes. | TGT-56389 |
 | [!UICONTROL Compositeur d’expérience visuelle] (VEC) | **HTML brute affichée au lieu du nom de l’offre pour [!DNL Experience Fragments] diffusée par le biais d’une mbox**<br> Correction d’un problème en raison duquel le panneau **[!UICONTROL Modifications]** affichait l’HTML/le code brut au lieu du nom de l’offre lorsqu’une [!DNL Experience Fragment] était diffusée par le biais d’une mbox. | TGT-56241 |
@@ -119,5 +119,5 @@ Les ressources suivantes vous permettent de voir ce qui se passera dans la proch
 
 | Ressource | Détails |
 |---|---|
-| [Mise à jour prioritaire des produits Adobe](https://www.adobe.com/fr/subscription/priority-product-update.html){target=_blank} | Recevez des notifications anticipées sur les améliorations à venir de [!DNL Target] et d’autres solutions [!DNL Adobe Experience Cloud]. |
+| [Mise à jour prioritaire des produits Adobe](https://www.adobe.com/subscription/priority-product-update.html){target=_blank} | Recevez des notifications anticipées sur les améliorations à venir de [!DNL Target] et d’autres solutions [!DNL Adobe Experience Cloud]. |
 | [Notes de mise à jour de Target (version préliminaire)](/help/main/r-release-notes/target-release-notes.md){target=_blank} | Informations sur les versions de [!DNL Target] pour le mois en cours, y compris des informations sur la version préliminaire. |
