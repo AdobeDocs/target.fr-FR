@@ -3,6 +3,8 @@ keywords: questions fréquentes;analytics for target;a4T;classifications;classif
 description: Trouvez des réponses aux questions sur les classifications et l’utilisation d’[!UICONTROL Analytics for Target] (A4T).
 title: Où puis-je trouver des informations sur les classifications avec A4T ?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: 875f6c1c-1bda-40a9-96f2-d58c00d91d20
 TQID: 'https://experienceleague.adobe.com/-BIklVbPaO9QGmnjN0eQdbLFXGA7c2sR-3s6OUli8BM'
 product_v2:
@@ -18,14 +20,14 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '336'
 ht-degree: 25%
 ---
 # FAQ sur les classifications – A4T
 
-Cette rubrique contient les réponses aux questions fréquentes sur les classifications et l’utilisation de [!DNL Analytics] comme source des rapports pour [!DNL Target] (A4T).
+Cette rubrique contient les réponses aux questions fréquentes sur les classifications et l’utilisation de [!DNL Analytics] comme source de création de rapports pour [!DNL Target] (A4T).
 
 ## Après avoir utilisé l’[!UICONTROL importateur de classifications] pour télécharger des classifications, comment faire correspondre la valeur post-tnt-action avec un nom d’activité ? {#section_6045DAC488B248418F430E663C38D001}
 
@@ -34,13 +36,13 @@ Vous pouvez télécharger les classifications correspondant à la chaîne A4T/TN
 
 Ce fichier de recherche est utile pour les clients qui reçoivent le flux de données de parcours de navigation de [!DNL Adobe]. Le fichier fournit des noms conviviaux pour les colonnes `post_tnt` et `post_tnt_action`.
 
-Pour les activités standard [!UICONTROL Test A/B] et [!UICONTROL Ciblage d’expérience] (XT), le format de la chaîne TNT est le suivant :
+Pour les activités [!UICONTROL Test A/B] et [!UICONTROL Ciblage d’expérience] (XT) standard, le format de la chaîne TNT est le suivant :
 
 ```
 activityID:experienceID:targettype|event
 ```
 
-Pour les activités [!UICONTROL &#x200B; Affectation automatique &#x200B;] et [!UICONTROL &#x200B; Ciblage automatique &#x200B;], le format de la chaîne TNT est le suivant :
+Pour les activités d’[!UICONTROL affectation automatique] et de [!UICONTROL ciblage automatique], le format de la chaîne TNT est :
 
 ```
 activityId:experienceId:targettype:algorithmId|event
@@ -54,6 +56,8 @@ activityId:experienceId:targettype:algorithmId|event
 * Event = 32767 correspond à une conversion d’activité.
 * L’événement -1 ou 65535 indique que l’utilisateur est supprimé de l’activité ou de l’expérience. Cette situation se produit souvent lorsque le visiteur effectue une conversion. Le visiteur est libéré de l’expérience et peut désormais se qualifier pour toute autre expérience.
 
-Vous pouvez importer fréquemment le fichier de classification à partir de l’interface utilisateur à l’aide d’une [importation de navigateur](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=fr) ou d’une [importation FTP](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=fr). Vous pouvez également demander aux services techniques un fichier que vous utiliserez comme tableau de recherche avec un flux de données de flux de clics.
+Vous pouvez importer fréquemment le fichier de classification à partir de l’interface utilisateur à l’aide d’un [import de navigateur](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=fr) ou d’un [import FTP](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=fr). Vous pouvez également demander aux services techniques un fichier que vous utiliserez comme tableau de recherche avec un flux de données de flux de clics.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

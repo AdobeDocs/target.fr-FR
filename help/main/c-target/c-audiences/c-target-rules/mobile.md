@@ -3,6 +3,8 @@ keywords: ciblage;mobile;mobile target;deviceatlas;iphone;modèles d’iphone;de
 description: Découvrez comment créer des audiences dans [!DNL Adobe Target] pour cibler les appareils mobiles.
 title: Puis-je cibler les visiteurs en fonction des options mobiles ?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 73d5c80c-bfa2-4806-8c04-652781b70bf2
 TQID: https://experienceleague.adobe.com/oCyCtd21XayR3G4ClrQwyqcrgyxS4nmUONE-iIwavOY
 product_v2:
@@ -21,14 +23,14 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 31%
 ---
 # Mobile
 
-Créez des audiences dans [!DNL Adobe Target] de cibler les appareils mobiles en fonction de paramètres tels que l’appareil mobile, le type d’appareil, le fabricant de l’appareil, les dimensions de l’écran, etc.
+Créez des audiences dans [!DNL Adobe Target] pour cibler les appareils mobiles en fonction de paramètres tels que l’appareil mobile, le type d’appareil, le fournisseur d’appareil, les dimensions d’écran, etc.
 
 Par exemple, vous pouvez vouloir montrer un contenu différent aux utilisateurs qui visitent votre page à l’aide d’un téléphone par rapport à celui que vous afficheriez s’ils visitent à l’aide d’un ordinateur. Dans ce cas, vous pouvez sélectionner l’audience [!UICONTROL Mobile], puis sélectionner l’option **[!UICONTROL Est un téléphone mobile]**. Vous pouvez ensuite ajouter des détails spécifiques qui sont importants pour vous, tels que le type de téléphone, la taille de l’écran (en pixels), etc.
 
@@ -56,7 +58,7 @@ Les clients qui utilisent une intégration personnalisée (n’utilisant pas at.
 
 1. Dans l’interface [!DNL Target], cliquez sur **[!UICONTROL Audiences]** > **[!UICONTROL Créer une audience]**.
 1. Nommez l’audience et ajoutez une description facultative.
-1. Faites glisser et déposez **[!UICONTROL Mobile]** dans le volet du créateur d’audiences.
+1. Glissez-déposez **[!UICONTROL Mobile]** dans le volet du créateur d’audiences.
 1. Cliquez sur **[!UICONTROL Sélectionner]**, puis sélectionnez l’une des options suivantes :
 
    * Nom marketing du périphérique
@@ -96,11 +98,11 @@ Lors de l’utilisation de règles mobiles pour cibler des appareils exécutant 
 
 ### Scripts personnalisés qui remplacent l’agent utilisateur {#custom-scripts-overwrite-user-agent}
 
-Étant donné que le ciblage des appareils mobiles repose sur la chaîne Agent-utilisateur, tout script personnalisé de votre page qui modifie le `navigator.userAgent` avant qu’[!DNL Target] ne le lise peut entraîner l’échec du ciblage des appareils.
+Comme le ciblage des appareils mobiles repose sur la chaîne Agent-utilisateur, tout script personnalisé de votre page qui modifie `navigator.userAgent` avant que [!DNL Target] ne le lise peut entraîner l’échec du ciblage des appareils.
 
-Si votre site web dispose d’un script personnalisé qui écoute tous les événements au lieu de l’événement spécifique dont il a besoin, il peut involontairement intercepter un événement [!DNL Web SDK] et le remplacer `navigator.userAgent`. Par conséquent, [!DNL Target] reçoit des informations incorrectes sur l’appareil au lieu de l’appareil réel du visiteur et l’expérience attendue n’est pas délivrée.
+Si votre site web comporte un script personnalisé qui écoute tous les événements au lieu de l’événement spécifique dont il a besoin, il peut involontairement intercepter un événement [!DNL Web SDK] et remplacer `navigator.userAgent`. Par conséquent, [!DNL Target] reçoit des informations incorrectes sur l’appareil au lieu de l’appareil réel du visiteur, et l’expérience attendue n’est pas diffusée.
 
-Si le ciblage des appareils mobiles ne se comporte pas comme prévu, vérifiez si des scripts personnalisés ou des écouteurs d’événement sur la page modifient les `navigator.userAgent` et définissez ces écouteurs de la manière la plus étroite possible afin qu’ils n’interceptent pas involontairement des événements [!DNL Target] ou Web SDK.
+Si le ciblage des appareils mobiles ne se comporte pas comme prévu, vérifiez si des scripts personnalisés ou des écouteurs d’événement sur la page modifient `navigator.userAgent` et définissez ces écouteurs de la manière la plus étroite possible afin qu’ils n’interceptent pas involontairement [!DNL Target] ou les événements Web SDK.
 
 ## Vidéo de formation : Création d’audiences
 
@@ -110,3 +112,5 @@ Cette vidéo fournit des informations sur l’utilisation des catégories d’au
 * Définir des catégories d’audiences
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507772?captions=fre_fr)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-mobile.md}}

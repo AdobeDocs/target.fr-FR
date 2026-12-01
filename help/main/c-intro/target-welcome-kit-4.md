@@ -3,6 +3,8 @@ keywords: kit de bienvenue;kit de bienvenue target;présentation;introduction;pr
 description: Lisez les conseils de notre panel d’experts sur l’utilisation d’Adobe [!DNL Target] dans le cadre de vos efforts de test et de personnalisation.
 title: Où trouver des conseils et des astuces pour utiliser Target ?
 feature: Overview
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 86437ad1-83ea-4670-b503-6c3c1fff0c16
 TQID: 'https://experienceleague.adobe.com/c7wWYsy-0l8BCAlmPxtqthYjD1R6CiCsHEBrTYCjOR0'
 product_v2:
@@ -37,14 +39,14 @@ topic_v2:
     internal-label: Administration
   - id: ff2b9b37-92e0-45fc-b853-379d44c08c89
     internal-label: Audience segmentation
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2987'
 ht-degree: 71%
 ---
 # Chapitre 4 : Conseils d’utilisation de Target
 
-Notre travail avec de nombreux utilisateurs [!DNL Target] nous a permis découvrir des moyens d’optimiser la valeur de votre solution [!DNL Target]. Nous les avons résumés dans les nombreux conseils que nous avons inclus dans ce chapitre. Conservez cette liste, même si vous n’êtes pas prêt à mettre toutes ces idées en application immédiatement. Plus vous utiliserez la solution, plus votre programme évoluera et plus vous comprendrez comment ces conseils peuvent vous aider à obtenir de meilleurs résultats avec [!DNL Target].
+Notre travail avec de nombreux utilisateurs [!DNL Target] nous a permis découvrir des moyens d&#39;optimiser la valeur de votre solution [!DNL Target]. Nous les avons résumés dans les nombreux conseils que nous avons inclus dans ce chapitre. Conservez cette liste, même si vous n’êtes pas prêt à mettre toutes ces idées en application immédiatement. Plus vous utiliserez la solution, plus votre programme évoluera et plus vous comprendrez comment ces conseils peuvent vous aider à obtenir de meilleurs résultats avec [!DNL Target].
 
 ## Conseil 1 : personnalisation plus approfondie en enrichissant le profil du visiteur de données supplémentaires.
 
@@ -64,7 +66,7 @@ La combinaison des audiences qui se trouvent dans différentes solutions [!DNL A
 
 Consultez [Combinaison de plusieurs audiences](/help/main/c-target/combining-multiple-audiences.md) pour obtenir des instructions détaillées.
 
-**Important** : les audiences [!DNL Adobe Audience Manager] sont automatiquement disponibles dans [!DNL Target]. Cependant, le partage d’audiences [!DNL Adobe Analytics] nécessite un minimum de configuration manuelle. Il vous suffit de cocher la case intitulée « La transformer en audience Experience Cloud » lors du processus de création d’audiences en [!DNL Analytics]. Ensuite, dans [!DNL Target], cliquez sur Importer des audiences Experience Cloud.
+**Important** : les audiences [!DNL Adobe Audience Manager] sont automatiquement disponibles dans [!DNL Target]. Cependant, le partage d’audiences [!DNL Adobe Analytics] nécessite un minimum de configuration manuelle. Il vous suffit de cocher la case intitulée « La transformer en audience Experience Cloud » lors du processus de création d’audiences dans [!DNL Analytics]. Ensuite, dans [!DNL Target], cliquez sur « Importer des audiences Experience Cloud ».
 
 ## Conseil 3 : exportation de données issues de [!DNL Target] pour les utiliser avec des outils tiers.
 
@@ -228,3 +230,5 @@ Songez aux idées suivantes avant de passer au chapitre suivant : « Inspirati
 * Tenez compte de la motivation de la conversion.
 * Utilisez le résultat de la conversion.
 * Assurez-vous que les appels à l’action sont visibles.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-4.md}}

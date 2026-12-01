@@ -1,8 +1,10 @@
 ---
 keywords: audience;règles d’audience;créer une audience;création d’audience
-description: Découvrez comment créer des audiences personnalisées et les enregistrer dans la bibliothèque  [!DNL Adobe Target] [!UICONTROL Audiences] pour les utiliser dans des activités.
+description: Découvrez comment créer des audiences personnalisées et les enregistrer dans la bibliothèque [!DNL Adobe Target] [!UICONTROL Audiences] pour les utiliser dans les activités.
 title: Comment Créer Des Audiences ?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 59057461-d958-4d38-9725-53aacbe1f7eb
 TQID: https://experienceleague.adobe.com/-t5UqbGCl2EwCyScCq1B8X9bWxQQYWSd0e7RBoUoYQg
 product_v2:
@@ -14,14 +16,12 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 538
+source-wordcount: '539'
 ht-degree: 50%
-
 ---
-
-# Création d’audiences dans [!DNL Target]
+# Créer des audiences dans [!DNL Target]
 
 Créez des audiences personnalisées et enregistrez-les dans la bibliothèque [!DNL Adobe Target] [!UICONTROL Audiences] pour les utiliser dans vos activités. Vous pouvez également copier une audience existante, que vous pouvez ensuite modifier, afin de créer une audience similaire et de combiner plusieurs audiences.
 
@@ -41,19 +41,19 @@ Par exemple, la règle suivante cible les visiteurs qui utilisent [!DNL Chrome] 
 
 >[!NOTE]
 >
->Veillez à ne pas créer de règles qui excluent tous les membres potentiels de l’audience. Par exemple, il n’est pas possible pour une personne de consulter simultanément une page à l’aide de [!DNL Chrome] *et* [!DNL Firefox].
+>Veillez à ne pas créer de règles qui excluent tous les membres potentiels de l’audience. Par exemple, il n’est pas possible pour une personne de consulter une page à l’aide de [!DNL Chrome] *et* [!DNL Firefox] simultanément.
 
 ## Création d’une audience
 
 1. Cliquez sur **[!UICONTROL Audiences]** dans la barre de menus supérieure.
 
-   ![image audience_list](assets/audiences_list.png)
+   ![image de la liste des audiences](assets/audiences_list.png)
 
-1. Dans la liste [!UICONTROL &#x200B; Audiences &#x200B;], cliquez sur **[!UICONTROL Créer une audience]**.
+1. Dans la liste [!UICONTROL Audiences], cliquez sur **[!UICONTROL Créer une audience]**.
 
    Ou
 
-   Pour copier une audience existante, dans la liste [!UICONTROL Audiences], cliquez sur l’icône **[!UICONTROL Plus d’actions]** ( ![icône Plus d’actions](/help/main/assets/icons/MoreSmallListVert.svg) ) de l’audience à copier, puis cliquez sur **[!UICONTROL Dupliquer]**. Vous pouvez ensuite modifier l’audience pour créer une audience similaire.
+   Pour copier une audience existante, à partir de la liste [!UICONTROL Audiences], cliquez sur l’icône **[!UICONTROL Plus d’actions]** ( ![Icône Plus d’actions](/help/main/assets/icons/MoreSmallListVert.svg) ) de l’audience à copier, puis cliquez sur **[!UICONTROL Dupliquer]**. Vous pouvez ensuite modifier l’audience pour créer une audience similaire.
 
 1. Saisissez un nom d’audience unique et descriptif, ainsi qu’une description facultative.
 
@@ -65,9 +65,9 @@ Par exemple, la règle suivante cible les visiteurs qui utilisent [!DNL Chrome] 
 
    `;=  ;+  ;-  ;@  ,=  ,+  ,-  ,@  ["  "]  ['  ]'`
 
-1. Faites glisser et déposez les attributs de votre choix depuis la liste **[!UICONTROL Attributs]** à gauche vers le volet du créateur d’audiences.
+1. Faites glisser et déposez les attributs de votre choix depuis la liste **[!UICONTROL Attributs]** sur la gauche vers le volet du créateur d’audiences.
 
-   ![Attributs glisser-déposer](assets/drag-attribute.png)
+   ![Glisser-déposer les attributs](assets/drag-attribute.png)
 
    Chaque type de règle possède ses propres paramètres. Voir [Catégories d’audiences](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#concept_E3A77E42F1644503A829B5107B20880D) pour plus d’informations sur la configuration de chaque type de règle d’audience.
 
@@ -75,7 +75,7 @@ Par exemple, la règle suivante cible les visiteurs qui utilisent [!DNL Chrome] 
 
    Par exemple, l’audience suivante cible les visiteurs de l’Utah à l’aide du système d’exploitation [!DNL Macintosh].
 
-   ![&#x200B; Audience Utah/Macintosh &#x200B;](assets/adience-builder.png)
+   ![Audience Utah/Macintosh](assets/adience-builder.png)
 
 1. (Conditionnel) Continuez à ajouter et à définir les attributs souhaités.
 
@@ -85,7 +85,7 @@ Par exemple, la règle suivante cible les visiteurs qui utilisent [!DNL Chrome] 
 
    Les audiences nouvellement créées s’affichent dans la liste après un délai de traitement de quelques secondes. Si l’audience ne s’affiche pas immédiatement dans la liste, recherchez-la ou actualisez la liste.
 
-## Vidéo de formation : création d’audiences ![badge d’aperçu](/help/main/assets/overview.png)
+## Vidéo de formation : création d’audiences ![Badge d’aperçu](/help/main/assets/overview.png)
 
 Cette vidéo comprend des informations sur la création des audiences.
 
@@ -93,3 +93,5 @@ Cette vidéo comprend des informations sur la création des audiences.
 * Définir des catégories d’audiences
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507772?captions=fre_fr)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

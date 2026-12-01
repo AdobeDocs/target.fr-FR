@@ -4,6 +4,8 @@ description: Consultez les informations pour vous aider à comprendre les diffé
 title: Quelle est la différence entre Recommendations Classic et les recommandations dans [!DNL Target] Premium ?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 07548155-9548-4870-b886-6cb4ff37a0bd
 TQID: 'https://experienceleague.adobe.com/EoTkyY0kOwRKT52WIwOuTCoUziIJOnNtTo6llsTNpsM'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '629'
 ht-degree: 19%
@@ -89,3 +91,4 @@ Vous pouvez prévisualiser les recommandations une fois qu’elles ont été con
 
 Dans [!DNL Target], [!DNL Recommendations] fournit une création de rapports améliorée qui tire parti des fonctionnalités de [!DNL Target] et de [!DNL Experience Cloud]. Au lieu d’afficher uniquement l’effet élévateur fourni par [!DNL Recommendations] par rapport aux résultats sans ces derniers, les rapports affichent des informations complètes sur l’activité [!DNL Recommendations].
 
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-classic-versus-recommendations-activities-target-premium.md}}

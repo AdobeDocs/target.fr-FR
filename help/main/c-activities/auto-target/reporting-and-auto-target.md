@@ -4,6 +4,8 @@ description: Découvrez comment interpréter les rapports d’activité de [!UIC
 title: Comment interpréter un rapport de [!UICONTROL ciblage automatique] ?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Auto-Target
+role: User
+level: Intermediate
 exl-id: df3f2d91-13f8-4acb-ba31-68f91500610b
 TQID: 'https://experienceleague.adobe.com/kULapGCJA-c5IUDhu-2opyah6rRuU4l91KetAJ-oHYs'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 90943644c64269a8f34b79cf1b6dac35ffd57bb2
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '247'
 ht-degree: 5%
@@ -48,3 +50,5 @@ ht-degree: 5%
 | [Rapport sur les attributs importants](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md) | Le rapport **[!UICONTROL Attributs importants]** montre comment, dans différentes activités, les différents attributs sont plus (ou moins) importants quant à la manière dont le modèle décide d’être personnalisé. Il indique les principaux attributs qui ont influencé le modèle et leur importance relative. |
 
 Pour obtenir des informations générales sur les rapports, voir [Rapports](/help/main/c-reports/reports.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-reporting-and-auto-target.md}}

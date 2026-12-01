@@ -3,6 +3,8 @@ keywords: compositeur d’expérience visuelle;vec;wysiwyg
 description: Découvrez les principes de base de l’utilisation du compositeur d’expérience visuelle (VEC) dans Adobe Target. Le compositeur d’expérience visuelle est un éditeur WYSIWYG qui vous permet de créer facilement des expériences personnalisées.
 title: Comment utiliser le compositeur d’expérience visuelle (VEC) ?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Beginner
 exl-id: 51650f2a-1f24-40c7-8692-77f55656b4f6
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: f7501c88-b36a-590b-9cc4-dea607bda94b
     internal-label: Visual Experience Composer (VEC)
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1382'
 ht-degree: 74%
@@ -31,7 +33,7 @@ Cette URL détermine votre point de départ lors de l’ouverture de VEC. Si vou
 
 >[!NOTE]
 >
->Certains navigateurs tels que Firefox peuvent empêcher l’affichage d’une page dans VEC si celle-ci comporte du contenu mixte (une page non sécurisée d’un site sécurisé, par exemple). Si votre page ne s’affiche pas, cliquez sur l’icône en regard de l’URL dans la barre d’adresse du navigateur et cliquez sur **[!UICONTROL Désactiver la protection sur cette page]**. Ce problème n’a aucun impact sur l’affichage de vos pages pour les visiteurs du site.
+>Certains navigateurs tels que Firefox peuvent empêcher l’affichage d’une page dans VEC si celle-ci comporte du contenu mixte (une page non sécurisée d’un site sécurisé, par exemple). Si votre page ne s&#39;affiche pas, cliquez sur l&#39;icône en regard de l&#39;URL dans la barre d&#39;adresse du navigateur et cliquez sur **[!UICONTROL Désactiver la protection sur cette page]**. Ce problème n’a aucun impact sur l’affichage de vos pages pour les visiteurs du site.
 
 Le contenu d’un iframe sur la page ne peut pas être modifié dans le VEC. Pour modifier du contenu dans un iframe, assurez-vous que le document iframe est activé pour Target, puis chargez cette URL d’iframe dans VEC.
 
@@ -104,7 +106,7 @@ Pour annuler le chargement d’une page dans le VEC, cliquez sur le bouton **[!U
 
 ![Bouton Annuler le chargement](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/assets/cancel-loading.png)
 
-Pour continuer à gérer les expériences dans l’activité en cours ou ajouter de nouvelles modifications, vous devez cliquer sur le bouton **[!UICONTROL Recharger]**.
+Pour continuer à gérer les expériences dans l’activité actuelle ou ajouter de nouvelles modifications, vous devez cliquer sur le bouton **[!UICONTROL Recharger]**.
 
 ![Bouton Recharger](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/assets/reload-in-vec.png)
 
@@ -130,7 +132,7 @@ Les vidéos suivantes contiennent davantage d’informations sur les concepts ab
 
 >[!VIDEO](https://video.tv.adobe.com/v/30142?captions=fre_fr)
 
-### Office Hours : Compositeur d’expérience visuelle ![Badge de tutoriel](/help/main/assets/tutorial.png)
+### Heures de bureau : Compositeur d’expérience visuelle ![Badge de tutoriel](/help/main/assets/tutorial.png)
 
 Cette vidéo est un enregistrement des « [Heures de bureau](/help/main/cmp-resources-and-contact-information.md#concept_58EA30379D3B48C4848BA2A8C464A5B7) », une initiative lancée par l’équipe d’assistance clientèle d’Adobe.
 

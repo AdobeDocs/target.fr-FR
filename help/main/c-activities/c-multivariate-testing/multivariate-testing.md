@@ -3,6 +3,8 @@ keywords: test multivarié;mvt;factoriel complet;mvt ou a/b;multivarié a/b;esti
 description: Découvrez comment utiliser un [!UICONTROL test multivarié] (MVT) dans [!DNL Adobe Target] pour comparer des combinaisons d’offres dans des éléments d’une page afin de déterminer la combinaison la plus performante.
 title: Qu'est-ce qu'un [!UICONTROL test multivarié] ?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: c8b60011-cb3a-4e28-b84f-06910687b14b
 TQID: 'https://experienceleague.adobe.com/JKmjIHJuRxAXlhvUOrrmLMVLnJFhA3T4xkahgH-ozHE'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1382'
 ht-degree: 25%
@@ -107,3 +109,5 @@ Cette vidéo explique comment comprendre, planifier et créer un test multivari�
 * Créez un test multivarié.
 
 >[!VIDEO](https://video.tv.adobe.com/v/30144?captions=fre_fr)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-multivariate-testing.md}}

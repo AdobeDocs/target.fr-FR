@@ -4,6 +4,8 @@ description: Découvrez comment utiliser les groupes de génération de rapports
 title: Puis-je utiliser les groupes de génération de rapports d’offres dans les activités [!UICONTROL Automated Personalization] ?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Reports
+role: User
+level: Intermediate, Experienced
 exl-id: 9058a6c5-c651-480f-9b23-d0782a13b042
 TQID: 'https://experienceleague.adobe.com/VW3zVGXb3IuQMDaRyidbkjsbUrojvwFsvwP3yRVeHp4'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '926'
 ht-degree: 3%
@@ -101,3 +103,5 @@ Le rapport **[!UICONTROL Niveau d’offre]** montre les performances des offres 
    ![Groupes d’offres : contrôlés et ciblés](/help/main/c-reports/assets/offer-groups.png)
 
 Pour plus d’informations sur l’utilisation des rapports **[!UICONTROL Automated Personalization]** (y compris le rapport **[!UICONTROL Niveau d’offre]**), voir [Rapports de synthèse Automated Personalization](/help/main/c-reports/personalization-reports/reports-ap.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-offer-reporting-groups-in-automated-personalization.md}}

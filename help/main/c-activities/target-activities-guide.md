@@ -3,6 +3,8 @@ keywords: guide des activités;activités;activité;types d’activités;actions
 description: Téléchargez un PDF interactif décrivant les différents types d’activités dans [!DNL Adobe Target].
 title: Quels Types D'Activités Sont Disponibles Dans [!DNL Target] ?
 feature: Activities
+role: User
+level: Beginner
 exl-id: fa62592d-230a-4388-94bb-d9bc3bdfe973
 TQID: 'https://experienceleague.adobe.com/-q-l6teGnZIZWbS7MR9-yCoBKnEbc156-YybqoYZ0a0'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1573'
 ht-degree: 61%
@@ -103,3 +105,5 @@ Téléchargez un PDF interactif décrivant les différents types d’activités 
 | **[!UICONTROL Automated Personalization]** (AP) | Avec **[!UICONTROL Automated Personalization]**, vous pouvez collecter toutes vos offres en un seul endroit et l’algorithme détermine la meilleure combinaison d’offres. Vous n’avez pas besoin de spécifier ou de créer des expériences individuelles. **[!UICONTROL Automated Personalization]** utilise les mêmes algorithmes de machine learning que le **[!UICONTROL ciblage automatique]**. | Lorsque vous combinez plusieurs offres, une explosion combinatoire se produit, nécessitant un volume important de trafic. L’algorithme **[!UICONTROL Automated Personalization]** tient compte de nombreux facteurs ; il nécessite donc la plus grande quantité de trafic.<P>**[!UICONTROL Automated Personalization]** ne peut pas utiliser les rapports dans [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T). |
 | **[!UICONTROL Multivariate Testing]** (MVT) | Avec **[!UICONTROL Multivariate Testing]**, vous pouvez tester plusieurs éléments simultanément. | Un **[!UICONTROL test multivarié]** prend du temps et, en raison des multiples variables en jeu, il ne produit pas nécessairement une expérience gagnante en toute confiance.<P>Il est souvent difficile d’atteindre le volume de trafic nécessaire pour effectuer le test. Toutes les expériences de **[!UICONTROL test multivarié]** sont entièrement factorielles, de sorte qu’un trop grand nombre d’éléments changeants à la fois peut rapidement ajouter de nombreuses combinaisons possibles qui doivent être testées.<P>Même un site avec un trafic élevé peut rencontrer des difficultés à effectuer un test avec plus de 25 combinaisons dans un délai raisonnable. |
 | **[!UICONTROL Ciblage d’expérience]** (XT) | Avec le **[!UICONTROL ciblage d’expérience]**, vous pouvez agir rapidement sur les insights déduits de tous les résultats d’activité.<P>Par exemple, si vous avez exécuté un test A/B dans lequel le challenger n’a pas surpassé le contrôle, mais que les résultats indiquent qu’un segment spécifique de visiteurs a converti quatre fois plus avec le challenger qu’avec le contrôle, vous pouvez utiliser le **[!UICONTROL ciblage d’expérience]** pour diriger l’expérience du challenger vers ce segment particulier. | **[!UICONTROL Le ciblage d’expérience]** ne vous permet pas de contrôler la répartition en pourcentage d’une expérience sur plusieurs audiences. |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-target-activities-guide.md}}

@@ -3,6 +3,8 @@ keywords: Recommendations;offre;prévisualisation;lancement;statut;critères;alg
 description: Découvrez comment prévisualiser votre activité Adobe [!DNL Target] Recommendations afin de vous assurer que les résultats sont disponibles avant le lancement de l’activité.
 title: Comment prévisualiser et lancer une activité Recommendations ?
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 60391778-4d48-4c41-a7c5-fedcfabf2530
 TQID: 'https://experienceleague.adobe.com/21swhpZie0QN09m0LB7VwVO-9U6GWxQ0kbthPlnns18'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1365'
 ht-degree: 0%
@@ -157,3 +159,5 @@ Lorsque les résultats des rapports historiques doivent être conservés dans la
 1. Mettre en pause l’activité modifiée (activité 2) et remplacer les paramètres et les critères par l’activité d’origine (activité 1).
 1. Prévisualisez l’activité d’origine (activité 1) et confirmez que les résultats sont ceux souhaités.
 1. Réactivez l’activité originale (activité 1).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-previewing-and-launching-your-recommendations-activity.md}}

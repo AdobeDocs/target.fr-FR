@@ -4,6 +4,8 @@ description: Découvrez comment les flux importent des entités dans [!DNL Adobe
 title: Comment utiliser les [!UICONTROL flux] dans [!DNL Target Recommendations] ?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 7b336a9e-23f4-4b09-9c8f-b9cb68162b1b
 TQID: 'https://experienceleague.adobe.com/lXXX8XEXGtt1DDMI63Ck4AbCGDjzkxs60oW2nEnc0Go'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 22eb14463a76adc797e57420cac0f646be3d3f00
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2810'
 ht-degree: 25%
@@ -412,3 +414,5 @@ Cette vidéo traite des sujets suivants :
 >[!VIDEO](https://video.tv.adobe.com/v/33897?captions=fre_fr)
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-feeds.md}}

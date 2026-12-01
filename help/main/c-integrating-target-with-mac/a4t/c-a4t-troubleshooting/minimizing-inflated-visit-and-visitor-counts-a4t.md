@@ -3,6 +3,8 @@ keywords: données partielles;A4T;divergences;Analytics for Target;orphelin;suit
 description: Découvrez comment minimiser les effets d’un nombre de visiteurs ou de visites exagéré lors de l’utilisation d’Analytics for [!DNL Target] (A4t). Découvrez ce que sont les « données partielles » et comment les réduire.
 title: Comment minimiser le nombre de visiteurs ou de visites exagéré dans A4T ?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 308711f7-e630-4f6b-8a6d-a1f36ed7902d
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1366'
 ht-degree: 90%
@@ -94,10 +96,12 @@ Lors de la création de la suite de rapports virtuelle, spécifiez la configurat
 * Et
 * Instances de lien de sortie : N’existe pas
 
-**Accès orphelins :** dans un nombre réduit de situations, les utilisateurs ne restent pas suffisamment longtemps sur la page pour un appel Analytics et Target n’a pas obtenu un MCID correct. Ces hits sont ce qu’Adobe définit comme étant des hits « orphelins ». Ils représentent les clients qui reviennent rarement et ils exagèrent le nombre de visites et de visiteurs de manière inappropriée.
+**Accès orphelins :** Dans un nombre inférieur de situations, les utilisateurs ne restent pas suffisamment longtemps sur la page pour un appel Analytics et Target n’a pas obtenu un MCID correct. Ces hits sont ce qu’Adobe définit comme étant des hits « orphelins ». Ils représentent les clients qui reviennent rarement et ils exagèrent le nombre de visites et de visiteurs de manière inappropriée.
 
 Afin de minimiser ces hits « orphelins », vous pouvez créer une [suite de rapports virtuelle](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html?lang=fr) qui exclut ces hits, comme expliqué ci-dessus.
 
 ## Quel impact cette modification a-t-elle sur mes rapports [!DNL Target] ? {#section_AAD354C722BE46D4875507F0FCBA5E36}
 
 Une fois cette modification effectuée, vous verrez peut-être une diminution du nombre de visiteurs et de visites dans les tests en direct car [!DNL Adobe] ne traite plus les données partielles entrantes. Les conversions et les hits aux autres mesures [!DNL Analytics] ne connaîtront aucun changement.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-minimizing-inflated-visit-and-visitor-counts-a4t.md}}

@@ -3,6 +3,8 @@ keywords: liste des activités;activités;activité;types d’activités;modifie
 description: Personnalisez le contenu et testez les conceptions de page pour des audiences spécifiques avec des activités [!DNL Adobe Target].
 title: Comment personnaliser le contenu et tester les conceptions de page avec [!DNL Target] ?
 feature: Activities
+role: User
+level: Beginner
 exl-id: 7e61525d-b2db-44f6-a7c2-df5a8d28eca2
 TQID: 'https://experienceleague.adobe.com/q3-Z8r2eEWTISBkZBBJTJ8XarLi-lTa2qsqj961hhEQ'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2762'
 ht-degree: 21%
@@ -186,3 +188,5 @@ L’activité ne peut pas être enregistrée si vous dépassez l’une de ces li
 Augmenter le nombre de ces éléments dans votre activité augmente également la durée nécessaire à la synchronisation de l&#39;activité entre [!DNL Target].
 
 Pour des limites supplémentaires du **[!UICONTROL compositeur d’expérience visuelle]** (VEC), voir [limites du compositeur d’expérience visuelle](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#section_F33C2EA27F2E417AA036BC199DD6C721).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-activities.md}}

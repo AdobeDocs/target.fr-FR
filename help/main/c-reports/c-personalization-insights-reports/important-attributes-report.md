@@ -4,6 +4,8 @@ description: Découvrez comment utiliser le rapport [!UICONTROL Attributs import
 title: Qu’est-ce que le rapport Attributs importants ?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Reports
+role: User
+level: Intermediate
 exl-id: c1069ca7-e221-4865-a82e-6cff5b4c0055
 TQID: 'https://experienceleague.adobe.com/4G8mYap2O5RW5wr9YvXEaHm2k-oNQVVCHyKv4ltaNHo'
 product_v2:
@@ -33,7 +35,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 3acd51a37f38ba67e60304fce606df948ecdd1f4
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1949'
 ht-degree: 55%
@@ -173,3 +175,5 @@ Il peut s’avérer utile de savoir comment fonctionne le modèle qui diffuse le
 Le problème suivant est en cours d&#39;examen par l&#39;équipe d&#39;ingénieurs [!DNL Target].
 
 * Les noms de segment [!DNL Adobe Experience Platform] ne s’affichent pas dans le rapport [!UICONTROL Attributs importants] pour les activités [!UICONTROL Automated Personalization] (AP) et [!UICONTROL Ciblage automatique] (AT). (TOP-3813)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-personalization-insights-reports-important-attributes-report.md}}

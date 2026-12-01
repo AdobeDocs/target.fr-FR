@@ -3,6 +3,8 @@ keywords: score de capture, score
 description: Découvrez la mesure d’engagement Capture Score dans Adobe [!DNL Target] qui calcule un score agrégé en fonction de la valeur affectée aux pages visitées sur le site.
 title: Qu’est-ce que la mesure Score de capture ?
 feature: Success Metrics
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 3446cdef-7ee0-40dd-bf17-27def56668d4
 TQID: 'https://experienceleague.adobe.com/iqCPEY9x7Lg9TlAhxn8e-B1XOnUfNgUWFdOf8Bw2F3w'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8c6f23b495228ab930e6649aa2f9e6dae506cae2
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '834'
 ht-degree: 13%
@@ -75,3 +77,5 @@ La bonne pratique consiste à attribuer des valeurs dans la requête [!DNL Targe
 Vous pouvez combiner les deux méthodes mais la note résultat peut être plus élevée que prévu. Par exemple, vous attribuez une valeur de 10 à chacune des trois requêtes [!DNL Target] et aucun score à une quatrième requête, puis transmettez le paramètre d’URL `?mboxPageValue=5`. Le score de la page est de 50 : 30 pour les trois requêtes avec des valeurs attribuées, plus 20 pour le paramètre d’URL (5 pour chacune des quatre requêtes sur la page).
 
 Vous pouvez également transmettre des valeurs négatives sur certaines pages qui vous coûtent de l’argent ou qu’un visiteur ne devrait pas voir. Les valeurs négatives affectent également le score global. Cette technique peut être utilisée sur une page que les visiteurs atteignent à partir d’une publicité, de sorte que vous sachiez à combien s’élève le CPC. Il peut également être utilisé sur une page d’assistance ou de contact, où les visiteurs et visiteuses peuvent appeler ou demander de l’aide.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-capture-score.md}}

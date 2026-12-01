@@ -3,6 +3,8 @@ keywords: Ciblage;filtre d’audience;audiences;filtre
 description: Découvrez comment utiliser les filtres d'audience dans [!DNL Adobe Target] pour afficher les données des visiteurs qui partagent des caractéristiques.
 title: Puis-je utiliser des filtres d’audience pour la création de rapports ?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: af8dae97-4b10-4edb-a0e6-0d8daf2f0d22
 TQID: https://experienceleague.adobe.com/7h16ay64Y1IVu2CbkEJny-rnGms80q8X7G6gOM1P900
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 745fabd3cd19cc2b076314c1ee1e97d1914a0007
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 59%
@@ -60,3 +62,5 @@ Les sections ci-après fournissent davantage d’informations sur la configurati
 | Combinez plusieurs audiences, si nécessaire. | [Combinaison de plusieurs audiences](/help/main/c-target/combining-multiple-audiences.md) |
 | Appliquez les audiences sur la page Objectifs et paramètres. | Test A/B : [Objectifs et paramètres](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)<br>Automated Personalization : [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md)<br>Ciblage d’expérience : [Objectifs et paramètres](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)<br>Test multivarié : [Objectifs et paramètres](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#ab-goals-and-settings)<br>Recommandations : [Paramètres d’activité de recommandations](/help/main/c-recommendations/t-create-recs-activity/recs-activity-settings.md)<br>Paramètres d’activité : [Paramètres d’activité](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC) |
 | Affichez les rapports qui contiennent des informations sur vos filtres d’audiences. | [Paramètres des rapports](/help/main/c-reports/c-report-settings/report-settings.md) |
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-managing-audience-filters.md}}

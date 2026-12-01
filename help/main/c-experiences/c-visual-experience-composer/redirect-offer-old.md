@@ -1,8 +1,10 @@
 ---
 kewords: redirect;redirect url;send to different page
-description: Découvrez comment utiliser l’option Rediriger vers l’URL dans Adobe [!DNL Target] lorsque vous souhaitez envoyer le visiteur vers une autre page que celle qui affiche le contenu de la même page.
+description: Découvrez comment utiliser l’option Rediriger vers l’URL dans Adobe [!DNL Target] lorsque vous souhaitez envoyer le visiteur vers une autre page plutôt que d’afficher le contenu sur la même page.
 title: Puis-je rediriger une page vers une autre URL ?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: bd448482-0079-4689-aa24-65ecbb31b8ae
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: f7501c88-b36a-590b-9cc4-dea607bda94b
     internal-label: Visual Experience Composer (VEC)
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '483'
 ht-degree: 82%
@@ -35,7 +37,7 @@ Les offres de redirection ont quelques limites :
 Pour créer une offre de redirection :
 
 1. Créez une expérience.
-1. Pointez sur une expérience avec la souris, puis cliquez sur l’icône Rediriger vers une URL (![image icon_redirect_url](assets/icon_redirect_url.png)).
+1. Pointez sur une expérience avec la souris, puis cliquez sur l’icône Rediriger vers l’URL (![icon_redirect_url image](assets/icon_redirect_url.png)).
 
    ![image exp_actions](assets/exp_actions.png)
 

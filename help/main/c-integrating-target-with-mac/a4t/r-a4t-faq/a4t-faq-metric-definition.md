@@ -1,8 +1,10 @@
 ---
 keywords: faq;questions fréquentes;forum aux questions;analytics pour target;a4T;mesure;définitions de mesures
-description: Trouvez des réponses aux questions sur les définitions de mesures et l’utilisation d’Analytics for [!DNL Target] (A4T). A4T vous permet d’utiliser la création de rapports Analytics avec des activités Adobe [!DNL Target].
+description: Trouvez des réponses aux questions sur les définitions de mesures et l’utilisation d’Analytics for [!DNL Target] (A4T). A4T vous permet d’utiliser les rapports Analytics avec les activités Adobe [!DNL Target].
 title: Où puis-je trouver des informations sur les définitions de mesures avec A4T ?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 97442622-ba6d-46f8-bfac-72638875d889
 TQID: 'https://experienceleague.adobe.com/CLUm25T-5PCOzdXVL94kCgvqM-OL3dZzWXkG1qmN8IE'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '369'
 ht-degree: 34%
@@ -35,11 +37,11 @@ L’expiration par défaut pour l’activité est de 90 jours après la derniè
 ## Lors de la configuration de mes mesures d’objectif, pourquoi ne puis-je pas accéder aux options Paramètres avancés ? {#adv-settings}
 
 +++Réponse
-Les options [!UICONTROL Paramètres avancés] ne sont pas disponibles pour les activités qui utilisent [!DNL Analytics] comme source des rapports (A4T).
+Les options [!UICONTROL Paramètres avancés] ne sont pas disponibles pour les activités qui utilisent [!DNL Analytics] comme source de rapports (A4T).
 
-Pour les activités qui utilisent A4T, la mesure d’objectif utilise toujours les paramètres « [!UICONTROL Incrémenter le décompte et conserver l’utilisateur dans l’activité] » et « [!UICONTROL À chaque impression] ». Ces paramètres ne sont *pas configurables*
+Pour les activités qui utilisent A4T, la mesure d’objectif utilise toujours les paramètres « [!UICONTROL Incrémenter le décompte et conserver l’utilisateur dans l’activité] » et « [!UICONTROL À chaque impression] ». Ces paramètres ne sont *pas* configurables.
 
-Pour les activités hors A4T, vous pouvez utiliser les options [Paramètres avancés](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B) pour gérer la manière dont vous mesurez la réussite. Les options incluent l’ajout de dépendances, le choix de conserver l’utilisateur dans l’activité ou de le supprimer, et le comptage de la mesure une fois par participant ou à chaque impression. Pour accéder aux options [!UICONTROL Paramètres avancés] dans une activité autre qu’A4T, cliquez sur les points de suspension verticaux > [!UICONTROL Paramètres avancés], comme illustré ci-dessous :
+Pour les activités hors A4T, vous pouvez utiliser les [options des paramètres avancés](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B) pour gérer la manière dont vous mesurez la réussite. Les options incluent l’ajout de dépendances, le choix de conserver l’utilisateur dans l’activité ou de le supprimer, et le comptage de la mesure une fois par participant ou à chaque impression. Vous accédez aux options [!UICONTROL Paramètres avancés] dans une activité hors A4T en cliquant sur les points de suspension verticaux > [!UICONTROL Paramètres avancés], comme illustré ci-dessous :
 
 ![Paramètres avancés](/help/main/c-activities/r-success-metrics/assets/advanced-settings.png)
 
@@ -58,3 +60,5 @@ Les mesures calculées vous permettent de créer des mesures personnalisées dé
 Oui, en utilisant le paramètre « Affectation complète ».
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-metric-definition.md}}

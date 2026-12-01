@@ -1,8 +1,10 @@
 ---
 keywords: vec pour application d’une seule page;react;angular;react.js;compositeur d’expérience visuelle pour application d’une seule page;options du compositeur d’expérience pour application d’une seule page;applications d’une seule page;application d’une seule page;spa;options du compositeur mobile;vue cible
-description: Découvrez comment utiliser le VEC de SPA dans Adobe [!DNL Target] pour créer des tests et personnaliser le contenu des SPA vous-même sans dépendances de développement continu.
+description: Découvrez comment utiliser le VEC SPA dans Adobe [!DNL Target] pour créer des tests et personnaliser le contenu des SPA vous-même sans dépendances de développement continu.
 title: Comment utiliser le compositeur d’expérience visuelle pour application monopage (SPA) ?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Experienced
 exl-id: fd3dcfaa-e5c6-45a1-8229-9c206562e5b0
 TQID: 'https://experienceleague.adobe.com/SilMhoqEp7o5GvyO2vzBt83e8EmiULUvo14Y-E-PcJA'
 product_v2:
@@ -37,32 +39,32 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '3960'
 ht-degree: 55%
 ---
 # Compositeur d’expérience visuelle pour application d’une seule page
 
-En [!DNL Adobe Target], le [!UICONTROL compositeur d’expérience visuelle] (VEC) permet aux marketeurs de créer eux-mêmes des activités et de personnaliser les expériences qui peuvent être diffusées dynamiquement dans les applications multi-pages traditionnelles via la mbox globale d’Adobe Target. Toutefois, cela dépend de la récupération des offres au chargement de la page ou des appels serveur suivants, qui introduit une latence, comme illustré dans le diagramme ci-dessous. Cette approche ne fonctionne pas bien avec les applications monopages, car elle altère l’expérience utilisateur et les performances de l’application.
+Dans [!DNL Adobe Target], le [!UICONTROL compositeur d’expérience visuelle] (VEC) permet aux marketeurs de créer eux-mêmes des activités et de personnaliser des expériences qui peuvent être diffusées dynamiquement sur les applications multi-pages traditionnelles via la mbox globale Adobe Target. Toutefois, cela dépend de la récupération des offres au chargement de la page ou des appels serveur suivants, qui introduit une latence, comme illustré dans le diagramme ci-dessous. Cette approche ne fonctionne pas bien avec les applications monopages, car elle altère l’expérience utilisateur et les performances de l’application.
 
 ![Cycle de vie traditionnel par rapport au cycle de vie d’une application d’une seule page](/help/main/c-experiences/assets/trad-vs-spa.png)
 
 Avec la nouvelle version, nous présentons désormais le compositeur d’expérience visuelle pour les applications monopages. Le compositeur d’expérience visuelle (VEC) pour applications d’une seule page (SPA) permet aux marketeurs de créer des tests et de personnaliser le contenu des SPA eux-mêmes sans dépendances de développement continu. Le compositeur d’expérience visuelle peut être utilisé pour créer [des activités de &#x200B;](/help/main/c-activities/t-test-ab/test-ab.md)test AB et [de ciblage d’expérience](/help/main/c-activities/t-experience-target/experience-target.md) (XT) sur les infrastructures les plus populaires, telles que React et Angular.
 
-## Vues Adobe [!DNL Target] et applications monopages
+## Adobe [!DNL Target] vues et applications monopages
 
 Le VEC de Adobe Target pour les applications SPA tire profit d’un nouveau concept nommé Vues : un groupe logique d’éléments visuels qui, ensemble, forment une expérience pour application d’une seule page. Une application d’une seule page (SPA) peut donc être considérée comme une transition entre les vues (et pas entre les URL) basée sur les interactions des utilisateurs. Une Vue peut généralement représenter un site entier ou des éléments visuels regroupés dans un site.
 
 Pour en savoir plus sur les vues, parcourons cet hypothétique site d’e-commerce en ligne implémenté dans React et explorons quelques exemples de vues. Cliquez sur les liens ci-dessous pour ouvrir ce site dans un nouvel onglet du navigateur.
 
-**Lien : [Site d’accueil](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/)**
+**Lien : [Site D’Accueil](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/)**
 
 ![Site d’accueil](/help/main/c-experiences/assets/home.png)
 
 Lorsque nous arrivons sur la page d’accueil, nous voyons immédiatement une image principale qui présente les soldes de Pâques ainsi que les produits les plus récents en vente sur le site. Dans ce cas, une Vue peut être définie comme tout le site d’accueil. Ceci est bon à noter comme nous allons le développer dans la section Implémentation d’Adobe Target Views ci-dessous.
 
-**Lien : [Site du produit](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products)**
+**Lien : [Site Du Produit](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products)**
 
 ![site de produit](/help/main/c-experiences/assets/product-site.png)
 
@@ -76,7 +78,7 @@ Au début de cette section, nous avons défini les vues en tant que site entier 
 
 Nous décidons de cliquer sur le bouton Charger plus pour explorer d’autres produits sur le site. L’URL du site Web ne change pas dans ce cas. Mais une Vue ici ne représente que la deuxième ligne des produits ci-dessus. Le nom de la Vue peut être appelé « PRODUCTS-PAGE-2 ».
 
-**Lien : [Extraction](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/checkout)**
+**Lien : [Passage En Caisse](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/checkout)**
 
 ![page paiement](/help/main/c-experiences/assets/checkout.png)
 
@@ -96,7 +98,7 @@ Tout d’abord, nous devons installer at.js 2.x. Cette version d’at.js a été
 
 ![Boîte de dialogue Détails de mise en œuvre](/help/main/c-experiences/assets/imp-200.png)
 
-Téléchargez at.js 2.x via l’interface utilisateur d’Adobe Target dans [!UICONTROL Administration > Implémentation]. at.js 2.x peut également être déployé à l’aide de balises dans [&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html?lang=fr){target=_blank}. Toutefois, les extensions d’Adobe Target ne sont actuellement pas à jour et ne sont pas prises en charge.
+Téléchargez at.js 2.x via l’interface utilisateur d’Adobe Target située dans [!UICONTROL Administration > Implémentation]. at.js 2.x peut également être déployé par le biais de balises dans [Adobe Experience Platform](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html?lang=fr){target=_blank}. Toutefois, les extensions d’Adobe Target ne sont actuellement pas à jour et ne sont pas prises en charge.
 
 +++
 
@@ -104,19 +106,19 @@ Téléchargez at.js 2.x via l’interface utilisateur d’Adobe Target dans [!UI
 
 Implémentez la nouvelle fonction d’at.js 2.x [triggerView()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-triggerview-atjs-2.html){target=_blank} sur vos sites.
 
-Après avoir défini les vues de la SPA dans laquelle vous souhaitez exécuter un test A/B ou XT, implémentez la fonction `triggerView()` d’at.js 2.x avec les vues transmises en tant que paramètre. Cela permet aux spécialistes du marketing d’utiliser le compositeur d’expérience visuelle pour concevoir et exécuter les tests A/B et XT pour ces vues définies. Si la fonction `triggerView()` n’est pas définie pour ces affichages, le VEC ne détectera pas les affichages. Les spécialistes en marketing ne peuvent donc pas utiliser le VEC pour concevoir et exécuter des tests A/B et XT.
+Après avoir défini les vues de votre SPA dans laquelle vous souhaitez exécuter un test A/B ou XT, implémentez la fonction `triggerView()` d’at.js 2.x avec les vues transmises en tant que paramètre. Cela permet aux spécialistes du marketing d’utiliser le compositeur d’expérience visuelle pour concevoir et exécuter les tests A/B et XT pour ces vues définies. Si la fonction `triggerView()` n’est pas définie pour ces affichages, le VEC ne détectera pas les affichages. Les spécialistes en marketing ne peuvent donc pas utiliser le VEC pour concevoir et exécuter des tests A/B et XT.
 
 **`adobe.target.triggerView(viewName, options)`**
 
 | Paramètre | Type | Obligatoire ? | Validation | Description |
 | --- | --- | --- | --- | --- |
-| viewName | Chaîne | Oui | &#x200B;1. Pas d’espaces de fin.<br>2. Ne peut pas être vide.<br>3. Le nom de la vue doit être unique pour toutes les pages.<br>4. **Avertissement** : le nom de l’affichage ne doit pas commencer ou se terminer par « `/` ». Cela est dû au fait que le client extrait généralement le nom de la vue à partir du chemin d’URL. Pour nous, « maison » et « `/home` » sont différents.<br>5. **Avertissement** : la même vue ne doit pas être déclenchée plusieurs fois avec l’option `{page: true}`. | Transmettez n’importe quel nom en tant que type de chaîne que vous souhaitez représenter votre vue. Ce nom d’affichage s’affiche dans le panneau [!UICONTROL Modifications] du compositeur d’expérience visuelle pour que les marketeurs puissent créer des actions et exécuter leurs activités A/B et XT. |
+| viewName | Chaîne | Oui | &#x200B;1. Pas d&#39;espaces de fin.<br>2. Ne peut pas être vide.<br>3. Le nom de la vue doit être unique pour toutes les pages.<br>4. **Avertissement** : le nom de l’affichage ne doit pas commencer ou se terminer par « `/` ». Cela est dû au fait que le client extrait généralement le nom de la vue à partir du chemin d’URL. Pour nous, « accueil » et « `/home` » sont différents.<br>5. **Avertissement** : la même vue ne doit pas être déclenchée plusieurs fois avec l’option `{page: true}`. | Transmettez n’importe quel nom en tant que type de chaîne que vous souhaitez représenter votre vue. Ce nom d’affichage s’affiche dans le panneau [!UICONTROL Modifications] du compositeur d’expérience visuelle pour que les marketeurs puissent créer des actions et exécuter leurs activités A/B et XT. |
 | Options | Objet | Non |  |  |
-| options > page | Booléen | Non |  | **TRUE** : la valeur par défaut de la page est true. Lorsqu’elles sont `page=true`, les notifications sont envoyées aux serveurs Edge pour incrémenter le nombre d’impressions.<br>**FALSE** : lorsqu’elles sont `page=false`, les notifications ne sont pas envoyées pour incrémenter le nombre d’impressions. Cette opération ne doit être utilisée que si vous souhaitez recréer un composant sur une page avec une offre. |
+| options > page | Booléen | Non |  | **TRUE** : la valeur par défaut de la page est true. Lorsque `page=true`, les notifications seront envoyées aux serveurs Edge pour incrémenter le nombre d’impressions.<br>**FALSE** : lorsque `page=false`, les notifications ne seront pas envoyées pour incrémenter le nombre d’impressions. Cette opération ne doit être utilisée que si vous souhaitez recréer un composant sur une page avec une offre. |
 
 Passons maintenant en revue quelques exemples de cas d’utilisation sur la manière d’appeler la fonction `triggerView()` dans React pour notre hypothétique SPA d’e-commerce :
 
-**Lien : [Site d’accueil](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/)**
+**Lien : [Site D’Accueil](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/)**
 
 ![home-react-1](/help/main/c-experiences/assets/react1.png)
 
@@ -147,7 +149,7 @@ history.listen(targetView);
 <Router history={hashHistory} onUpdate={targetView} >
 ```
 
-**Lien : [Site Produits](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products)**
+**Lien : [Site De Produits](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products)**
 
 Maintenant, regardons un exemple qui est un peu plus compliqué. Supposons que, en tant que marketeurs, nous voulions personnaliser la deuxième ligne des produits en modifiant la couleur de l&#39;étiquette de prix en rouge après qu&#39;un utilisateur ait cliqué sur le bouton Charger plus.
 
@@ -176,7 +178,7 @@ class Products extends Component {
 }
 ```
 
-**Lien : [Extraction](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/checkout)**
+**Lien : [Passage En Caisse](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/checkout)**
 
 ![passage en caisse React](/help/main/c-experiences/assets/react6.png)
 
@@ -229,7 +231,7 @@ Le panneau [Modifications](/help/main/c-experiences/c-visual-experience-composer
 
 **Panneau des modifications**
 
-Le panneau [!UICONTROL Modifications], comme illustré ci-dessous, capture les actions créées pour une vue spécifique. Notez que toutes les actions d’une vue sont regroupées sous cette vue.
+Le panneau [!UICONTROL Modifications], comme illustré ci-dessous, capture les actions créées pour une vue particulière. Notez que toutes les actions d’une vue sont regroupées sous cette vue.
 
 **Actions**
 
@@ -243,8 +245,8 @@ Le tableau suivant décrit chaque action :
 | --- | --- |
 | Informations | Affiche les détails de cette action. |
 | Modifier | Permet de modifier directement les propriétés de cette action. |
-| Dupliquer | Clonez l’action sur une ou plusieurs vues existant dans le panneau [!UICONTROL Modifications] ou sur une ou plusieurs vues que vous avez parcourues et auxquelles vous avez accédé dans le compositeur d’expérience visuelle. L’action n’a pas nécessairement à exister dans le panneau [!UICONTROL Modifications].<br>**Remarque** : une fois l’opération de clonage effectuée, vous devez accéder à la vue dans le VEC via [!UICONTROL Parcourir] pour voir si l’action clonée était une opération valide. Si l’action ne peut pas être appliquée à l’affichage, une erreur s’affiche. |
-| Déplacer | Déplace l’action vers un événement de chargement de page ou tout autre vue existant dans le panneau Modifications.<br>[!UICONTROL Événement de chargement de page] - toutes les actions correspondant à l’événement de chargement de page sont appliquées au chargement initial de la page de votre application web.<br>**Remarque** une fois une opération de déplacement effectuée, vous devez accéder à la vue dans le compositeur d’expérience visuelle via Parcourir pour voir si le déplacement était une opération valide. Si l’action ne peut pas être appliquée à la vue, une erreur s’affiche. |
+| Dupliquer | Clonez l’action vers une ou plusieurs vues qui existent sur le panneau [!UICONTROL Modifications] ou vers une ou plusieurs vues que vous avez parcourues et auxquelles vous avez accédé dans le VEC. L’action ne doit pas nécessairement exister dans le panneau [!UICONTROL Modifications].<br>**Remarque** : une fois l’opération de clonage effectuée, vous devez accéder à l’affichage dans le VEC via [!UICONTROL Parcourir] pour voir si l’action clonée était une opération valide. Si l’action ne peut pas être appliquée à l’affichage, une erreur s’affiche. |
+| Déplacer | Déplace l’action vers un événement de chargement de page ou tout autre vue existant dans le panneau Modifications.<br>[!UICONTROL Événement de chargement de page] : toutes les actions correspondant à l’événement de chargement de page sont appliquées au chargement initial de la page de votre application web.<br>**Remarque** Une fois une opération de déplacement effectuée, vous devez accéder à la vue dans le VEC via Parcourir pour voir si le déplacement était une opération valide. Si l’action ne peut pas être appliquée à la vue, une erreur s’affiche. |
 | Supprimer | Supprime l’action. |
 
 >[!NOTE]
@@ -266,9 +268,9 @@ Pour exécuter ces objectifs, dans le VEC, cliquez sur [!UICONTROL Composer] et 
 
 Reportons-nous à l’exemple ci-dessus dans lequel nous avons créé une vue PRODUCTS-PAGE-2. Votre objectif est de remplacer le libellé « Prix » par « Prix de vente » et de modifier la couleur de l’étiquette en rouge.
 
-1. Cliquez sur [!UICONTROL Parcourir], puis sur le lien [!UICONTROL Produits] au niveau de l’en-tête.
+1. Cliquez sur [!UICONTROL Parcourir], puis sur le lien [!UICONTROL Produits] dans l’en-tête.
 1. Cliquez sur [!UICONTROL Charger plus] une fois pour accéder à la deuxième ligne de produits.
-1. Cliquez sur [!UICONTROL Composer].
+1. Cliquez Sur [!UICONTROL Composer].
 1. Appliquez les actions pour remplacer le libellé du texte par « Prix de la vente » et modifier la couleur en rouge.
 
 ![Exemple 2](/help/main/c-experiences/assets/example2.png)
@@ -277,12 +279,12 @@ Reportons-nous à l’exemple ci-dessus dans lequel nous avons créé une vue PR
 
 Enfin, comme mentionné précédemment, les vues peuvent être définies à un niveau plus détaillé. Les vues peuvent être un état ou une option d’un bouton radio. Auparavant, vous aviez créé les vues pour les PASSAGE EN CAISSE-EXPRESS et les PASSAGE EN CAISSE-STANDARD. Notre objectif est de modifier la couleur du bouton en rouge pour la vue PASSAGE EN CAISSE-EXPRESS.
 
-1. Cliquez sur [!UICONTROL &#x200B; Parcourir &#x200B;].
+1. Cliquez Sur [!UICONTROL Parcourir].
 1. Ajoutez deux produits au panier.
 1. Cliquez sur l’icône de panier dans le coin supérieur droit.
 1. Cliquez sur Passage en caisse.
 1. Cliquez sur le bouton radio Livraison express.
-1. Cliquez sur [!UICONTROL Composer].
+1. Cliquez Sur [!UICONTROL Composer].
 1. Modifiez la dénomination du bouton « Paiement » en « Terminer la commande » et la couleur en rouge.
 
 ![Exemple 3](/help/main/c-experiences/assets/example3.png)
@@ -301,7 +303,7 @@ Le workflow type d’at.js 2.x est que lorsque votre site se charge, toutes vos 
 
 Supposons, par exemple, que vous soyez une société de télécommunications et que vous disposiez d’une SPA qui utilise at.js 2.x. En tant qu&#39;entreprise, vous souhaitez atteindre les objectifs suivants :
 
-* Pour un utilisateur déconnecté ou anonyme, affichez la dernière promotion de l’entreprise, par exemple en présentant une offre principale « Premier mois gratuit » sur `http://www.telecom.com/home`.
+* Pour un utilisateur déconnecté ou anonyme, afficher la dernière promotion de l&#39;entreprise, par exemple afficher une offre principale « Premier mois gratuit » sur `http://www.telecom.com/home`.
 * Pour un utilisateur connecté, affichez une offre promotionnelle de mise à niveau pour les utilisateurs dont les contrats arrivent, par exemple « Vous êtes éligible pour un téléphone gratuit ! ». on `http://www.telecom.com/loggedIn/home`.
 
 Désormais, vos développeurs nomment les vues et appellent `triggerView()` de la manière suivante :
@@ -313,15 +315,15 @@ Désormais, vos développeurs nomment les vues et appellent `triggerView()` de l
 
 Les marketeurs exécutent ensuite les activités AB suivantes via le compositeur d’expérience visuelle :
 
-* Activité A/B avec l’offre « Premier mois gratuit » pour les audiences avec le paramètre « `loggedIn= false` » à afficher en `http://www.telecom.com/home`, où le nom de la vue est Déconnecté de l’accueil.
+* Activité A/B avec l’offre « Premier mois gratuit » pour les audiences avec le paramètre « `loggedIn= false` » à afficher dans `http://www.telecom.com/home`, où le nom de la vue est Déconnecté de l’accueil.
 * Activité A/B avec l’option « Vous êtes éligible pour recevoir un téléphone gratuit ! » offre pour les audiences avec le paramètre « `loggedIn=true` » à afficher dans `http://www.telecom.com/loggedIn/home`, où le nom de la vue est Offre principale connectée.
 
 Examinons maintenant ce flux d’utilisateurs :
 
 1. Un utilisateur déconnecté anonyme arrive sur votre page.
-1. Comme vous utilisez at.js 2.x, vous transmettez le paramètre « `loggedIn = false` » au chargement de la page pour récupérer toutes les vues présentes dans les activités actives qui remplissent les critères lorsque l’audience possède le paramètre « `loggedIn = false` ».
+1. Comme vous utilisez at.js 2.x, vous transmettez le paramètre « `loggedIn = false` » au chargement de la page pour récupérer toutes les vues présentes dans les activités actives qui remplissent les critères pour lorsque l’audience possède le paramètre « `loggedIn = false` ».
 1. at.js 2.x récupère ensuite la vue d’accueil Déconnecté et l’action pour afficher l’offre « Premier mois libre » et la stocke dans le cache.
-1. Lorsqu’`triggerView("Logged Out Home")` est appelée, l’offre « Premier mois libre » est récupérée du cache et l’offre s’affiche sans appel au serveur.
+1. Lorsque `triggerView("Logged Out Home")` est appelé, l&#39;offre « Premier mois libre » est récupérée du cache et l&#39;offre s&#39;affiche sans appel au serveur.
 1. L’utilisateur clique maintenant sur « Connexion » et fournit ses informations d’identification.
 1. Étant donné que votre site web est une application d’une seule page, vous n’effectuez pas de chargement de page complet et redirigez votre utilisateur vers `http://www.telecom.com/loggedIn/home`.
 
@@ -375,7 +377,7 @@ Oui, at.js 2.x prend en charge A4T pour l’application d’une seule page via l
 | Type d’activité | Pris en charge ? |
 | --- | --- |
 | [Test A/B](/help/main/c-activities/t-test-ab/test-ab.md) | Oui |
-| [Recommandations en tant qu’offre](/help/main/c-recommendations/recommendations-as-an-offer.md)<br> dans les activités de test A/B et de ciblage d’expérience (XT) | Oui |
+| [Recommandations en tant qu’offre](/help/main/c-recommendations/recommendations-as-an-offer.md)<br>dans les activités de test A/B et de ciblage d’expérience (XT) | Oui |
 | [affectation automatique](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | Oui |
 | [Ciblage d’expérience](/help/main/c-activities/t-experience-target/experience-target.md) | Oui |
 | [Test multivarié](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | Non |
@@ -385,7 +387,7 @@ Oui, at.js 2.x prend en charge A4T pour l’application d’une seule page via l
 
 **Si nous avons installé at.js 2.x et implémenté `triggerView()` sur nos sites, comment exécutons-nous les activités A/B de ciblage automatique, car le VEC SPA ne prend pas en charge le ciblage automatique ?**
 
-Si vous souhaitez utiliser des activités AB de ciblage automatique, vous pouvez déplacer toutes vos actions à exécuter lors de l’événement de chargement de page dans le compositeur d’expérience visuelle. Pointez sur chaque action, puis cliquez sur le bouton [!UICONTROL &#x200B; Déplacer vers l’événement de chargement de page &#x200B;]. Ensuite, à l’étape suivante, vous pouvez sélectionner Ciblage automatique pour la méthode d’affectation du trafic.
+Si vous souhaitez utiliser des activités AB de ciblage automatique, vous pouvez déplacer toutes vos actions à exécuter lors de l’événement de chargement de page dans le compositeur d’expérience visuelle. Pointez sur chaque action, puis cliquez sur le bouton [!UICONTROL Déplacer vers l’événement de chargement de page]. Ensuite, à l’étape suivante, vous pouvez sélectionner Ciblage automatique pour la méthode d’affectation du trafic.
 
 ## Intégrations prises en charge
 
@@ -410,13 +412,13 @@ Si vous souhaitez utiliser des activités AB de ciblage automatique, vous pouvez
 
 ## Paramètres de diffusion de page pour le VEC SPA {#page-delivery-settings}
 
-Les paramètres [!UICONTROL Diffusion de page] vous permettent de configurer des règles afin de déterminer à quel moment une activité Target doit être qualifiée et exécutée pour une audience.
+Les paramètres de [!UICONTROL Diffusion de page] vous permettent de configurer des règles pour déterminer à quel moment une activité Target doit être qualifiée et exécutée pour une audience.
 
-Pour accéder aux options [!UICONTROL Diffusion de page] dans le workflow en trois parties de création guidée d’activités du compositeur d’expérience visuelle, à l’étape **[!UICONTROL Expériences]**, cliquez sur **[!UICONTROL Configurer]** (icône d’engrenage) > **[!UICONTROL Diffusion de page]**.
+Pour accéder aux options de [!UICONTROL Diffusion de page] à partir du workflow en trois parties de création guidée d’activités du compositeur d’expérience visuelle, à partir de l’étape **[!UICONTROL Expériences]**, cliquez sur **[!UICONTROL Configurer]** (l’icône d’engrenage) > **[!UICONTROL Diffusion de page]**.
 
 ![Boîte de dialogue Options de diffusion de page](/help/main/c-experiences/assets/page-delivery.png)
 
-Par exemple, comme défini par les paramètres [!UICONTROL Diffusion de page] ci-dessus, une activité Target est qualifiée et exécutée lorsqu’un visiteur accède directement à `https://www.adobe.com/fr` *ou* lorsqu’un visiteur accède à une URL qui contient des `https://www.adobe.com/fr/products`. Cela fonctionne parfaitement pour toute application multi-page dans laquelle chaque interaction avec la page appelle un rechargement de page, pour lequel at.js récupère les activités qui remplissent les critères de l’URL à laquelle l’utilisateur accède.
+Par exemple, comme défini par les paramètres [!UICONTROL Diffusion de page] ci-dessus, une activité Target est qualifiée et exécutée lorsqu’un visiteur arrive directement sur `https://www.adobe.com/fr` *ou* lorsqu’un visiteur arrive sur une URL contenant `https://www.adobe.com/fr/products`. Cela fonctionne parfaitement pour toute application multi-page dans laquelle chaque interaction avec la page appelle un rechargement de page, pour lequel at.js récupère les activités qui remplissent les critères de l’URL à laquelle l’utilisateur accède.
 
 Toutefois, comme les SPA fonctionnent différemment, les paramètres [!UICONTROL Diffusion de page] doivent être configurés de manière à permettre l’application de toutes les actions aux vues, comme défini dans l’activité du VEC SPA.
 
@@ -428,10 +430,10 @@ Considérez cet exemple d’utilisation :
 
 Les modifications suivantes ont été apportées :
 
-* Modification de la couleur d’arrière-plan dans la vue d’accueil, qui se trouve sous l’URL : [&#128279;](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/).
-* Modification de la couleur du bouton dans la vue Produits , qui se trouve sous l’URL : [&#128279;](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products).
+* Modification de la couleur d’arrière-plan dans la vue d’accueil, qui se trouve sous l’URL : [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/).
+* Modification de la couleur du bouton dans la vue Produits , qui se trouve sous l’URL : [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products).
 
-Compte tenu de l’exemple ci-dessus, que se passerait-il lorsque nous configurons les paramètres [!UICONTROL Diffusion de page] pour inclure uniquement : [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/) dans une SPA avec at.js 2.*x* ?
+Compte tenu de l’exemple ci-dessus, que se passerait-il lorsque nous configurons les paramètres de [!UICONTROL Diffusion de page] pour inclure uniquement : [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/) dans une SPA avec at.js 2.*x* ?
 
 ![Boîte de dialogue Diffusion de page](/help/main/c-experiences/assets/spa-page-delivery.png)
 
@@ -441,22 +443,22 @@ L’illustration suivante présente la requête Flux cible - Chargement de page 
 
 **Parcours d’utilisateur n°1**
 
-* Un utilisateur accède directement à [&#128279;](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/).
-* at.js 2.*x* effectue une requête à Edge pour voir si une activité doit s’exécuter pour l’URL : [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/).
+* Un utilisateur accède directement à [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/).
+* at.js 2.*x* effectue une requête à Edge pour voir si une activité doit être exécutée pour l’URL : [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/).
 * À l’étape 6, le Target Edge renvoie les actions de la vue Accueil et Produits pour qu’elles soient mises en cache dans le navigateur.
 
-**Résultat** : L’utilisateur voit la couleur d’arrière-plan verte dans la vue Accueil. Lorsque l’utilisateur accède ensuite à [&#128279;](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products), la couleur d’arrière-plan bleue du bouton s’affiche, car l’action est mise en cache dans le navigateur sous la vue Produits .
+**Résultat** : L’utilisateur voit la couleur d’arrière-plan verte dans la vue Accueil. Lorsque l’utilisateur accède ensuite à [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products), la couleur d’arrière-plan bleue du bouton s’affiche, car l’action est mise en cache dans le navigateur sous la vue Produits .
 
-Remarque : l’utilisateur accédant à [&#128279;](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products) n’a pas déclenché de chargement de page.
+Remarque : l’utilisateur accédant à [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products) n’a pas déclenché de chargement de page.
 
 **Parcours d’utilisateur n°2**
 
-* Un utilisateur accède directement à [&#128279;](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products).
-* at.js 2.*x* effectue une requête à Edge pour voir si une activité doit s’exécuter pour l’URL : [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products).
-* Aucune activité qualifiée pour [&#128279;](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products).
-* Comme il n’existe aucune activité qualifiée, aucune action ni vue ne doit être mise en cache pour qu’at.js 2.*x* se déclenche à partir de.
+* Un utilisateur accède directement à [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products).
+* at.js 2.*x* effectue une requête à Edge pour voir si une activité doit être exécutée pour l’URL : [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products).
+* Aucune activité qualifiée pour [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products).
+* Comme aucune activité n’est qualifiée, aucune action ni vue ne doit être mise en cache pour at.js 2.*x* à déclencher.
 
-**Résultat** : même si vous avez défini des `triggerView()` pour la vue Produits et effectué une action vers la vue Produits via le VEC SPA, l’action attendue ne s’affichera pas, car vous n’avez pas créé de règle qui incluait [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products) dans les paramètres de diffusion de la page.
+**Résultat** : même si vous avez défini `triggerView()` pour la vue Produits et que vous avez effectué une action vers la vue Produits via le VEC SPA, l’action attendue ne s’affichera pas, car vous n’avez pas créé de règle qui incluait [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products) dans les paramètres de diffusion de la page.
 
 ### Bonne pratique
 
@@ -468,15 +470,16 @@ Par exemple, pour résoudre le problème ci-dessus, nous pouvons spécifier l’
 
 Ainsi, chaque fois qu’un visiteur arrive sur la SPA et accède à la page d’accueil ou à la vue de page, il verra les actions appliquées.
 
-Désormais, chaque fois que vous ajoutez une action à une Vue dans le VEC SPA, le message pop-up suivant s’affiche pour vous rappeler de réfléchir aux règles [!UICONTROL &#x200B; Diffusion de page &#x200B;].
+Désormais, chaque fois que vous ajoutez une action à une Vue dans le VEC SPA, le message pop-up suivant s’affiche pour vous rappeler de réfléchir aux règles de [!UICONTROL Diffusion de page].
 
 ![Message Paramètres de Diffusion de page](/help/main/c-experiences/assets/pop-up-message.png)
 
-Ce message s’affiche lorsque vous ajoutez la première action à une vue pour chaque nouvelle activité que vous créez. Ce message permet de s’assurer que tous les membres de votre organisation apprennent à appliquer correctement ces règles [!UICONTROL Diffusion de page].
+Ce message s’affiche lorsque vous ajoutez la première action à une vue pour chaque nouvelle activité que vous créez. Ce message permet de s’assurer que tous les membres de votre organisation apprennent à appliquer correctement ces règles de [!UICONTROL diffusion de pages].
 
 ## Vidéo de formation : utilisation du compositeur d’expérience visuelle pour les applications monopages dans Adobe Target
 
 >[!VIDEO](https://video.tv.adobe.com/v/34769?captions=fre_fr)
 
-Pour plus d’informations, consultez [Utilisation du compositeur d’expérience visuelle pour les applications d’une seule page (SPA VEC) dans Adobe Target](https://helpx.adobe.com/target/kt/using/visual-experience-composer-for-single-page-applications-feature-video-use.html).
+Pour plus d’informations, consultez la section [Utilisation du compositeur d’expérience visuelle pour les applications d’une seule page (SPA VEC) dans Adobe Target](https://helpx.adobe.com/target/kt/using/visual-experience-composer-for-single-page-applications-feature-video-use.html).
 
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-spa-visual-experience-composer.md}}

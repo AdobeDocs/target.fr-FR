@@ -3,6 +3,8 @@ keywords: Target;rapports;paramètres de rapport;paramètre prédéfini;paramèt
 description: Découvrez comment configurer les paramètres des rapports dans Adobe Target, notamment les mesures, les audiences, les périodes, etc.
 title: Comment Configurer Les Paramètres Des Rapports ?
 feature: Reports
+role: User
+level: Beginner, Intermediate
 exl-id: 337579d1-c678-43b6-9e80-b5abe159c2d3
 TQID: 'https://experienceleague.adobe.com/Nz7EFST7BeVE2FqfFkbWnp-hRJug7HPlOodak73H-Uo'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1937'
 ht-degree: 44%
@@ -271,3 +273,5 @@ Si vous faites défiler l’écran vers le bas dans le volet Expériences , vous
 Si vous passez la souris sur l’une des expériences grisées, une nouvelle ligne grise correspondant à cette expérience s’affiche temporairement dans le graphique.
 
 Supposons que vous souhaitiez afficher la ligne de tracé pour l’expérience R et que vous ne souhaitiez pas afficher la ligne pour l’expérience P. Vous pouvez cliquer sur le nom de l’Experience P pour le désélectionner, puis cliquer sur le nom de l’Experience P pour le sélectionner, comme illustré ci-dessous :
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-report-settings.md}}

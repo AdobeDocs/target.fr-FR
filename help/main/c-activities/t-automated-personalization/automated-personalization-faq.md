@@ -4,6 +4,8 @@ description: Explorez une liste de questions fréquentes (FAQ) et de réponses s
 title: Comment puis-je trouver des questions fréquentes sur les activités [!UICONTROL Automated Personalization] ?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate, Experienced
 exl-id: 2bf62cc1-1781-4021-a400-2884e0bae893
 TQID: 'https://experienceleague.adobe.com/cYdFwvkJDlfGYdcxql9iWGwNiTed4Lb2kC7JdN7xgdo'
 product_v2:
@@ -30,7 +32,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2088'
 ht-degree: 6%
@@ -204,3 +206,5 @@ Cette recommandation s’applique aux activités d’**[!UICONTROL affectation a
 Les activités **[!UICONTROL Automated Personalization]** sont évaluées une fois par session. Si des sessions actives se sont qualifiées pour une expérience particulière et que de nouvelles offres y ont été ajoutées depuis, les visiteurs voient le nouveau contenu ainsi que les offres précédemment affichées. Ces visiteurs étaient précédemment qualifiés pour ces expériences. Ils voient donc toujours ces expériences au cours de la session. Pour évaluer l’activité à chaque visite de page, modifiez le type d’activité **[!UICONTROL Ciblage d’expérience]** (XT).
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization-faq.md}}

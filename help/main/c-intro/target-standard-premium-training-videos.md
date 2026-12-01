@@ -1,8 +1,10 @@
 ---
 keywords: vidéos de formation;youtube;vidéos;formation vidéo;tutoriel;tutoriels;vidéo
-description: Regardez des vidéos de formation pour tirer le meilleur parti d’[!DNL Target] Standard et de [!DNL Target] Premium.
-title: Où Puis-Je Trouver Des Vidéos De Formation [!DNL Target] ?
+description: Regardez des vidéos de formation pour tirer le meilleur parti de [!DNL Target] Standard et de [!DNL Target] Premium.
+title: Où Puis-Je Trouver [!DNL Target] Vidéos De Formation ?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 649eaf48-210c-4192-b727-53f0d146a1e2
 TQID: 'https://experienceleague.adobe.com/-jBPe4kOv1SBOEooHqskLy5s0DC5PiAGMTEjk4SkLCs'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '164'
 ht-degree: 85%
@@ -48,7 +50,7 @@ Des vidéos sont proposées dans les catégories suivantes :
 * Implémentation et résolution des problèmes
 * Cas d’utilisation marketing
 
-## Aide d’Adobe [!DNL Target] {#section_53C618334E974FB89B3F093DEF789CCB}
+## Aide d&#39;Adobe [!DNL Target] {#section_53C618334E974FB89B3F093DEF789CCB}
 
 Vous trouverez des vidéos de formation dans différentes sections du présent guide. Cliquez sur l’image de la vidéo pour lire cette dernière sans quitter l’Aide.
 

@@ -1,8 +1,10 @@
 ---
 keywords: résolution des problèmes;questions fréquentes;FAQ;forum aux questions;cibles;audiences
-description: Consultez les questions fréquentes (FAQ) sur le ciblage d’expérience et les audiences utilisées dans les activités Adobe [!DNL Target].
+description: Consultez les questions fréquentes sur le ciblage d’expérience et les audiences utilisées dans les activités Adobe [!DNL Target].
 title: Où puis-je trouver des questions/réponses sur les cibles et les audiences ?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: f829bd4a-852a-4eb1-85d1-89e74c14b37e
 TQID: https://experienceleague.adobe.com/WI8A9wqYpjiCCUABg5cBxJ92WwFLYN7qM-0DeYkrxOk
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '1007'
 ht-degree: 49%
@@ -27,7 +29,7 @@ ht-degree: 49%
 
 Liste des questions fréquentes sur les audiences et le ciblage des expériences.
 
-## Comment évalue-[!DNL Target] les URL dans le ciblage ? {#url}
+## Comment [!DNL Target] évalue-t-il les URL dans le ciblage ? {#url}
 
 Target évalue les URL différemment selon que vous utilisez le ciblage d’URL d’audience lors de la création d’une activité ou le ciblage d’URL lors de la création d’une audience.
 
@@ -37,7 +39,7 @@ Tenez compte de l’URL suivante :
 
 ### Ciblage des URL d’audience
 
-Pour appliquer le ciblage des URL d’audience, lors de la création d’une activité, sur la page **[!UICONTROL Expériences]** (première étape de l’un des trois workflows guidés en trois étapes), cliquez sur l’icône **[!UICONTROL Configurer]** ( ![icône Configurer](/help/main/assets/icons/Setting.svg) ), cliquez sur **[!UICONTROL Diffusion de page]**, puis spécifiez l’URL souhaitée.
+Pour appliquer le ciblage des URL d’audience lors de la création d’une activité, sur la page **[!UICONTROL Expériences]** (première étape de l’un des trois workflows guidés en trois étapes), cliquez sur l’icône **[!UICONTROL Configurer]** ( ![Icône Configurer](/help/main/assets/icons/Setting.svg) ), cliquez sur **[!UICONTROL Diffusion de page]**, puis spécifiez l’URL souhaitée.
 
 ![URL de diffusion de la page](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/activity-url.png)
 
@@ -53,7 +55,7 @@ Le ciblage des URL d’audience et le ciblage des URL ajoutés via [!UICONTROL R
 
 ### Ciblage des URL {#url-targeting}
 
-Pour appliquer le ciblage d’URL, lors de la création d’une audience, cliquez sur faire glisser **[!UICONTROL Pages du site]** et déposez-la dans le volet [!UICONTROL Créer des audiences], cliquez sur **[!UICONTROL Pages du site]**, sélectionnez une option dans la première liste déroulante ([!UICONTROL Page actuelle], [!UICONTROL Page précédente] ou [!UICONTROL Page de destination]), sélectionnez [!UICONTROL URL] dans la deuxième liste déroulante, spécifiez un évaluateur, puis spécifiez l’URL souhaitée.
+Pour appliquer le ciblage d’URL, lors de la création d’une audience, cliquez sur **[!UICONTROL Pages du site]** et déposez-la dans le volet [!UICONTROL Créer des audiences], cliquez sur **[!UICONTROL Pages du site]**, sélectionnez une option dans la première liste déroulante ([!UICONTROL Page actuelle], [!UICONTROL Page précédente] ou [!UICONTROL Page de destination]), sélectionnez [!UICONTROL URL] dans la deuxième liste déroulante, spécifiez un évaluateur, puis spécifiez l’URL souhaitée.
 
 ![Pages du site > Page actuelle > URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/site-url.png)
 
@@ -64,7 +66,7 @@ Le ciblage des URL transforme l’URL en un ensemble de règles à évaluer :
 * Chemin = `path1/path2/path3`
 * Requête = `queryStringParam1=test123&queryStringParam2=test7`
 
-## Lors de la création de chaînes d’URL complexes, évalue-t-[!DNL Target] l’URL entière ?
+## Lors de la création de chaînes d’URL complexes, [!DNL Target] évalue-t-il l’URL entière ?
 
 Si vous utilisez le même nom de paramètre plusieurs fois dans une chaîne d’URL, HTTP prend en compte le premier nom de paramètre et ignore les paramètres suivants portant le même nom.
 
@@ -78,7 +80,7 @@ Une bonne pratique consiste à associer plusieurs valeurs à une seule catégori
 
 `https://www.adobe.com/SearchResults.aspx?sc=BM&fi=1&fr=1&ps=0&av=0&Category=C0010438,C000047`
 
-## Lors de la création d’audiences, pourquoi des audiences préconfigurées sous [!DNL Target] bibliothèque se trouvent-elles sous d’autres catégories ? {#section_9EBF5B0F9DF94168A15B92B905CCF7E0}
+## Lors de la création d’audiences, pourquoi des audiences préconfigurées sous la bibliothèque [!DNL Target] se trouvent-elles sous d’autres catégories ? {#section_9EBF5B0F9DF94168A15B92B905CCF7E0}
 
 Les audiences préconfigurées de la catégorie Bibliothèque Target sont des audiences héritées, également présentes dans d’autres catégories. À titre d’exemple, l’audience héritée Bibliothèque Target > Nouveaux visiteurs a un équivalent mis à jour : Profil du visiteur > Nouveau visiteur.
 
@@ -106,7 +108,7 @@ Certaines audiences Target sont prédéfinies ; « Nouveaux visiteurs » et �
 
 ## Pourquoi tous les paramètres de profil ne s’affichent-ils pas dans l’interface utilisateur [!DNL Target] ? {#section_3CD947D15C984EE9AD19550220E0E8BD}
 
-[!DNL Target] est limitée à 50 attributs de profil uniques par appel de mbox. Si vous devez transmettre plus de 50 attributs de profil à [!DNL Target], vous pouvez le faire à l’aide de la méthode d’API [!UICONTROL Mise à jour du profil]. Pour en savoir plus, voir [Mise à jour du profil](https://developers.adobetarget.com/api/#authentication-tokens) dans la documentation des API Adobe Target.
+[!DNL Target] est limitée à 50 attributs de profil uniques par appel de mbox. Si vous devez transmettre plus de 50 attributs de profil à [!DNL Target], vous pouvez le faire à l&#39;aide de la méthode API [!UICONTROL Mise à jour du profil]. Pour en savoir plus, voir [Mise à jour du profil](https://developers.adobetarget.com/api/#authentication-tokens) dans la documentation des API Adobe Target.
 
 ## Pourquoi les visiteurs voient-ils des expériences pour une activité AP qu’ils ne devraient pas voir ? {#section_41CECEAE0881446A8D9F3B016857914B}
 
@@ -137,3 +139,5 @@ Les nombres écrits en notation scientifique sont toujours comparés en tant que
 Par exemple :
 
 « 4 e -2 » est uniquement égal à « 4 e -2 ». Elle *n’est pas* égale à « 0,04 ».
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-troubleshooting-targets-and-audiences.md}}

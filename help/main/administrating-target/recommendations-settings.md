@@ -5,6 +5,7 @@ title: Comment configurer les paramètres de Recommendations ?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 5dbae0d9-897f-4e0a-b013-0e9ad6654150
 TQID: 'https://experienceleague.adobe.com/cv-jSXG4lc-kTUwbPj-EWgDa-PLNtdAHMWJDgzbGhYk'
 product_v2:
@@ -25,18 +26,18 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '133'
 ht-degree: 0%
 ---
-# Configurer les paramètres de [!DNL Recommendations]
+# Configurer les paramètres pour [!DNL Recommendations]
 
 Découvrez comment configurer les paramètres de [!DNL Adobe Target Recommendations].
 
 {{permissions-update}}
 
-Pour accéder aux options des paramètres de [!DNL Recommendations], ouvrez [!DNL Target] dans le [!DNL Adobe Experience Cloud], puis cliquez sur [!UICONTROL Administration] > [!UICONTROL Recommandations].
+Pour accéder aux options des paramètres [!DNL Recommendations], ouvrez [!DNL Target] dans le [!DNL Adobe Experience Cloud], puis cliquez sur [!UICONTROL Administration] > [!UICONTROL Recommandations].
 
 Vous pouvez configurer les paramètres suivants :
 
@@ -48,4 +49,4 @@ Vous pouvez configurer les paramètres suivants :
 * Spécifiez l’URL de base de votre miniature
 * Configuration de clés d’attribut personnalisées
 
-Pour plus d’informations, consultez [Planification et implémentation de Recommendations](https://experienceleague.adobe.com/fr/docs/target-dev/developer/recommendations){target=_blank} dans le guide de développement **[!DNL Adobe Target]**.
+Pour plus d’informations, voir [Planification et implémentation de Recommendations](https://experienceleague.adobe.com/fr/docs/target-dev/developer/recommendations){target=_blank} dans le **[!DNL Adobe Target]guide de développement**.

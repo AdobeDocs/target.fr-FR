@@ -3,6 +3,8 @@ keywords: créer une affectation automatique;test A/B;activité d’affectation 
 description: Découvrez comment utiliser le [!UICONTROL compositeur d’expérience visuelle] (VEC) pour créer des activités de test A/B d’[!UICONTROL affectation automatique].
 title: Comment créer une activité d’[!UICONTROL affectation automatique] ?
 feature: Auto-Allocate
+role: User
+level: Intermediate
 exl-id: 30bc95e0-4f5e-4d1f-bad2-7b20b8f3c7d2
 TQID: 'https://experienceleague.adobe.com/dInypDH72qyoj5UygbEt-BWpq1gZkbxJiSXSheNPO54'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 5f78680bff6489e51d7f0afb6db1c9360f5cb6d1
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1172'
 ht-degree: 10%
@@ -172,3 +174,5 @@ Sur la page **[!UICONTROL Objectifs et paramètres]**, indiquez à [!DNL Target]
 1. Cliquez sur **[!UICONTROL Enregistrer et fermer]** ou **[!UICONTROL Enregistrer]**.
 
 Après avoir créé l’activité, l’onglet **[!UICONTROL Aperçu]** affiche des informations sur l’activité, y compris un diagramme de votre activité.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-create-auto-allocate-activity.md}}

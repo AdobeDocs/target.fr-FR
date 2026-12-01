@@ -3,6 +3,8 @@ keywords: expérience;json;aem;adobe experience manager;exportation vers adobe
 description: Découvrez comment utiliser [!DNL Adobe Experience Manager] [!UICONTROL fragments d’expérience] dans les activités [!DNL Adobe Target].
 title: Comment Utiliser [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Fragments D’Expérience] ?
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 400d0cde-e435-4cac-9bf0-64a6cad98995
 TQID: https://experienceleague.adobe.com/-W1ELJx0ajes6BPEVIiS8q6ebmRLTTgIrxvGMUEWEaM
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1449'
 ht-degree: 32%
@@ -158,7 +160,7 @@ Vous pouvez utiliser [!UICONTROL les fragments d’expérience] dans les activit
 
 **Utiliser [!UICONTROL Fragments d’expérience] à l’aide du [!UICONTROL Compositeur d’expérience d’après les formulaires] :**
 
-1. Dans [!DNL Target], lors de la création ou de la modification d’une expérience dans le [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E), sélectionnez l’emplacement de la page où vous souhaitez insérer du contenu [!DNL AEM], cliquez sur l’icône **[!UICONTROL Plus de détails]** ( ![Icône Plus de détails](/help/main/assets/icons/MoreSmall.svg) ), puis sélectionnez **[!UICONTROL Modifier le fragment d’expérience]** pour afficher la boîte de dialogue [!UICONTROL Modifier le fragment d’expérience].
+1. Dans [!DNL Target], lors de la création ou de la modification d’une expérience dans le [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md#form-experience-composer), sélectionnez l’emplacement de la page où vous souhaitez insérer du contenu [!DNL AEM], cliquez sur l’icône **[!UICONTROL Plus de détails]** ( ![Icône Plus de détails](/help/main/assets/icons/MoreSmall.svg) ), puis sélectionnez **[!UICONTROL Modifier le fragment d’expérience]** pour afficher la boîte de dialogue [!UICONTROL Modifier le fragment d’expérience].
 
    ![image experience_fragment_list](/help/main/c-integrating-target-with-mac/aem/assets/experience_fragment_list.png)
 
@@ -193,3 +195,5 @@ La vidéo suivante vous explique comment configurer et utiliser [!UICONTROL les 
 >La fonctionnalité de lien profond [!DNL AEM] évoquée à 4:54 a été supprimée.
 
 Pour plus d’informations, voir [Utilisation de [!UICONTROL fragments d’expérience] avec Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/personalization/experience-fragment-target-offer-feature-video-use.html?lang=fr) sur la page *Vidéos et tutoriels AEM Sites*.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-experience-fragments-aem.md}}

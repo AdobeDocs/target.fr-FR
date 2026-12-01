@@ -3,8 +3,10 @@ keywords: Informations sur l’IA;Experimentation Accelerator;opportunités;pré
 description: Découvrez comment utiliser les informations et les opportunités d’optimisation générées par l’IA depuis Experimentation Accelerator dans la présentation des activités Adobe Target.
 title: Informations sur l’IA dans la présentation de l’activité
 feature: Activities
+role: User
+level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '788'
 ht-degree: 35%
@@ -142,3 +144,4 @@ Le panneau **[!UICONTROL Opportunités]** affiche des recommandations générée
 
    ![](assets/ai-insights-6.png)
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-ai-insights.md}}

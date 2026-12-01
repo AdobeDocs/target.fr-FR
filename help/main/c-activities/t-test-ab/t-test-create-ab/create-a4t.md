@@ -3,6 +3,8 @@ keywords: Ciblage;analytics;serveur de suivi;analytics for target;a4t
 description: Découvrez comment configurer une activité dans [!DNL Adobe Target] pour utiliser [!DNL Adobe Analytics] comme source de création de rapports (A4T).
 title: Comment puis-je utiliser les données [!DNL Analytics] dans [!DNL Target] ?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 85605ff9-c09a-4a1a-9784-bdacda377e1d
 TQID: 'https://experienceleague.adobe.com/x38YsYI4a6-92oOr6Fs3RfKrJHbSaLNj0cki5CInPPg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '448'
 ht-degree: 0%
@@ -60,3 +62,5 @@ Chaque activité nécessite une mesure de succès comme objectif. L’objectif e
 Définir un objectif ne vous empêche pas d’utiliser d’autres mesures pour évaluer les résultats du test. L’objectif identifie toutefois la seule chose que vous souhaitez améliorer avec le test.
 
 Une fois qu’un visiteur a terminé votre objectif, il n’est plus inclus dans l’activité. Si le visiteur entre à nouveau dans l’activité après l’avoir terminée, il est comptabilisé comme un nouveau visiteur.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-create-a4t.md}}

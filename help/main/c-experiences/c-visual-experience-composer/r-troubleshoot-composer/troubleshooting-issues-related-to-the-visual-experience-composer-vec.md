@@ -3,6 +3,8 @@ keywords: Ciblage;compositeur d’expérience visuelle;vec;dépannage du composi
 description: Découvrez comment résoudre les problèmes du [!UICONTROL Compositeur d’expérience visuelle] (VEC).
 title: Comment résoudre les problèmes liés au [!UICONTROL compositeur d’expérience visuelle] ?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: ca251025-25e8-4e56-9b59-81310fc763c1
 TQID: 'https://experienceleague.adobe.com/VNkydzzU-WRRAL0pqQPOs-sKrY8a6DS5Go764UGh0Hs'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 4%
@@ -165,3 +167,5 @@ Utilisez la nouvelle extension [Visual Editing Helper](/help/main/c-experiences/
 Vérifiez si des fichiers CSS affectent la visibilité lors du chargement de la page dans l’éditeur. Par exemple, la propriété `overflow: hidden` dans le corps de la page peut entraîner des problèmes de défilement ou déclencher des événements de clic qui interfèrent avec le menu de création.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-visual-experience-composer-vec.md}}

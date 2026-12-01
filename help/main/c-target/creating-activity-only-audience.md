@@ -3,6 +3,8 @@ keywords: audience;règles d’audience;créer une audience;création d’audien
 description: Découvrez comment créer des audiences d'activité unique dans Adobe [!DNL Target], destinées à une utilisation unique.
 title: Puis-je créer une audience à utiliser une seule fois ?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 5fe0507a-75d1-47bc-a941-8c8eeeaf3b75
 TQID: https://experienceleague.adobe.com/IWQT8Lw7uXxY8znUlzOIB-92M2sdjvMj91Ut-gAvZVU
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 30%
@@ -63,3 +65,5 @@ Gardez les informations suivantes à l’esprit lorsque vous travaillez avec des
 
   * [Créez et utilisez une audience de bibliothèque](/help/main/c-target/c-audiences/create-audience.md) au lieu d’une audience d’activité unique.
   * [Combinez plusieurs audiences de bibliothèque](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) (jusqu’à 20) en une audience d’activité unique. Lors de la combinaison d’audiences, les règles d’inclusion et d’exclusion dans les audiences individuelles de la bibliothèque peuvent être utilisées même lorsque l’audience combinée est enregistrée en tant qu’audience d’activité uniquement.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-creating-activity-only-audience.md}}

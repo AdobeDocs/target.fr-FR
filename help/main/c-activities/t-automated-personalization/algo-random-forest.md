@@ -4,6 +4,8 @@ description: Découvrez comment [!DNL Adobe Target] utilise l’algorithme Forê
 title: Comment [!DNL Target] utilise-t-il l'algorithme Forêt aléatoire ?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Automated Personalization
+role: User
+level: Experienced
 exl-id: 07a89525-4071-4434-ac96-c59a4f4422ad
 TQID: 'https://experienceleague.adobe.com/Ui8E8CkiiJSdqim9fzIgPDdsKG1MMtuu3EUuAqgmm0M'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1312'
 ht-degree: 6%
@@ -98,3 +100,5 @@ Avant que les données ne passent par l’algorithme de personnalisation, elles 
 Une fois que [!DNL Target] a créé les modèles de personnalisation, vous faites face à un compromis pour les futurs visiteurs de votre activité. Vous pouvez personnaliser tout le trafic en fonction du modèle actuel ou continuer à apprendre des nouveaux visiteurs en leur proposant des offres aléatoires de manière aléatoire. L’algorithme de personnalisation doit toujours en savoir plus sur les nouvelles tendances de vos visiteurs et visiteuses tandis qu’il personnalise la plupart du trafic. Le bandit manchot est la manière dont [!DNL Target] atteint cet objectif : il s’assure que le modèle « dépense » toujours une petite fraction du trafic pour continuer à apprendre tout au long de la vie de l’activité et pour éviter la surexploitation des tendances apprises précédemment.
 
 Dans le monde de la science des données, le problème du bandit manchot est un exemple classique du dilemme exploration contre exploitation, dans lequel une collection de bandits manchots, chacun avec une probabilité de récompense inconnue, est donnée. L&#39;idée clé est de développer une stratégie qui aboutit au bras avec la plus forte probabilité de succès joué, de sorte que la récompense totale obtenue soit maximisée. Le bandit manchot est utilisé dans le système pour la notation en ligne une fois les modèles en ligne créés. Ce processus facilite l’apprentissage en ligne pendant l’exploration. L&#39;algorithme multi-bras actuel est un algorithme gourmand en epsilon (ε). Dans cet algorithme, avec la probabilité 1 - ε, le meilleur bras est choisi. Avec la probabilité ε, tout autre bras est choisi aléatoirement.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-algo-random-forest.md}}

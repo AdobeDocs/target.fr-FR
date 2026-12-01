@@ -1,8 +1,10 @@
 ---
 keywords: faq;questions fréquentes;analytics for target;a4T;redirection;offres de redirection;adobe-mc-sdid;adobe_mc_ref
-description: Trouvez des réponses aux questions sur l’utilisation des offres de redirection lors de l’utilisation d’Analytics for [!DNL Target] (A4T). A4T vous permet d’utiliser la création de rapports Analytics pour les activités [!DNL Target].
+description: Trouvez des réponses aux questions sur l’utilisation des offres de redirection lors de l’utilisation d’Analytics for [!DNL Target] (A4T). A4T vous permet d’utiliser les rapports Analytics pour les activités [!DNL Target].
 title: Où puis-je trouver des questions fréquentes sur les offres de redirection avec A4T ?
 feature: Analytics for Target (A4T)
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 4706057f-bd8b-4562-94e0-be22b2e19297
 TQID: 'https://experienceleague.adobe.com/hB-Umhf7zuD0T13ArxfxId2JA1SAi7siLBdPQklWLmA'
 product_v2:
@@ -27,14 +29,14 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1475'
 ht-degree: 46%
 ---
 # FAQ sur les offres de redirection - A4T
 
-Cette rubrique contient les réponses aux questions fréquentes sur l’utilisation des offres de redirection lors de l’utilisation de [!DNL Adobe Analytics] comme source de création de rapports pour [!DNL Adobe Target] (A4T).
+Cette rubrique contient des réponses aux questions fréquentes sur l’utilisation des offres de redirection lors de l’utilisation de [!DNL Adobe Analytics] comme source de création de rapports pour [!DNL Adobe Target] (A4T).
 
 ## Analytics for Adobe Target (A4T) prend-il en charge les offres de redirection ? {#section_46B8B03ED4D542C6AD875F5F61176298}
 
@@ -43,17 +45,17 @@ Oui, si votre implémentation utilise [!DNL at.js]. Toutefois, votre implémenta
 
 +++
 
-## ![Badge Adobe Experience Platform Web SDK &#x200B;](/help/main/assets/platform.png) le [!DNL Adobe Experience Platform Web SDK] prend-il en charge les offres de redirection pour A4T ? {#platform}
+## ![Badge Adobe Experience Platform Web SDK](/help/main/assets/platform.png) Le [!DNL Adobe Experience Platform Web SDK] prend-il en charge les offres de redirection pour A4T ? {#platform}
 
 +++Réponse
-Les questions fréquentes suivantes fournissent des informations supplémentaires sur l’utilisation d’A4T et sur les offres de redirection avec l’[!DNL Platform Web SDK] .
+Les questions fréquentes suivantes fournissent des informations supplémentaires sur l’utilisation d’A4T et des offres de redirection avec [!DNL Platform Web SDK].
 
 +++
 
 ### Analytics for Target (A4T) prend-il en charge les offres de redirection ?
 
 +++Réponse
-Oui, A4T via Platform Web SDK prend en charge les [offres de redirection](/help/main/c-experiences/c-manage-content/offer-redirect.md).
+Oui, A4T via Platform Web SDK prend en charge [offres de redirection](/help/main/c-experiences/c-manage-content/offer-redirect.md).
 
 +++
 
@@ -91,14 +93,14 @@ Un nombre limité de clients ont signalé des degrés de variance plus élevés 
 
 Tenez compte des points suivants :
 
-* Un ordre incorrect des appels de [!DNL Target] et de [!DNL Analytics] peut être responsable de degrés de variance plus élevés.
+* Un ordre incorrect de [!DNL Target] et [!DNL Analytics] appels peut être responsable de degrés de variance plus élevés.
 
   L’appel [!DNL Target] doit précéder l’appel [!DNL Analytics] sur la page source (où la redirection se produit) et sur la page de destination (où la redirection se termine).
 
 * Veillez à utiliser les offres de redirection dans les activités de redirection A4T.
-* S’il existe plusieurs demandes d’emplacement [!DNL Target] sur la page source (où la redirection se produit), [!DNL Adobe] vous recommande d’exécuter l’activité de redirection sur la première demande d’emplacement [!DNL Target].
+* S’il existe plusieurs [!DNL Target] demandes d’emplacement sur la page source (où la redirection se produit), [!DNL Adobe] vous recommande d’exécuter l’activité de redirection sur la première [!DNL Target] demande d’emplacement.
 
-  L’exécution de l’activité de redirection sur la première demande d’emplacement [!DNL Target] réduit les chances qu’une qualification d’activité se produise sur d’autres demandes d’emplacement [!DNL Target] et soit comptabilisée dans le rapport. Les visiteurs redirigés ne doivent pas être comptabilisés dans les rapports d’autres activités, car ils ne verront pas les expériences.
+  L’exécution de l’activité de redirection sur la première [!DNL Target] demande d’emplacement réduit les chances qu’une qualification d’activité se produise sur d’autres [!DNL Target] demandes d’emplacement et soit comptabilisée dans le rapport. Les visiteurs redirigés ne doivent pas être comptabilisés dans les rapports d’autres activités, car ils ne verront pas les expériences.
 
 +++
 
@@ -131,7 +133,7 @@ Les paramètres de chaîne de requête suivants sont associés aux offres de red
 
 | Paramètre | Description |
 |--- |--- |
-| `adobe_mc_sdid` | Le paramètre `adobe_mc_sdid` transmet le SDID (Supplemental Data Id) et l’ID d’organisation Experience Cloud de la page par défaut à la nouvelle page. Ces identifiants permettent à A4T d’« assembler » la requête Target sur la page par défaut avec la requête Analytics sur la nouvelle page.<br>Le format attendu pour transmettre le SDID dans l’URL (pour les applications hybrides ou d’une application au site Web ou d’un site Web à un autre) est `ex. adobe_mc_sdid=SDID=123\|MCORGID=123456789@AdobeOrg\|TS=1498569322` |
+| `adobe_mc_sdid` | Le paramètre `adobe_mc_sdid` transmet le SDID (Supplemental Data Id) et l’ID d’organisation Experience Cloud de la page par défaut à la nouvelle page. Ces identifiants permettent à A4T d’« assembler » la requête Target sur la page par défaut avec la requête Analytics sur la nouvelle page.<br>Le format attendu pour transmettre le sdid dans l&#39;URL (pour les applications hybrides ou d&#39;une application au site web ou d&#39;un site web à un autre) est `ex. adobe_mc_sdid=SDID=123\|MCORGID=123456789@AdobeOrg\|TS=1498569322` |
 | `adobe_mc_ref` | Le paramètre `adobe_mc_ref` transfère l’URL de référence de la page par défaut vers la nouvelle page. Utilisé avec AppMeasurement.js version 2.1 (ou ultérieure), Analytics utilise cette valeur de paramètre comme URL de référence sur la nouvelle page. |
 
 Ces paramètres sont automatiquement ajoutés aux URL de redirection lorsque vous utilisez les offres de redirection intégrées dans le compositeur d’expérience visuelle et le compositeur d’expérience d’après les formulaires, lorsque le service Identifiant visiteur est mis en œuvre dans la page. Si vous utilisez votre propre code de redirection personnalisé dans le compositeur d’expérience visuelle ou le compositeur d’expérience d’après les formulaires, vous devez vous assurer de transférer ces paramètres avec votre code personnalisé.
@@ -163,18 +165,18 @@ Cependant, il est recommandé de conserver le paramètre `adobe_mc_ref` dans l�
 +++Réponse
 Si vous utilisez A4T et que vous redirigez des offres, Target ajoute les paramètres `adobe_mc_ref` et `adobe_mc_sdid` à l’URL. Ces valeurs sont déjà en codage URL. La plupart du temps, tout fonctionne comme prévu, mais certains clients peuvent avoir des équilibrages de charge ou des serveurs Web qui tentent de coder à nouveau les paramètres de la chaîne de requête.
 
-En raison de ce double codage, lorsque l’API visiteur tente de décoder la valeur `adobe_mc_sdid`, elle ne peut pas extraire la valeur SDID et générer un nouveau SDID. Ce processus entraîne l’envoi de valeurs SDID incorrectes à Target et Analytics et une répartition inégale des redirections s’affiche dans les rapports Analytics.
+En raison de ce double codage, lorsque l’API visiteur tente de décoder la valeur `adobe_mc_sdid`, elle ne peut pas extraire la valeur du SDID et générer un nouveau SDID. Ce processus entraîne l’envoi de valeurs SDID incorrectes à Target et Analytics et une répartition inégale des redirections s’affiche dans les rapports Analytics.
 
-Adobe vous recommande de consulter votre équipe informatique pour vous assurer que les `adobe_mc_ref` et les `adobe_mc_sdid` sont traités de manière à ce que ces valeurs ne soient en aucun cas transformées.
+Adobe vous recommande de consulter votre équipe informatique pour vous assurer que `adobe_mc_ref` et `adobe_mc_sdid` sont bien placés sur la liste autorisée afin que ces valeurs ne soient en aucun cas transformées.
 
 +++
 
 ## Pourquoi l’URL de référence doit-elle être transmise à la nouvelle page ? {#section_91AB8B0891F6416CBF7E973DCAF54EB5}
 
 +++Réponse
-Supposons qu’un visiteur clique sur un lien [!DNL `www.google.com`] vers votre page d’accueil (`www.mysite.com/index.html`) sur laquelle une activité de redirection est active, puis qu’il soit redirigé vers une nouvelle page (`www.mysite.com/index2.html`).
+Supposons qu’un visiteur clique sur un lien situé sur [!DNL `www.google.com`] vers votre page d’accueil (`www.mysite.com/index.html`) sur laquelle une activité de redirection est active, puis qu’il soit redirigé vers une nouvelle page (`www.mysite.com/index2.html`).
 
-Auparavant, la requête [!DNL Analytics] sur la nouvelle page signalait une URL de référence de [!DNL `www.mysite.com/index.html`] au lieu de [!DNL `www.google.com`]. Dans [!DNL Analytics], cela générait des rapports inexacts concernant les URL de référence (dans les rapports sur les canaux marketing, par exemple). Les rapports avaient perdu le fait que vous êtes venu sur le site de [!DNL `www.google.com`].
+Auparavant, la requête [!DNL Analytics] sur la nouvelle page signalait une URL de référence de [!DNL `www.mysite.com/index.html`] au lieu de [!DNL `www.google.com`]. Dans [!DNL Analytics], cela générait des rapports inexacts concernant les URL de référence (dans les rapports sur les canaux marketing, par exemple). Les rapports ont perdu le fait que vous êtes arrivé sur le site depuis [!DNL `www.google.com`].
 
 Avec [!DNL at.js] version 0.9.6 (ou ultérieure) et [!DNL AppMeasurement.js] 2.1 (ou ultérieure), la requête [!DNL Analytics] sur la nouvelle page signale une URL de référence de [!DNL `www.google.com`].
 
@@ -183,13 +185,15 @@ Avec [!DNL at.js] version 0.9.6 (ou ultérieure) et [!DNL AppMeasurement.js] 2.1
 ## Puis-je utiliser des offres de redirection/HTML personnalisées ? {#section_E49F9A83A286488C8F1098A040203D7E}
 
 +++Réponse
-Non, vous devez utiliser une offre de redirection intégrée pour les activités qui utilisent [!DNL Analytics] comme source des rapports (A4T). Du point de vue [!DNL Target], les offres d’HTML sont opaques : [!DNL Target] ne pouvez pas savoir qu’un élément particulier d’HTML contient du JavaScript qui instancie une redirection.
+Non, vous devez utiliser une offre de redirection intégrée pour les activités qui utilisent [!DNL Analytics] comme source des rapports (A4T). Du point de vue de [!DNL Target], les offres d’HTML sont opaques : [!DNL Target] ne peut pas savoir qu’un élément particulier d’HTML contient du JavaScript qui instancie une redirection.
 
 +++
 
-### Puis-je utiliser des offres de redirection personnalisées/HTML avec le [!DNL Platform Web SDK] ?
+### Puis-je utiliser des offres de redirection personnalisées/HTML avec [!DNL Platform Web SDK] ?
 
 +++Réponse
-Non, vous devez utiliser une offre de redirection intégrée pour les activités qui utilisent A4T. Du point de vue [!DNL Target], les offres d’HTML sont opaques. [!DNL Target] ne pouvez pas savoir qu’un élément particulier d’HTML contient un JavaScript qui instancie une redirection.
+Non, vous devez utiliser une offre de redirection intégrée pour les activités qui utilisent A4T. Du point de vue de [!DNL Target], les offres HTML sont opaques. [!DNL Target] ne peut pas savoir qu&#39;un élément particulier d&#39;HTML contient JavaScript qui instancie une redirection.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-redirect-offers.md}}

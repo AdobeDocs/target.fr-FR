@@ -3,6 +3,8 @@ keywords: rediriger;url de redirection;envoyer à une autre page
 description: Découvrez comment utiliser l’option Rediriger vers l’URL dans Adobe [!DNL Target] lorsque vous souhaitez envoyer le visiteur vers une autre page plutôt que d’afficher le contenu sur la même page.
 title: Puis-je rediriger une page vers une autre URL ?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: bd448482-0079-4689-aa24-65ecbb31b8ae
 TQID: 'https://experienceleague.adobe.com/8Bh5z7SRWw3QqKQMHZck01GKVBtMufwLbw9JxLsSACU'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '433'
 ht-degree: 2%
@@ -72,3 +74,5 @@ Les offres de redirection présentent les limites suivantes :
 ## Problèmes connus
 
 Les activités de redirection dans les implémentations d’at.js peuvent entraîner l’insertion d’une boucle dans l’URL de prévisualisation, avec l’offre diffusée à plusieurs reprises. Utilisez le [mode AQ](/help/main/c-activities/c-activity-qa/activity-qa.md) pour prévisualiser et tester l’activité à la place. Ce problème n’affecte pas la diffusion réelle de l’offre. (TGT-23019)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-redirect-offer.md}}

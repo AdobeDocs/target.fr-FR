@@ -3,6 +3,8 @@ keywords: url de l’activité;url;url différente
 description: Découvrez comment définir l’[!UICONTROL URL de l’activité] dans une activité de test A/B, de ciblage d’expérience ou de test multivarié afin de définir des pages de test et de garantir une conception de test précise.
 title: Quelle est l’URL de l’activité dans une activité de test A/B, de ciblage d’expérience ou multivarié ?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 7f1b8364-790d-4767-bff3-4217ced1a77b
 reason: republish
 TQID: 'https://experienceleague.adobe.com/arQWsSfBKYtrayq9AI8ejU1T-Uor-oL5j2Sp2JKKXZE'
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aad553690f1f399177214c94a2276d038f46d9cb
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -76,3 +78,5 @@ Les règles supplémentaires peuvent être basées sur les éléments suivants 
 * Valeur personnalisée
 
 D’autres règles peuvent être jointes à l’URL de l’activité avec ET ou OU. Toutes les règles ajoutées sont évaluées les unes par rapport aux autres avec un opérateur ET.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-activity-url.md}}

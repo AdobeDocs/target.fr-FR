@@ -4,6 +4,8 @@ description: Consultez une liste de questions fréquentes sur les activités [!D
 title: Où puis-je trouver des questions/réponses sur [!DNL Recommendations] ?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
+role: User, Developer
+level: Intermediate
 exl-id: aaa52923-1c2d-44ae-bd89-671329222077
 TQID: 'https://experienceleague.adobe.com/Hz37Dp21q-25Pj6mmbiaGqONY14eImVB9Ebz8VH9hMA'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -355,3 +357,5 @@ Les problèmes suivants sont des problèmes connus des activités [!UICONTROL Re
 * Les entités expirées expirent correctement après 60 jours de non réception des mises à jour par un flux ou l’API. Toutefois, les entités expirées ne sont pas supprimées de l’index **[!UICONTROL Recherche catalogue]** après expiration. Les entités supprimées par le biais d’un flux ou de l’API ne sont pas non plus actuellement supprimées de l’index **[!UICONTROL Recherche catalogue]**. (IRI-857)
 * Les [!DNL Recommendations] offres des activités A/B et de ciblage d’expérience n’affichent pas de prévisualisation visuelle de la barre d’état [!DNL Recommendations]. (TGT-33426)
 * Le statut du flux Critères personnalisés affiché dans la vue Liste de critères (carte) est actualisé toutes les dix minutes et peut, dans de rares cas, être dépassé de plus de dix minutes. L’état affiché dans la vue Modification des Critères personnalisés est récupéré en temps réel et est constamment à jour. (TGT-35896, TGT-36173)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-faq.md}}

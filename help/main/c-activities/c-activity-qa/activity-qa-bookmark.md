@@ -3,6 +3,8 @@ keywords: qa;aperçu;signet d’applet;liens d’aperçu
 description: Découvrez comment utiliser le signet d’assurance qualité [!DNL Target] d’Adobe pour forcer [!DNL Target] à vous libérer du mode assurance qualité.
 title: Comment utiliser le signet d’applet de l’AQ d’activité ?
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: dbfe59eb-6853-4909-abf1-e5630e979a98
 TQID: 'https://experienceleague.adobe.com/kOQcdF2WgiAGkOS3rrLWfDSFTvRJX8jb-IeaahWnM0c'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a683f6e68bb7481b9e45c91a275a46b84a1ffd8
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '356'
 ht-degree: 6%
@@ -87,3 +89,5 @@ Après avoir ajouté le signet correspondant à votre version at.js à votre nav
 1. Ouvrez n’importe quelle page de votre site lorsque vous êtes en mode AQ.
 1. Cliquez sur le signet dans la barre d’outils des signets de votre navigateur.
 1. Chargez une page de votre site. [!DNL Target] sort la session du mode AQ et le site s’affiche comme pour un visiteur type.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa-bookmark.md}}

@@ -3,6 +3,8 @@ keywords: déboguer mbox;dépannage mbox;problèmes mbox;scintillement;mboxDebug
 description: Obtenez des suggestions pour résoudre les problèmes si votre page n’affiche pas le contenu attendu. Découvrez comment déboguer la diffusion de contenu dans Adobe Target.
 title: Comment puis-je résoudre les problèmes liés à la diffusion de contenu ?
 feature: Activities
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 887b7956-1d61-439a-8339-c150deb9a378
 TQID: 'https://experienceleague.adobe.com/nkaoqcuoqMm67AnEjSg6dCnFDy-jvlwvD1a6YeXTkwk'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22dff18ca8369805557788d62c4eaf09f9764494
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1677'
 ht-degree: 55%
@@ -267,3 +269,5 @@ Les vidéos suivantes contiennent davantage d’informations sur les concepts ab
 ### Mbox Trace ![Badge de tutoriel](/help/main/assets/tutorial.png)
 
 >[!VIDEO](https://video.tv.adobe.com/v/33895?captions=fre_fr)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-content-trouble.md}}

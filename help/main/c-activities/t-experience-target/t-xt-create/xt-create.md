@@ -3,6 +3,8 @@ keywords: Ciblage d’expérience;xt;créer
 description: Découvrez comment utiliser le [!UICONTROL compositeur d’expérience visuelle] (VEC) dans [!DNL Adobe Target] pour créer une activité de [!UICONTROL ciblage d’expérience] (XT).
 title: Comment créer une activité de [!UICONTROL ciblage d’expérience] ?
 feature: Experience Targeting
+role: User
+level: Beginner, Intermediate
 exl-id: fc7fc37f-40bf-4947-a4d0-e51fa09b6c56
 TQID: 'https://experienceleague.adobe.com/RKSF7zTO3lb4hs1VaJuTUR9v8AnOlCjHkp-whqBIcKo'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '388'
 ht-degree: 32%
@@ -78,3 +80,5 @@ Pour plus d’informations sur le **[!UICONTROL ciblage d’expérience]**, un s
 1. Créez de nouvelles expériences ciblées sur différentes audiences. Pour obtenir des instructions pas à pas, voir [Ajouter une expérience](/help/main/c-activities/t-experience-target/t-xt-create/xt-add-experience.md#xt-add-experience).
 
 1. Spécifiez les [objectifs et paramètres](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#ab-goals-and-settings) pour l’activité.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-create.md}}

@@ -1,9 +1,11 @@
 ---
 keywords: optimisation;personnalisation;adobe parcours optimizer;ajo;cas d’utilisation;scénarios;ajouter du contenu;masquer du contenu;ajouter des composants;masquer des composants
-description: Découvrez comment ajouter ou masquer des composants sur votre page web à l’aide de  [!DNL Adobe Journey Optimizer].
-title: Ajoutez ou masquez des composants à votre page web dans  [!DNL Adobe Journey Optimizer]
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#beta newtab=true?lang=fr" tooltip="Quelles sont les fonctionnalités Beta dans  [!DNL Adobe Target] ?"
+description: Découvrez comment ajouter ou masquer des composants sur votre page web à l’aide de [!DNL Adobe Journey Optimizer].
+title: Ajouter ou masquer des composants à votre page web dans [!DNL Adobe Journey Optimizer]
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#beta newtab=true?lang=fr" tooltip="Quelles sont les fonctionnalités de Beta dans [!DNL Adobe Target] ?"
 feature: Integrations
+role: User
+level: Intermediate
 hide: true
 hidefromtoc: true
 exl-id: 8c4fba88-908e-4742-ac4b-bdf7f4c882db
@@ -23,26 +25,24 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 687
+source-wordcount: '697'
 ht-degree: 2%
-
 ---
-
 # Ajouter ou masquer des composants à votre page web
 
-Ce cas d’utilisation vous aide à déverrouiller les secrets pour des modifications de contenu de test A/B efficaces dans [!DNL Adobe Journey Optimizer].
+Ce cas d’utilisation vous aide à déverrouiller les secrets des modifications du contenu des tests A/B efficaces dans [!DNL Adobe Journey Optimizer].
 
-Ce cas pratique montre comment effectuer des tâches familières, telles que des tests A/B avec une activité de test [A/B](/help/main/c-activities/t-test-ab/test-ab.md), en utilisant [!DNL Journey Optimizer] au lieu de [!DNL Adobe Target].
+Ce cas pratique montre comment effectuer des tâches familières, telles que des tests A/B avec une [activité de test A/B](/help/main/c-activities/t-test-ab/test-ab.md), en utilisant [!DNL Journey Optimizer] au lieu de [!DNL Adobe Target].
 
-Ce cas d’utilisation est conçu pour montrer comment effectuer des tâches familières que vous avez peut-être effectuées à l’aide de [!DNL Adobe Target], des tests A/B à l’aide d’une activité de test [A/B](/help/main/c-activities/t-test-ab/test-ab.md), mais en utilisant [!DNL Journey Optimizer].
+Ce cas pratique est conçu pour montrer comment effectuer des tâches familières que vous avez effectuées à l’aide de [!DNL Adobe Target], des tests A/B à l’aide d’une [activité de test A/B](/help/main/c-activities/t-test-ab/test-ab.md), mais en utilisant [!DNL Journey Optimizer].
 
 ## Avantages et valeur
 
-* **Améliorer l’interaction client** : captez l’attention des utilisateurs et utilisatrices à l’aide d’une conception de page optimisée qui met en évidence les informations pertinentes, telles que les promotions.
-* **Améliorer la visibilité** : placez stratégiquement de nouveaux composants ou contenus sur des applications web ou mobiles pour rationaliser les actions et améliorer la navigation.
-* **Augmenter les points de contact supplémentaires** : guider efficacement les utilisateurs vers les événements et les objectifs de conversion afin d’accélérer l’impact commercial.
+* **Améliorez l’interaction client** : captez l’attention des utilisateurs grâce à une conception de page optimisée qui met en évidence les informations pertinentes, telles que les promotions.
+* **Améliorez la visibilité** : placez stratégiquement de nouveaux composants ou contenus sur des applications web ou mobiles pour rationaliser les actions et améliorer la navigation.
+* **Augmentez les points de contact supplémentaires** : guidez efficacement les utilisateurs vers les événements de conversion et les objectifs afin d’accélérer l’impact commercial.
 
 ## Scénarios possibles
 
@@ -54,7 +54,7 @@ Ce cas d’utilisation est conçu pour montrer comment effectuer des tâches fam
 
 >[!NOTE]
 >
->Les instructions de cette section mettent en évidence les étapes nécessaires pour modifier une image et utiliser les attributs de profil pour personnaliser les messages texte. Pour plus d’informations sur les options disponibles dans le concepteur web [!DNL Journey Optimizer], consultez [Utilisation du concepteur web](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank} dans la documentation de *Journey Optimizer*.
+>Les instructions de cette section mettent en évidence les étapes nécessaires pour modifier une image et utiliser les attributs de profil pour personnaliser les messages texte. Pour plus d’informations sur les options disponibles dans le concepteur web [!DNL Journey Optimizer], consultez [Utilisation du concepteur web](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank} dans la *documentation de Journey Optimizer*.
 >
 >La vidéo au bas de la page est particulièrement utile.
 
@@ -66,13 +66,13 @@ Pour ajouter des composants ou masquer des composants sur votre page web, procé
 
 1. Cliquez sur **[!UICONTROL Créer une campagne]** dans le coin supérieur droit de la page [!UICONTROL Campagnes].
 
-1. Sélectionnez **[!UICONTROL Planifié - Marketing]** (valeur par défaut), puis cliquez sur **Créer** pour afficher la page de détails [!UICONTROL Campagne].
+1. Sélectionnez **[!UICONTROL Planifié - Marketing]** (valeur par défaut), puis cliquez sur **Créer** pour afficher la page de détails de la [!UICONTROL campagne].
 
    ![Page de détails de la campagne dans Adobe Journey Optimizer](/help/main/c-integrating-target-with-mac/ajo/assets/campaign-details.png)
 
-1. Dans la section **[!UICONTROL Propriétés]**, fournissez un nom explicite et une description facultative de la campagne.
+1. Dans la section **[!UICONTROL Propriétés]**, fournissez un nom explicite et une description facultative pour la campagne.
 
-1. (Conditionnel) Dans la section **[!UICONTROL Audience]**, cliquez sur **[!UICONTROL Sélectionner une audience]** et choisissez l’audience souhaitée.
+1. (Conditionnel) Dans la section **[!UICONTROL Audience]**, cliquez sur **[!UICONTROL Sélectionner l’audience]** et choisissez l’audience souhaitée.
 
    Pour ce cas d’utilisation, vous pouvez activer la campagne pour [!UICONTROL Tous les visiteurs] (valeur par défaut).
 
@@ -80,7 +80,7 @@ Pour ajouter des composants ou masquer des composants sur votre page web, procé
 
    Une configuration web, ou surface de canal, est une configuration définie par un administrateur système. La configuration web contient tous les paramètres techniques pour l’envoi du message, tels que le paramètre d’en-tête, le sous-domaine, les applications mobiles, etc.
 
-   Pour plus d’informations, voir [Configuration des surfaces de canal](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/configuration/channel-surfaces#set-up-channel-surfaces){target=_blank} dans la documentation de Journey Optimizer **.
+   Pour plus d’informations, voir [Configuration des surfaces de canal](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/configuration/channel-surfaces#set-up-channel-surfaces){target=_blank} dans la *documentation de Journey Optimizer*.
 
 1. Dans la section **[!UICONTROL Action]**, cliquez sur **[!UICONTROL Modifier le contenu]** pour ouvrir votre site web dans le concepteur web [!DNL Journey Optimizer].
 
@@ -92,11 +92,11 @@ Pour ajouter des composants ou masquer des composants sur votre page web, procé
 
    Le rail de droite affiche l’option que vous pouvez exécuter sur l’élément sélectionné. Ces options varient en fonction de l’élément sélectionné.
 
-   ![bouton Masquer l’élément](/help/main/c-integrating-target-with-mac/ajo/assets/hide-element.png)
+   ![Masquer le bouton d&#39;élément](/help/main/c-integrating-target-with-mac/ajo/assets/hide-element.png)
 
 1. Cliquez sur la flèche vers l’arrière dans le coin supérieur gauche pour revenir au concepteur web.
 
-   ![Flèche arrière](/help/main/c-integrating-target-with-mac/ajo/assets/back-arrow.png)
+   ![Flèche vers l&#39;arrière](/help/main/c-integrating-target-with-mac/ajo/assets/back-arrow.png)
 
 1. Cliquez sur **[!UICONTROL Vérifier pour activer]**, vérifiez que tout se présente comme prévu, puis cliquez sur **Activer**.
 
@@ -107,9 +107,11 @@ Cliquez sur le bouton [!UICONTROL Rapports], puis sur la période de création d
 * [!UICONTROL Afficher le rapport à toute heure]
 * [!UICONTROL Afficher le rapport des dernières 24 heures]
 
-Pour plus d’informations, consultez [Prise en main de la nouvelle interface de création de rapports](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/channel-report/report-gs-cja){target=_blank} dans la documentation de *Journey Optimizer*.
+Pour plus d’informations, consultez la section [Prise en main de la nouvelle interface de création de rapports](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/channel-report/report-gs-cja){target=_blank} dans la *documentation de Journey Optimizer*.
 
 >[!MORELIKETHIS]
 >
 >[Utiliser le concepteur web](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank} dans la documentation de *Journey Optimizer*
 >[Créer une campagne](https://experienceleague.adobe.com/fr/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank} dans les *tutoriels Journey Optimizer*
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-add-hide-content-using-ajo.md}}

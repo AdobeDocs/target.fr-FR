@@ -1,7 +1,9 @@
 ---
-description: Que signifient les différents termes utilisés dans Adobe [!DNL Target] ? Trouvez des définitions de termes courants pour tirer le meilleur parti de [!DNL Target].
+description: Que signifient les différents termes utilisés dans Adobe [!DNL Target] ? Consultez les définitions des termes courants pour tirer le meilleur parti de [!DNL Target].
 title: Où se trouvent les termes et définitions utilisés dans Target ?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 7385844a-1472-409c-aca2-dd9f4bf95534
 TQID: 'https://experienceleague.adobe.com/3NVue96KdaSn9GJq8xVn-3wijCZofXzQzV4NYn8uDPQ'
 product_v2:
@@ -52,7 +54,7 @@ topic_v2:
     internal-label: Web experience
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2528'
 ht-degree: 95%
@@ -193,7 +195,7 @@ Mesure de l’intérêt des visiteurs pour un site, en fonction du temps passé 
 
 **compositeur d’expérience avancé**
 
-Le [!UICONTROL compositeur d’expérience amélioré] est une extension du [!UICONTROL compositeur d’expérience visuelle] qui vous permet de modifier une expérience pour un site qui démolit un iframe ou pour des pages qui n’incluent pas encore l’implémentation [!DNL Target]. Si vous rencontrez des problèmes pour ouvrir votre page dans le [!UICONTROL compositeur d’expérience visuelle], essayez de l’ouvrir dans le [!UICONTROL compositeur d’expérience avancé].
+Le [!UICONTROL compositeur d’expérience amélioré] est une extension du [!UICONTROL compositeur d’expérience visuelle] qui vous aide à modifier une expérience pour un site qui détruit un iframe ou des pages qui n’incluent pas encore l’implémentation [!DNL Target]. Si vous rencontrez des problèmes pour ouvrir votre page dans le [!UICONTROL compositeur d’expérience visuelle], essayez de l’ouvrir dans le [!UICONTROL compositeur d’expérience avancé].
 
 **Autorisations des utilisateurs d’Enterprise**
 
@@ -416,3 +418,5 @@ Dans Target Standard, une interface utilisateur WYSIWYG qui vous permet de cré
 **expérience gagnante**
 
 Expérience la plus performante dans un test.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-glossary.md}}

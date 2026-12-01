@@ -1,9 +1,11 @@
 ---
 keywords: optimisation;personnalisation;adobe parcours optimizer;ajo;cas d’utilisation;scénarios;web;basé sur le code
 description: Découvrez comment mettre en œuvre les meilleurs cas d’utilisation d’optimisation dans Adobe Journey Optimizer pour un impact maximal.
-title: Cas d’utilisation d’optimisation principaux dans  [!DNL Adobe Journey Optimizer]  canaux web et basés sur le code
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#beta newtab=true?lang=fr" tooltip="Quelles sont les fonctionnalités Beta dans  [!DNL Adobe Target] ?"
+title: Cas d’utilisation d’optimisation les plus courants dans [!DNL Adobe Journey Optimizer] - canaux web et basés sur du code
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#beta newtab=true?lang=fr" tooltip="Quelles sont les fonctionnalités de Beta dans [!DNL Adobe Target] ?"
 feature: Integrations
+role: User
+level: Beginner, Intermediate
 hide: true
 hidefromtoc: true
 exl-id: a00b4732-2740-4b35-a1c5-1ef2d78fecff
@@ -21,14 +23,12 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 198
-ht-degree: 9%
-
+source-wordcount: '198'
+ht-degree: 7%
 ---
-
-# Meilleurs cas d’utilisation d’optimisation dans [!DNL Adobe Journey Optimizer] - canaux web et basés sur le code
+# Cas d’utilisation d’optimisation les plus courants dans [!DNL Adobe Journey Optimizer] - canaux web et basés sur du code
 
 Découvrez comment mettre en œuvre les principaux cas d’utilisation d’optimisation dans [!DNL Adobe Journey Optimizer] pour un impact maximal sur les canaux web et basés sur le code. Découvrez des stratégies exploitables et des bonnes pratiques pour améliorer vos efforts de marketing numérique.
 
@@ -36,14 +36,14 @@ Découvrez comment mettre en œuvre les principaux cas d’utilisation d’optim
 
 Pour réaliser les cas pratiques suivants, vous avez besoin des éléments suivants :
 
-* [&#128279;](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/get-started/get-started){target=_blank}.
-* Ces cas d’utilisation ne nécessitent pas de licence [!DNL Adobe Target]. Ces cas d’utilisation montrent comment effectuer des tâches familières dans [!DNL Target] à l’aide de [!DNL Journey Optimizer], ce qui vous permet d’explorer et d’obtenir les mêmes résultats avec [!DNL Journey Optimizer].
+* [Adobe Journey Optimizer](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/get-started/get-started){target=_blank}.
+* Ces cas pratiques ne nécessitent pas de licence [!DNL Adobe Target]. Ces cas pratiques montrent comment effectuer des tâches familières dans [!DNL Target] en utilisant [!DNL Journey Optimizer], ce qui vous permet d&#39;explorer et d&#39;obtenir les mêmes résultats avec [!DNL Journey Optimizer].
 
 ## Cas d’utilisation
 
-Les cas d’utilisation suivants montrent comment effectuer des tâches familières depuis [!DNL Target] dans [!DNL Adobe Journey Optimizer], ce qui vous permet de voir les différences et les similitudes d’exécution.
+Les cas d’utilisation suivants montrent comment effectuer des tâches familières à partir de [!DNL Target] dans [!DNL Adobe Journey Optimizer], ce qui vous permet de voir les différences et les similitudes dans l’exécution.
 
 Ces cas d’utilisation concernent les canaux web et basés sur du code.
 
-* [Modifications de contenu par le biais de tests A/B dans  [!DNL Adobe Journey Optimizer]](/help/main/c-integrating-target-with-mac/ajo/content-change-using-ajo.md)
+* [Modifications de contenu par le biais des tests A/B dans  [!DNL Adobe Journey Optimizer]](/help/main/c-integrating-target-with-mac/ajo/content-change-using-ajo.md)
 * [Ajouter ou masquer des composants à votre page web](/help/main/c-integrating-target-with-mac/ajo/add-hide-content-using-ajo.md)

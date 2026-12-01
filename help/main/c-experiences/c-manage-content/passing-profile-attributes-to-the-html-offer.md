@@ -1,8 +1,10 @@
 ---
 keywords: données dynamiques ; ressources ; données ; offres ; offres personnalisées ; offres personnelles ; remplacer le jeton
-description: Découvrez comment transmettre des données dynamiques aux offres dans [!DNL Adobe Target].
+description: Découvrez comment transmettre des données dynamiques dans les offres dans [!DNL Adobe Target].
 title: Comment transmettre des données dynamiques aux offres ?
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: b8f9c6eb-1000-41a2-aa3f-bc42c1ef5669
 TQID: 'https://experienceleague.adobe.com/SzzxgYAYlWviRCrG-LhAixFJbgHEN73shrt7jZOmp4Y'
 product_v2:
@@ -21,14 +23,14 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '548'
 ht-degree: 55%
 ---
 # Transmission de données dynamiques dans les offres
 
-Vous pouvez afficher de manière dynamique les informations sur les visiteurs qui sont stockées dans le profil de [!DNL Adobe Target]. De même, les informations sur l’activité (comme le nom de l’activité ou le nom de l’expérience) peuvent également être utilisées pour créer une offre unique qui renvoie dynamiquement un contenu personnalisé en fonction des intérêts du visiteur, du comportement passé et du profil global.
+Vous pouvez afficher de manière dynamique les informations sur les visiteurs stockées dans le profil [!DNL Adobe Target]. De même, les informations sur l’activité (comme le nom de l’activité ou le nom de l’expérience) peuvent également être utilisées pour créer une offre unique qui renvoie dynamiquement un contenu personnalisé en fonction des intérêts du visiteur, du comportement passé et du profil global.
 
 ## Business cases
 
@@ -62,7 +64,7 @@ Les valeurs suivantes peuvent être « remplacées par un jeton » :
 
 Consigner les informations dans la console à des fins de débogage, telles que `${campaign.name}`, `${campaign.id}`, `${campaign.recipe.name}`, `${campaign.recipe.id}`, `${offer.name}`, `${offer.id}`, `${campaign.name}`
 
-Pour [!DNL Recommendations] conceptions, reportez-vous à des exemples supplémentaires dans [Présentation de la conception](/help/main/c-recommendations/c-design-overview/design-overview.md).
+Pour [!DNL Recommendations] conceptions, consultez des exemples supplémentaires dans [Présentation de la conception](/help/main/c-recommendations/c-design-overview/design-overview.md).
 
 ## Mise en œuvre
 
@@ -84,7 +86,7 @@ Les valeurs par défaut peuvent également être spécifiées pour les valeurs q
 
 `${user.testAttribute default="All Items!"}`
 
-Lorsqu’`testAttribute` n’existe pas ou est vide, « Tous les éléments ! » est écrit. Si une valeur d’attribut vide est valide et que vous souhaitez l’écrire plutôt que de présenter la valeur par défaut, utilisez :
+Lorsque `testAttribute` n’existe pas ou est vide, « Tous les éléments ! » est écrit. Si une valeur d’attribut vide est valide et que vous souhaitez l’écrire plutôt que de présenter la valeur par défaut, utilisez :
 
 `${user.testAttribute default="All Items!" show_blank="true"}`
 
@@ -97,3 +99,5 @@ Vous pouvez également inclure les valeurs à afficher dans une séquence d’é
 Pour les paramètres d’offre (offer.name, offer.id) utilisés dans le contenu d’une offre :
 
 Si cette offre fait partie de plusieurs offres définies sur une expérience, la valeur de la dernière offre ajoutée renseigne la valeur du paramètre . En d’autres termes, ces paramètres sont évalués au niveau de l’expérience.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-passing-profile-attributes-to-the-html-offer.md}}

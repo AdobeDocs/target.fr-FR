@@ -3,6 +3,8 @@ keywords: rapports;bloquer l’adresse ip;bloquer l’adresse ip aux visiteurs;t
 description: Optimisez vos activités en maîtrisant les fonctionnalités de création de rapports de [!DNL Adobe Target] pour améliorer la prise de décision et accroître le retour sur investissement.
 title: Comment Afficher Les Rapports ?
 feature: Reports
+role: User, Admin
+level: Beginner
 exl-id: c5710eb3-0c72-47f8-870d-df50453ecf08
 TQID: 'https://experienceleague.adobe.com/aRp-t-Z-Hfu5O01RqfxnKyHHL2suM2ahkteDQJShGQI'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '951'
 ht-degree: 25%
@@ -97,3 +99,5 @@ Outre les informations générales sur les rapports figurant dans cette rubrique
 Vous pouvez empêcher le décompte dans les rapports de visiteurs provenant d’adresses IP spécifiées. Cette option s’avère utile, par exemple, pour bloquer les données de rapport de vos visiteurs internes.
 
 [Contactez le service clientèle](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) pour configurer des filtres IP. Ce filtrage ne s’applique pas lors de l’utilisation de [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) (A4T) comme source de création de rapports.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reports.md}}

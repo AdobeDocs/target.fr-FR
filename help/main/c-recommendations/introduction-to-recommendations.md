@@ -4,6 +4,8 @@ description: Découvrez les activités Recommendations dans Adobe [!DNL Target],
 title: Que sont les activités Recommandations ?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: bc4d9a46-ea21-4687-b8a0-7f2e1dc33ebf
 TQID: 'https://experienceleague.adobe.com/6jmXI9CsdCnyyQrQXKzq5WF8OQPQSCbE2Zb8AnpUvks'
 product_v2:
@@ -32,7 +34,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 4f38c80880eedd9b966cdb2f178f408bb529b60c
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1633'
 ht-degree: 9%
@@ -147,3 +149,5 @@ L’étape suivante consiste à choisir une clé de recommandation et une logiqu
 La dernière étape consiste à appliquer des règles métier en ligne, qui améliorent vos algorithmes grâce à la connaissance du domaine et au contexte actuel, en fonction de ce que le visiteur fait sur votre propriété numérique.
 
 ![Illustration de règles commerciales en ligne. Contenu : excluez les films précédemment visionnés, montrez les films du même réalisateur et boostez les films du même genre. Produits : excluez les produits en rupture de stock, affichez les articles au prix de 5 $ à 500 $ et augmentez les articles de la même marque.](/help/main/c-recommendations/assets/intro-18.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-introduction-to-recommendations.md}}

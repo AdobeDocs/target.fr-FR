@@ -4,6 +4,8 @@ description: Découvrez comment prévisualiser chaque expérience dans une activ
 title: Comment prévisualiser les expériences [!UICONTROL Automated Personalization] dans le VEC ?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: b346e9cb-f4db-4777-8671-cf714bed465a
 TQID: 'https://experienceleague.adobe.com/wkD1Z3b72D9Wm31yKFvSKJDNUeyHjKL0tzkeah7teQQ'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '275'
 ht-degree: 7%
@@ -54,3 +56,5 @@ ht-degree: 7%
    * Pour exclure une expérience, cliquez sur l’icône **[!UICONTROL Autres actions]** (![Icône Autres actions](/help/main/assets/icons/MoreSmallList.svg)) en regard de l’expérience, puis cliquez sur **[!UICONTROL Exclure]**.
    * Pour exclure plusieurs expériences, cochez les cases correspondantes, puis cliquez sur **[!UICONTROL Exclure]**.
    * Pour inclure plusieurs expériences qui ont été exclues, cochez les cases correspondant aux expériences, puis cliquez sur **[!UICONTROL Inclure]**.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-preview-experiences.md}}

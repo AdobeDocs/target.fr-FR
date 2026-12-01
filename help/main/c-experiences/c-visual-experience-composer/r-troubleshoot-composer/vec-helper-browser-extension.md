@@ -3,6 +3,8 @@ keywords: vec;compositeur d’expérience visuelle;vec;iframe;extension;navigate
 description: Découvrez pourquoi certains sites web ne s’ouvrent pas de manière fiable dans le [!UICONTROL Compositeur d’expérience visuelle] (VEC). L’extension de navigateur Assistant du VEC vous permet de charger des sites web de manière fiable dans le VEC.
 title: Comment utiliser l’extension d’assistance du compositeur d’expérience visuelle  (VEC) ?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 3f38db69-046d-42c9-8c09-eca11d404b12
 TQID: 'https://experienceleague.adobe.com/lqZGGWG1NVtKDzNGPq5k2bDPzxDfNWqPtJ-bYfLCr3Q'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%
@@ -118,3 +120,5 @@ L’installation de l’extension dans [!DNL Chrome] permet de charger des sites
   * Le chargement d’un site web échoue dans le VEC. Le message suggère d’installer l’extension de navigateur Assistant VEC.
   * at.js n’est pas encore implémenté sur le site web. Le message suggère d’installer l’extension.
   * L’extension est activée et alimente le chargement. Les messages s’affichent lorsque l’extension injecte la bibliothèque at.js, si nécessaire, ou permet d’ouvrir le site web de manière fiable dans le VEC.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-vec-helper-browser-extension.md}}

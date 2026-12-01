@@ -3,6 +3,8 @@ keywords: résolution de problèmes;incohérences entre les mesures;FAQ;rapports
 description: Explorez une liste de questions fréquentes sur les rapports Adobe [!DNL Target].
 title: Où puis-je trouver des réponses aux questions sur le reporting [!DNL Target] ?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 1a345a67-5050-4bd3-858d-99731d2c1dd3
 TQID: 'https://experienceleague.adobe.com/Gy7-jh5QTTwq8xAkwkQKSkZ0rCnEef92NfnjeAQxnDM'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1392'
 ht-degree: 23%
@@ -151,3 +153,5 @@ Par exemple, j’ai défini la répartition du trafic sur 50/50 ou 25/25/25/25, 
   * Utilisez-vous la dernière bibliothèque at.js ? Pour plus d’informations sur la version actuelle et les notes de mise à jour associées, voir [Détails sur la version at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=fr){target=_blank}.
 
   * S’agit-il d’un test de redirection ? Une synchronisation incorrecte du déclenchement des balises sur la page peut entraîner des divisions de trafic inégales, en particulier lorsque vous utilisez [!DNL Analytics] comme source de données pour une activité [!DNL Target]. Pour plus d’informations afin de corriger la répartition inégale du trafic sur une activité de redirection avec Analytics for Target (A4T), consultez la [FAQ sur les offres de redirection - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md).
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reporting-frequently-asked-questions.md}}

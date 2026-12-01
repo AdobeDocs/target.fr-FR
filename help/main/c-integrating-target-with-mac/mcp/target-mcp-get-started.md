@@ -5,7 +5,6 @@ title: Prise en main du serveur Adobe Target MCP
 description: Découvrez comment connecter le serveur Adobe Target MCP à votre assistant d’IA, notamment les conditions préalables, la configuration du client et le dépannage.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: User, Developer
 level: Beginner, Intermediate
 product_v2:
@@ -24,18 +23,18 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
 workflow-type: tm+mt
-source-wordcount: '744'
+source-wordcount: '743'
 ht-degree: 0%
 ---
-# Prise en main du serveur [!DNL Adobe Target] MCP {#target-mcp-get-started}
+# Prise en main du serveur MCP [!DNL Adobe Target] {#target-mcp-get-started}
 
 >[!AVAILABILITY]
 >
 >Le serveur MCP [!DNL Adobe Target] est disponible pour tous les clients dans **Public Beta**. Il est actuellement pris en charge dans **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** et **ChatGPT**.
 
-Cette page vous explique tout ce dont vous avez besoin pour connecter le serveur MCP [!DNL Adobe Target] à votre assistant d’IA et vérifier votre configuration.
+Cette page vous présente tout ce dont vous avez besoin pour connecter le serveur MCP [!DNL Adobe Target] à votre assistant IA et vérifier votre configuration.
 
 >[!IMPORTANT]
 >
@@ -49,27 +48,27 @@ Cette page vous explique tout ce dont vous avez besoin pour connecter le serveur
 
 Avant de connecter le serveur MCP [!DNL Adobe Target] à votre client MCP, vérifiez les points suivants :
 
-* Vous disposez d’une licence [!DNL Adobe Target] active (abonnement Adobe Experience Cloud) auprès d’une organisation Adobe Experience Platform.
+* Vous disposez d’une licence [!DNL Adobe Target] active (abonnement Adobe Experience Cloud) avec une organisation Adobe Experience Platform.
 * Vous disposez d&#39;une application compatible avec MCP prise en charge (actuellement Claude Web, Claude Desktop, Claude Code, Cursor ou ChatGPT).
-* Vous disposez d’autorisations [!DNL Adobe Target] configurées dans Adobe Admin Console. Le rôle requis dépend des opérations que vous souhaitez effectuer :
-  * **Observateur** rôle ou supérieur : accès à tous les outils en lecture seule (inspection, rapport, audit)
-  * **Éditeur** rôle ou supérieur : accès aux outils de lecture et d’écriture (création, mise à jour)
-  * **Approbateur** rôle : accès à tous les outils, y compris l&#39;activation et la désactivation
+* Vous disposez des autorisations [!DNL Adobe Target] configurées dans Adobe Admin Console. Le rôle requis dépend des opérations que vous souhaitez effectuer :
+  * **Rôle d&#39;observateur** ou supérieur : accès à tous les outils en lecture seule (inspecter, générer un rapport, effectuer un audit)
+  * **Éditeur** ou version ultérieure : accès aux outils de lecture et aux outils d’écriture (création, mise à jour)
+  * Rôle **Approbateur** : accès à tous les outils, y compris l&#39;activation et la désactivation
 
-## Connexion du serveur MCP [!DNL Adobe Target] {#mcp-connect}
+## Connecter le serveur MCP [!DNL Adobe Target] {#mcp-connect}
 
 >[!NOTE]
 >
 >Le serveur MCP [!DNL Adobe Target] utilise OAuth 2.0 pour l’authentification. Lorsque vous utilisez un outil MCP pour la première fois, vous êtes redirigé vers Adobe Experience Cloud afin de vous connecter, de sélectionner votre organisation et d’accorder les autorisations demandées. Aucune information d’identification statique n’est requise.
 
-**Pour vous connecter depuis Claude Desktop ou Claude Web:**
+**Pour se connecter depuis Claude Desktop ou Claude Web :**
 
 1. Ouvrez les paramètres de votre client MCP et ajoutez un nouveau serveur MCP.
-1. Saisissez l’URL du serveur : `https://targetmcp.adobe.io/mcp`
+1. Saisissez l&#39;URL du serveur : `https://targetmcp.adobe.io/mcp`
 1. Lorsque vous y êtes invité, saisissez la connexion OAuth Adobe IMS avec vos informations d’identification Adobe Experience Cloud.
 1. Une fois authentifiés, tous les outils sont immédiatement disponibles. Essayez de « Répertorier toutes les activités Target actives » pour vérifier la connexion.
 
-**Pour vous connecter depuis Claude Code :**
+**Pour se connecter à partir du code Claude :**
 
 Ajoutez les éléments suivants à votre configuration MCP de code Claude :
 
@@ -87,7 +86,7 @@ Terminez le flux du navigateur OAuth lorsque vous y êtes invité lors de la pre
 
 **Pour vous connecter à partir du curseur :**
 
-1. Ouvrez **Cursor** et accédez à **Settings** → **MCP** → **Add New Global MCP Server**.
+1. Ouvrez le **curseur** et accédez à **Paramètres** → **MCP** → **Ajouter un nouveau serveur MCP global**.
 1. Ajoutez la configuration suivante :
 
 ```json
@@ -101,7 +100,7 @@ Terminez le flux du navigateur OAuth lorsque vous y êtes invité lors de la pre
 }
 ```
 
-1. Enregistrez la configuration. Le serveur MCP [!DNL Target] apparaîtra dans les serveurs MCP disponibles.
+1. Enregistrez la configuration. Le serveur MCP [!DNL Target] apparaîtra dans vos serveurs MCP disponibles.
 
 >[!TIP]
 >
@@ -140,15 +139,15 @@ Terminez le flux du navigateur OAuth lorsque vous y êtes invité lors de la pre
 
 ## Sécurité et autorisations {#mcp-security}
 
-Le serveur MCP [!DNL Adobe Target] peut uniquement accéder aux données que votre compte utilisateur Adobe est autorisé à afficher ou à modifier. Toutes les opérations respectent vos [!DNL Target] affectations de rôles et autorisations d’espace de travail.
+Le serveur MCP [!DNL Adobe Target] peut uniquement accéder aux données que votre compte utilisateur Adobe est autorisé à afficher ou à modifier. Toutes les opérations respectent vos attributions de rôles [!DNL Target] et vos autorisations d’espace de travail.
 
 Le serveur demande les portées OAuth suivantes :
 
-* `AdobeID` — Identité Adobe de base
-* `openid` : authentification OpenID Connect
-* `additional_info.projectedProductContext` — Découverte client
+* `AdobeID` - Identité Adobe de base
+* `openid` — Authentification OpenID Connect
+* `additional_info.projectedProductContext` — Découverte du client
 * `read_organizations` — Opérations au niveau de l&#39;organisation
-* `additional_info.roles` — Contrôle d&#39;accès en fonction du rôle
+* `additional_info.roles` - Contrôle d&#39;accès en fonction du rôle
 
 Les jetons OAuth sont validés par rapport à Adobe IMS à chaque requête, ne sont pas stockés de manière persistante par le serveur MCP et toutes les communications utilisent HTTPS.
 
@@ -158,4 +157,6 @@ Les jetons OAuth sont validés par rapport à Adobe IMS à chaque requête, ne s
 * [Cas d’utilisation et procédures pas à pas](target-mcp-use-cases.md)
 * [Référence des outils du serveur MCP](target-mcp-tools-reference.md)
 * [Documentation du protocole ModelContext](https://modelcontextprotocol.io/introduction){target="_blank"}
-* [Référence de l’API [!DNL Adobe Target] Admin](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+* [Référence de l’API d’administration [!DNL Adobe Target]](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-get-started.md}}

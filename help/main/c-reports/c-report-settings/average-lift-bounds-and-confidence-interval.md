@@ -1,8 +1,10 @@
 ---
 keywords: Target;rapports;paramètres de rapport;environnement;effet élévateur;limite de l’effet élévateur;variance;confiance;contrôle
-description: Découvrez comment interpréter les rapports de [!DNL Target] Adobe, qui incluent des points de données et des représentations de visualisation pour vous aider à comprendre les limites de l’effet élévateur et le niveau de confiance de vos activités.
+description: Découvrez comment interpréter les rapports Adobe [!DNL Target], qui incluent des points de données et des représentations de visualisation pour vous aider à comprendre les limites de l’effet élévateur et le niveau de confiance de vos activités.
 title: Comment puis-je afficher l’effet élévateur moyen, les limites de l’effet élévateur et l’intervalle de confiance ?
 feature: Reports
+role: User
+level: Intermediate, Experienced
 exl-id: 0453aec1-cca5-462c-8eed-0d40bb4cf323
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,22 +12,22 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
 ---
 # Effet élévateur moyen, limites de l’effet élévateur et intervalle de confiance
 
-Les rapports comprennent plusieurs points de données et représentations de visualisation qui vous aident à comprendre les limites de l’effet élévateur et le niveau de confiance associé à votre activité [!DNL Adobe Target] afin de vous aider à déterminer plus précisément un gagnant.
+Les rapports incluent plusieurs points de données et représentations de visualisation qui vous aident à comprendre les limites de l’effet élévateur et le niveau de confiance associé à votre activité [!DNL Adobe Target] afin de vous aider à déterminer plus précisément un gagnant.
 
 >[!NOTE]
 >
->Cette fonctionnalité est disponible uniquement lors de l’affichage de rapports en mode [!UICONTROL Tableau]. Cette fonctionnalité n’est pas disponible pour les activités utilisant [Analytics comme source de rapports (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE).
+>Cette fonctionnalité est disponible uniquement lors de l&#39;affichage de rapports dans la vue [!UICONTROL Tableau]. Cette fonctionnalité n’est pas disponible pour les activités utilisant [Analytics comme source de rapports (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE).
 
 ## Interprétation des données {#section_62C0D7E76F3D49A7B3C371C82AEF27D5}
 
-L’illustration suivante présente les informations [!UICONTROL limites de l’effet élévateur et niveau de confiance] :
+L’illustration suivante présente les [!UICONTROL limites de l’effet élévateur et les informations sur le niveau de confiance] :
 
 ![Rapport élévateur moyen et degré de confiance](/help/main/c-reports/c-report-settings/assets/lift-screenshot-new.png)
 
@@ -37,23 +39,23 @@ Le grand nombre et la flèche reflètent la valeur de l’effet élévateur atte
 
 ### Limites de l’effet élévateur
 
-Ceci correspond à l’intervalle de confiance de 95 % de l’effet élévateur. La valeur s’affiche sous forme de plage au-dessous de l’effet élévateur moyen. Voir [Exemple de calcul](#example) ci-dessous pour un exemple de la manière dont ces limites d’effet élévateur sont calculées.
+Ceci correspond à l’intervalle de confiance de 95 % de l’effet élévateur. La valeur s’affiche sous forme de plage au-dessous de l’effet élévateur moyen. Consultez [Exemple de calcul](#example) ci-dessous pour obtenir un exemple de la manière dont ces limites d’effet élévateur sont calculées.
 
 ### Graphique à boîtes
 
-Le graphique à boîtes de l’interface [!DNL Target] représente la valeur attendue et l’intervalle de confiance à 95 % de la mesure de succès en question. Cette fonction peut être considérée comme un moyen graphique d’afficher l’effet élévateur et les informations relatives à ses limites.
+Le graphique à boîtes de l’interface [!DNL Target] représente la valeur attendue et l’intervalle de confiance de 95 % de la mesure de succès en question. Cette fonction peut être considérée comme un moyen graphique d’afficher l’effet élévateur et les informations relatives à ses limites.
 
-Il existe plusieurs méthodes clés [!DNL Target] vous aider à interpréter les informations de confiance, l’une d’elles étant la couleur. Le graphique affiche les chevauchements éventuellement présents dans l’intervalle de confiance d’une expérience spécifique en indiquant l’intervalle de confiance de contrôle indiqué en gris, et n’importe quelle gamme d’intervalles de confiance d’une expérience spécifique qui est supérieure ou inférieure à celle de l’intervalle de confiance de contrôle en vert ou en rouge, respectivement.
+Il existe plusieurs façons clés dont [!DNL Target] vous aide à interpréter les informations de confiance, dont la couleur. Le graphique affiche les chevauchements éventuellement présents dans l’intervalle de confiance d’une expérience spécifique en indiquant l’intervalle de confiance de contrôle indiqué en gris, et n’importe quelle gamme d’intervalles de confiance d’une expérience spécifique qui est supérieure ou inférieure à celle de l’intervalle de confiance de contrôle en vert ou en rouge, respectivement.
 
 La longueur du diagramme en boîte représente la taille de l’intervalle de confiance d’une manière facile à comprendre. À mesure que vous collectez davantage de données durant votre activité, la barre se déplace et se modifie. L’intervalle de confiance est dérivé de la variance et de la taille de l’échantillon (nombre de visiteurs). Plus la variance est réduite et la taille de l’échantillon conséquente, plus l’intervalle de confiance est étroit.
 
 ### Confiance
 
-Le degré de confiance d’une expérience ou d’une offre affichée est une probabilité (exprimée en pourcentage) d’obtenir un résultat _moins extrême_ que celui réellement observé, _si l’hypothèse nulle est vraie_, c’est-à-dire s’il n’y a aucune différence de taux de conversion entre cette expérience ou offre, et l’expérience/offre de contrôle. En termes de p-values, ce degré de confiance affiché est `1 - p-value`. En d’autres termes, un degré de confiance plus élevé indique que les données sont moins cohérentes avec l’hypothèse que l’offre/expérience de contrôle et de non-contrôle ont des taux de conversion égaux.
+Le degré de confiance d’une expérience ou d’une offre affichée est une probabilité (exprimée en pourcentage) d’obtenir un résultat _moins extrême_ que celui qui est réellement observé, _si l’hypothèse nulle est vraie_, c’est-à-dire s’il n’y a aucune différence de taux de conversion entre cette expérience ou offre, et l’expérience/offre de contrôle. En termes de p-values, cette confiance affichée est `1 - p-value`. En d’autres termes, un degré de confiance plus élevé indique que les données sont moins cohérentes avec l’hypothèse que l’offre/expérience de contrôle et de non-contrôle ont des taux de conversion égaux.
 
 ## Comprendre comment l’intervalle de confiance de l’effet élévateur est déterminé {#pdf}
 
-Téléchargez le fichier PDF [&#x200B; Intervalle de confiance pour l’effet élévateur &#x200B;](/help/main/assets/confidence_interval_lift.pdf) pour plus d’informations.
+Téléchargez le fichier PDF [Intervalle de confiance pour l’effet élévateur](/help/main/assets/confidence_interval_lift.pdf) pour plus d’informations.
 
 ## Comment les limites de l’effet élévateur sont-elles calculées ? {#section_1D360781D972483693680BE0F07AEAD1}
 
@@ -65,7 +67,7 @@ Les limites de l’effet élévateur sont calculées à l’aide de la formule s
 
 Quelques calculs supplémentaires sont nécessaires pour arriver à l’entrée de nos limites de l’effet élévateur :
 
-* **t-value :** la statistique critique pour notre niveau de confiance à 95 % est 1,96. Pour en savoir plus sur les valeurs [t, cliquez ici](https://en.wikipedia.org/wiki/T-statistic).
+* **t-value :** La statistique critique pour notre niveau de confiance de 95 % est 1,96. Vous pouvez en savoir plus sur les [t-values ici](https://en.wikipedia.org/wiki/T-statistic).
 * **Variance de l’effet élévateur :** l’écart-type sur la valeur de succès de l’expérience N et l’écart-type sur la valeur de succès de l’expérience de contrôle sont nécessaires pour déterminer la variance de l’effet élévateur, qui est calculée à l’aide de la formule suivante (illustrée dans le cas où la mesure de succès est une conversion).
 
   ![image lift_variance](assets/lift_variance.png)
@@ -91,7 +93,7 @@ D’après nos formules, nous pouvons calculer les entrées dont nous avons beso
 
 **Écart-type pour l’expérience A (contrôle)**
 
-![image_standard_error_A](assets/standard_error_A.png)
+![image standard_error_A](assets/standard_error_A.png)
 
 **Écart-type pour l’expérience B**
 
@@ -120,4 +122,6 @@ Les limites de l’effet élévateur pour l’expérience B seraient alors :
 Dans certains cas, [!DNL Target] n’affiche pas les limites de l’effet élévateur :
 
 * Quelle que soit l’activité, lorsque le nombre total de visites ou de visiteurs est inférieur à 30.
-* Pour les activités [!UICONTROL &#x200B; Affectation automatique &#x200B;], aucune limite d’effet élévateur ne s’affiche tant qu’une expérience n’a pas atteint un degré de confiance de 60 %.
+* Pour les activités d’[!UICONTROL affectation automatique], aucune limite d’effet élévateur ne s’affiche jusqu’à ce qu’une expérience atteigne un degré de confiance de 60 %.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

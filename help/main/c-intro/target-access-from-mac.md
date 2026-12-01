@@ -1,8 +1,10 @@
 ---
 keywords: Experience Cloud;connexion;langue;langue de l’interface utilisateur par défaut;langue par défaut
-description: Découvrez comment accéder aux [!DNL Target] à partir d’Adobe Experience Cloud, définir votre organisation par défaut et modifier la langue de l’interface utilisateur et de la documentation de [!DNL Target].
+description: Découvrez comment accéder à [!DNL Target] à partir d’Adobe Experience Cloud, définir votre organisation par défaut et modifier la langue de l’interface utilisateur et de la documentation de [!DNL Target].
 title: Comment puis-je accéder à [!DNL Target] à partir d’Adobe Experience Cloud ?
 feature: Overview
+role: User
+level: Beginner
 exl-id: a5ac8d33-69c3-4e21-9f0f-baab430a6b76
 TQID: 'https://experienceleague.adobe.com/VieoyNb4CtBWO7peyZlJOxfFzTUbbHJvvrcg4yyfWis'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '370'
 ht-degree: 46%
@@ -36,21 +38,21 @@ Informations sur l’accès à [!DNL Adobe Target] à partir de [!DNL Adobe Expe
 
    ![Icône de l’application](/help/main/c-intro/assets/appmenu-new.png)
 
-1. (Facultatif) Pour définir l’organisation par défaut lors de la connexion à l’[!DNL Experience Cloud], cliquez sur **[!UICONTROL Préférences]** sous l’avatar de profil, puis définissez votre organisation par défaut.
+1. (Facultatif) Pour définir l’organisation par défaut lors de la connexion à [!DNL Experience Cloud], cliquez sur **[!UICONTROL Préférences]** sous l’avatar de profil, puis définissez votre organisation par défaut.
 
    ![Page de destination](/help/main/c-intro/assets/pagepref-new.png)
 
-## Modification de la langue par défaut de l’interface utilisateur de [!DNL Target] {#language}
+## Modifier la langue par défaut pour l’interface utilisateur [!DNL Target] {#language}
 
-1. Après vous être connecté à l’[!DNL Adobe Experience Cloud] ou au [!DNL Target], cliquez sur l’avatar de profil, puis sur **[!UICONTROL Préférences]**.
+1. Après vous être connecté à [!DNL Adobe Experience Cloud] ou [!DNL Target], cliquez sur l’avatar de profil, puis sur **[!UICONTROL Préférences]**.
 
-1. Cliquez sur **[!UICONTROL Compte]** pour accéder à votre profil [!DNL Adobe].
+1. Cliquez sur **[!UICONTROL Compte Adobe]** pour accéder à votre profil [!DNL Adobe].
 
    ![Compte Adobe](/help/main/c-intro/assets/adobe-account.png)
 
 1. Dans la section **[!UICONTROL Langues préférées]** de la page [!UICONTROL Compte], **[!UICONTROL Ajouter]**.
 
-   Le texte indique qu’il s’agit de la langue que vous [!DNL Adobe] utiliser lorsqu’Adobe vous contacte. Il s’agit également du langage utilisé dans l’interface utilisateur pour [!DNL Target] et d’autres solutions [!DNL Adobe Experience Cloud]. Vous pouvez choisir plusieurs langues.
+   Le texte indique qu&#39;il s&#39;agit de la langue que vous souhaitez que [!DNL Adobe] utilise lorsqu&#39;Adobe vous contacte. Il s’agit également du langage utilisé dans l’interface utilisateur pour [!DNL Target] et d’autres solutions [!DNL Adobe Experience Cloud]. Vous pouvez choisir plusieurs langues.
 
 1. Sélectionnez votre première langue (principale), puis sélectionnez une seconde langue, le cas échéant.
 
@@ -71,11 +73,11 @@ Informations sur l’accès à [!DNL Adobe Target] à partir de [!DNL Adobe Expe
 
 1. Déconnectez-vous d’[!DNL Adobe Experience Cloud] ou de [!DNL Target], puis connectez-vous de nouveau afin que vos modifications soient prises en compte.
 
-## Modification de la langue de la documentation du produit [!DNL Target] {#doc-lang}
+## Modifier la langue de la documentation du produit [!DNL Target] {#doc-lang}
 
-Votre système d’exploitation ou les paramètres de votre navigateur doivent détecter la langue souhaitée et afficher la documentation dans cette langue (le cas échéant). [!DNL Target] documentation est automatiquement traduite et synchronisée avec la version anglaise dans les heures qui suivent les modifications apportées à celle-ci.
+Votre système d’exploitation ou les paramètres de votre navigateur doivent détecter la langue souhaitée et afficher la documentation dans cette langue (le cas échéant). La documentation de [!DNL Target] est automatiquement traduite et synchronisée avec la version anglaise dans les heures qui suivent les modifications apportées à celle-ci.
 
-Vous pouvez rapidement remplacer la langue par une langue prise en charge en cliquant sur l’icône représentant un globe en haut à droite de l’en-tête de la page (![sélecteur de langue](/help/main/assets/icons/GlobeGrid.svg) ).
+Vous pouvez rapidement remplacer la langue par une langue prise en charge en cliquant sur l’icône Globe en haut à droite de l’en-tête de la page ( ![sélecteur de langues](/help/main/assets/icons/GlobeGrid.svg) ).
 
 ![Modifier la langue](/help/main/c-intro/assets/mt-original.png)
 
@@ -91,3 +93,5 @@ L’interface utilisateur de [!DNL Target] est désormais disponible dans les la
 * Chinois simplifié
 * Chinois traditionnel
 * Coréen
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-access-from-mac.md}}

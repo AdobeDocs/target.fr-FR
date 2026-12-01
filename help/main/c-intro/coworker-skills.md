@@ -3,10 +3,12 @@ keywords: Adobe Target;Collègue;IA;compétences;expérimentation;Recommendation
 title: Compétences des collègues pour Adobe Target
 description: Découvrez les compétences des collègues disponibles pour Adobe Target, notamment la découverte d’activités, la création de tests, l’analyse, la composition de l’audience et le dépannage de Recommendations.
 feature: Overview
+role: User
+level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '799'
 ht-degree: 2%
@@ -16,16 +18,16 @@ ht-degree: 2%
 
 >[!BEGINSHADEBOX]
 
-**Sur cette page :** découvrez les compétences de collègue disponibles pour Adobe Target, notamment les compétences pour explorer les activités et les audiences, créer et configurer des tests, analyser les performances, composer des audiences et gérer les recommandations.
+**Sur cette page :** Découvrez les compétences de collègue disponibles pour Adobe Target, notamment les compétences pour explorer les activités et les audiences, créer et configurer des tests, analyser les performances, composer des audiences et gérer Recommendations.
 
 >[!ENDSHADEBOX]
 
 Les compétences de collègues aident les utilisateurs d’Adobe Target à utiliser le langage naturel pour explorer leurs programmes de test et de personnalisation, créer et configurer des activités, analyser les résultats et résoudre les problèmes de diffusion. Décrivez ce que vous souhaitez faire dans la conversation avec vos collègues, puis passez en revue les recommandations, la configuration ou l’analyse renvoyées avant d’entreprendre une action.
 
-[!DNL Adobe Target] outils MCP et Coworker sont documentés séparément et fournissent différentes fonctionnalités :
+[!DNL Adobe Target] Les outils MCP et Coworker sont documentés séparément et fournissent différentes fonctionnalités :
 
-* [MCP cible](../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md) documente les outils individuels exposés par le serveur MCP direct, y compris leurs types d’activités pris en charge, les paramètres, les autorisations et la portée de lecture ou d’écriture.
-* [Coworker](https://experienceleague.adobe.com/fr/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) fournit une couche d’orchestration en langage naturel distincte qui peut combiner les fonctionnalités et appliquer des workflows supplémentaires.
+* [MCP Target](../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md) documente les outils individuels exposés par le serveur MCP direct, y compris leurs types d&#39;activités pris en charge, leurs paramètres, leurs autorisations et leur portée en lecture ou en écriture.
+* [Coworker](https://experienceleague.adobe.com/fr/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) fournit une couche d’orchestration en langage naturel distincte qui peut combiner des fonctionnalités et appliquer des workflows supplémentaires.
 
 Le tableau suivant présente une comparaison de haut niveau des fonctionnalités associées.
 
@@ -51,7 +53,7 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!BEGINSHADEBOX]
 
-*Exemples d’invites :*
+*Exemples d&#39;invites :*
 
 * « Répertorier mes activités actives. »
 * « Combien d’activités sont en cours d’exécution ? »
@@ -59,13 +61,13 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!ENDSHADEBOX]
 
-* **Verdict relatif à l’activité Target**
+* **Verdict De L’Activité Target**
 
   Détermine si une activité est prête à être expédiée, si elle doit attendre davantage de données, si elle doit s’arrêter ou si elle doit être corrigée. Pour cela, vous utilisez des calculs d’importance et des contrôles de configuration.
 
 >[!BEGINSHADEBOX]
 
-*Exemples d’invites :*
+*Exemples d&#39;invites :*
 
 * « Dois-je expédier ce test ? »
 * « Cette activité est-elle prête à s’arrêter ? »
@@ -73,13 +75,13 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!ENDSHADEBOX]
 
-* **Conception de Target**
+* **Conception De Target**
 
   Crée et configure des activités et des offres, génère des URL d’assurance qualité et crée ou optimise du contenu d’offre.
 
 >[!BEGINSHADEBOX]
 
-*Exemples d’invites :*
+*Exemples d&#39;invites :*
 
 * « Créez un test A/B pour la page d’accueil. »
 * « Créez une offre pour l’expérience des visiteurs récurrents. »
@@ -87,13 +89,13 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!ENDSHADEBOX]
 
-* **compositeur d’expérience visuelle Target**
+* **VEC de Target**
 
   Crée et modifie les activités du compositeur d’expérience visuelle et leurs audiences de diffusion de pages.
 
 >[!BEGINSHADEBOX]
 
-*Exemples d’invites :*
+*Exemples d&#39;invites :*
 
 * « Créez un test A/B du compositeur d’expérience visuelle pour la page d’accueil. »
 * « Modifiez le titre de héros dans mon activité VEC. »
@@ -101,7 +103,7 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!ENDSHADEBOX]
 
-* **Configuration de Target**
+* **Configuration De Target**
 
   Les guides terminent la création de l’activité A/B, ciblage d’expérience ou compositeur d’expérience visuelle, y compris les conditions préalables, la planification, l’assurance qualité et l’activation.
 
@@ -121,7 +123,7 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!BEGINSHADEBOX]
 
-*Exemples d’invites :*
+*Exemples d&#39;invites :*
 
 * « Contrôler mes activités Target. »
 * « Rechercher les collisions ou les risques de configuration dans mes activités. »
@@ -135,7 +137,7 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!BEGINSHADEBOX]
 
-*Exemples d’invites :*
+*Exemples d&#39;invites :*
 
 * « Que dois-je tester ensuite en fonction des résultats passés ? »
 * « Quels modèles apparaissent dans mes tests les plus performants ? »
@@ -143,13 +145,13 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!ENDSHADEBOX]
 
-* **Calculateur de test Target**
+* **Calculateur De Test Target**
 
   Planifie la taille de l’échantillon A/B/n, la durée et l’effet élévateur détectable pour les mesures de conversion et de chiffre d’affaires, avec la correction de Bonferroni pour plusieurs comparaisons.
 
 >[!BEGINSHADEBOX]
 
-*Exemples d’invites :*
+*Exemples d&#39;invites :*
 
 * « De quelle taille d’échantillon ai-je besoin ? »
 * « Pendant combien de temps dois-je exécuter ce test A/B pour détecter une augmentation de 5 % ? »
@@ -163,7 +165,7 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!BEGINSHADEBOX]
 
-*Exemples d’invites :*
+*Exemples d&#39;invites :*
 
 * « Quels sont mes tests les plus performants et les moins performants ? »
 * « Afficher les tendances de performances dans mes activités. »
@@ -171,13 +173,13 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!ENDSHADEBOX]
 
-* **Compositeur d’audience cible**
+* **Compositeur D’Audience Cible**
 
   Crée ou modifie des audiences natives pour Target à partir de descriptions en langage naturel ou de règles explicites.
 
 >[!BEGINSHADEBOX]
 
-*Exemples d’invites :*
+*Exemples d&#39;invites :*
 
 * « Créez une audience pour les visiteurs mobiles récurrents. »
 * « Modifiez cette audience pour inclure les visiteurs provenant de la recherche organique. »
@@ -191,7 +193,7 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!BEGINSHADEBOX]
 
-*Exemples d’invites :*
+*Exemples d&#39;invites :*
 
 * « Créez une activité Recommendations. »
 * « Afficher mes activités et configurations Recommendations. »
@@ -199,16 +201,18 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!ENDSHADEBOX]
 
-* **Diagnostic des recommandations Target**
+* **Diagnostic Des Recommandations Target**
 
   Diagnostique les problèmes de diffusion, de configuration, de catalogue et de flux de Recommendations.
 
 >[!BEGINSHADEBOX]
 
-*Exemples d’invites :*
+*Exemples d&#39;invites :*
 
 * « Pourquoi mes recommandations n’apparaissent-elles pas ? »
 * « Diagnostiquez la configuration des flux et du catalogue pour cette activité Recommendations. »
 * « Des problèmes de diffusion ou de configuration affectent-ils mes recommandations ? »
 
 >[!ENDSHADEBOX]
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-coworker-skills.md}}

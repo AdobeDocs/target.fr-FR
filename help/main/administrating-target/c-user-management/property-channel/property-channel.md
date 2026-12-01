@@ -5,6 +5,7 @@ title: Que sont les autorisations des utilisateurs d’Enterprise et comment les
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: 838abe87-dba7-4274-97b4-31a7905846dc
 TQID: https://experienceleague.adobe.com/-BGfedOu33CmhLMoKT543SebVtnp-H3DiWhmwO9OkCw
 product_v2:
@@ -46,14 +47,14 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '3255'
 ht-degree: 48%
 ---
 # Autorisations des utilisateurs d’Enterprise
 
-Les autorisations des utilisateurs d’entreprise permettent d’administrer officiellement l’accès des utilisateurs à [!DNL Adobe Target] à l’échelle de l’entreprise. Ajoutez des utilisateurs aux [!DNL Target], attribuez des autorisations en fonction de leur rôle et créez des espaces de travail pour les équipes en fonction de différents services, lieux globaux, canaux et autres regroupements logiques. Vous pouvez affecter aux utilisateurs les rôles [!UICONTROL Observateur], [!UICONTROL Éditeur], [!UICONTROL Approbateur] ou [!UICONTROL Éditeur].
+Les autorisations des utilisateurs d&#39;entreprise permettent d&#39;administrer officiellement l&#39;accès des utilisateurs d&#39;entreprise à [!DNL Adobe Target]. Ajoutez des utilisateurs à [!DNL Target], attribuez des autorisations en fonction de leur rôle et créez des espaces de travail pour les équipes en fonction de différents services, lieux globaux, canaux et autres regroupements logiques. Vous pouvez affecter aux utilisateurs les rôles d’[!UICONTROL Observateur], [!UICONTROL Éditeur], [!UICONTROL Approbateur] ou [!UICONTROL Éditeur].
 
 {{permissions-update}}
 
@@ -61,15 +62,15 @@ Les autorisations des utilisateurs d’entreprise permettent d’administrer off
 
 >[!NOTE]
 >
->La fonctionnalité [!UICONTROL Propriétés et Autorisations] est disponible dans le cadre de la solution [!DNL Target] Premium. Elle n’est pas disponible dans [!DNL Target] Standard sans une licence [!DNL Target] Premium.
+>La fonctionnalité [!UICONTROL Propriétés et autorisations] est disponible dans le cadre de la solution Premium [!DNL Target]. Elle n’est pas disponible dans [!DNL Target] Standard sans une licence [!DNL Target] Premium.
 >
 >Votre implémentation [!DNL Target] peut utiliser n’importe quelle version d’at.js ou [!DNL Adobe Experience Platform Web SDK].
 
-Vous pouvez déterminer si votre entreprise dispose d’une licence Standard ou Premium en cliquant sur le lien [!UICONTROL Administration] dans la partie supérieure de l’interface utilisateur de [!DNL Target].
+Vous pouvez déterminer si votre entreprise dispose d’une licence Standard ou Premium en cliquant sur le lien [!UICONTROL Administration] en haut de l’interface utilisateur de [!DNL Target].
 
-* **[!DNL Target Standard]clients** : si vous voyez l’onglet [!UICONTROL Utilisateurs] ([!UICONTROL Administration > Utilisateurs]) (et non l’onglet [!UICONTROL Propriétés]), votre entreprise dispose d’une licence [!DNL Target Standard]. [!DNL Target Standard] clients doivent suivre les instructions de la section [Utilisateurs](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) pour ajouter des utilisateurs et attribuer des autorisations dans le [!DNL Adobe Admin Console].
+* **[!DNL Target Standard]Clients** : si vous voyez l’onglet [!UICONTROL Utilisateurs] ([!UICONTROL Administration > Utilisateurs]) (et non l’onglet [!UICONTROL Propriétés]), votre entreprise dispose d’une licence [!DNL Target Standard]. Les clients [!DNL Target Standard] doivent suivre les instructions fournies dans [Utilisateurs](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) pour ajouter des utilisateurs et attribuer des autorisations dans [!DNL Adobe Admin Console].
 
-* **[!DNL Target Premium]clients** : si les onglets [!UICONTROL Propriétés] ([!UICONTROL Administration > Propriétés]) et [!UICONTROL Utilisateurs] s’affichent, votre entreprise dispose d’une licence [!DNL Target Premium]. Les clients [!DNL Target Premium] doivent suivre les instructions de cet article et de [Configurer les autorisations d’entreprise](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md).
+* **[!DNL Target Premium]Clients** : si vous voyez l’onglet [!UICONTROL Propriétés] ([!UICONTROL Administration > Propriétés]) et l’onglet [!UICONTROL Utilisateurs], votre entreprise dispose d’une licence [!DNL Target Premium]. Les clients [!DNL Target Premium] doivent suivre les instructions de cet article et de [Configurer les autorisations d’entreprise](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md).
 
 ## Avant de commencer à utiliser les autorisations d’Enterprise
 
@@ -83,11 +84,11 @@ Les termes suivants sont utilisés tout au long de cette section et peuvent êtr
 
 ### Propriété
 
-Les propriétés sont similaires par nature aux propriétés dans [!DNL Adobe Experience Platform] , dans la mesure où elles utilisent un fragment de code unique pour les différencier.
+Les propriétés sont similaires par nature aux propriétés dans [!DNL Adobe Experience Platform] , en ce sens qu’elles utilisent un fragment de code unique pour les différencier.
 
 Une propriété web est une bibliothèque de règles et un code incorporé. Il peut s’agir de n’importe quel regroupement d’un ou de plusieurs domaines et de sous-domaines.
 
-Les propriétés sont activées en ajoutant une paire nom/valeur spécifique en tant que paramètre avec tout appel (appel de Target, appel d’api, etc.) à [!DNL Target].
+Les propriétés sont activées en ajoutant une paire nom/valeur spécifique en tant que paramètre avec tout appel (appel de Target, appel d&#39;api, etc.) à [!DNL Target].
 
 Les propriétés appartiennent à des canaux spécifiques (web, mobile, courrier électronique ou API/autre).
 
@@ -95,13 +96,13 @@ Les propriétés appartiennent à des canaux spécifiques (web, mobile, courrier
 
 Avec un espace de travail, une organisation peut allouer un groupe d’utilisateurs spécifique à un groupe de propriétés spécifique. Un espace de travail peut être comparé à une suite de rapports dans [!DNL Adobe Analytics].
 
-Remarque : les espaces de travail sont appelés [!UICONTROL profils de produit] dans la [!DNL Adobe Admin Console for Enterprise].
+Remarque : les espaces de travail sont appelés [!UICONTROL Profils de produit] dans le [!DNL Adobe Admin Console for Enterprise].
 
 Si vous êtes membre d’une organisation internationale, vous pouvez avoir un espace de travail dédié à vos pages web, propriétés ou sites européens et un autre espace de travail dédié à vos pages web, propriétés ou sites américains. Si vous faites partie d’une organisation multimarque, vous disposez peut-être d’un espace de travail distinct pour chacune de vos marques.
 
 Les utilisateurs peuvent appartenir à plusieurs espaces de travail et différents rôles peuvent même leur être attribués dans chaque espace de travail.
 
-Les utilisateurs peuvent avoir différentes vues des [!DNL Adobe Target] en se déplaçant entre les espaces de travail, de la même manière que [!DNL Analytics] utilisateurs ont différentes vues des [!DNL Analytics] en se déplaçant entre les suites de rapports.
+Les utilisateurs peuvent avoir différentes vues de [!DNL Adobe Target] en se déplaçant entre les espaces de travail, de la même manière que [!DNL Analytics] utilisateurs ont différentes vues de [!DNL Analytics] en se déplaçant entre les suites de rapports.
 
 Les espaces de travail peuvent inclure des audiences, des offres de code et des activités complètement différentes.
 
@@ -111,26 +112,26 @@ Toutes les activités créées via [!DNL Adobe Experience Manager] (AEM), [!DNL 
 
 ### Espace de travail par défaut
 
-Tous les espaces de travail (profils de produit) existants dans [!DNL Admin Console] sont fusionnés en un espace de travail unique appelé « Workspace par défaut » lors de la migration de votre organisation vers le nouveau modèle d’autorisations d’Enterprise.
+Tous les espaces de travail (profils de produit) existants dans [!DNL Admin Console] sont fusionnés en un seul espace de travail appelé « Workspace par défaut » lors de la migration de votre organisation vers le nouveau modèle d’autorisations d’Enterprise.
 
 >[!IMPORTANT]
 >
 >Ne supprimez pas l’espace de travail par défaut.
 
-Tous les rôles utilisateur et l’accès à toutes les fonctionnalités [!DNL Target] restent identiques à ce qu’ils étaient avant la migration vers le nouveau modèle Autorisations d’Enterprise.
+Tous les rôles utilisateur et l&#39;accès à toutes les fonctionnalités [!DNL Target] restent identiques à ce qu&#39;ils étaient avant la migration vers le nouveau modèle d&#39;autorisations d&#39;Enterprise.
 
 ### Groupes d’utilisateurs et d’utilisatrices
 
-Vous pouvez créer des groupes d’utilisateurs, tels que les développeurs, les analystes, les spécialistes du marketing et les cadres. Vous pouvez ensuite attribuer des privilèges à plusieurs produits et espaces de travail Adobe. Il peut être aussi facile d’affecter à un nouveau membre d’équipe tous les droits d’accès appropriés à différents produits Adobe que de les affecter à un groupe d’utilisateurs spécifique.
+Vous pouvez créer des groupes d’utilisateurs, tels que les développeurs, les analystes, les spécialistes du marketing et les cadres. Vous pouvez ensuite attribuer des privilèges à plusieurs produits et espaces de travail Adobe. Il peut être aussi facile d’affecter à un nouveau membre d’équipe tous les droits d’accès appropriés à différents produits Adobe que de les affecter à un groupe de personnes spécifique.
 
 ### Rôles et autorisations {#roles-permissions}
 
-Les rôles et les autorisations déterminent les niveaux d’accès dont disposent les utilisateurs pour créer et gérer des activités dans votre implémentation [!DNL Target]. Dans [!DNL Target], les rôles incluent les éléments suivants :
+Les rôles et les autorisations déterminent les niveaux d&#39;accès dont disposent les utilisateurs pour créer et gérer des activités dans votre implémentation [!DNL Target]. Dans [!DNL Target], les rôles incluent les éléments suivants :
 
 | Rôle | Description |
 |--- |--- |
 | [!UICONTROL Approbateur] | Peut créer, modifier et activer ou arrêter les activités. |
-| [!UICONTROL Éditeur &#x200B;] | Peut créer et modifier des activités avant qu’elles ne soient activées, mais ne peut pas approuver le lancement d’une activité. |
+| [!UICONTROL Éditeur] | Peut créer et modifier des activités avant qu’elles ne soient activées, mais ne peut pas approuver le lancement d’une activité. |
 | [!UICONTROL Observateur] | Peut visualiser des activités mais ne peut pas les créer ni les modifier. |
 | [!UICONTROL Éditeur] | Similaire au rôle [!UICONTROL Observateur] (peut afficher des activités, mais ne peut pas les créer ni les modifier). Cependant, le rôle [!UICONTROL Éditeur] dispose de l’autorisation supplémentaire d’activer les activités. |
 
@@ -142,15 +143,15 @@ Lorsque vous créez une activité, elle est créée dans l’espace de travail a
 
 ## Présentation des autorisations {#section_DC2172520DA84605B218A5E9FB6D187A}
 
-Les informations suivantes expliquent comment les autorisations étaient appliquées précédemment dans [!DNL Target] et comment elles le sont à l’aide des fonctionnalités [!UICONTROL Propriétés] et [!UICONTROL Autorisations].
+Les informations suivantes expliquent comment les autorisations étaient précédemment appliquées dans [!DNL Target] et comment elles le sont à l’aide des fonctionnalités [!UICONTROL Propriétés] et [!UICONTROL Autorisations].
 
-La nouvelle fonctionnalité [!UICONTROL Autorisations] vous permet de créer différents projets (appelés « Profils de produit » dans le [!DNL Adobe Admin Console for Enterprise]). Les projets vous permettent d’attribuer des autorisations différentes à un seul utilisateur, ce qui détermine ses droits d’accès pour chaque projet. Ces projets distincts sont comparables au fonctionnement des suites de rapports dans [!DNL Adobe Analytics]. À chacun d’eux peuvent appartenir des utilisateurs désignés avec des rôles spécifiques s’appliquant à une série de propriétés. Les clients sont donc en mesure de restreindre l’accès à leurs utilisateurs pour l’affichage, la modification et l’approbation en fonction de la région, de l’environnement (développement/évaluation/production), du canal ou d’autres critères personnalisés, comme illustré ci-dessous :
+La nouvelle fonctionnalité [!UICONTROL Autorisations] vous permet de créer différents projets (appelés « Profils de produit » dans [!DNL Adobe Admin Console for Enterprise]). Les projets vous permettent d’attribuer des autorisations différentes à un seul utilisateur, ce qui détermine ses droits d’accès pour chaque projet. Ces projets distincts sont comparables au fonctionnement des suites de rapports dans [!DNL Adobe Analytics]. À chacun d’eux peuvent appartenir des utilisateurs désignés avec des rôles spécifiques s’appliquant à une série de propriétés. Les clients sont donc en mesure de restreindre l’accès à leurs utilisateurs pour l’affichage, la modification et l’approbation en fonction de la région, de l’environnement (développement/évaluation/production), du canal ou d’autres critères personnalisés, comme illustré ci-dessous :
 
 ![image des autorisations](assets/permissions.png)
 
 Par exemple, un utilisateur donné peut avoir un accès « approbation » aux sites web américains, mais un accès « affichage » seulement à l’application mobile européenne. Ce même utilisateur peut aussi ne pas être autorisé à afficher les activités proposées sur les propriétés web et mobiles dans la région APAC.
 
-Le modèle [!DNL Target] [!UICONTROL Autorisations] dispose des rôles d’autorisation suivants (Observateur, Éditeur, Approbateur et Observateur). Le rôle d’observateur n’apparaît pas dans les illustrations de cet article.
+Le modèle [!DNL Target] [!UICONTROL Autorisations] dispose des rôles d&#39;autorisation suivants (Observateur, Éditeur, Approbateur et Observateur). Le rôle d’observateur n’apparaît pas dans les illustrations de cet article.
 
 ![image permissions_1](assets/permissions_1.png)
 
@@ -167,13 +168,13 @@ Important : Chaque rôle d’utilisateur s’applique à chaque page, propriét
 
 ![image permissions_2](assets/permissions_2.png)
 
-Le nouveau modèle [!DNL Target] [!UICONTROL Autorisations] dispose des mêmes trois rôles d’autorisation (Observateur, Éditeur et Approbateur). Cependant, vous pouvez attribuer les rôles d’autorisation d’un utilisateur séparément pour des pages, propriétés ou sites individuels, comme illustré ci-dessous :
+Le nouveau modèle [!DNL Target] [!UICONTROL Autorisations] dispose des mêmes trois rôles d’autorisation (Observateur, Éditeur et Approbateur). Vous pouvez toutefois attribuer les rôles d’autorisation d’un utilisateur séparément pour des pages, propriétés ou sites individuels, comme illustré ci-dessous :
 
 ![image permissions_3](assets/permissions_3.png)
 
 Dans cet exemple, Jeanne a les autorisations associées à son rôle d’approbatrice pour la page d’accueil et le site américains et les autorisations associées à son rôle d’observatrice pour le site français.
 
-De plus, Jan ne peut pas voir les pages, les propriétés ou les sites dans [!DNL Target] qu’elle n’est pas autorisée à voir, comme illustré ci-dessous :
+De plus, Jan ne peut pas voir les pages, les propriétés ou les sites de [!DNL Target] qu&#39;elle n&#39;est pas autorisée à voir, comme illustré ci-dessous :
 
 ![image permissions_4](assets/permissions_4.png)
 
@@ -232,22 +233,22 @@ La nouvelle fonctionnalité Autorisations est accessible depuis différents empl
 
 * **Liste déroulante Espace de travail (profil produit) :** La liste déroulante Espace de travail s’affiche en haut des pages [!UICONTROL Activités], [!UICONTROL Audiences] et [!UICONTROL Offres]. Sélectionnez l’espace de travail désiré pour filtrer la liste afin de n’afficher que les éléments situés dans l’espace de travail sélectionné.
 
-* **Création de l’activité :** lorsque vous créez une activité, elle est créée dans l’espace de travail actuellement sélectionné. Les options de sélection de canal s’affichent dans la première boîte de dialogue qui vous permet de choisir le canal souhaité pour l’activité : Web, Application mobile, E-mail ou Autre/API.
+* **Création d’activité :** lorsque vous créez une activité, elle est créée dans l’espace de travail actuellement sélectionné. Les options de sélection de canal s’affichent dans la première boîte de dialogue qui vous permet de choisir le canal souhaité pour l’activité : Web, Application mobile, E-mail ou Autre/API.
 
 * **Création d’une audience :** lorsque vous créez une audience, elle est créée dans l’espace de travail actuellement sélectionné.
-* **Liste d’audiences :** vous pouvez déplacer des audiences entre les espaces de travail à l’aide de l’option [!UICONTROL Plus d’actions] > [!DNL Move] de la page [!UICONTROL Audiences].
+* **Liste des audiences :** vous pouvez déplacer des audiences entre les espaces de travail à l’aide de l’option [!UICONTROL Plus d’actions] > [!DNL Move] sur la page [!UICONTROL Audiences].
 * **Création d’offre :** lorsque vous créez une offre, elle est créée dans l’espace de travail actuellement sélectionné.
-* **Page Propriétés (Administration > Propriétés) :** vous pouvez utiliser la zone [!UICONTROL Rechercher] pour effectuer une recherche dans la liste [!UICONTROL Propriété].
+* Page **Propriétés (Administration > Propriétés) :** Vous pouvez utiliser la zone [!UICONTROL Rechercher] pour rechercher dans la liste [!UICONTROL Propriété].
 
 ## Avertissements {#section_9714311B1CD9497A86F4910F8AE635E2}
 
-Tenez compte des points suivants lors de l’utilisation ou de la configuration des propriétés et des autorisations dans [!DNL Target] Premium :
+Tenez compte des points suivants lors de l&#39;utilisation ou de la configuration des propriétés et des autorisations dans [!DNL Target] Premium :
 
 * **Important** : ne supprimez pas les espaces de travail comportant des activités. Si vous supprimez un espace de travail comportant des activités, contactez l’Assistance clientèle pour récupérer ces activités.
 * Lors de l’utilisation de la vue Tous mes espaces de travail :
 
   * Vous pouvez voir les activités, les audiences et les offres pour tous les espaces de travail auxquels vous pouvez accéder, disposant des rôles et des autorisations appropriés.
-  * Lorsque vous sélectionnez la vue [!UICONTROL Tous mes espaces de travail], une nouvelle colonne est ajoutée à la page Activités, audiences et offres . Cette colonne répertorie l’espace de travail de l’élément et votre autorisation utilisateur associée à cet élément (observateur, éditeur ou approbateur),
+  * Lorsque vous sélectionnez la vue [!UICONTROL Tous mes espaces de travail], une nouvelle colonne est ajoutée à la page Activités, audiences et offres. Cette colonne répertorie l’espace de travail de l’élément et votre autorisation utilisateur associée à cet élément (observateur, éditeur ou approbateur),
   * Lorsque vous créez une activité, une audience ou une offre dans la vue Tous mes espaces de travail, vous devez sélectionner l’espace de travail dans lequel l’élément doit être créé. Seuls les espaces de travail pour lesquels vous disposez de l’autorisation éditeur ou approbateur peuvent être sélectionnés.
   * Lors de la copie d’une activité, d’une audience ou d’une offre dans la vue Tous mes espaces de travail, vous devez sélectionner l’espace de travail où l’élément doit être copié. Seuls les espaces de travail pour lesquels vous disposez de l’autorisation éditeur ou approbateur peuvent être sélectionnés.
 
@@ -267,7 +268,7 @@ Tenez compte des points suivants lors de l’utilisation ou de la configuration 
 * Lorsque vous affichez les de la page [!DNL Audiences]Audiences, la page se charge plus lentement que prévu. Les audiences s’affichent plus rapidement si vous utilisez la barre de recherche. Ce problème est connu et sera corrigé dans une prochaine mise à jour. Ce problème n’a toutefois aucune incidence sur la sélection des audiences durant la création de l’activité.
 * Les ressources suivantes font partie du nouveau modèle d’autorisations d’Enterprise :
 
-  * Les activités, audiences et offres de code créées dans [!DNL Target Standard/Premium] peuvent être utilisées une fois que le client a activé les autorisations. (Remarque : les clients doivent avoir le droit de [!DNL Target Premium].)
+  * Les activités, audiences et offres de code créées dans [!DNL Target Standard/Premium] peuvent être utilisées une fois que le client a activé les autorisations. (Remarque : les clients doivent avoir le droit à [!DNL Target Premium].)
   * Les propriétés peuvent être ajoutées aux activités existantes dans le Workspace par défaut. Cette approche peut toutefois être modifiée.
   * Seules les nouvelles ressources (telles que les activités, les offres de code et les audiences) créées dans Target Premium (une fois les autorisations d’Enterprise activées) peuvent être restreintes par autorisations.
   * Les ressources externes sont disponibles uniquement pour les utilisateurs de l’espace de travail par défaut. Le rôle d’un utilisateur de l’espace de travail par défaut s’applique globalement (à toutes les demandes et ressources Target).
@@ -278,10 +279,10 @@ Tenez compte des points suivants lors de l’utilisation ou de la configuration 
   * Toutes les ressources de recommandations, y compris la bibliothèque de critères, la bibliothèque de conception, le catalogue et la configuration des recommandations.
   * Les ressources existantes (telles que les activités, les offres de code et les audiences) créées dans Target Premium avant l’activation des autorisations d’Enterprise peuvent être copiées, mais ne peuvent pas être déplacées vers d’autres espaces de travail.
   * Les activités, audiences, offres de code, offres d’image ou toute autre ressource créée à l’aide des solutions ou méthodes suivantes ne peuvent pas être contrôlées par le modèle Autorisations d’Enterprise , mais font partie du Workspace par défaut : Target Classic, Adobe Experience Manager (AEM), Adobe Mobile Services et les ressources créées via l’API . Ressources créées via une API (y compris les activités, les audiences, les offres de code et les offres d’images).
-  * Les offres d’image (ressources stockées sous `https://[tenantName].marketing.adobe.com/content/mac/[tenantName]/target/offers.html#image-library` ne peuvent actuellement pas être contrôlées par le modèle Autorisations d’Enterprise .
-  * Le suivi des clics et des redirections fonctionne lorsque le lien de destination ou la page de destination font partie d’une propriété incluse dans l’activité. En outre, clickTracking peut ne pas fonctionner lors de l’utilisation de la fonction `targetPageParams()`. `targetPageParamsAll()` est la fonction recommandée.
+  * Les offres d’image (ressources stockées sous `https://[tenantName].marketing.adobe.com/content/mac/[tenantName]/target/offers.html#image-library`) ne peuvent actuellement pas être contrôlées par le modèle Autorisations d’Enterprise.
+  * Le suivi des clics et des redirections fonctionne lorsque le lien de destination ou la page de destination font partie d’une propriété incluse dans l’activité. En outre, clickTracking peut ne pas fonctionner lors de l&#39;utilisation de la fonction `targetPageParams()`. `targetPageParamsAll()` est la fonction recommandée.
 
-  [!DNL Target] nécessite actuellement la présence d’un jeton `at_property` sur toute page où le suivi se produit. Si le jeton (1) n’est pas présent, (2) n’est pas détecté au moment de la configuration de l’activité (dans le VEC) ou (3) n’est pas transmis à l’appel de la cible de suivi des clics via la fonction `targetPageParamsAll()`, la mesure n’est pas incrémentée et s’affiche comme « 0 ».
+  [!DNL Target] nécessite actuellement la présence d’un jeton `at_property` sur toute page où le suivi se produit. Si le jeton (1) n’est pas présent, (2) n’est pas détecté au moment de la configuration de l’activité (dans le compositeur d’expérience visuelle) ou (3) n’est pas transmis à l’appel clickTracking Target via la fonction `targetPageParamsAll()`, la mesure n’est pas incrémentée et apparaît comme « 0 ».
 
   La même règle s’applique pour les activités utilisant les redirections. La page de destination doit comporter un jeton `at_property` et être reconnue au moment de la configuration dans le compositeur d’expérience visuelle.
 
@@ -295,7 +296,7 @@ Les questions fréquentes concernant les autorisations d’entreprise sont les s
 
 ### Que se passe-t-il si un utilisateur ou une utilisatrice dispose de plusieurs rôles et autorisations ? {#multiple-roles}
 
-Si un utilisateur possède plusieurs rôles et autorisations, le rôle avec les autorisations d’embauche est appliqué. Par exemple, si un utilisateur ou une utilisatrice dispose des rôles [!UICONTROL Observateur] et [!UICONTROL Approbateur], le rôle [!UICONTROL Approbateur] est appliqué.
+Si un utilisateur possède plusieurs rôles et autorisations, le rôle avec les autorisations d’embauche est appliqué. Par exemple, si un utilisateur possède les rôles [!UICONTROL Observateur] et [!UICONTROL Approbateur], le rôle [!UICONTROL Approbateur] est appliqué.
 
 ### Puis-je déplacer une activité d’un espace de travail à un autre ?
 
@@ -309,11 +310,11 @@ Oui, vous pouvez déplacer des audiences entre les espaces de travail à l’aid
 
 1. Cliquez sur le bouton **[!UICONTROL Autres actions]** (les trois points de suspension), puis sur **[!UICONTROL Déplacer]**.
 
-   ![Autres actions > Déplacer](/help/main/administrating-target/c-user-management/property-channel/assets/move-audience.png)
+   ![Autres Actions > Déplacer](/help/main/administrating-target/c-user-management/property-channel/assets/move-audience.png)
 
-1. Sélectionnez l’espace de travail souhaité dans la liste déroulante **&#x200B;**, puis cliquez sur **[!UICONTROL Déplacer]**.
+1. Sélectionnez l’espace de travail souhaité dans la liste déroulante **[!UICONTROL Workspace]**, puis cliquez sur **[!UICONTROL Déplacer]**.
 
-   ![Sélectionnez l’audience souhaitée pour passer au nouvel espace de travail](/help/main/administrating-target/c-user-management/property-channel/assets/workspace-move.png)
+   ![Sélectionnez l’audience souhaitée à déplacer vers le nouvel espace de travail](/help/main/administrating-target/c-user-management/property-channel/assets/workspace-move.png)
 
 >[!NOTE]
 >
@@ -321,7 +322,7 @@ Oui, vous pouvez déplacer des audiences entre les espaces de travail à l’aid
 
 ### Pourquoi un message d’erreur indique qu’aucune propriété n’est associée à cette activité, même si une propriété est assignée ?
 
-Si vous avez implémenté [!DNL Target] avec des balises dans [!DNL Adobe Experience Platform] et que vous recevez un message d’erreur indiquant qu’aucune propriété n’est associée à l’activité, transmettez le paramètre `at_property` avec la fonction `targetPageParams` .
+Si vous avez implémenté [!DNL Target] avec des balises dans [!DNL Adobe Experience Platform] et que vous recevez un message d’erreur indiquant qu’aucune propriété n’est associée à l’activité, transmettez le paramètre `at_property` avec la fonction `targetPageParams`.
 
 ### Les conversions de suivi des clics sont-elles enregistrées si une page redirigée et l’URL de l’activité appartiennent à des propriétés différentes ?
 
@@ -341,7 +342,7 @@ Si la page de redirection et l’URL d’activité appartiennent à la même pro
 
 Les vidéos suivantes contiennent davantage d’informations sur les concepts abordés dans cet article.
 
-### Vidéo de formation : vidéo de formation sur les autorisations d’Enterprise ![badge de présentation](/help/main/assets/overview.png)
+### Vidéo de formation : vidéo de formation sur les autorisations d’Enterprise ![Badge d’aperçu](/help/main/assets/overview.png)
 
 Objectifs de la formation :
 
@@ -351,7 +352,7 @@ Objectifs de la formation :
 
 >[!VIDEO](https://video.tv.adobe.com/v/3421737?captions=fre_fr)
 
-### Heures d’ouverture : espaces de travail [!DNL Target] Premium
+### Heures d’ouverture : [!DNL Target] espaces de travail Premium
 
 Cette vidéo est un enregistrement de « Office Hours », une initiative lancée par l’équipe d’assistance clientèle d’Adobe.
 
@@ -362,6 +363,8 @@ Cette vidéo est un enregistrement de « Office Hours », une initiative lanc�
 
 >[!NOTE]
 >
->L’interface utilisateur du menu [!DNL Target] [!UICONTROL Administration] (anciennement [!UICONTROL Configuration]) a été repensée afin d’améliorer les performances, de réduire le temps de maintenance requis lors de la publication de nouvelles fonctionnalités et d’améliorer l’expérience utilisateur. Les informations de la vidéo suivante sont correctes. Toutefois, les options peuvent se trouver à des emplacements légèrement différents.
+>L’interface utilisateur du menu [!DNL Target] [!UICONTROL Administration] (anciennement [!UICONTROL Configuration]) a été repensée afin d’améliorer les performances, de réduire le temps de maintenance requis lors de la publication de nouvelles fonctionnalités et d’améliorer l’expérience utilisateur sur l’ensemble du produit. Les informations de la vidéo suivante sont correctes. Toutefois, les options peuvent se trouver à des emplacements légèrement différents.
 
 >[!VIDEO](https://video.tv.adobe.com/v/23643/)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-property-channel-property-channel.md}}

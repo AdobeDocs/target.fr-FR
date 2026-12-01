@@ -1,9 +1,10 @@
 ---
 keywords: environnement;dépannage;bonnes pratiques;ubox;redirections;redirection;liste blanche;liste bloquée;
-description: Découvrez comment utiliser les environnements dans Adobe [!DNL Target] pour organiser vos sites et vos environnements de pré-production afin de faciliter la gestion et la création de rapports séparés.
+description: Découvrez comment utiliser les environnements dans Adobe [!DNL Target] pour organiser vos sites et vos environnements de pré-production pour une gestion facile et des rapports séparés.
 title: Que sont les environnements et comment les utiliser ?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 820a116a-15f9-4ba0-94f3-8e35aa0f90da
 TQID: 'https://experienceleague.adobe.com/ve3zhtylLWwRv890FaptsA9shmINkioM6-Yrq-nmmm0'
 product_v2:
@@ -29,7 +30,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '711'
 ht-degree: 43%
@@ -42,7 +43,7 @@ Les hôtes sont regroupés dans des environnements afin d’en faciliter la gest
 
 Un environnement, l’environnement par défaut, est prénommé [!UICONTROL Production]. Il n’est pas possible de supprimer cet environnement, même si vous le renommez. [!DNL Target] considère que c’est là que vous diffuserez les activités et tests finaux et approuvés.
 
-Lorsqu’une requête [!DNL Target] est reçue de nouveaux sites web ou domaines, ces nouveaux domaines apparaissent toujours dans l’environnement [!UICONTROL de production]. Les paramètres de l’environnement [!UICONTROL de production] ne peuvent pas être modifiés. Par conséquent, les sites inconnus ou nouveaux ne pourront afficher que le contenu actif et prêt. Grâce à la gestion des hôtes, vous pouvez facilement garantir la qualité des nouvelles activités et du nouveau contenu dans vos environnements de test et de développement, avant d’activer les activités.
+Lorsqu’une requête [!DNL Target] est reçue de nouveaux sites web ou domaines, ces nouveaux domaines apparaissent toujours dans l’environnement de [!UICONTROL Production]. Les paramètres de l’environnement de production [!UICONTROL Production] ne peuvent pas être modifiés. Par conséquent, les sites inconnus ou nouveaux ne pourront afficher que le contenu actif et prêt. Grâce à la gestion des hôtes, vous pouvez facilement garantir la qualité des nouvelles activités et du nouveau contenu dans vos environnements de test et de développement, avant d’activer les activités.
 
 {{permissions-update}}
 
@@ -50,7 +51,7 @@ Pour gérer les environnements, cliquez sur **[!UICONTROL Administration]** > **
 
 ## Ajout d’un environnement {#section_32097D0993724DF3A202D164D3F18674}
 
-1. Dans la liste [!UICONTROL &#x200B; Environnements &#x200B;], cliquez sur **[!UICONTROL Ajouter un environnement]**.
+1. Dans la liste [!UICONTROL Environnements], cliquez sur **[!UICONTROL Ajouter un environnement]**.
 1. Attribuez un nom explicite à l’environnement.
 1. Spécifiez le mode actif souhaité pour l’environnement : [!UICONTROL Activités actives] ou [!UICONTROL Activités actives et inactives].
 
@@ -62,17 +63,17 @@ Pour gérer les environnements, cliquez sur **[!UICONTROL Administration]** > **
 
 Vous pouvez sélectionner l’environnement à utiliser par défaut pour tous les rapports d’activités.
 
-Si vous utilisez [!UICONTROL Production] par défaut, tous les hôtes inconnus sont automatiquement ajoutés ici et les données des rapports qui en proviennent sont incluses dans la vue de rapport par défaut. La création d’un environnement « propre » garantit que seuls vos sites/domaines principaux sont inclus.
+Si vous utilisez [!UICONTROL Production] par défaut, tous les hôtes inconnus sont automatiquement ajoutés ici et les données de rapport qui en proviennent sont incluses dans la vue de rapport par défaut. La création d’un environnement « propre » garantit que seuls vos sites/domaines principaux sont inclus.
 
 Procédez comme suit pour définir l’environnement par défaut pour la création de rapports :
 
-1. Dans la liste [!UICONTROL &#x200B; Environnements &#x200B;], cliquez sur l’icône en forme d’étoile
+1. Dans la liste [!UICONTROL Environnements], cliquez sur l’icône Étoile
 
 >[!NOTE]
 >
 >Les utilisateurs [!DNL Recommendations] doivent reconstruire leur base de données de comportement et leur base de données de produits si les hôtes changent de groupes d’hôtes.
 >
->Si vous spécifiez un environnement [par défaut dans un flux  [!DNL Adobe Experience Platform]  données](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=fr#target){target=_blank}, ce paramètre remplace le paramètre dans [!DNL Target].
+>Si vous spécifiez un environnement [par défaut dans un [!DNL Adobe Experience Platform] flux de données](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=fr#target){target=_blank}, ce paramètre remplace le paramètre dans [!DNL Target].
 
 ## Modification du nom d’un environnement {#section_9F5F94285F8E495E9CE69810CE94CA08}
 
@@ -89,7 +90,7 @@ Vous pouvez supprimer un environnement lorsqu’il n’est plus utile.
 
 >[!NOTE]
 >
->Vous ne pouvez pas supprimer l’environnement [!UICONTROL de production], mais vous pouvez le renommer.
+>Vous ne pouvez pas supprimer l’environnement [!UICONTROL Production], mais vous pouvez le renommer.
 
 ## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."} Recommendations : filtrer les collections et exclusions par environnement (groupe d’hôtes)
 
@@ -97,7 +98,7 @@ Vous pouvez prévisualiser le contenu des collections et des exclusions de recom
 
 {{premium-note}}
 
-Un environnement peut être utilisé pour séparer les éléments disponibles dans votre catalogue pour différentes utilisations. Par exemple, vous pouvez utiliser des groupes d’hôtes pour les environnements [!UICONTROL Développement] et [!UICONTROL Production], différentes marques ou différentes zones géographiques. Par défaut, les résultats d’aperçu dans la recherche de catalogue, les collections et les exclusions sont basés sur le groupe d’hôtes par défaut. (Vous pouvez également sélectionner un autre groupe d&#39;hôtes pour prévisualiser les résultats à l&#39;aide du filtre Environnement.) Par défaut, les nouveaux éléments ajoutés sont disponibles dans tous les groupes d’hôtes, sauf si un identifiant d’environnement est spécifié lors de la création ou de la mise à jour de l’élément.
+Un environnement peut être utilisé pour séparer les éléments disponibles dans votre catalogue pour différentes utilisations. Par exemple, vous pouvez utiliser des groupes d’hôtes pour les environnements de [!UICONTROL développement] et de [!UICONTROL production], différentes marques ou différentes zones géographiques. Par défaut, les résultats d’aperçu dans la recherche de catalogue, les collections et les exclusions sont basés sur le groupe d’hôtes par défaut. (Vous pouvez également sélectionner un autre groupe d&#39;hôtes pour prévisualiser les résultats à l&#39;aide du filtre Environnement.) Par défaut, les nouveaux éléments ajoutés sont disponibles dans tous les groupes d’hôtes, sauf si un identifiant d’environnement est spécifié lors de la création ou de la mise à jour de l’élément.
 
 >[!NOTE]
 >
@@ -116,3 +117,5 @@ Le filtre [!UICONTROL Environnement] est disponible aux emplacements suivants da
 * Boîte de dialogue Mettre à jour la collection ([!UICONTROL Recommendations > Collections > Modifier])
 * Boîte de dialogue Créer une exclusion ([!UICONTROL Recommendations > Exclusions > Créer nouvelle])
 * Boîte de dialogue Mettre à jour l’exclusion ([!UICONTROL Recommendations > Exclusions > Modifier])
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-environments.md}}

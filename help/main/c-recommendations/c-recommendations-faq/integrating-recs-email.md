@@ -4,6 +4,8 @@ description: Découvrez comment intégrer la messagerie à Adobe [!DNL Target Re
 title: Comment intégrer Recommandations aux e-mails ?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
+role: Developer
+level: Experienced
 exl-id: 08fcb507-2c91-444a-b8ac-26165e359f6f
 TQID: 'https://experienceleague.adobe.com/ZyeOl6ysM03a0mMiNgHuicOLPfgpXnrdqXJE1gHRRvE'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1741'
 ht-degree: 25%
@@ -188,3 +190,5 @@ Configurez une recommandation comme vous le faites habituellement, mais choisiss
 Avec cette option, le serveur de recommandations ne peut pas suivre directement les performances d’une recommandation ou répartir le trafic entre plusieurs combinaisons d’algorithmes et de modèles. En outre, les recommandations ne sont liées à aucun profil du visiteur.
 
 Pour plus d’informations sur l’API de téléchargement, consultez [API héritées > Téléchargement](/help/main/assets/adobe-recommendations-classic.pdf).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-integrating-recs-email.md}}

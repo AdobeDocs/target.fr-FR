@@ -3,6 +3,8 @@ keywords: suivi des clics;suivre les clics;clics;AppMeasurement
 description: Découvrez comment [!DNL Adobe Target] vous permet d’effectuer le suivi des clics sur n’importe quel élément en tant que mesure de succès.
 title: Qu’est-ce que le suivi des clics ?
 feature: Success Metrics
+role: User
+level: Intermediate
 exl-id: 9181424b-179e-49fc-b760-b764a0c3458a
 TQID: 'https://experienceleague.adobe.com/Nk1MANDrtYMHmUQfcJi-gT-HoW1j--sikurxSloM2LU'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1004'
 ht-degree: 50%
@@ -151,3 +153,5 @@ Cette vidéo comporte des informations sur la création de mesures de suivi des 
 * Créer une mesure de suivi des clics
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507817?captions=fre_fr)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-click-tracking.md}}

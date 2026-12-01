@@ -1,8 +1,10 @@
 ---
 keywords: écarts de données;analytics;différences;écart;a4t;analytics pour target;analytics en tant que source de reporting;incohérences;incohérence
-description: Découvrez les écarts de données attendus entre Adobe [!DNL Target] et Analytics lorsque vous n’utilisez pas Analytics for [!DNL Target] (A4T), ce qui élimine complètement les écarts de données.
+description: Découvrez les écarts de données attendus entre Adobe [!DNL Target] et Analytics lorsque vous n’utilisez pas Analytics pour [!DNL Target] (A4T), ce qui élimine complètement les écarts de données.
 title: Quelle est la variance des données attendue entre Analytics et A4T ?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 9e63f309-8ec1-4ed5-a1f9-6c3098a7b8f6
 TQID: 'https://experienceleague.adobe.com/ElzOVANCbFvKaQX5D9-gyhWTjAA1rRU1BZZj-tkpdQg'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '732'
 ht-degree: 45%
@@ -47,7 +49,7 @@ Ainsi, des écarts de 15 à 20 % sont normaux, même avec des jeux de données 
 
 Bien que les données réelles puissent considérablement varier, les tendances sont généralement cohérentes. Ainsi, les données demeurent valides et utiles tant que les différences et les tendances restent cohérentes. En cas d’incohérence des différences et des tendances, toutefois, il est possible que la configuration soit incorrecte. Dans ce cas, contactez le représentant de votre compte pour obtenir de l’aide.
 
-[!DNL Analytics] applique un système reposant sur les visites et les transactions, tandis que utilise des mesures basées sur les visiteurs. [!DNL Target] Chaque fois qu’un visiteur ouvre une page, celle-ci est comptabilisée comme une visite dans [!DNL Analytics], mais [!DNL Target] ne la comptabilise pas tant que les conditions définies dans l’activité ne sont pas remplies.
+[!DNL Analytics] applique un système reposant sur les visites et les transactions, tandis que utilise des mesures basées sur les visiteurs. [!DNL Target] Chaque fois qu’un visiteur ouvre une page, celle-ci est comptabilisée comme une visite dans [!DNL Analytics], mais [!DNL Target] ne comptabilise pas la visite tant que les conditions définies dans l’activité ne sont pas remplies.
 
 Les rapports dans [!DNL Target] affichent les performances en fonction de la mbox de conversion sélectionnée lors de la définition de l’activité. Toutefois, ces données de mbox de conversion ne sont pas envoyées à [!DNL Analytics], qui possède ses propres variables de conversion, telles que définies par votre implémentation de balisage [!DNL Analytics]. Lorsque vous vous attendez à des données identiques (par exemple, si une commande retailer confirme que la page contient à la fois une mbox de conversion et un événement d’achat [!DNL Analytics]), les données peuvent différer en raison de l’emplacement de ces balises. En général, les tendances des rapports des deux produits sont similaires.
 
@@ -73,3 +75,5 @@ Les situations suivantes peuvent provoquer des écarts de données en fonction d
 * Les priorités des activités peuvent inclure certains visiteurs et en exclure d’autres sur une page
 * Les visiteurs qui ont effectué une conversion peuvent être comptabilisés à nouveau lorsqu’ils rejoignent l’activité
 * [!DNL Analytics] compte toutes les conversions pour toutes les visites et tous les visiteurs, tandis que [!DNL Target] comptabilise uniquement les conversions des visites et visiteurs inclus dans l’activité.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-understanding-expected-data-variances.md}}

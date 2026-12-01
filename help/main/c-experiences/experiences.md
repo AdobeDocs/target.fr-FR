@@ -3,6 +3,8 @@ keywords: expérience;compositeur d’expérience visuelle;compositeur d’expé
 description: 'En savoir plus sur les Compositeurs d’expérience Adobe : le Compositeur d’expérience visuelle (VEC), le Compositeur d’expérience d’après les formulaires et le Compositeur d’expérience visuelle monopage.'
 title: Quels Compositeurs D’Expérience [!DNL Target] Propose-T-Il ?
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 83daca9f-c154-487e-83cd-e458d50cece2
 TQID: 'https://experienceleague.adobe.com/M6qSdXMgnhZjKOwvH6dMI35uetwpnt7oa9GmlrMkMjw'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5eb9c52c66c309a3db66cf01e01f6a3f09dc2ac5
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '396'
 ht-degree: 28%
@@ -49,3 +51,5 @@ En règle générale, une activité contient plusieurs expériences. Par exemple
 | [Compositeur d’expérience visuelle](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) | Le compositeur d’expérience visuelle constitue l’une des principales fonctionnalités d’ [!DNL Adobe Target]. Il s’agit d’un éditeur qui permet aux marketeurs et aux concepteurs de créer et de modifier du contenu à l’aide d’une interface visuelle. De nombreux choix de conception peuvent être effectués sans modification directe du code. HTML et JavaScript peuvent également être modifiés à l’aide des options d’édition disponibles dans le compositeur. |
 | [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md) | Le compositeur d’expérience d’après les formulaires fournit une création d’expériences non visuelles. Il permet de diffuser [!DNL Target Standard] activités de tests A/B, de ciblage d’expérience, d’Automated Personalization et de [!DNL Recommendations] dans des e-mails, des kiosques et d’autres emplacements qui ne fonctionnent pas avec un compositeur d’expérience visuelle. |
 | [Compositeur d’expérience visuelle (VEC) pour application monopage](/help/main/c-experiences/spa-visual-experience-composer.md) | Le compositeur d’expérience visuelle (VEC) pour applications d’une seule page (SPA) permet aux marketeurs de créer des tests et de personnaliser le contenu sans dépendances de développement continu. Il peut être utilisé pour créer des activités de test A/B et de ciblage d’expérience (XT) sur des frameworks populaires, tels que React et Angular. |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-experiences.md}}

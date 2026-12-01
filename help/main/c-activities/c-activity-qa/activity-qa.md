@@ -3,6 +3,8 @@ keywords: qa;mode qa; qa d’activité;url qa;url qa;url qa;prévisualiser l’u
 description: Découvrez comment utiliser les URL d’assurance qualité [!DNL Target] d’Adobe pour effectuer facilement une assurance qualité de bout en bout de l’activité avec des liens d’aperçu qui ne changent jamais, un ciblage d’audience facultatif et un compte rendu des performances d’assurance qualité qui reste segmenté à partir des données d’activité en direct.
 title: Comment Puis-Je Contrôler La Qualité Des Activités ?
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: 5c606d61-6d13-4a9b-9a23-4840f1754d3c
 TQID: 'https://experienceleague.adobe.com/glE1Kx2xhqagq9v-SgSkdwr6lYwpioe4DlSkLRFQ0jI'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -219,3 +221,5 @@ Le tableau suivant répertorie les différents types d’activité et indique si
 | [!UICONTROL Ciblage d’expérience] (XT) | Oui | Oui | Oui |
 | [!UICONTROL Test multivarié] (MVT) | Oui | Oui | Oui |
 | [!UICONTROL Recommandations] | Oui | Oui | Oui |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

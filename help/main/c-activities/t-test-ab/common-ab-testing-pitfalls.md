@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;erreurs;écueils;erreur;écueil;pertinence;gagnant;diff�
 description: Découvrez comment éviter les écueils et les erreurs les plus courants que font les entreprises lors de l’exécution de tests A/B dans [!DNL Adobe Target] et d’autres solutions de test.
 title: Comment éviter les erreurs courantes des tests A/B ?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: db085819-1a85-4936-bdc9-7501cf9b26ce
 TQID: 'https://experienceleague.adobe.com/w5ICZthuuhm1Czd2-xKv6Ud4CZR9rhSKNPCBgchB-QQ'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '4341'
 ht-degree: 75%
@@ -222,3 +224,5 @@ Suivez les étapes ci-dessous afin d’éviter ces écueils et d’obtenir de me
 * Calculez la taille de l’échantillon (nombre de visiteurs) avant le début du test.
 * N’interrompez pas le test tant que la taille calculée de l’échantillon n’est pas atteinte.
 * Adaptez le degré de confiance lorsque vous procédez à la segmentation post-test ou à l’évaluation de plusieurs alternatives, par exemple en appliquant la correction Bonferroni.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-common-ab-testing-pitfalls.md}}

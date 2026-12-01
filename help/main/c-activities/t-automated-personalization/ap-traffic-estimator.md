@@ -4,6 +4,8 @@ description: Utilisez l’[!UICONTROL estimateur de trafic] pour évaluer si vou
 title: Quelle est la quantité de trafic nécessaire pour réussir une activité [!UICONTROL Automated Personalization] ?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: 11f9e239-700b-45cd-bf77-39f7f8967a2e
 TQID: 'https://experienceleague.adobe.com/rLjNgDlAWK-r9Zv7083vo-PdWTPy3aHGS4fXEGeTdnY'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%
@@ -87,3 +89,5 @@ Lorsque vous créez une activité **[!UICONTROL Automated Personalization]**, l�
    Si le trafic est suffisant, l’icône **[!UICONTROL Trafic]** affiche une vérification verte. S’il est insuffisant, l’icône affiche une étiquette d’avertissement rouge.
 
    ![Estimateur de trafic affichant un message de trafic suffisant](assets/ap-est-yes.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-traffic-estimator.md}}

@@ -3,6 +3,8 @@ keywords: affectation automatisée du trafic;ciblage;Incrémenter le décompte e
 description: Découvrez comment utiliser une activité [!UICONTROL Affectation automatique] dans [!DNL Adobe Target] qui identifie un gagnant parmi plusieurs expériences et réaffecte automatiquement davantage de trafic au gagnant.
 title: Qu’est-ce qu’une activité d’[!UICONTROL affectation automatique] ?
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 2d1ddd71-2ca6-4f00-9d0c-eb25ede8fdb8
 TQID: 'https://experienceleague.adobe.com/V5ZS2vBGVilH0-4bacB4x7iQi8M6qroLe3R9LNMoVEc'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '3662'
 ht-degree: 16%
@@ -307,3 +309,5 @@ Cette vidéo explique comment créer un test A/B à l’aide du processus assist
 * Affecter du trafic à l’aide d’un fractionnement manuel ou de l’affectation automatique du trafic
 
 >[!VIDEO](https://video.tv.adobe.com/v/29261?captions=fre_fr)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-automated-traffic-allocation.md}}

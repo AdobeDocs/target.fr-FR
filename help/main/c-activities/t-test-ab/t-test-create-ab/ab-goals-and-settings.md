@@ -3,6 +3,8 @@ keywords: paramètres d’activité;objectifs et paramètres A/B;paramètres de
 description: Découvrez comment utiliser la page [!UICONTROL Objectifs et paramètres] pour définir les objectifs des activités A/B.
 title: Comment puis-je spécifier des objectifs et des paramètres dans une activité A/B [!DNL Target] ?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 6c970289-a897-46bc-a8d2-ba8c045abe12
 TQID: 'https://experienceleague.adobe.com/X3JDvfXDHM2rAOodEY5N9TVO-tBpz4vNDUvhOpC0XZ4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 19%
@@ -227,3 +229,5 @@ Ce paramètre s’affiche uniquement lorsque **[!UICONTROL bayésien]** est sél
 ## Autres métadonnées {#section_2E8917BEFB954480A4206B9E9E917F80}
 
 La section **[!UICONTROL Autres métadonnées]** de la page **[!UICONTROL Objectifs et paramètres]** vous permet de spécifier toute information utile à vous ou aux autres membres de l’équipe concernant votre activité.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-goals-and-settings.md}}

@@ -1,8 +1,10 @@
 ---
 keywords: kit de bienvenue;kit de bienvenue target;présentation;introduction;prise en main
 description: Apprenez des erreurs des autres pour ne pas les reproduire lorsque vous utilisez Adobe [!DNL Target] dans le cadre de votre stratégie de test et de personnalisation.
-title: Quelles sont les erreurs courantes lors de l’utilisation de [!DNL Target] et comment les éviter ?
+title: Quelles sont les erreurs courantes lors de l'utilisation de [!DNL Target] et comment les éviter ?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 17f379bd-81d7-4f4e-b08d-aee42fe5e81f
 TQID: 'https://experienceleague.adobe.com/AKPsKnKLbro9zbfYTwUXvSq9MJ0ObQoWWHkPH6PYGos'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '404'
 ht-degree: 80%
@@ -38,7 +40,7 @@ L’avantage à commencer aujourd’hui votre programme d’optimisation et de p
 
 | Piège | Solution |
 | --- | --- |
-| Ne pas avoir assez de trafic pour atteindre des résultats statistiquement significatifs | Utilisez d’avance le [!DNL Adobe Target] [Calculateur de taille d’échantillon](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) pour comprendre combien de temps l’exécution du test doit prendre, puis exécutez-le jusqu’à la fin. |
+| Ne pas avoir assez de trafic pour atteindre des résultats statistiquement significatifs | Utilisez préalablement le [!DNL Adobe Target] [Calculateur de taille d&#39;échantillon](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) pour comprendre combien de temps le test doit s&#39;exécuter, puis exécutez-le jusqu&#39;à la fin. |
 | Effectuer un changement pas assez visible ou imperceptible | Faites en sorte que la modification soit suffisamment importante pour qu’elle soit visible lorsque vous vous tenez à environ un mètre de l’écran. |
 | Ne pas arriver à aligner les activités sur les objectifs de l’entreprise | Mettez davantage l’accent sur la méthode de hiérarchisation et transmettez cette méthodologie aux parties prenantes internes. |
 | Avoir peu ou pas de backlog de test | Interagissez avec les parties prenantes internes et permettez-leur de soumettre des tests conformes aux objectifs clés de l’entreprise. |
@@ -50,3 +52,5 @@ L’avantage à commencer aujourd’hui votre programme d’optimisation et de p
 | Recevoir des résultats négatifs ou stables d’une activité [!DNL Target] | Vérifiez que l’activité vaut la peine d’être testée. |
 | Ne pas coder en dur l’expérience gagnante | Utilisez les données d’activité pour afficher la valeur afin d’obtenir des achats pour le codage en dur. |
 | Ne pas partager les résultats au-delà de l’équipe de test | Élargissez vos communications afin d’inclure les déjeuners-conférences, d’élaborer un tableau de bord de programme et de planifier les réunions des parties prenantes. |
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-6.md}}

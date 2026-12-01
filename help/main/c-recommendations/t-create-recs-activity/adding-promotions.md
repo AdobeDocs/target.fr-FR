@@ -4,6 +4,8 @@ description: Découvrez comment ajouter des éléments en promotion et contrôle
 title: Comment ajouter des promotions dans les conceptions Recommendations ?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: bd5e5e12-a712-4c4c-9cf8-6b0f4834067b
 TQID: 'https://experienceleague.adobe.com/tAfKOzwjnUJgypDh-4LdVukNlTVwMS4UkvcNmCaCV0E'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '695'
 ht-degree: 3%
@@ -87,3 +89,5 @@ L&#39;ordre de tri des éléments promus dépend du type de promotion, comme le 
 * **[!UICONTROL Promouvoir par attribut]** et **[!UICONTROL Promouvoir une collection]** : l’ordre par défaut est basé sur l’attribut `entity.value`, dans l’ordre numérique décroissant. La randomisation de l’ordre n’est pas applicable.
 
 Si les entités ne disposent pas d’un attribut `entity.value` (par exemple, l’entreprise ne vend pas de produits), une valeur numérique telle que la date de publication peut être transmise à l’attribut `entity.value`. Les éléments promus sont ensuite triés par date de publication la plus récente, dans l’ordre décroissant. L&#39;attribut `entity.value` est de type double et n&#39;accepte pas les chaînes.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-adding-promotions.md}}
