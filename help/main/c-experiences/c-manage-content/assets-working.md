@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '756'
-ht-degree: 3%
+source-wordcount: '1028'
+ht-degree: 2%
 ---
 
 # Utilisation du contenu de la bibliothèque {#work-with-offers}
@@ -59,6 +59,23 @@ Sur la page **[!UICONTROL Offres de code]**, les actions sur une offre ou un dos
 * **[!UICONTROL Supprimer]** : cliquez sur l’icône **[!UICONTROL Plus d’actions]** > **[!UICONTROL Supprimer]** pour supprimer l’offre ou le dossier. Voir [Considérations lors de la suppression d&#39;éléments](#delete).
 * **[!UICONTROL Déplacer]** : cliquez sur l’icône **[!UICONTROL Autres actions]** > **[!UICONTROL Déplacer]**, accédez à la destination de l’offre ou du dossier, puis cliquez sur **[!UICONTROL Déplacer]**. Par exemple, le déplacement d’un ou de plusieurs dossiers dans un autre dossier crée des sous-dossiers.
 
+## Utilisation de Coworker à partir de la bibliothèque d’offres de code {#coworker}
+
+Si vous avez accès à [!DNL Coworker] avec votre organisation, la page **[!UICONTROL Offres de code]** propose un menu **[!UICONTROL Demander à un collègue]** en regard de chaque offre. Le menu n’est pas disponible dans le sélecteur d’offres d’une activité, sur la page **[!UICONTROL Offres d’image]** ou pour [!DNL Visual] et [!DNL Offer Decisions] offres.
+
+![Menu Collègue pour la liste Offres](assets/offers_coworker.png){zoomable="yes"}
+
+Sélectionnez l’un des éléments suivants pour ouvrir [!DNL Coworker] avec une question sur cette offre :
+
+* **[!UICONTROL Recherchez les erreurs dans cette offre]** : demandez à [!DNL Coworker] d’expliquer ce que l’offre affiche pour les visiteurs et de rechercher les HTML endommagées ou un JSON non valide, les liens manquants et les jetons de personnalisation qui ne sont pas résolus. Cet élément est disponible pour les offres HTML et JSON, y compris les offres AEM.
+* **[!UICONTROL Écrire des variantes de test A/B]** : demandez à [!DNL Coworker] d’écrire trois variantes de l’offre pour un test A/B, chacune avec une hypothèse. Cet élément est disponible pour les offres HTML et JSON, à l’exception des offres AEM.
+* **[!UICONTROL Personnaliser pour mes audiences]** : demandez à [!DNL Coworker] de suggérer les trois audiences qui correspondent le mieux à l’offre et d’écrire une version de l’offre pour chacune d’elles. Cet élément est disponible pour les offres HTML et JSON, à l’exception des offres AEM.
+* **[!UICONTROL Copier dans un autre espace de travail]** : demandez à [!DNL Coworker] de copier l’offre dans un autre espace de travail où vous pourrez la modifier. Cet élément n’est disponible que si vous pouvez modifier l’offre et un autre espace de travail, et non pour les offres AEM.
+* **[!UICONTROL Vérifiez où cette offre est utilisée]** : demandez à [!DNL Coworker] de répertorier les activités et expériences qui utilisent l’offre et de marquer les activités actives qu’une modification de l’offre affecterait.
+* **[!UICONTROL Posez une question à votre collègue à propos de cette offre]** : ouvrez [!DNL Coworker] avec l’offre comme contexte, puis posez votre propre question.
+
+Pour plus d’informations sur les compétences disponibles, voir [Compétences de collègues pour Adobe Target](/help/main/c-intro/coworker-skills.md).
+
 ## [!UICONTROL Offres d’image] {#image-offers-options}
 
 Sur la page **[!UICONTROL Offres d’image]**, une offre ou un dossier est sélectionné en cliquant sur sa miniature sur le côté gauche de la colonne **[!UICONTROL Titre]**. L’action est alors sélectionnée pour cet élément.
@@ -67,7 +84,7 @@ Sur la page **[!UICONTROL Offres d’image]**, une offre ou un dossier est séle
 
   * **[!UICONTROL Télécharger]** : télécharge le dossier et son contenu.
   * **[!UICONTROL Copier]** : copie le dossier et son contenu.
-  * **[!UICONTROL Déplacer]** : cliquez sur l’icône **[!UICONTROL Déplacer]**, conservez le nom du dossier ou renommez-le, cliquez sur **[!UICONTROL Sélectionner la destination]** pour sélectionner la destination du dossier, puis cliquez sur **[!UICONTROL Déplacer]**.
+  * **[!UICONTROL Déplacer]** : cliquez sur l’icône **[!UICONTROL Déplacer]**, conservez le nom du dossier ou renommez-le, cliquez sur **[!UICONTROL Destination Select]** pour sélectionner la destination du dossier, puis cliquez sur **[!UICONTROL Déplacer]**.
   * **[!UICONTROL Supprimer]** : supprime le dossier. Voir [Considérations lors de la suppression d&#39;éléments](#delete).
 
 * **Offres** : les actions suivantes s’appliquent à une ou plusieurs offres d’image sélectionnées :

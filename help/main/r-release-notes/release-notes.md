@@ -29,16 +29,39 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
+source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
 workflow-type: tm+mt
-source-wordcount: '673'
-ht-degree: 24%
+source-wordcount: '835'
+ht-degree: 20%
 ---
 # Notes de mise à jour [!DNL Target] (actuelles)
 
 Découvrez les dernières fonctionnalités, améliorations et correctifs de [!DNL Adobe Target]. Ces notes de mise à jour couvrent également les mises à jour des API [!DNL Target], des SDK, de [!DNL Adobe Experience Platform Web SDK], d’at.js et d’autres composants de plateforme, le cas échéant.
 
 Les numéros de problème, tels que TGT-12345, sont destinés à une utilisation interne à [!DNL Adobe].
+
+## [!DNL Target Standard/Premium] 26.12.1 (10 Décembre 2026)
+
+<table>
+<thead>
+<tr>
+<th><strong>Menu Collègue ajouté aux bibliothèques Audiences et Offres</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>Si votre organisation a accès à [!DNL Coworker], chaque audience de la bibliothèque <strong>Audiences</strong> et chaque offre de code de la bibliothèque <strong>Offres</strong> comporte désormais un menu <strong>Demander à votre collègue</strong>. Choisissez une question à ouvrir [!DNL Coworker] avec une invite sur l'audience ou l'offre sélectionnée, ou choisissez le dernier élément pour démarrer une conversation avec l'audience ou l'offre comme contexte.</p>
+<ul>
+<li>Pour les audiences créées dans [!DNL Target], le menu vous permet d’expliquer les règles d’une audience, de créer une copie améliorée, de trouver les audiences en double ou qui se chevauchent et de vérifier où une audience est utilisée. Pour plus d'informations, consultez la section <a href="../c-target/c-audiences/audiences.md#coworker">Utiliser un collègue de la liste des audiences</a>.</li>
+<li>Pour les offres de code, le menu vous permet de vérifier si une offre contient des erreurs, d’écrire des variantes de test A/B, de personnaliser une offre pour vos audiences, de copier une offre dans un autre espace de travail et de vérifier où une offre est utilisée. Pour plus d'informations, consultez la section <a href="../c-experiences/c-manage-content/assets-working.md#coworker">Utiliser un collègue de la bibliothèque des offres de code</a>.</li>
+</ul>
+<img src="../r-release-notes/assets/offer-coworker.gif">
+<p>Référence de l’événement : TGT-56798</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## [!DNL Target Standard/Premium] 26.11.1 (12 Novembre 2026)
 
@@ -82,7 +105,7 @@ Les numéros de problème, tels que TGT-12345, sont destinés à une utilisation
 
 | Zone | Changement | Problème |
 |---|---|---|
-| [!UICONTROL Activités] | **Paramètres d’objectif incorrects affichés dans l’aperçu de l’activité**<br> Correction d’un problème en raison duquel les paramètres d’objectif affichés sur la page d’aperçu **[!UICONTROL 3&rbrace; d’une activité étaient incorrects.]** Par exemple, `https://` a été ajouté à l’URL de la page et la condition **[!UICONTROL L’URL contient]** n’a pas été affichée, même si la configuration de l’objectif réel était correcte. | TGT-56326 |
+| [!UICONTROL Activités] | **Paramètres d’objectif incorrects affichés dans l’aperçu de l’activité**<br> Correction d’un problème en raison duquel les paramètres d’objectif affichés sur la page d’aperçu **[!UICONTROL 3} d’une activité étaient incorrects.]** Par exemple, `https://` a été ajouté à l’URL de la page et la condition **[!UICONTROL L’URL contient]** n’a pas été affichée, même si la configuration de l’objectif réel était correcte. | TGT-56326 |
 | [!UICONTROL Recommandations] | **Recommandations de sauvegarde affichées après la mise à jour d’une promotion dans une activité active**<br> Correction d’un problème en raison duquel la modification d’une promotion dans une activité active [!DNL Recommendations] entraînait la création par [!DNL Target] de nouvelles promotions et unités de recommandation même si leur définition n’avait pas changé. | TGT-56369 |
 | [!UICONTROL Rapports] | **Paramètres prédéfinis de création de rapports supprimés après deux semaines**<br> Correction d’un problème en raison duquel les paramètres prédéfinis de création de rapports enregistrés par les utilisateurs pour une activité étaient automatiquement supprimés après environ deux semaines. | TGT-56374 |
 
@@ -119,5 +142,5 @@ Les ressources suivantes vous permettent de voir ce qui se passera dans la proch
 
 | Ressource | Détails |
 |---|---|
-| [Mise à jour prioritaire des produits Adobe](https://www.adobe.com/fr/subscription/priority-product-update.html){target=_blank} | Recevez des notifications anticipées sur les améliorations à venir de [!DNL Target] et d’autres solutions [!DNL Adobe Experience Cloud]. |
+| [Mise à jour prioritaire des produits Adobe](https://www.adobe.com/subscription/priority-product-update.html){target=_blank} | Recevez des notifications anticipées sur les améliorations à venir de [!DNL Target] et d’autres solutions [!DNL Adobe Experience Cloud]. |
 | [Notes de mise à jour de Target (version préliminaire)](/help/main/r-release-notes/target-release-notes.md){target=_blank} | Informations sur les versions de [!DNL Target] pour le mois en cours, y compris des informations sur la version préliminaire. |

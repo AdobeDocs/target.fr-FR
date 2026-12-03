@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '847'
-ht-degree: 27%
+source-wordcount: '1039'
+ht-degree: 22%
 ---
 # Prise en main de la création d’audiences
 
@@ -63,7 +63,7 @@ La liste [!UICONTROL Audiences] contient les audiences que vous pouvez utiliser 
 
   >[!NOTE]
   >
-  >La source [!DNL Adobe Experience Platform] est disponible pour tous les clients [!DNL Target] qui utilisent le [SDK Web Adobe Experience Platform](https://experienceleague.corp.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=fr){target=_blank}. Les audiences disponibles à partir de [!DNL Adobe Experience Platform] peuvent être utilisées telles quelles ou [&#x200B; combinées avec des audiences existantes](/help/main/c-target/combining-multiple-audiences.md).
+  >La source [!DNL Adobe Experience Platform] est disponible pour tous les clients [!DNL Target] qui utilisent le [SDK Web Adobe Experience Platform](https://experienceleague.corp.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=fr){target=_blank}. Les audiences disponibles à partir de [!DNL Adobe Experience Platform] peuvent être utilisées telles quelles ou [ combinées avec des audiences existantes](/help/main/c-target/combining-multiple-audiences.md).
   >
   >Les utilisateurs doivent disposer du statut [!UICONTROL Approbateur] ou supérieur dans [!DNL Target] pour configurer les [!DNL Target] [!UICONTROL cartes de destinations] dans AEP/RTCDP ([!DNL Real-time Customer Data Platform]).
   >
@@ -86,6 +86,23 @@ Utilisez la zone [!UICONTROL Rechercher des audiences] pour rechercher votre lis
 
 Vous pouvez trier la liste d’[!UICONTROL audiences] par nom d’audience ou par date de dernière modification. Pour trier par nom ou date, cliquez sur l’en-tête de la colonne, puis choisissez d’afficher les audiences par ordre croissant ou décroissant.
 
+## Utiliser un collègue dans la liste Audiences {#coworker}
+
+Si vous avez accès à [!DNL Coworker] avec votre organisation, la liste [!UICONTROL Audiences] fournit un menu **[!UICONTROL Demander à un collègue]** en regard de chaque audience créée dans [!DNL Target]. Le menu n’est pas disponible pour les audiences importées, les audiences d’activité uniquement ou le sélecteur d’audience d’une activité.
+
+![Menu Collègue pour la liste Audiences](assets/audience_coworker.png){zoomable="yes"}
+
+Sélectionnez l’un des éléments suivants pour ouvrir [!DNL Coworker] avec une question sur cette audience :
+
+* **[!UICONTROL Expliquez les règles de cette audience]** : demandez à [!DNL Coworker] d’expliquer les règles de l’audience en langage clair.
+* **[!UICONTROL Créer une copie améliorée]** : demandez à [!DNL Coworker] de créer une nouvelle audience basée sur celle sélectionnée, avec les améliorations suggérées. Cet élément est disponible uniquement si vous pouvez modifier et dupliquer des audiences.
+* **[!UICONTROL Rechercher les audiences en double ou qui se chevauchent]** : demandez à [!DNL Coworker] de comparer les règles de l’audience avec les autres audiences de la bibliothèque et de recommander s’il faut les fusionner, les conserver ou les supprimer.
+* **[!UICONTROL Vérifiez où cette audience est utilisée]** : demandez à [!DNL Coworker] de répertorier les activités qui utilisent l’audience et de marquer les activités actives qu’une modification de l’audience affecterait.
+* **[!UICONTROL Demandez à un collègue des informations sur cette audience]** : ouvrez [!DNL Coworker] avec l’audience comme contexte, puis posez votre propre question.
+
+
+Pour plus d’informations sur les compétences disponibles, voir [Compétences de collègues pour Adobe Target](/help/main/c-intro/coworker-skills.md).
+
 ## Affichage des définitions d’audience {#section_11B9C4A777E14D36BA1E925021945780}
 
 Vous pouvez afficher les détails de la définition de l’audience sur une carte pop-up à différents endroits dans l’interface utilisateur [!DNL Target] sans ouvrir l’audience. Cette fonctionnalité s&#39;applique aux audiences créées dans [!DNL Target Standard/Premium] et aux audiences importées depuis [!DNL Target Classic] ou créées via l&#39;API.
@@ -102,7 +119,7 @@ La carte de définition de l’audience affiche le type, la source et les attrib
 
 Les informations d’utilisation des audiences peuvent vous aider à éviter tout impact accidentel sur d’autres activités lors de la modification des audiences. Les informations incluent les [!UICONTROL activités en direct], les [!UICONTROL activités inactives], les [!UICONTROL activités archivées] et les [!UICONTROL activités de synchronisation]. Cette fonctionnalité est disponible pour toutes les audiences (audiences de bibliothèque et [audiences d’activité uniquement](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)).
 
-Si une audience est [&#x200B; combinée avec une autre audience](/help/main/c-target/combining-multiple-audiences.md) et que l’audience combinée est utilisée pour créer une activité, les informations d’utilisation des deux audiences répertorient cette activité nouvellement créée.
+Si une audience est [ combinée avec une autre audience](/help/main/c-target/combining-multiple-audiences.md) et que l’audience combinée est utilisée pour créer une activité, les informations d’utilisation des deux audiences répertorient cette activité nouvellement créée.
 
 ![image audience_definition_list_usage](assets/audience_definition_list_usage.png)
 
@@ -141,6 +158,6 @@ Cette vidéo comprend des informations sur l’utilisation des audiences.
 * Ciblage d’une activité sur une audience
 * Utilisation d’audiences à des fins de création passive de rapports dans une activité
 
->[!VIDEO](https://video.tv.adobe.com/v/30143?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17398)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-audiences.md}}
