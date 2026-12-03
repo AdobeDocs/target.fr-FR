@@ -8,9 +8,9 @@ level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 2a60094d269e48a76b0e19613e743038d9316d87
 workflow-type: tm+mt
-source-wordcount: '799'
+source-wordcount: '807'
 ht-degree: 2%
 ---
 
@@ -27,7 +27,7 @@ Les compétences de collègues aident les utilisateurs d’Adobe Target à utili
 [!DNL Adobe Target] Les outils MCP et Coworker sont documentés séparément et fournissent différentes fonctionnalités :
 
 * [MCP Target](../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md) documente les outils individuels exposés par le serveur MCP direct, y compris leurs types d&#39;activités pris en charge, leurs paramètres, leurs autorisations et leur portée en lecture ou en écriture.
-* [Coworker](https://experienceleague.adobe.com/fr/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) fournit une couche d’orchestration en langage naturel distincte qui peut combiner des fonctionnalités et appliquer des workflows supplémentaires.
+* [Coworker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) fournit une couche d’orchestration en langage naturel distincte qui peut combiner des fonctionnalités et appliquer des workflows supplémentaires.
 
 Le tableau suivant présente une comparaison de haut niveau des fonctionnalités associées.
 
@@ -47,7 +47,7 @@ Le tableau suivant présente une comparaison de haut niveau des fonctionnalités
 
 Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
-* **Parcourir Target**
+* **Parcourir Les Entités Cible**
 
   Permet la découverte, le contrôle et le comptage des entités Target en lecture seule, y compris les activités, les audiences, les offres et la configuration associée.
 
@@ -75,7 +75,7 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!ENDSHADEBOX]
 
-* **Conception De Target**
+* **Gérer Les Entités Cible**
 
   Crée et configure des activités et des offres, génère des URL d’assurance qualité et crée ou optimise du contenu d’offre.
 
@@ -89,7 +89,7 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!ENDSHADEBOX]
 
-* **VEC de Target**
+* **Compositeur D’Expérience Visuelle Target**
 
   Crée et modifie les activités du compositeur d’expérience visuelle et leurs audiences de diffusion de pages.
 
@@ -103,7 +103,7 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!ENDSHADEBOX]
 
-* **Configuration De Target**
+* **Configurer L’Activité Cible**
 
   Les guides terminent la création de l’activité A/B, ciblage d’expérience ou compositeur d’expérience visuelle, y compris les conditions préalables, la planification, l’assurance qualité et l’activation.
 
@@ -131,7 +131,7 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!ENDSHADEBOX]
 
-* **Stratège Target**
+* **Stratégie Target**
 
   Analyse les données historiques de Target pour identifier les modèles gagnants et recommande des tests futurs.
 
@@ -145,7 +145,7 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!ENDSHADEBOX]
 
-* **Calculateur De Test Target**
+* **Calculer La Taille Du Test Cible**
 
   Planifie la taille de l’échantillon A/B/n, la durée et l’effet élévateur détectable pour les mesures de conversion et de chiffre d’affaires, avec la correction de Bonferroni pour plusieurs comparaisons.
 
@@ -173,7 +173,7 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!ENDSHADEBOX]
 
-* **Compositeur D’Audience Cible**
+* **Composer L’Audience Cible**
 
   Crée ou modifie des audiences natives pour Target à partir de descriptions en langage naturel ou de règles explicites.
 
@@ -187,7 +187,7 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!ENDSHADEBOX]
 
-* **Recommandations Target**
+* **Gérer Les Recommandations Target**
 
   Gère et fonctionne avec les activités et configurations de Target Recommendations.
 
@@ -201,7 +201,7 @@ Les compétences suivantes sont disponibles sous le plug-in **Target** :
 
 >[!ENDSHADEBOX]
 
-* **Diagnostic Des Recommandations Target**
+* **Diagnostiquer Les Recommandations Target**
 
   Diagnostique les problèmes de diffusion, de configuration, de catalogue et de flux de Recommendations.
 
