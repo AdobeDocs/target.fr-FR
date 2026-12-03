@@ -29,16 +29,39 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
+source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
 workflow-type: tm+mt
-source-wordcount: '673'
-ht-degree: 24%
+source-wordcount: '835'
+ht-degree: 20%
 ---
 # Notes de mise à jour [!DNL Target] (actuelles)
 
 Découvrez les dernières fonctionnalités, améliorations et correctifs de [!DNL Adobe Target]. Ces notes de mise à jour couvrent également les mises à jour des API [!DNL Target], des SDK, de [!DNL Adobe Experience Platform Web SDK], d’at.js et d’autres composants de plateforme, le cas échéant.
 
 Les numéros de problème, tels que TGT-12345, sont destinés à une utilisation interne à [!DNL Adobe].
+
+## [!DNL Target Standard/Premium] 26.12.1 (10 Décembre 2026)
+
+<table>
+<thead>
+<tr>
+<th><strong>Menu Collègue ajouté aux bibliothèques Audiences et Offres</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>Si votre organisation a accès à [!DNL Coworker], chaque audience de la bibliothèque <strong>Audiences</strong> et chaque offre de code de la bibliothèque <strong>Offres</strong> comporte désormais un menu <strong>Demander à votre collègue</strong>. Choisissez une question à ouvrir [!DNL Coworker] avec une invite sur l'audience ou l'offre sélectionnée, ou choisissez le dernier élément pour démarrer une conversation avec l'audience ou l'offre comme contexte.</p>
+<ul>
+<li>Pour les audiences créées dans [!DNL Target], le menu vous permet d’expliquer les règles d’une audience, de créer une copie améliorée, de trouver les audiences en double ou qui se chevauchent et de vérifier où une audience est utilisée. Pour plus d'informations, consultez la section <a href="../c-target/c-audiences/audiences.md#coworker">Utiliser un collègue de la liste des audiences</a>.</li>
+<li>Pour les offres de code, le menu vous permet de vérifier si une offre contient des erreurs, d’écrire des variantes de test A/B, de personnaliser une offre pour vos audiences, de copier une offre dans un autre espace de travail et de vérifier où une offre est utilisée. Pour plus d'informations, consultez la section <a href="../c-experiences/c-manage-content/assets-working.md#coworker">Utiliser un collègue de la bibliothèque des offres de code</a>.</li>
+</ul>
+<img src="../r-release-notes/assets/offer-coworker.gif">
+<p>Référence de l’événement : TGT-56798</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## [!DNL Target Standard/Premium] 26.11.1 (12 Novembre 2026)
 
