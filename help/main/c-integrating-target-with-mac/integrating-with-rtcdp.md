@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9c7c554226cd4d49bf99af12f26cc89abde7d3aa
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1141'
 ht-degree: 40%
@@ -68,13 +68,13 @@ Le tableau suivant indique le type de cas d’utilisation de la personnalisation
 
 | Mise en œuvre | Solutions | Cas d’utilisation activé |
 | --- | --- | --- |
-| [!UICONTROL at.js] | [!DNL Adobe Audience Manager] (AAM) et [!DNL Target] | Personnalisation de la prochaine session |
-| [!UICONTROL at.js] | [!DNL RTCDP] (Premium ou Ultimate) et [!DNL Target] | Personnalisation de la prochaine session |
-| [!UICONTROL at.js] | [!DNL RTCDP] (tout SKU), [!DNL AAM] et [!DNL Target] | Personnalisation de la prochaine session |
+| **[!UICONTROL at.js]** | [!DNL Adobe Audience Manager] (AAM) et [!DNL Target] | Personnalisation de la prochaine session |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (Premium ou Ultimate) et [!DNL Target] | Personnalisation de la prochaine session |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (tout SKU), [!DNL AAM] et [!DNL Target] | Personnalisation de la prochaine session |
 | [!DNL Adobe Experience Platform Web SDK] ou [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (tout SKU) et [!DNL Target] | <ul><li>Personnalisation de la prochaine session</li><li>Personnalisation de la même page via Edge</li><li>Application de la gouvernance lors du partage de segments</li></ul> |
 | [!DNL Adobe Experience Platform Web SDK] ou [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (tout SKU), [!DNL AAM] et [!DNL Target] | <ul><li>Personnalisation de la prochaine session<ul><li>Segments [!DNL AAM]</li><li>Segments tiers via [!DNL AAM]</li></ul></li><li>Personnalisation de la même page via Edge<ul><li>Segments [!DNL RTCDP]</li><li>Application de la gouvernance lors du partage de segments</li></ul></li></ul> |
-| Combinaison de [!UICONTROL at.js] et [!DNL Platform Web SDK] | [!DNL RTCDP] (tout SKU) et [!DNL Target] | <ul><li>Personnalisation de la prochaine session<ul><li>Pour toutes les pages avec [!UICONTROL at.js]</li></ul></li><li>Personnalisation de la même page<ul><li>Pour toutes les pages avec [!DNL Platform Web SDK]</li></ul></li></ul> |
-| Combinaison de [!UICONTROL at.js] et [!DNL Platform Web SDK] | [!DNL RTCDP] (tout SKU), [!DNL AAM] et [!DNL Target] | <ul><li>Personnalisation de la prochaine session<ul><li>Pour toutes les pages avec [!UICONTROL at.js]</li><li>Segments [!DNL AAM]</li><li>Segments tiers via [!DNL AAM]</li></ul></li></ul> |
+| Combinaison de **[!UICONTROL at.js]** et [!DNL Platform Web SDK] | [!DNL RTCDP] (tout SKU) et [!DNL Target] | <ul><li>Personnalisation de la prochaine session<ul><li>Pour toutes les pages avec **[!UICONTROL at.js]**</li></ul></li><li>Personnalisation de la même page<ul><li>Pour toutes les pages avec [!DNL Platform Web SDK]</li></ul></li></ul> |
+| Combinaison de **[!UICONTROL at.js]** et [!DNL Platform Web SDK] | [!DNL RTCDP] (tout SKU), [!DNL AAM] et [!DNL Target] | <ul><li>Personnalisation de la prochaine session<ul><li>Pour toutes les pages avec **[!UICONTROL at.js]**</li><li>Segments [!DNL AAM]</li><li>Segments tiers via [!DNL AAM]</li></ul></li></ul> |
 
 ## Temps d’évaluation des segments {#segment-evaluation-time}
 
@@ -83,7 +83,7 @@ Le tableau suivant indique le temps d’évaluation des segments pour les évén
 | Scénario | Segment Edge (évaluation en millisecondes) | Segment de streaming (évaluation en minutes) | Évaluation de segments par lots |
 | --- | --- | --- | --- |
 | Événements/données des SDK [!DNL Adobe Experience Platform] | Oui | Oui | S.O. |
-| Événements de [!UICONTROL at.js] | Non | Oui | S.O. |
+| Événements de **[!UICONTROL at.js]** | Non | Oui | S.O. |
 | Événements des SDK [!DNL Target Mobile] | Non | Oui | S.O. |
 | Événements des téléchargements par lots | Non | Non | Oui |
 | Événements des données hors ligne (flux) | Non | Oui | Oui |

@@ -35,7 +35,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1113'
 ht-degree: 17%
@@ -50,7 +50,7 @@ ht-degree: 17%
 
 [!DNL Adobe Analytics for Target] (A4T) est une intégration intersolutions qui permet aux activités [!DNL Target] de s’appuyer sur [!DNL Analytics] mesures de conversion et segments d’audience, et d’examiner les résultats dans [!DNL Analytics] rapports. Lorsque [!DNL Analytics] est la source de création de rapports d’une activité, les rapports et la segmentation de cette activité dépendent entièrement de la collecte de données [!DNL Analytics].
 
-## Vue d’ensemble {#section_92B66069210C40DBA937790E8CC596CF}
+## Aperçu {#section_92B66069210C40DBA937790E8CC596CF}
 
 L’intégration de [!DNL Analytics for Target] entre [!DNL Analytics] et [!DNL Target] fournit des outils d’analyse et de gain de temps pour un programme d’optimisation.
 
@@ -91,7 +91,7 @@ Le tableau suivant répertorie les types d’activités qui prennent en charge A
 | [Activité A/B avec affectation automatique](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | Oui | Consultez la page [Prise en charge d’A4T pour les activités d’affectation automatique et de ciblage automatique](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md). |
 | [Activité A/B avec ciblage automatique](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | Oui | La prise en charge d’A4T pour les activités de ciblage automatique est disponible pour [!DNL Platform Web SDK] et at.js. |
 | [Ciblage d’expérience (XT)](/help/main/c-activities/t-experience-target/experience-target.md) | Oui |  |
-| [Test multivarié (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | Oui | Le rapport [!UICONTROL Contribution des éléments] nécessite une mesure d’objectif basée sur mbox. Le rapport [!UICONTROL Contribution des éléments] ne prend actuellement pas en charge les mesures [!DNL Analytics]. |
+| [Test multivarié (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | Oui | Le rapport **[!UICONTROL Contribution des éléments]** nécessite une mesure d’objectif basée sur mbox. Le rapport **[!UICONTROL Contribution des éléments]** ne prend actuellement pas en charge les mesures [!DNL Analytics]. |
 | [Activité d’Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | Non |  |
 | [Activité Recommandations](/help/main/c-recommendations/recommendations.md) | Oui |  |
 | [Activité utilisant une offre de redirection](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md) | Oui |  |
@@ -110,11 +110,11 @@ Pour afficher des rapports A4T dans [!DNL Target], cliquez sur **[!UICONTROL Act
 
 Pour basculer entre la **[!UICONTROL Vue Tableau]** et la **[!UICONTROL Vue Graphique]** du rapport, cliquez sur l’icône correspondante en haut à droite du rapport.
 
-L’illustration suivante présente la [!UICONTROL vue Graphique] d’un rapport A4T, avec la liste déroulante [!UICONTROL Mesure du rapport] affichant les [!DNL Analytics] mesures d’objectif disponibles :
+L’illustration suivante présente la **[!UICONTROL vue Graphique]** d’un rapport A4T, avec la liste déroulante **[!UICONTROL Mesure du rapport]** affichant les [!DNL Analytics] mesures d’objectif disponibles :
 
 ![Vue Graphique d’un rapport A4T avec la liste déroulante Mesure du rapport ouverte sur la liste des mesures d’objectifs d’Analytics](assets/a4t_report_graph2.png)
 
-L’illustration suivante présente la [!UICONTROL vue Tableau] d’un rapport A4T :
+L’illustration suivante présente la **[!UICONTROL vue Tableau]** d’un rapport A4T :
 
 ![Vue Tableau d’un rapport A4T avec les colonnes Visiteurs uniques, Taux de conversion, Effet élévateur et Degré de confiance pour chaque expérience](assets/a4t_report_graph1.png)
 

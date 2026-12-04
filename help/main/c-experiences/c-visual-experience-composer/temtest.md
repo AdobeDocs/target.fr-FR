@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '569'
 ht-degree: 17%
@@ -32,7 +32,7 @@ ht-degree: 17%
 
 >[!BEGINSHADEBOX]
 
-**Sur cette page :** Découvrez comment utiliser les règles de diffusion de page dans le [!UICONTROL compositeur d’expérience visuelle] (VEC) pour inclure la même expérience sur des pages ayant une structure similaire.
+**Sur cette page :** Découvrez comment utiliser les règles de diffusion de page dans le **[!UICONTROL compositeur d’expérience visuelle]** (VEC) pour inclure la même expérience sur des pages ayant une structure similaire.
 
 >[!ENDSHADEBOX]
 
@@ -57,7 +57,7 @@ Les pages sur lesquelles apparaît une expérience sont spécifiées avec des r�
 
 1. Créez ou modifiez une activité comme décrit dans [Activités](/help/main/c-activities/activities.md).
 
-1. Dans le [!UICONTROL compositeur d’expérience visuelle] (VEC), cliquez sur l’icône **[!UICONTROL Configurer]** ( ![icône Configurer](/help/main/assets/icons/Setting.svg) ), puis sélectionnez **[!UICONTROL Diffusion de page]**.
+1. Dans le **[!UICONTROL compositeur d’expérience visuelle]** (VEC), cliquez sur l’icône **[!UICONTROL Configurer]** ( ![icône Configurer](/help/main/assets/icons/Setting.svg) ), puis sélectionnez **[!UICONTROL Diffusion de page]**.
 
    ![Activités](assets/vec_edit_1.png)
 
@@ -99,7 +99,7 @@ Les règles de modèle peuvent générer la même activité sur l’ensemble du 
 
 1. Créez ou modifiez une activité comme décrit dans [Activités](/help/main/c-activities/activities.md).
 
-1. Pour spécifier le domaine dans lequel l’expérience apparaît, dans le [!UICONTROL compositeur d’expérience visuelle], cliquez sur l’icône **[!UICONTROL Configurer]** ( ![icône Configurer](/help/main/assets/icons/Setting.svg) ), puis sélectionnez **[!UICONTROL Diffusion de page]**.
+1. Pour spécifier le domaine dans lequel l’expérience apparaît, dans le **[!UICONTROL compositeur d’expérience visuelle]**, cliquez sur l’icône **[!UICONTROL Configurer]** ( ![icône Configurer](/help/main/assets/icons/Setting.svg) ), puis sélectionnez **[!UICONTROL Diffusion de page]**.
 
 1. Cliquez Sur **[!UICONTROL Ajouter Une Règle]** > **[!UICONTROL Domaine]**.
 

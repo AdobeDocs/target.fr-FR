@@ -1,7 +1,7 @@
 ---
 keywords: effet élévateur dans les recettes;recettes;estimation de l’effet élévateur dans les recettes;calculer l’effet élévateur;valeur estimée
-description: Estimez l’effet élévateur que vous pouvez obtenir si chaque visiteur voit l’expérience gagnante, si les tendances se poursuivent comme elles l’ont fait pendant le test.
-title: À quoi correspond l’effet élévateur estimé dans les revenus ?
+description: Estimez l’effet élévateur qui pourrait être obtenu si chaque visiteur voit l’expérience gagnante, si les tendances se poursuivent comme elles l’ont été pendant le test.
+title: Estimation de l’effet élévateur dans les recettes
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -23,45 +23,54 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '536'
-ht-degree: 84%
+source-wordcount: '510'
+ht-degree: 11%
 ---
-# Estimation de l’effet élévateur dans les recettes
+# Estimation de l’effet élévateur dans les recettes {#estimating-lift}
 
-Utilisez [!DNL Adobe Target] pour estimer l’effet élévateur sur les recettes que vous obtiendriez si tous les utilisateurs visualisaient l’expérience gagnante.
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment [!DNL Target] estime l’effet élévateur sur les recettes si tous les visiteurs voient l’expérience gagnante et lorsque l’estimation n’est pas affichée.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
->L’effet élévateur estimé n’est pas disponible pour les activités de [!UICONTROL Ciblage d’expérience] (XT) pour le moment.
+>L’effet élévateur estimé n’est pas disponible pour les activités de **[!UICONTROL Ciblage d’expérience]** (XT) pour le moment.
 
-La fonctionnalité d’effet élévateur estimé est désactivée par défaut. Elle peut être activée dans les préférences du compte. Seuls les utilisateurs administrateurs d’Experience Cloud peuvent l’activer ou la désactiver. Si l’effet élévateur estimé est activé, les champs correspondants ne s’affichent pas dans l’interface. La désactivation de cette fonctionnalité n’entraîne pas une perte des données, notamment des données utilisées pour les estimations. Celles-ci reposent sur les données collectées, que la fonctionnalité soit activée ou non.
+[!DNL Adobe Target] peut estimer l’effet élévateur sur les recettes qui serait obtenu si tous les visiteurs voyaient l’expérience gagnante et si les tendances se maintenaient comme ils l’ont fait pendant le test. L’estimation est basée sur l’effet élévateur obtenu par l’expérience gagnante et sur le nombre total de visiteurs sur la durée de vie de l’activité.
 
 >[!IMPORTANT]
 >
->La croissance estimée n’est qu’une estimation. Son exactitude dépend de plusieurs facteurs, notamment des projections de chiffres si la tendance actuelle se poursuit. Ces valeurs sont des estimations reposant sur les anciennes performances et ne doivent pas être utilisées comme des conseils financiers. Les résultats à venir peuvent varier.
+>La croissance estimée n’est qu’une estimation. Son exactitude dépend de plusieurs facteurs, notamment des projections de chiffres si la tendance actuelle se poursuit. Les valeurs sont basées sur les performances passées et ne doivent pas être utilisées à des fins d’orientation financière. Les résultats à venir peuvent varier.
 
-Cette estimation calcule le montant de l’effet élévateur obtenu par l’expérience gagnante et le nombre total de visiteurs durant toute la vie de l’activité, et affiche la croissance que vous pourriez obtenir si chaque visiteur affichait l’expérience gagnante, si les tendances ne changent pas durant le test.
+La fonctionnalité d’effet élévateur estimé est désactivée par défaut. Seuls [!DNL Experience Cloud] utilisateurs administrateurs peuvent l’activer ou le désactiver dans les préférences du compte. Pour plus d&#39;informations, voir [Configurer les rapports](/help/main/administrating-target/reporting.md). Lorsque la fonction est désactivée, les champs correspondants n’apparaissent pas dans l’interface. La désactivation de cette option n’entraîne pas de perte de données, y compris les données utilisées pour les estimations, car ces données sont collectées, que la fonctionnalité soit activée ou non.
 
-L’effet élévateur en termes de revenu est calculé d’après le revenu par visite (RPV) obtenu à partir de l’indicateur d’objectif principal.
+## Méthode de calcul de l’estimation
 
-L’effet élévateur estimé est calculé à l’aide de la formule suivante : (&lt;expérience gagnante RPV> - &lt;expérience de contrôle RPV&lt;)&#42;&lt;nombre total de visiteurs dans l’activité>
+L’effet élévateur estimé du chiffre d’affaires est basé sur le chiffre d’affaires par visite (RPV) de la mesure **[!UICONTROL Objectif de Principal]**, à l’aide de la formule suivante :
 
-Le chiffre obtenu est arrondi à une décimale au maximum si la forme condensée ne contient qu’un seul chiffre avant la virgule (par exemple, 1,6M, 60K, 900, 8,5K, 205K).
+`(<winning experience RPV> - <control experience RPV>) * <total number of visitors in the activity>`
 
-Si par exemple l’expérience gagnante indique une hausse de 0,59 euros et l’expérience de contrôle une hausse de 0,15 euros, l’estimation calcule une hausse de 0,44 euros par visiteur. Si les visiteurs sont au nombre de 75 000, la croissance des recettes obtenue est de 33 000 euros, à condition que tous les visiteurs consultent l’expérience gagnante et que la tendance actuelle se poursuive.
+Le résultat est condensé et arrondi à une décimale au maximum lorsque la forme condensée ne comporte qu’un chiffre avant la décimale. Par exemple : 1,6 million de dollars, 60 000 $, 900 $, 8,5 000 $, 205 000 $.
 
-De même, si l’expérience gagnante indique une hausse de 0.17 euros par rapport à l’expérience de contrôle et si le nombre de visiteurs était de 192 000 durant toute la vie du test et que la tendance actuelle se poursuit, la croissance des recettes attendue est de 32 640 euros.
+Prenons les exemples suivants :
 
-Le champ de l’effet élévateur estimé dans les recettes s’affiche sous la forme « --- » dans les cas suivants :
+* L’expérience gagnante affiche une augmentation de 0,59 $ et l’expérience de contrôle affiche une augmentation de 0,15 $, soit une différence de 0,44 $ par visiteur. Avec 75 000 visiteurs, l’augmentation des recettes est de 33 000 $ si tous les visiteurs voient l’expérience gagnante et les tendances actuelles se poursuivent.
+* L’expérience gagnante affiche une augmentation de 0,17 $ par rapport à l’expérience de contrôle, et le test a attiré 192 000 visiteurs. L&#39;augmentation prévue des revenus est de 32 640 $ si les tendances actuelles se maintiennent.
 
-* le nombre de visiteurs n’est pas suffisant pour calculer une estimation raisonnable ;
-* la valeur estimée de la mesure n’a pas été indiquée dans la page de configuration de la mesure ;
-* l’expérience la plus performante correspond au contrôle.
+Le chiffre d’affaires estimé si 100 % des visiteurs consultent l’expérience gagnante s’affiche en haut des rapports [!DNL Target].
 
-Lors de la configuration de l’objectif d’une activité, le champ Valeur estimée fournit une valeur pour celui-ci. Cette valeur permet à Target de calculer l’effet élévateur estimé dans les recettes. Ce champ est facultatif. Toutefois, les recettes incrémentielles des mesures qui ne sont pas liées aux recettes ne peuvent pas être calculées sans ce champ. Les données sont de type devise. Ce champ apparaît progressivement lorsque l’utilisateur a indiqué l’action effectuée pour atteindre l’objectif.
+## Valeur estimée d’un objectif
 
-Si 100 % des visiteurs consultent l’expérience gagnante, les recettes estimées apparaissent dans la partie supérieure des rapports Target.
+Lors de la configuration des objectifs d’une activité, le champ **[!UICONTROL Valeur estimée]** fournit une valeur monétaire pour l’objectif. Cette valeur permet à [!DNL Target] de calculer l’effet élévateur estimé dans le chiffre d’affaires. Le champ est facultatif, mais le chiffre d’affaires incrémentiel d’une mesure sans chiffre d’affaires ne peut pas être calculé sans celui-ci. Le type de données est devise et le champ s’affiche progressivement une fois que l’utilisateur ou l’utilisatrice a indiqué l’action entreprise pour atteindre l’objectif.
+
+L’effet élévateur estimé dans le champ de revenus indique « — » dans les circonstances suivantes :
+
+* Il n&#39;y a pas eu assez de visiteurs pour calculer une estimation raisonnable.
+* Aucune valeur estimée n’a été fournie pour la mesure sur la page de configuration des mesures.
+* L’expérience la plus performante est le contrôle.
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-r-target-account-preferences-estimating-lift-in-revenue.md}}

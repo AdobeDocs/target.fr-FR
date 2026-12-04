@@ -14,7 +14,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
 source-wordcount: '95'
 ht-degree: 11%
@@ -23,7 +23,7 @@ ht-degree: 11%
 
 Informations destinées à vous aider à administrer [!DNL Adobe Target], notamment les paramètres de configuration du compositeur d’expérience visuelle (VEC), les rapports, la configuration de Scene7, l’implémentation, les hôtes, les environnements, les jetons de réponse et les utilisateurs.
 
-Pour accéder aux éléments de menu [!UICONTROL Administration], cliquez sur **[!UICONTROL Administration]** dans la barre de menus supérieure, puis cliquez sur l’onglet de votre choix sur le côté gauche :
+Pour accéder aux éléments de menu **[!UICONTROL Administration]**, cliquez sur **[!UICONTROL Administration]** dans la barre de menus supérieure, puis cliquez sur l’onglet de votre choix sur le côté gauche :
 
 * [Compositeur d’expérience visuelle](/help/main/administrating-target/visual-experience-composer-set-up.md)
 * [Création de rapports](/help/main/administrating-target/reporting.md)
@@ -33,6 +33,6 @@ Pour accéder aux éléments de menu [!UICONTROL Administration], cliquez sur **
 * [Hôtes](/help/main/administrating-target/hosts.md)
 * [Environnements](/help/main/administrating-target/environments.md)
 * [Jetons de réponse](/help/main/administrating-target/response-tokens.md)
-* [Utilisateurs et utilisatrices](/help/main/administrating-target/c-user-management/user-management.md)
+* [Utilisateurs et utilisatrices](/help/main/administrating-target/c-user-management/c-user-management/user-management.md)
 
-![Menu Administration &#x200B;](/help/main/administrating-target/assets/administration.png)
+![Menu Administration d’Adobe Target](/help/main/administrating-target/assets/administration.png)

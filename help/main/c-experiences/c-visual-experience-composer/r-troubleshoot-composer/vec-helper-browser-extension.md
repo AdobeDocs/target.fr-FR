@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%
@@ -63,7 +63,7 @@ Un site web peut ne pas s’ouvrir de manière fiable dans le VEC pour les raiso
 * Le site web utilise [Service Workers](https://developer.mozilla.org/fr/docs/Web/API/Service_Worker_API){target=_blank} (SW), que le compositeur d’expérience visuelle prend actuellement en charge uniquement avec des limitations. Voir la section suivante.
 * Le site web est ouvert dans [!DNL Chrome] 80 ou une version ultérieure, ce qui applique les politiques de cookies SameSite. Pour plus d’informations, voir [Politiques de cookies SameSite de Google Chrome](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/issues-related-to-the-visual-experience-composer-vec-and-enhanced-experience-composer-eec.md#samesite).
 
-L’extension de navigateur Assistant du compositeur d’expérience visuelle pour [!DNL Chrome] résout les problèmes de chargement du site pour lesquels les clients se fient autrement au [!DNL Target] [compositeur d’expérience amélioré](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) ou à des extensions tierces telles que Requestly.
+L’extension de navigateur Assistant du compositeur d’expérience visuelle pour [!DNL Chrome] résout les problèmes de chargement du site pour lesquels les clients se fient autrement au [!DNL Target] [compositeur d’expérience amélioré](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) ou à des extensions tierces telles que Requestly.
 
 ### Ouvrier dans le domaine des services
 

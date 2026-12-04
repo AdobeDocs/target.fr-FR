@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1076'
 ht-degree: 1%
@@ -44,13 +44,13 @@ ht-degree: 1%
 >
 >Consultez le consultant en implémentation avant de lancer des tests qui utilisent des offres de redirection.
 
-Une offre de redirection envoie les visiteurs vers une autre page au lieu de modifier des éléments de contenu dans une page. Il convient à la comparaison de deux pages complètement différentes, où un test A/B compare la page A à la page B. L’activité de test [!UICONTROL A/B] a deux expériences : l’une pointe vers la page A par défaut et l’autre utilise une offre de redirection pour envoyer le visiteur à la page B.
+Une offre de redirection envoie les visiteurs vers une autre page au lieu de modifier des éléments de contenu dans une page. Il convient à la comparaison de deux pages complètement différentes, où un test A/B compare la page A à la page B. L’activité de test **[!UICONTROL A/B]** a deux expériences : l’une pointe vers la page A par défaut et l’autre utilise une offre de redirection pour envoyer le visiteur à la page B.
 
 L’offre de redirection exécute le code JavaScript qui redirige le navigateur. Le code utilise la méthode `window.location.replace();`, de sorte que la page depuis laquelle le visiteur est redirigé n’est pas stockée dans l’historique du navigateur. Les visiteurs peuvent donc toujours utiliser le bouton Précédent du navigateur. Pour transmettre la valeur référente de la landing page, utilisez une offre HTML au lieu d&#39;une offre de redirection.
 
 >[!NOTE]
 >
->* Les offres de redirection peuvent être créées sur la page **[!UICONTROL Offres]** > **[!UICONTROL Offres de code]** ou dans le [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md). Ils ne peuvent pas être créés ni appliqués dans le [!UICONTROL compositeur d’expérience visuelle] (VEC), car le contenu est injecté dans les [!DNL Target] emplacements de requête, qui ne sont probablement pas appropriés pour une requête [!DNL Target] globale.
+>* Les offres de redirection peuvent être créées sur la page **[!UICONTROL Offres]** > **[!UICONTROL Offres de code]** ou dans le [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md). Ils ne peuvent pas être créés ni appliqués dans le **[!UICONTROL compositeur d’expérience visuelle]** (VEC), car le contenu est injecté dans les [!DNL Target] emplacements de requête, qui ne sont probablement pas appropriés pour une requête [!DNL Target] globale.
 >
 >* Les offres de redirection ne peuvent pas être utilisées dans les mbox AJAX (`mboxUpdate`).
 >
@@ -81,7 +81,7 @@ Les options suivantes personnalisent une offre de redirection :
 
 ## Créez une offre de redirection à partir de la page [!UICONTROL Offres de code] {#create-from-code-offers}
 
-Une offre de redirection créée sur la page [!UICONTROL Offres de code] envoie les visiteurs vers une page différente, par exemple pour comparer deux pages complètement différentes dans un test A/B.
+Une offre de redirection créée sur la page **[!UICONTROL Offres de code]** envoie les visiteurs vers une page différente, par exemple pour comparer deux pages complètement différentes dans un test A/B.
 
 1. Cliquez sur **[!UICONTROL Offres]**, puis sélectionnez l’onglet **[!UICONTROL Offres (code)]**.
 
@@ -91,9 +91,9 @@ Une offre de redirection créée sur la page [!UICONTROL Offres de code] envoie 
 
 1. Saisissez un nom explicite pour l’offre.
 
-   Un nom explicite permet aux utilisateurs de localiser rapidement l’offre dans la bibliothèque [!UICONTROL Assets].
+   Un nom explicite permet aux utilisateurs de localiser rapidement l’offre dans la bibliothèque **[!UICONTROL Assets]**.
 
-1. (Conditionnel) Pour un [[!DNL Target Premium] compte](/help/main/c-intro/intro.md#premium), sélectionnez l’[espace de travail](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
+1. (Conditionnel) Pour un [[!DNL Target Premium] compte](/help/main/c-intro/intro.md#premium), sélectionnez l’[espace de travail](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace).
 
 1. Saisissez l’URL absolue du contenu ou de la destination vers lequel effectuer la redirection.
 
@@ -119,11 +119,11 @@ Une offre de redirection peut également être créée lorsqu’une activité es
 
 1. Saisissez un nom explicite pour l’offre.
 
-   Un nom explicite permet aux utilisateurs de localiser rapidement l’offre dans la bibliothèque [!UICONTROL Assets].
+   Un nom explicite permet aux utilisateurs de localiser rapidement l’offre dans la bibliothèque **[!UICONTROL Assets]**.
 
 1. Saisissez l’URL absolue du contenu ou de la destination vers lequel effectuer la redirection.
 
-1. Sélectionnez les options de personnalisation de l’offre de redirection. Voir [URL de redirection et options](#redirect-url-and-options).
+1. Select permet de personnaliser l’offre de redirection. Voir [URL de redirection et options](#redirect-url-and-options).
 
    ![Boîte de dialogue Créer une offre de redirection avec les champs Nom, Workspace et URL de redirection, et les boutons Inclure tous les paramètres d’URL et Transmettre l’ID de session de la mbox mis en surbrillance](assets/offer_redirect_2.png)
 
@@ -131,9 +131,9 @@ Une offre de redirection peut également être créée lorsqu’une activité es
 
 ## Utilisation des offres de redirection dans les activités {#use-redirect-offers}
 
-Les offres de redirection sont appliquées avec le [[!UICONTROL Compositeur d’expérience d’après les formulaires]](/help/main/c-experiences/form-experience-composer.md), une interface non visuelle pour la création d’expériences et d’offres. Le compositeur est utile dans les activités de [!UICONTROL tests A/B], [!UICONTROL ciblage d’expérience] (XT), [!UICONTROL Automated Personalization] (AP) et [!UICONTROL recommandations] lorsque le [!UICONTROL compositeur d’expérience visuelle] n’est pas disponible ou pratique, par exemple pour créer des expériences qui utilisent des offres de redirection. Les offres de redirection ne peuvent actuellement pas être appliquées dans le [!UICONTROL compositeur d’expérience visuelle] (VEC).
+Les offres de redirection sont appliquées avec le [[!UICONTROL Compositeur d’expérience d’après les formulaires]](/help/main/c-experiences/form-experience-composer.md), une interface non visuelle pour la création d’expériences et d’offres. Le compositeur est utile dans les activités de **[!UICONTROL tests A/B]**, **[!UICONTROL ciblage d’expérience]** (XT), **[!UICONTROL Automated Personalization]** (AP) et **[!UICONTROL recommandations]** lorsque le **[!UICONTROL compositeur d’expérience visuelle]** n’est pas disponible ou pratique, par exemple pour créer des expériences qui utilisent des offres de redirection. Les offres de redirection ne peuvent actuellement pas être appliquées dans le **[!UICONTROL compositeur d’expérience visuelle]** (VEC).
 
-1. Créez ou modifiez une activité dans le [!UICONTROL Compositeur d’expérience d’après les formulaires].
+1. Créez ou modifiez une activité dans le **[!UICONTROL Compositeur d’expérience d’après les formulaires]**.
 
    Consultez [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md) pour obtenir des instructions détaillées.
 
@@ -143,7 +143,7 @@ Les offres de redirection sont appliquées avec le [[!UICONTROL Compositeur d’
 
    ![Menu Contenu d’un emplacement dans le compositeur d’expérience d’après les formulaires avec l’option Modifier l’offre de redirection mise en surbrillance](assets/offer_redirect_3.png)
 
-1. Sélectionnez l&#39;offre de redirection dans la boîte de dialogue **[!UICONTROL Modifier l&#39;offre de redirection]**, puis cliquez sur **[!UICONTROL Ajouter]**.
+1. Select l&#39;offre de redirection dans la boîte de dialogue **[!UICONTROL Modifier l&#39;offre de redirection]**, puis cliquez sur **[!UICONTROL Ajouter]**.
 
    ![Boîte de dialogue Modifier l’offre de redirection avec une offre de redirection sélectionnée et le bouton Ajouter](assets/offer_redirect_5.png)
 

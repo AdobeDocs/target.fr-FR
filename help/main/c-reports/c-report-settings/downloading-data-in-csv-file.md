@@ -22,84 +22,80 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '738'
-ht-degree: 35%
+source-wordcount: '705'
+ht-degree: 16%
 ---
-# Téléchargement des données dans un fichier CSV
+# Télécharger des données dans un fichier CSV {#download-csv}
 
-Téléchargez les données au format .csv pour les importer rapidement dans [!DNL Excel], [!DNL Access] ou d’autres programmes d’analyse de données.
+>[!BEGINSHADEBOX]
 
-Pour télécharger les données dans un fichier CSV, procédez comme suit :
+**Sur cette page :** Découvrez comment télécharger les données de rapport au format CSV, ce que contient chaque rapport exporté et les limites qui s&#39;appliquent.
 
-1. Cliquez sur **[!UICONTROL Activités]**, puis sélectionnez l’activité souhaitée dans la liste.
+>[!ENDSHADEBOX]
 
-   Si vous avez de nombreuses activités, cliquez sur l’icône Filtrer ( ![icône Filtrer](/help/main/assets/icons/Filter.svg) ) pour filtrer la liste en sélectionnant des options dans les listes déroulantes [!UICONTROL Type], [!UICONTROL Statut], [!UICONTROL Reporting Source], [!UICONTROL Experience Composer], [!UICONTROL Type de mesures] et [!UICONTROL Activity Source].
+Le téléchargement des données de rapport au format .csv vous permet de les importer rapidement dans [!DNL Excel], [!DNL Access] ou d’autres programmes d’analyse de données.
 
+## Bonnes pratiques
+
+* Transmettez le paramètre `orderTotal` pour enregistrer une commande.
+* Les valeurs transmises par le biais du paramètre mbox `ProductPurchasedId` sont répertoriées dans le rapport **[!UICONTROL Détails de la commande]**.
+* Inclure un `orderID` et un `orderTotal`, de sorte que les commandes en double soient automatiquement ignorées.
+
+## Avertissements {#section_49B9590904A645B18E694B4EFFFC1DEF}
+
+Les avertissements suivants s’appliquent à l’option **[!UICONTROL Télécharger]** :
+
+| Avertissement | Détails |
+|--- |--- |
+| Rapports disponibles au téléchargement | Vous pouvez télécharger les deux rapports pour les activités de **[!UICONTROL test A/B]**, **[!UICONTROL Automated Personalization]**, **[!UICONTROL ciblage d’expérience]** et **[!UICONTROL multivarié]**. Vous ne pouvez pas télécharger le rapport **[!UICONTROL Mesures de succès]** pour les activités **[!UICONTROL Recommendations]**. |
+| Expériences sans données | Les expériences auxquelles aucune donnée n’est associée ne sont pas enregistrées dans le rapport téléchargé. |
+| Audiences | Les audiences appliquées dans l’interface utilisateur de création de rapports [!DNL Target] ne sont pas transférées vers le rapport téléchargé. |
+| Mesures multiples | Les rapports générés pour le téléchargement de fichiers .csv sont incohérents si l’activité utilise plusieurs mesures. Le rapport téléchargeable n’est généré qu’en fonction des paramètres du rapport et prend en compte la même valeur pour toutes les autres mesures utilisées. La source de vérité est toujours le rapport affiché dans l’interface utilisateur [!DNL Target]. |
+
+## Téléchargement d’un rapport
+
+Deux rapports peuvent être téléchargés. Select celui qui correspond à l’analyse que vous souhaitez effectuer.
+
+1. Cliquez sur **[!UICONTROL Activités]**, puis sélectionnez l’activité souhaitée dans la liste. Pour filtrer une longue liste d&#39;activités, consultez [Afficher un rapport](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B).
 1. Cliquez sur l’onglet **[!UICONTROL Rapports]**.
-1. Cliquez sur l’icône **[!UICONTROL Télécharger]** ( ![Icône Télécharger](/help/main/assets/icons/Download.svg) ), puis sélectionnez un type de rapport à télécharger pour analyse dans Excel et d’autres outils.
+1. Cliquez sur l’icône **[!UICONTROL Télécharger]** ( ![Icône Télécharger](/help/main/assets/icons/Download.svg) ), puis sélectionnez le type de rapport à télécharger pour analyse dans [!DNL Excel] et d’autres outils :
 
-   * [!UICONTROL Exporter les rapports au format CSV]
-   * [!UICONTROL Exportation des détails des commandes au format CSV]
+   * [**[!UICONTROL Exportation du rapport au format CSV]**](#section_38BD9743EB254453B5F4A0A6F2720CD3)
+   * [**[!UICONTROL Exportation des détails des commandes au format CSV]**](#section_96B3F578F91F4CA3AFE38BACA2A0F11E)
+
+   ![Menu de téléchargement](assets/download.png)
 
 ## [!UICONTROL Exportation du rapport au format CSV] {#section_38BD9743EB254453B5F4A0A6F2720CD3}
 
-Le rapport [!UICONTROL Mesures de succès] vous montre des informations sur vos mesures de succès et les mesures suivantes qui ne sont pas disponibles dans l’interface utilisateur [!DNL Target] :
+Le rapport **[!UICONTROL Mesures de succès]** fournit des informations sur vos mesures de succès, ainsi que sur les mesures suivantes qui ne sont pas disponibles dans l’interface utilisateur [!DNL Target] :
 
-* Temps moyen avant conversion en heures, afin que vous sachiez en combien de temps le visiteur moyen parvient au point de conversion.
-* Somme des recettes, quadratique, pour le calcul de fiabilité statistique hors ligne.
+* Le temps moyen jusqu’à la conversion en heures, qui indique le temps nécessaire au visiteur moyen pour atteindre le point de conversion.
+* Somme des revenus, au carré, pour les calculs de confiance statistique hors ligne.
 
-Les données sont enregistrées jusqu’au terme de l’activité.
+Les données sont enregistrées jusqu&#39;à la fin de l&#39;activité.
 
 >[!NOTE]
 >
->Le rapport CSV inclut uniquement des données brutes et n’inclut pas de mesures calculées telles que les recettes par visiteur, l’effet élévateur ou le degré de confiance utilisé pour les tests A/B. Pour calculer ces mesures calculées, téléchargez le fichier Excel [!DNL Target] [Calculateur de confiance complet](/help/main/assets/complete_confidence_calculator.xlsx) pour saisir la valeur de l’activité ou passez en revue [les calculs statistiques dans les tests A/B](/help/main/c-reports/statistical-methodology/statistical-calculations.md).
+>Le rapport CSV inclut uniquement des données brutes. Il n’inclut pas les mesures calculées telles que le chiffre d’affaires par visiteur, l’effet élévateur ou le degré de confiance utilisé pour les tests A/B. Pour calculer ces mesures, téléchargez le fichier Excel [!DNL Target] [Calculateur de confiance complet](/help/main/assets/complete_confidence_calculator.xlsx) et saisissez les valeurs de l’activité, ou consultez [Calculs statistiques dans des tests A/B](/help/main/c-reports/statistical-methodology/statistical-calculations.md).
 
 ## [!UICONTROL Exportation des détails des commandes au format CSV] {#section_96B3F578F91F4CA3AFE38BACA2A0F11E}
 
-Le rapport [!UICONTROL Détails de la commande] affiche des informations sur vos commandes, notamment :
+Le rapport **[!UICONTROL Détails de la commande]** fournit des informations sur vos commandes. Cela ne fonctionne que si vous avez des commandes. Le tableau suivant décrit les informations qu’il contient :
 
-* Date et heure de la commande
-* Montant de la commande (si vous avez inséré une mbox Passer une commande)
-
-  Le rapport [!UICONTROL Détails de la commande] ne fonctionne que si vous avez des commandes.
-
-* Indicateur de commande (commandes en double ou extrêmes)
-
-  Un ordre est marqué comme extrême s’il est supérieur à +/- 3 écarts types par rapport à la valeur d’ordre moyenne. Ce calcul utilise le dernier mois de données (jusqu’au moment où le calcul a été effectué). Les commandes extrêmes d’une activité sont exclues une fois que celle-ci a été exécutée pendant une heure ou après 15 commandes, selon le critère qui survient en premier. Pour plus d’informations, voir [Exclusion des commandes extrêmes](/help/main/c-reports/c-report-settings/excluding-extreme-orders.md#task_2AE7743FFCDD466DAEEB720BE5F33DAA).
-
-* ID de produit
-
-  La longueur totale des ID de produit, concaténés avec des virgules, ne doit pas dépasser 255 caractères ou les ID ne s’affichent pas correctement dans le rapport. Si, par exemple, votre commande comprend des produits avec les identifiants « aa, bb », alors la longueur totale est « aa,bb » = 5.
-
-* Expérience
-
-  Dans le rapport [!UICONTROL Détails de la commande] pour les activités de [!UICONTROL test A/B], [!UICONTROL ciblage d’expérience] (XT) et [!UICONTROL test multivarié] (MVT), la colonne [!UICONTROL Expérience] contient l’expérience `localId`. Il s’agit de la valeur de sortie de `$campaign.recipe.id` dans les jetons de l’offre.
-
-  Il n’existe pas de colonne [!UICONTROL Expérience] pour les activités d’[!UICONTROL Automated Personalization]. La colonne [!UICONTROL Nom de l’algorithme] actuelle a été remplacée par la terminologie « Contrôle » ou « Ciblé », comme indiqué ailleurs dans [!DNL Target].
-
-  Cela n’a aucun impact sur les activités de [!UICONTROL Recommandations].
+| Informations | Détails |
+|--- |--- |
+| Date et heure de la commande | Date et heure auxquelles la commande a été passée. |
+| Montant de la commande | Disponible si vous avez inséré une mbox Placer une commande. |
+| Indicateur de commande | Indique les commandes en double ou extrêmes. Pour connaître les règles qui déterminent quand une commande est marquée comme extrême, voir [Exclure les valeurs extrêmes](/help/main/c-reports/c-report-settings/excluding-extreme-orders.md#exclude-extreme-values). |
+| ID de produit | La longueur totale des identifiants de produit, concaténés avec des virgules, ne doit pas dépasser 255 caractères. Dans le cas contraire, les identifiants ne s’affichent pas correctement dans le rapport. Par exemple, si votre commande contient des produits avec les identifiants « aa, bb », la longueur totale est « aa, bb » = 5. |
+| Expérience | Dans le rapport **[!UICONTROL Détails de la commande]** pour les activités de **[!UICONTROL test A/B]**, **[!UICONTROL ciblage d’expérience]** (XT) et **[!UICONTROL test multivarié]** (MVT), la colonne **[!UICONTROL Expérience]** contient l’expérience `localId`. Il s’agit de la valeur de sortie de `$campaign.recipe.id` dans les jetons de l’offre.Les activités <br>**[!UICONTROL Automated Personalization &#x200B;]**(AP) n’ont pas de colonne&#x200B;**[!UICONTROL &#x200B; Experience &#x200B;]**. La colonne&#x200B;**[!UICONTROL &#x200B; Nom de l’algorithme &#x200B;]**&#x200B;a été remplacée par la terminologie « Contrôle » ou « Ciblé », comme indiqué ailleurs dans [!DNL Target].<br>**[!UICONTROL Les activités Recommendations]** n’ont pas été affectées. |
 
 >[!NOTE]
 >
 >* Le rapport de commande comprend quatre semaines de données pour l’environnement par défaut (groupe d’hôtes) et deux semaines de données pour tous les autres environnements qui ne sont pas des environnements par défaut.
->* Les mesures de revenus qui sont définies sur « [!UICONTROL Incrémenter le décompte et maintenir l’utilisateur dans les détails de commande de journal &#x200B;] » uniquement pour la première commande effectuée par le même visiteur. Toutes les commandes suivantes augmentent le nombre de conversions, mais n&#39;ajoutent pas de chiffre d&#39;affaires à RPV/AOV/Sales, et ne sont pas incluses dans le rapport [!UICONTROL Détails de commande].
+>* Les mesures de chiffre d’affaires qui sont définies sur **[!UICONTROL Incrémentent le nombre et conservent l’utilisateur dans les détails de commande du journal d’activité]** uniquement pour la première commande effectuée par le même visiteur. Toutes les commandes suivantes augmentent le nombre de conversions, mais elles n&#39;ajoutent pas de chiffre d&#39;affaires aux ventes à prix coûtant, aux ventes à valeur ajoutée ou aux ventes, et elles ne sont pas incluses dans le rapport **[!UICONTROL Détails de la commande]**.
 
-## Bonnes pratiques
-
-* Pour enregistrer un enregistrement de commande, le paramètre `orderTotal` doit être transmis.
-* Les valeurs transmises par le biais du paramètre mbox `ProductPurchasedId` sont répertoriées dans le rapport [!UICONTROL Détails de la commande].
-* Une bonne pratique consiste à inclure un `orderID` et un `orderTotal`. Ainsi, les commandes en double seront automatiquement ignorées.
-
-## Avertissements {#section_49B9590904A645B18E694B4EFFFC1DEF}
-
-Les informations suivantes s&#39;appliquent à l&#39;option [!UICONTROL Télécharger] :
-
-* Vous pouvez télécharger les deux rapports pour les activités de [!UICONTROL test A/B], [!UICONTROL Automated Personalization], [!UICONTROL ciblage d’expérience] et [!UICONTROL multivarié]. Vous ne pouvez pas télécharger le rapport [!UICONTROL Mesures de succès] pour les activités [!UICONTROL Recommendations].
-* L’option [!UICONTROL Télécharger] n’est pas disponible pour les activités de [!UICONTROL test A/B] et de [!UICONTROL ciblage d’expérience] créées avant la version 15.7.1 de [!DNL Target] (juillet 2015).
-* Les expériences auxquelles aucune donnée n’est associée ne sont pas enregistrées dans le rapport téléchargé.
-* Les audiences appliquées dans l’interface utilisateur de création de rapports [!DNL Target] ne sont pas transférées vers le rapport de téléchargement.
-* Les rapports générés pour le téléchargement de fichiers .csv sont incohérents si l’activité utilise plusieurs mesures. Le rapport téléchargeable n’est généré qu’en fonction des paramètres du rapport et prend en compte la même valeur pour toutes les autres mesures utilisées. La source de vérité est toujours le rapport affiché dans l’interface utilisateur de [!DNL Target].
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-downloading-data-in-csv-file.md}}

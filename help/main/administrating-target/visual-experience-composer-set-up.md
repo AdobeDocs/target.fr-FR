@@ -1,7 +1,7 @@
 ---
 keywords: compositeur d’expérience visuelle;vec;url par défaut;compositeur d’expérience amélioré;eec;contenu mixte;instantanés d’expérience;fenêtre d’affichage mobile;css;sélecteurs css
 description: Découvrez comment configurer le compositeur d’expérience visuelle (VEC) d’Adobe [!DNL Target] en spécifiant ses paramètres généraux, la configuration de la fenêtre d’affichage mobile et les sélecteurs CSS.
-title: Comment configurer le compositeur d’expérience visuelle (VEC) ?
+title: Configuration du compositeur d’expérience visuelle (VEC)
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -36,20 +36,20 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '777'
-ht-degree: 32%
+source-wordcount: '751'
+ht-degree: 9%
 ---
-# Configuration du compositeur d’expérience visuelle (VEC)
+# Configuration du compositeur d’expérience visuelle (VEC) {#vec-set-up}
 
-Utilisez l’onglet **[!UICONTROL Compositeur d’expérience visuelle]** sous **[!UICONTROL Administration]** pour définir les valeurs par défaut à l’échelle du compte pour le [!DNL Adobe Target] [!UICONTROL Compositeur d’expérience visuelle] (VEC). Ces paramètres s’appliquent chaque fois que les auteurs créent ou prévisualisent des expériences dans le compositeur d’expérience visuelle.
+>[!BEGINSHADEBOX]
 
-**Aperçu de la configuration**
+**Sur cette page :** Découvrez comment définir les valeurs par défaut du **[!UICONTROL compositeur d’expérience visuelle]** à l’échelle du compte : les paramètres généraux, les fenêtres d’affichage mobiles et les sélecteurs CSS.
 
-1. [Paramètres généraux](#general-settings) : URL par défaut, compositeur d’expérience amélioré, contenu mixte et instantanés d’expérience.
-1. [Configuration des fenêtres d’affichage mobiles](#mobile-viewport-configuration) : prévisualisez les appareils pour les expériences réactives ([Target Premium](/help/main/c-intro/intro.md#premium) uniquement).
-1. [Sélecteurs CSS](#css) : méthode de Target pour générer des sélecteurs pour la diffusion de contenu.
+>[!ENDSHADEBOX]
+
+Utilisez l’onglet **[!UICONTROL Compositeur d’expérience visuelle]** sous **[!UICONTROL Administration]** pour définir les valeurs par défaut à l’échelle du compte pour le [!DNL Adobe Target] **[!UICONTROL Compositeur d’expérience visuelle]** (VEC). Ces paramètres s’appliquent chaque fois que les auteurs créent ou prévisualisent des expériences dans le compositeur d’expérience visuelle.
 
 Pour ouvrir la page de configuration, cliquez sur **[!UICONTROL Administration]** > **[!UICONTROL Compositeur d’expérience visuelle]**.
 
@@ -65,32 +65,12 @@ Dans la section **[!UICONTROL Paramètres généraux]**, configurez les valeurs 
 
 Les méthodes suivantes sont disponibles :
 
-* **URL par défaut**
-
-  Définissez l’URL par défaut utilisée par le [!UICONTROL compositeur d’expérience visuelle]. Il s’agit de la page par défaut, par exemple votre page d’accueil, utilisée lorsque vous configurez une expérience pour chaque nouvelle activité. Si vous ne définissez pas d’URL par défaut, vous devez saisir une URL pour chaque activité lors de sa création.
-
-* **Activer Le Compositeur D’Expérience Amélioré**
-
-  Autorise la modification des sites avec des iFrames ou avec un contenu mixte. Certains sites peuvent ne pas être compatibles avec la version améliorée. Désélectionnez cette option pour revenir au [!UICONTROL compositeur d’expérience visuelle] d’origine. La répartition des activités sur les sites n’est pas affectée par ce choix.
-
-  Notez que le [!UICONTROL compositeur d’expérience amélioré] n’est pas pris en charge dans [!DNL Safari].
-
-  Pour plus d’informations, voir [Résolution des problèmes du compositeur d’expérience visuelle](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md).
-
-  Vous pouvez également activer le [!UICONTROL compositeur d’expérience amélioré] au niveau de l’activité. Voir [Découvrez comment activer le compositeur d’expérience avancé au niveau de l’activité](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md).
-
-* **Charger du contenu mixte**
-
-  Activez le contenu mixte lors de l’ouverture d’un site web à l’aide du [!UICONTROL Enhanced Experience Composer] (EEC). L&#39;activation de cette option évite la surcharge supplémentaire liée au chargement de ressources statiques via [!DNL Target] serveurs proxy.
-
-  Cette option s’avère utile si, par exemple :
-
-  * Les en-têtes de votre politique de sécurité du contenu (CSP) permettent de charger du contenu mixte sans utiliser de serveurs proxy avec le compositeur d’expérience amélioré activé.
-  * Votre site web HTTP est confronté à un temps de chargement accru dans l’EEC, où le chargement de JavaScript, d’images, etc. prend plus de temps via proxy.
-
-* **Générer des instantanés d’expérience dans le diagramme de flux d’activités**
-
-  L’activation des instantanés d’expérience génère des miniatures pour vos expériences dans le diagramme de processus de l’activité. Pour certains utilisateurs, la désactivation des instantanés peut permettre d’obtenir des performances plus rapides.
+* **URL par défaut :** page par défaut, telle que la page d’accueil, que le **[!UICONTROL compositeur d’expérience visuelle]** ouvre chaque fois qu’une expérience est configurée pour une nouvelle activité. Si aucune URL par défaut n’est définie, une URL doit être saisie pour chaque activité lors de sa création.
+* **Activer le compositeur d’expérience amélioré :** permet de modifier les sites qui démolissent les iFrames et les sites au contenu mixte. Certains sites peuvent ne pas être compatibles avec la version améliorée. Désélectionnez cette option pour revenir au **[!UICONTROL compositeur d’expérience visuelle]** d’origine. La répartition des activités sur les sites n’est pas affectée par ce choix. Le **[!UICONTROL compositeur d’expérience amélioré]** n’est pas pris en charge dans [!DNL Safari]. Pour plus d’informations, voir [Résolution des problèmes du compositeur d’expérience visuelle](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md). Le **[!UICONTROL compositeur d’expérience amélioré]** peut également être activé au niveau de l’activité. Voir [Découvrez comment activer le compositeur d’expérience avancé au niveau de l’activité](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md).
+* **Charger le contenu mixte :** active le contenu mixte lors de l’ouverture d’un site web avec le **[!UICONTROL compositeur d’expérience amélioré]** (EEC). L&#39;activation de cette option évite la surcharge supplémentaire liée au chargement de ressources statiques via [!DNL Target] serveurs proxy. Cette option s’avère utile, par exemple, dans les cas suivants :
+  * Les en-têtes de politique de sécurité du contenu (CSP) du site permettent de charger du contenu mixte sans serveurs proxy lorsque le compositeur d’expérience visuelle est activé.
+  * Un site web HTTP est confronté à un temps de chargement accru dans l’EEC, car le chargement de JavaScript, d’images, etc. prend plus de temps via le proxy.
+* **Générer des instantanés d’expérience dans le diagramme de flux d’activités :** Génère des miniatures des expériences dans le diagramme de workflow d’activités. Pour certains utilisateurs, la désactivation des instantanés peut permettre d’obtenir des performances plus rapides.
 
 ## Configuration des fenêtres d’affichage mobiles {#mobile-viewport-configuration}
 
@@ -110,38 +90,31 @@ Procédez comme suit pour ajouter une fenêtre d’affichage mobile :
 
 Pour obtenir un aperçu et connaître les détails de l’audience, consultez [Découvrez comment utiliser les fenêtres d’affichage mobiles pour les expériences réactives](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md).
 
-## Sélecteurs CSS {#css}
+## Sélecteurs CSS {#css}
 
 Spécifiez comment [!DNL Target] génère des sélecteurs CSS.
 
 ![Section Sélecteurs CSS](/help/main/administrating-target/assets/css-selectors.png)
 
-Ces options aident [!DNL Target] à comprendre la structure de votre site afin de générer de meilleurs sélecteurs CSS pour la distribution de contenu. Par défaut, [!DNL Target] génère les sélecteurs selon les identifiants d’élément de la page. Si votre site utilise peu d’ID, ou des ID en double sur la même page, l’utilisation de classes peut être une meilleure option.
+Ces options aident [!DNL Target] à comprendre la structure du site afin de générer de meilleurs sélecteurs CSS pour la diffusion de contenu. Par défaut, [!DNL Target] génère les sélecteurs selon les identifiants d’élément de la page. Si le site utilise peu d’identifiants ou duplique des identifiants sur la même page, l’utilisation de classes peut être une meilleure option.
 
-Vous pouvez sélectionner une des options suivantes ou les deux :
+Vous pouvez choisir l’une des options suivantes, ou les deux :
 
-* **Utiliser des identifiants d’élément**
+* **Utiliser les ID d’élément :** Désélectionnez cette option si le même ID est utilisé pour plusieurs éléments ou si l’ID d’élément peut changer au chargement de la page.
+* **Utiliser des classes d&#39;éléments :** Par défaut, [!DNL Target] utilise uniquement des identifiants d&#39;élément. Cependant, si la page est conçue pour utiliser des classes pour identifier des éléments, comme une page créée avec [!DNL Adobe Experience Manager], sélectionnez également **[!UICONTROL Utiliser des classes d’éléments]**. La précision du sélecteur est généralement plus élevée lors de l’utilisation d’identifiants, plus faible lors de l’utilisation de classes et plus faible lorsqu’aucune option n’est sélectionnée. Testez la page dans le VEC pour vérifier que les sélecteurs sont corrects.
 
-  Désélectionnez cette option si le même ID est utilisé pour plusieurs éléments ou si l’ID d’élément peut changer au chargement de la page.
+  Le paramètre peut être remplacé par activité en cliquant sur l’icône d’engrenage **[!UICONTROL Paramètres]** et en sélectionnant **[!UICONTROL Sélecteurs CSS]**, ce qui s’avère utile lorsque les sites d’un même compte sont configurés différemment. Les remplacements par activité ne sont pas disponibles dans les activités **[!UICONTROL Automated Personalization]** ou **[!UICONTROL Multivariate Testing]**. Pour le comportement du sélecteur et la résolution des problèmes, voir [Sélecteurs d’éléments utilisés dans le compositeur d’expérience visuelle](/help/main/c-experiences/c-visual-experience-composer/vec-selectors.md).
 
-* **Utiliser des classes d’éléments**
+## Vidéo de formation {#training-video}
 
-  Par défaut, [!DNL Target] utilise uniquement les identifiants d’élément. Cependant, si votre page est conçue pour utiliser des classes pour identifier des éléments, comme une page créée avec [!DNL Adobe Experience Manager], vous devez également sélectionner **[!UICONTROL Utiliser des classes d’éléments]**. La précision du sélecteur est généralement plus élevée lors de l’utilisation d’identifiants, plus faible lors de l’utilisation de classes et plus faible lorsqu’aucune option n’est sélectionnée. Testez votre page dans le VEC pour vérifier que les sélecteurs sont corrects.
++++ Préférences du compte (7:33)
 
-  Vous pouvez remplacer ce paramètre par activité en cliquant sur l’icône d’engrenage **[!UICONTROL Paramètres]** et en sélectionnant **[!UICONTROL Sélecteurs CSS]**, ce qui est utile lorsque les sites du même compte sont configurés différemment. Les remplacements par activité ne sont pas disponibles dans les activités **[!UICONTROL Automated Personalization]** ou **[!UICONTROL Multivariate Testing]**. Pour le comportement du sélecteur et la résolution des problèmes, voir [Sélecteurs d’éléments utilisés dans le compositeur d’expérience visuelle](/help/main/c-experiences/c-visual-experience-composer/vec-selectors.md).
+L’interface utilisateur du menu [!DNL Target] **[!UICONTROL Administration]** (anciennement **[!UICONTROL Configuration]**) a été repensée afin d’améliorer les performances, de réduire le temps de maintenance requis lors de la publication de nouvelles fonctionnalités et d’améliorer l’expérience utilisateur sur l’ensemble du produit. Les informations de la vidéo suivante sont généralement correctes, mais les options peuvent se trouver à des emplacements légèrement différents. Des vidéos mises à jour seront bientôt publiées.
 
-## Vidéo de formation : Préférences du compte (7:33) ![Badge d’aperçu](/help/main/assets/overview.png)
-
->[!BEGINSHADEBOX]
-
-L’interface utilisateur du menu [!DNL Target] **[!UICONTROL Administration]** (anciennement **[!UICONTROL Configuration]**) a été repensée afin d’améliorer les performances, de réduire le temps de maintenance requis lors de la publication de nouvelles fonctionnalités et d’améliorer l’expérience utilisateur sur l’ensemble du produit. Les informations de la vidéo suivante sont généralement correctes. Toutefois, les options peuvent se trouver à des emplacements légèrement différents. Des vidéos mises à jour seront bientôt publiées.
-
->[!ENDSHADEBOX]
-
-Cette vidéo comporte des informations sur les préférences de compte.
-
-* Description des paramètres du compte disponibles dans [!DNL Target Standard]
+Cette vidéo décrit les paramètres du compte disponibles dans [!DNL Target Standard].
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507627?captions=fre_fr)
+
++++
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-visual-experience-composer-set-up.md}}

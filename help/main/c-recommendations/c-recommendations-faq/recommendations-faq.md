@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -39,7 +39,7 @@ ht-degree: 10%
 
 +++ Les objets [!DNL Recommendations] créés via l’API s’affichent-ils dans l’interface utilisateur [!DNL Target] ?
 
-Oui. [!UICONTROL Les objets Recommendations] (**[!UICONTROL Critères]**, **[!UICONTROL Conceptions]**, **[!UICONTROL Collections]** et **[!UICONTROL Exclusions]**) créés via l’API sont disponibles dans l’interface utilisateur et peuvent être modifiés via l’API ou l’interface utilisateur [!DNL Target].
+Oui. **[!UICONTROL Les objets Recommendations]** (**[!UICONTROL Critères]**, **[!UICONTROL Conceptions]**, **[!UICONTROL Collections]** et **[!UICONTROL Exclusions]**) créés via l’API sont disponibles dans l’interface utilisateur et peuvent être modifiés via l’API ou l’interface utilisateur [!DNL Target].
 
 +++
 
@@ -163,7 +163,7 @@ Les critères disponibles dépendent de la catégorie actuelle. Lorsque des offr
 ![Page Paramètres Recommendations avec l’option Filtrer les critères incompatibles mise en surbrillance](assets/recs_settings_filter.png)
 
 * Si le paramètre **[!UICONTROL Filtrer les critères incompatibles]** n’est pas activé, [!DNL Target] ne filtre pas les algorithmes dans le sélecteur d’algorithmes et tous les algorithmes s’affichent.
-* Si le paramètre est activé, dans les activités [!UICONTROL Compositeur d’expérience visuelle] (VEC), [!DNL Target] lit l’entityId et l’ID de catégorie à partir de l’emplacement sélectionné. Il affiche ensuite des algorithmes basés sur `currentItem|currentCategory`, si les valeurs respectives sont présentes à cet emplacement. Par conséquent, seuls les algorithmes compatibles avec l’emplacement sélectionné s’affichent par défaut dans le sélecteur d’algorithmes. Il est toujours possible de consulter les algorithmes non compatibles en désactivant la case à cocher **[!UICONTROL Compatible]** lors de la sélection de critères.
+* Si le paramètre est activé, dans les activités **[!UICONTROL Compositeur d’expérience visuelle]** (VEC), [!DNL Target] lit l’entityId et l’ID de catégorie à partir de l’emplacement sélectionné. Il affiche ensuite des algorithmes basés sur `currentItem|currentCategory`, si les valeurs respectives sont présentes à cet emplacement. Par conséquent, seuls les algorithmes compatibles avec l’emplacement sélectionné s’affichent par défaut dans le sélecteur d’algorithmes. Il est toujours possible de consulter les algorithmes non compatibles en désactivant la case à cocher **[!UICONTROL Compatible]** lors de la sélection de critères.
 
   ![Écran Sélectionner les critères avec la case à cocher Compatible mise en surbrillance](assets/compatible_checkbox.png)
 
@@ -176,7 +176,7 @@ Les critères disponibles dépendent de la catégorie actuelle. Lorsque des offr
 
 >[!NOTE]
 >
->Le paramètre **[!UICONTROL Filtrer les critères incompatibles]** s’applique uniquement aux activités créées dans le [!UICONTROL Compositeur d’expérience visuelle] (VEC). Ce paramètre ne s’applique pas aux activités créées dans le **[!UICONTROL compositeur d’expérience d’après les formulaires]**, car [!DNL Target] ne dispose pas de contexte d’emplacement.
+>Le paramètre **[!UICONTROL Filtrer les critères incompatibles]** s’applique uniquement aux activités créées dans le **[!UICONTROL Compositeur d’expérience visuelle]** (VEC). Ce paramètre ne s’applique pas aux activités créées dans le **[!UICONTROL compositeur d’expérience d’après les formulaires]**, car [!DNL Target] ne dispose pas de contexte d’emplacement.
 
 +++
 
@@ -351,7 +351,7 @@ Cette erreur se produit généralement lorsque l’activité a un jeu de résult
 
 ## Problèmes connus {#known-issues}
 
-Les problèmes suivants sont des problèmes connus des activités [!UICONTROL Recommendations] :
+Les problèmes suivants sont des problèmes connus des activités **[!UICONTROL Recommendations]** :
 
 * Lorsque [!DNL Target] renvoie une offre JSON avec `getOffer()`, il renvoie un type de JSON. Toutefois, une conception JSON [!DNL Recommendations] renvoie un type d’HTML.
 * Les entités expirées expirent correctement après 60 jours de non réception des mises à jour par un flux ou l’API. Toutefois, les entités expirées ne sont pas supprimées de l’index **[!UICONTROL Recherche catalogue]** après expiration. Les entités supprimées par le biais d’un flux ou de l’API ne sont pas non plus actuellement supprimées de l’index **[!UICONTROL Recherche catalogue]**. (IRI-857)

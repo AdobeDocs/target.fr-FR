@@ -20,10 +20,10 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b31c0a47b82e0b96fa061075f1b8d388b6c0b567
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '134'
-ht-degree: 18%
+source-wordcount: '127'
+ht-degree: 19%
 ---
 # Planifier et implémenter [!DNL Recommendations] {#plan-implement}
 
@@ -35,4 +35,4 @@ ht-degree: 18%
 
 Plusieurs étapes de votre site doivent être effectuées avant de commencer à utiliser [!DNL Adobe Target Recommendations]. Le [Guide du développeur d’Adobe Target](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=fr){target=_blank} décrit comment implémenter [!DNL Recommendations] sur votre site, ainsi que la manière d’implémenter [!DNL Target].
 
-Pour plus d’informations et des instructions détaillées, consultez [Planification et implémentation de Recommendations](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=fr){target=_blank} dans le portail *Guide du développeur d’Adobe Target*.
+Pour plus d’informations et des instructions détaillées, consultez [Planification et implémentation de Recommendations](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=fr){target=_blank}.

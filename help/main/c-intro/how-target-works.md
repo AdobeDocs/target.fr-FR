@@ -1,7 +1,7 @@
 ---
 keywords: SDK web Adobe Experience Platform;SDK web AEP;SDK AEP;optimisation du moteur de recherche;search engine optimization;seo;clusters edge;clusters centraux;at.js;mbox.js
-description: Découvrez le fonctionnement de [!DNL Adobe Target] et obtenez des informations sur les bibliothèques JavaScript (AEP Web SDK at.js), les stratégies d’utilisation des appels au serveur, l’utilisation, les centres de données Adobe, les tests d’optimisation du moteur de recherche et les robots.
-title: Comment [!DNL Target] Fonctionne-T-Il ?
+description: Découvrez le fonctionnement de [!DNL Adobe Target] et obtenez des informations sur les bibliothèques JavaScript (AEP Web SDK et at.js), les types d’activités, les centres de données Adobe, les tests d’optimisation pour les moteurs de recherche et les robots.
+title: Fonctionnement de [!DNL Target]
 feature: Overview
 role: User, Developer
 level: Intermediate
@@ -49,96 +49,63 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '2289'
-ht-degree: 20%
+source-wordcount: '2140'
+ht-degree: 14%
 ---
-# Fonctionnement de [!DNL Adobe Target]
+# Fonctionnement de [!DNL Adobe Target] {#how-target-works}
 
-Découvrez le fonctionnement de [!DNL Adobe Target] et obtenez des détails sur les bibliothèques JavaScript ([!DNL Adobe Experience Platform Web SDK] et at.js). Cet article couvre également les différents types d’activités que vous pouvez créer, les [!DNL Target] stratégies de comptage de l’utilisation, la [!DNL Target] détection d’Edge Network, d’optimisation du moteur de recherche et de robots.
+>[!BEGINSHADEBOX]
 
-Les points clés sont les suivants :
+**Sur cette page :** Découvrez comment [!DNL Target] est implémenté avec les bibliothèques JavaScript, comment chaque type d’activité diffuse du contenu et comment l’Edge Network [!DNL Target], les directives d’optimisation pour les moteurs de recherche et la détection des robots affectent l’expérience.
 
-* **Bibliothèques JavaScript** : découvrez les [!DNL Target] bibliothèques JavaScript : [!DNL Adobe Experience Platform Web SDK] et at.js.
-* **Stratégies d’utilisation des appels au serveur** : comprenez comment [!DNL Target] comptabilise divers appels au serveur, y compris les points d’entrée, la mbox unique, la mbox par lots, les appels d’exécution, de prérécupération et de notification.
-* **Edge Network** : découvrez comment [!DNL Target] interagit avec [!DNL Adobe Experience Platform Edge Network].
-* **Expérience utilisateur protégée** : découvrez comment [!DNL Adobe] garantit la disponibilité et les performances de son infrastructure de ciblage.
-* **Instructions d’optimisation du moteur de recherche** : suivez les bonnes pratiques pour aligner les activités [!DNL Target] sur les instructions d’optimisation du moteur de recherche.
-* **Trafic de robots** : découvrez comment Target gère le trafic de robots pour éviter de biaiser les tests et les algorithmes de personnalisation.
+>[!ENDSHADEBOX]
+
+Comprendre le fonctionnement de [!DNL Adobe Target] permet de le mettre en œuvre, de choisir le type d’activité approprié et de protéger l’expérience des visiteurs. Cet article couvre les bibliothèques JavaScript ([!DNL Adobe Experience Platform Web SDK] et at.js), les types d’activités, l’Edge Network [!DNL Target], la protection de l’expérience utilisateur, les directives d’optimisation pour les moteurs de recherche et la détection des robots.
 
 ## [!DNL Adobe Target] bibliothèques JavaScript {#libraries}
 
-Target s’intègre aux sites web à l’aide de [!DNL Experience Platform Web SDK] ou d’at.js :
+[!DNL Target] s’intègre aux sites web via [!DNL Experience Platform Web SDK] ou at.js :
 
-* **[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/fr/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}** : cette bibliothèque JavaScript côté client permet aux clients [!DNL Adobe Experience Cloud] d’interagir avec divers services via [!DNL Experience Platform Edge Network]. [!DNL Adobe] recommande aux nouveaux clients [!DNL Target] d’implémenter [!DNL Experience Platform Web SDK].
-* **[at.js](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/how-to-deployatjs){target=_blank}** : cette bibliothèque d’implémentation pour [!DNL Target] réduit le temps de chargement des pages pour les implémentations web et offre de meilleures options pour les applications d’une seule page. Mise à jour fréquente avec de nouvelles fonctionnalités, [!DNL Adobe] recommande à tous les utilisateurs de [at.js d’effectuer la mise à jour vers la dernière version](https://experienceleague-review.corp.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}.
+* **[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/fr/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}:** Cette bibliothèque JavaScript côté client permet aux clients [!DNL Adobe Experience Cloud] d’interagir avec divers services via [!DNL Experience Platform Edge Network]. [!DNL Adobe] recommande aux nouveaux clients [!DNL Target] d’implémenter [!DNL Experience Platform Web SDK].
+* **[at.js](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/how-to-deployatjs){target=_blank}:** Cette bibliothèque d’implémentation pour [!DNL Target] réduit le temps de chargement des pages pour les implémentations web et offre de meilleures options pour les applications d’une seule page. La bibliothèque est fréquemment mise à jour avec de nouvelles fonctionnalités. Par conséquent, [!DNL Adobe] recommande à tous les utilisateurs d’at.js [&#x200B; de se mettre à jour vers la dernière version](https://experienceleague-review.corp.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}.
 
 >[!NOTE]
 >
->La bibliothèque mbox.js est une implémentation héritée pour [!DNL Target] et n’est plus prise en charge après le 31 mars 2021. Effectuez la mise à niveau vers [!UICONTROL Experience Platform Web SDK] (recommandé) ou la dernière version d’at.js.
+>La bibliothèque mbox.js est une implémentation héritée pour [!DNL Target] et n’est plus prise en charge après le 31 mars 2021. Effectuez la mise à niveau vers **[!UICONTROL Experience Platform Web SDK]** (recommandé) ou la dernière version d’at.js.
 
-Référencez [!UICONTROL Experience Platform Web SDK] ou at.js sur chaque page de votre site. Par exemple, ajoutez l’une de ces bibliothèques à votre en-tête global. Vous pouvez également utiliser les balises [&#x200B; dans Adobe Experience Platform](https://experienceleague.adobe.com/fr/docs/experience-platform/tags/home){target=_blank} pour implémenter [!DNL Target].
+Référencez **[!UICONTROL Experience Platform Web SDK]** ou at.js sur chaque page du site, par exemple dans l’en-tête global. Vous pouvez également utiliser les balises [&#x200B; dans Adobe Experience Platform](https://experienceleague.adobe.com/fr/docs/experience-platform/tags/home){target=_blank} pour implémenter [!DNL Target].
 
-Les ressources suivantes contiennent des informations détaillées sur l’implémentation de [!DNL Experience Platform Web SDK] ou d’at.js :
+Les ressources suivantes contiennent des informations détaillées sur l’implémentation de [!DNL Experience Platform Web SDK] ou d’at.js :
 
 * [Extension du [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/sdk/overview.html?lang=fr){target=_blank}
 * [Implémenter [!DNL Target] à l’aide de [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch){target=_blank}
 
-Chaque fois qu’un visiteur demande une page optimisée pour [!DNL Target], une requête en temps réel est envoyée au système de ciblage pour déterminer le contenu à diffuser. Cette demande est effectuée et honorée chaque fois qu’une page se charge, selon des activités et des expériences contrôlées par les spécialistes marketing. Le contenu est ciblé sur les visiteurs et visiteuses du site, afin d’optimiser les taux de réponse, les taux d’acquisition et les recettes. Le contenu personnalisé permet de s’assurer que les visiteurs répondent, interagissent ou effectuent des achats.
+Chaque fois qu’un visiteur demande une page optimisée pour [!DNL Target], une requête en temps réel est envoyée au système de ciblage pour déterminer le contenu à diffuser. Cette demande est effectuée et honorée chaque fois qu’une page se charge, selon des activités et des expériences contrôlées par les spécialistes marketing. Le contenu est ciblé sur les visiteurs et visiteuses du site, ce qui optimise les taux de réponse, les taux d’acquisition et les recettes. Le contenu personnalisé permet de s’assurer que les visiteurs répondent, interagissent ou effectuent des achats.
 
-Dans [!DNL Target], chaque élément de la page fait partie d’une seule expérience, qui peut inclure plusieurs éléments.
+## Types d’activités {#activity-types}
 
-Le contenu affiché dépend du type d’activité que vous créez :
+Dans [!DNL Target], chaque élément de la page fait partie d’une seule expérience, qui peut inclure plusieurs éléments. Le contenu affiché dépend du type d’activité.
 
-### [!UICONTROL Test A/B]
+| Activité | Choix du contenu | Pour plus d’informations |
+|---|---|---|
+| **[!UICONTROL Test A/B]** | Le contenu est choisi de manière aléatoire à partir des expériences attribuées, en fonction du pourcentage d’affectation du trafic défini pour chaque expérience. | [Création d’un test A/B](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md) |
+| **[!UICONTROL Affectation automatique]** | Identifie l’expérience gagnante parmi plusieurs options, puis réaffecte automatiquement davantage de trafic au gagnant, ce qui augmente les conversions à mesure que le test continue à s’exécuter et à apprendre. | [[!UICONTROL Affectation automatique]](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview) |
+| **[!UICONTROL Ciblage automatique]** (AT) | Utilise le machine learning avancé pour choisir parmi plusieurs expériences hautement performantes définies par des spécialistes marketing et fournit l’expérience la plus personnalisée à chaque visiteur en fonction des profils individuels des clients et du comportement des visiteurs précédents avec des profils similaires. | [ciblage automatique](/help/main/c-activities/auto-target/auto-target-to-optimize.md) |
+| **[!UICONTROL Automated Personalization]** (AP) | Combine des offres ou des messages et utilise le machine learning avancé pour faire correspondre différentes variations pour chaque visiteur. AP personnalise le contenu en fonction des profils individuels des clients pour stimuler l’effet élévateur. | [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview) |
+| **[!UICONTROL Ciblage d’expérience]** (XT) | Diffuse du contenu à des audiences spécifiques en fonction de règles et de critères définis par le spécialiste marketing. XT évalue les visiteurs afin de déterminer s&#39;ils répondent aux critères. Les visiteurs qualifiés accèdent à l’activité et voient l’expérience qui leur est destinée. Une seule activité peut inclure des expériences destinées à plusieurs audiences, avec plusieurs règles. | [Ciblage d’expérience](/help/main/c-activities/t-experience-target/experience-target.md#get-started-xt) |
+| **[!UICONTROL Test multivarié]** (MVT) | Compare les combinaisons d’offres dans les éléments de page afin de déterminer la combinaison la plus performante pour une audience spécifique, et identifie l’élément qui affecte le plus le succès de l’activité. | [Test multivarié](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md#get-started-mvt) |
+| **[!UICONTROL Recommandations]** | Affiche automatiquement les produits ou le contenu susceptibles d’intéresser les clients en fonction de leur activité précédente ou d’autres algorithmes, en les dirigeant vers des éléments pertinents qu’ils ne découvriraient pas autrement. | [Recommandations](/help/main/c-recommendations/recommendations.md) |
 
-Dans un test A/B de base, le contenu est choisi de manière aléatoire à partir des expériences attribuées. Vous pouvez définir des pourcentages d’affectation du trafic pour chaque expérience. Au départ, le trafic peut être inégalement réparti en raison d’un fractionnement aléatoire, mais il s’égalise à mesure que le trafic augmente. Par exemple, avec deux expériences, l’expérience de départ est choisie de manière aléatoire. Un trafic faible peut biaiser les pourcentages des visiteurs vers une expérience, mais cette situation s’équilibre avec un trafic plus important.
+Dans un test A/B de base, le trafic peut d’abord être inégalement réparti en raison d’un fractionnement aléatoire, mais il s’égalise à mesure que le trafic augmente. Avec deux expériences, par exemple, l’expérience de départ est choisie de manière aléatoire et un faible trafic peut biaiser les pourcentages des visiteurs vers une expérience. Un nombre aléatoire est généré pour sélectionner l’expérience à afficher, en fonction du pourcentage cible spécifié pour chaque expérience. Les pourcentages obtenus peuvent ne pas correspondre exactement aux cibles, mais un volume de trafic plus élevé entraîne une répartition plus étroite.
 
-Spécifiez des cibles en pourcentage pour chaque expérience. Un nombre aléatoire est généré pour sélectionner l’expérience à afficher. Bien que les pourcentages obtenus puissent ne pas correspondre exactement aux cibles, un trafic plus élevé entraîne une répartition plus proche des objectifs cibles.
+Un test A/B fournit le contenu comme suit :
 
-1. Un client demande une page à votre serveur, qui s’affiche dans son navigateur.
+1. Un client demande une page au serveur, qui s’affiche dans le navigateur.
 1. Un cookie propriétaire est défini dans le navigateur du client pour stocker son comportement.
 1. La page appelle le système de ciblage.
 1. Le contenu s’affiche en fonction des règles d’activité.
-
-Pour plus d’informations, consultez [Création d’un test A/B](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md).
-
-### [!UICONTROL Affectation automatique]
-
-[!UICONTROL L’affectation automatique] identifie l’expérience gagnante parmi plusieurs options. Il réaffecte ensuite automatiquement davantage de trafic au gagnant, ce qui augmente les conversions à mesure que le test continue à s’exécuter et à apprendre.
-
-Voir [[!UICONTROL Affectation automatique]](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview) pour plus d’informations.
-
-### [!UICONTROL Ciblage automatique] (AT)
-
-Le [!UICONTROL ciblage automatique] tire parti du machine learning avancé pour choisir parmi plusieurs expériences hautement performantes définies par des spécialistes marketing. Le [!UICONTROL ciblage automatique] offre à chaque visiteur l’expérience la plus adaptée en fonction des profils individuels des clients et du comportement des visiteurs précédents dotés de profils similaires. Utilisez le [!UICONTROL ciblage automatique] pour personnaliser le contenu et générer des conversions.
-
-Pour plus d’informations, consultez [Ciblage automatique](/help/main/c-activities/auto-target/auto-target-to-optimize.md).
-
-### [!UICONTROL Automated Personalization] (AP)
-
-[!UICONTROL Automated Personalization] (AP) combine des offres ou des messages et utilise le machine learning avancé pour faire correspondre différentes variations pour chaque visiteur. AP personnalise le contenu en fonction des profils individuels des clients pour stimuler l’effet élévateur.
-
-Pour plus d’informations, consultez [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview).
-
-### [!UICONTROL Ciblage d’expérience] (XT)
-
-[!UICONTROL Le ciblage d’expérience] (XT) diffuse du contenu à des audiences spécifiques en fonction de règles et de critères définis par le spécialiste marketing. En incluant le géociblage, l’XT est utile pour définir des règles qui ciblent des expériences ou du contenu spécifiques pour des audiences particulières. Plusieurs règles peuvent être définies dans une activité afin de fournir différentes variations de contenu à différentes audiences. Lorsque des visiteurs consultent votre site, XT les évalue pour déterminer s’ils répondent aux critères. S’ils remplissent les critères, ils rejoignent l’activité et voient l’expérience qui leur est destinée. Vous pouvez créer des expériences pour plusieurs audiences au sein d’une activité unique.
-
-Pour plus d’informations, consultez [Ciblage d’expérience](/help/main/c-activities/t-experience-target/experience-target.md#get-started-xt).
-
-### [!UICONTROL Test multivarié] (MVT)
-
-[!UICONTROL Multivariate Testing] (MVT) compare les combinaisons d’offres dans les éléments de page afin de déterminer la combinaison la plus performante pour une audience spécifique. Le test multivarié permet d’identifier l’élément qui a le plus d’effet sur la réussite de l’activité.
-
-Pour plus d’informations, consultez [Test multivarié](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md#get-started-mvt).
-
-### [!UICONTROL Recommandations]
-
-Les activités [!UICONTROL Recommendations] affichent automatiquement les produits ou contenus susceptibles d’intéresser les clients selon leur activité précédente ou d’autres algorithmes. Les recommandations aident à diriger les clients vers des éléments pertinents qu’ils ne découvriraient pas autrement.
-
-Pour plus d’informations, consultez [Recommandations](/help/main/c-recommendations/recommendations.md).
 
 <!--
 ## How [!DNL Target] counts server-call usage {#usage}
@@ -171,100 +138,82 @@ The following information helps you understand the counting strategy used for [!
 
 -->
 
-## Le réseau Edge {#concept_0AE2ED8E9DE64288A8B30FCBF1040934}
+## Le réseau Edge {#edge-network}
 
-Une « Edge » est une architecture de diffusion géographiquement distribuée qui assure des temps de réponse optimaux pour les visiteurs qui demandent du contenu, quel que soit leur emplacement.
+Un *edge* est une architecture de diffusion géographiquement distribuée qui garantit des temps de réponse optimaux aux visiteurs qui demandent du contenu, quel que soit leur emplacement.
 
-Pour améliorer les temps de réponse, les Edges de [!DNL Target] hébergent uniquement la logique d’activité, les profils mis en cache et les informations d’offre.
+Pour améliorer les temps de réponse, les Edges de [!DNL Target] hébergent uniquement la logique d’activité, les profils mis en cache et les informations d’offre. Les bases de données des activités et du contenu, les données [!DNL Analytics], les API et les interfaces utilisateur des spécialistes du marketing sont hébergées dans [!DNL Adobe] clusters centraux. Des mises à jour sont envoyées aux Edges [!DNL Target], qui sont automatiquement synchronisées avec les clusters centraux pour mettre à jour en continu les données d’activité mises en cache. Toute la modélisation 1:1 est également stockée sur chaque périphérie, ce qui permet aux requêtes complexes d’être traitées localement.
 
-Les bases de données des activités et du contenu, les données [!DNL Analytics], les API et les interfaces utilisateur des spécialistes du marketing sont hébergées dans [!DNL Adobe] clusters centraux. Des mises à jour sont envoyées aux Edges [!DNL Target], qui sont automatiquement synchronisées avec les clusters centraux pour mettre à jour en continu les données d’activité mises en cache. Toute la modélisation 1:1 est également stockée sur chaque périphérie, ce qui permet aux requêtes complexes d’être traitées localement.
-
-Chaque cluster Edge contient toutes les informations nécessaires pour répondre aux demandes de contenu des visiteurs et pour effectuer le suivi des données d’analyse. Les demandes des visiteurs sont acheminées vers le cluster Edge le plus proche.
+Chaque cluster Edge contient toutes les informations nécessaires pour répondre aux demandes de contenu des visiteurs et pour effectuer le suivi des données d’analyse. Au lieu de traiter toutes les requêtes de ciblage à partir d’un seul emplacement, les requêtes sont traitées par le cluster Edge le plus proche du visiteur, ce qui réduit l’impact du temps de déplacement sur le réseau et Internet.
 
 Pour plus d’informations, consultez l’article technique [Présentation de la sécurité d’Adobe Target](https://www.adobe.com/content/dam/cc/en/security/pdfs/AdobeTargetSecurityOverview.pdf).
 
-[!DNL Target] est hébergé dans des centres de données détenus et loués par Adobe dans le monde entier.
+[!DNL Target] est hébergé dans des centres de données détenus et loués par Adobe dans le monde entier. Les emplacements des clusters centraux hébergent à la fois des centres de collecte et de traitement de données, tandis que les emplacements des clusters Edge ne contiennent que des centres de collecte de données. Chaque suite de rapports est affectée à un centre de traitement des données spécifique.
 
-Les clusters centraux hébergent des centres de collecte et de traitement des données. Les emplacements des clusters Edge contiennent uniquement des centres de collecte de données. Chaque suite de rapports est affectée à un centre de traitement des données spécifique.
-
-Les données d’activité sur le site du client sont collectées par le plus proche des sept clusters Edge. Ces données sont ensuite dirigées vers une destination prédéfinie du cluster central (Oregon, Dublin ou Singapour) pour traitement. Les données du profil du visiteur sont stockées sur le cluster Edge le plus proche du visiteur. Les clusters Edge comprennent les clusters centraux, ainsi que ceux de Virginie, de Mumbai, de Sydney et de Tokyo.
-
-Au lieu de traiter toutes les requêtes de ciblage à partir d’un seul emplacement, elles sont traitées par le cluster Edge le plus proche du visiteur. Cette approche atténue l’impact du temps de déplacement réseau et Internet.
+Les données d’activité sur le site du client sont collectées par le plus proche des sept clusters Edge. Ces données sont ensuite dirigées vers une destination prédéfinie du cluster central (Oregon, Dublin ou Singapour) pour traitement. Les données du profil du visiteur sont stockées sur le cluster Edge le plus proche du visiteur.
 
 ![Carte présentant les différents types de serveurs Target](/help/main/c-intro/assets/target-servers.png)
 
-Les clusters centraux [!DNL Target], hébergés sur Amazon Web Services (AWS), incluent les suivants :
+Le tableau suivant répertorie les emplacements des clusters [!DNL Target] hébergés sur Amazon Web Services (AWS).
 
-* Oregon, États-Unis
-* Dublin, Irlande
-* République de Singapour
-
-Les clusters Edge [!DNL Target], hébergés sur AWS, incluent les suivants :
-
-* Mumbai, Inde
-* Tokyo, Japon
-* Virginie, États-Unis
-* Oregon, États-Unis
-* Sydney, Australie
-* Dublin, Irlande
-* République de Singapour
+| Emplacement | Cluster central | Cluster Edge |
+|---|---|---|
+| Oregon, États-Unis | Oui | Oui |
+| Dublin, Irlande | Oui | Oui |
+| République de Singapour | Oui | Oui |
+| Mumbai, Inde | Non | Oui |
+| Tokyo, Japon | Non | Oui |
+| Virginie, États-Unis | Non | Oui |
+| Sydney, Australie | Non | Oui |
 
 Le service [!DNL Target Recommendations] est hébergé dans un centre de données [!DNL Adobe] en Oregon.
 
 >[!IMPORTANT]
 >
->Il manque actuellement à [!DNL Target] un cluster Edge en Chine, ce qui limite les performances des visiteurs pour [!DNL Target] clients de la région. Le pare-feu et l’absence de clusters Edge peuvent affecter les expériences du site et ralentir le rendu et les temps de chargement des pages. De plus, les professionnels du marketing peuvent rencontrer une latence lors de l’utilisation de l’interface utilisateur de création [!DNL Target].
+>Il manque actuellement à [!DNL Target] un cluster Edge en Chine, ce qui limite les performances des visiteurs pour [!DNL Target] clients de la région. Le pare-feu et l’absence de clusters Edge peuvent affecter les expériences du site et ralentir le rendu et les temps de chargement des pages. Les marketeurs peuvent également rencontrer une latence lors de l&#39;utilisation de l&#39;interface utilisateur de création [!DNL Target].
 
-Si vous le souhaitez, vous pouvez ajouter des clusters Edge de [!DNL Target] sur liste autorisée. Pour plus d’informations, consultez [Ajout des nœuds Edge de Target sur liste autorisée](https://experienceleague.adobe.com/fr/docs/target-dev/developer/implementation/privacy/allowlist-edges){target=_blank}.
+Si vous le souhaitez, [!DNL Target] clusters Edge peuvent être. Pour plus d’informations, consultez [Ajout des nœuds Edge de Target sur liste autorisée](https://experienceleague.adobe.com/fr/docs/target-dev/developer/implementation/privacy/allowlist-edges){target=_blank}.
 
-## Expérience utilisateur protégée {#concept_40A5E781D90A41E4955F80EA9E5F8F96}
+## Expérience utilisateur protégée {#protected-user-experience}
 
-[!DNL Adobe] garantit que la disponibilité et la performance de son infrastructure de ciblage sont aussi fiables que possible. Cependant, les répartitions de communication entre le navigateur d’un visiteur et les serveurs [!DNL Adobe] peuvent interrompre la diffusion de contenu.
+[!DNL Adobe] s’efforce de maintenir son infrastructure de ciblage aussi disponible et performante que possible. Cependant, les répartitions de communication entre le navigateur d’un visiteur et les serveurs [!DNL Adobe] peuvent interrompre la diffusion du contenu.
 
-Pour éviter les interruptions de service et les problèmes de connectivité, tous les emplacements sont configurés pour inclure le contenu par défaut (défini par le client). Ce contenu par défaut s&#39;affiche si le navigateur du visiteur ne parvient pas à se connecter à [!DNL Target].
+Pour éviter les interruptions de service et les problèmes de connectivité, tous les emplacements sont configurés pour inclure le contenu par défaut, défini par le client. Ce contenu par défaut s&#39;affiche si le navigateur du visiteur ne peut pas se connecter à [!DNL Target]. Aucune modification n’est apportée à la page si le navigateur ne parvient pas à se connecter dans un délai d’expiration défini (par défaut : 15 secondes) et le contenu de l’emplacement par défaut s’affiche à la place.
 
-Aucune modification n’est apportée à la page si le navigateur du visiteur ne parvient pas à se connecter dans un délai d’expiration défini (par défaut : 15 secondes). Si ce seuil de délai d’expiration est atteint, le contenu de l’emplacement par défaut est affiché.
+[!DNL Adobe] protège l’expérience utilisateur en optimisant et en protégeant les performances :
 
-[!DNL Adobe] protège l’expérience de l’utilisateur en optimisant et en protégeant les performances.
-
-* [!DNL Adobe] procède aux benchmarks de performances en fonction des normes du secteur, garanties par le [!UICONTROL contrat de niveau de service d’Adobe].
+* [!DNL Adobe] procède aux benchmarks de performances en fonction des normes du secteur, garanties par le contrat de niveau de service d’Adobe.
 * Le réseau Edge garantit la diffusion opportune des données.
-* [!UICONTROL Adobe] utilise une approche à plusieurs niveaux pour sécuriser ses applications, offrant ainsi aux clients le plus haut niveau de disponibilité et de fiabilité.
+* [!DNL Adobe] utilise une approche à plusieurs niveaux pour sécuriser ses applications, offrant ainsi aux clients le plus haut niveau de disponibilité et de fiabilité.
 * [!DNL Target] Consulting aide à l’implémentation et propose une assistance produit continue.
 
-## Tests adaptés à l’optimisation du moteur de recherche (SEO) {#concept_C0C865663CAB4251B66A1F250FD25E6A}
+## Tests compatibles avec l’optimisation du moteur de recherche {#seo}
 
-[!DNL Adobe Target] s’aligne sur les directives des moteurs de recherche pour les tests. [!DNL Google] encourage les tests utilisateur et indique que A/B et [!UICONTROL Multivariate Testing] n’endommage pas les classements des moteurs de recherche organiques si certaines instructions sont suivies.
+[!DNL Adobe Target] s’aligne sur les directives des moteurs de recherche pour les tests. [!DNL Google] encourage les tests utilisateur et indique que A/B et **[!UICONTROL Multivariate Testing]** n’endommage pas les classements des moteurs de recherche organiques si certaines instructions sont suivies. Pour plus d’informations, consultez la [documentation de Google](https://developers.google.com/search/docs/crawling-indexing/website-testing).
 
-[!DNL Adobe Target] s’aligne sur les directives des moteurs de recherche pour les tests.
-
-Pour plus d&#39;informations, consultez la [documentation Google](https://developers.google.com/search/docs/crawling-indexing/website-testing).
-
-* **Pas de cloaking** : le cloaking consiste à afficher un ensemble de contenus aux utilisateurs et un ensemble différent aux robots des moteurs de recherche en identifiant spécifiquement les robots et en leur fournissant un contenu différent.
+* **Pas de cloaking :** le cloaking consiste à afficher un ensemble de contenus aux utilisateurs et un ensemble différent aux robots des moteurs de recherche en identifiant spécifiquement les robots et en leur fournissant un contenu différent.
 
   [!DNL Target] est configuré pour traiter les robots des moteurs de recherche de la même manière que n&#39;importe quel utilisateur. Par conséquent, les robots peuvent être inclus dans les activités s’ils sont sélectionnés de manière aléatoire et « voient » les variations de test.
 
-* **Utiliser rel=« canonical »** : il arrive parfois qu’un test A/B nécessite des URL différentes pour les variations. Dans ce cas, toutes les variations doivent inclure une balise rel=« canonical » référençant l’URL d’origine (contrôle). Par exemple, si [!DNL Adobe] teste sa page d’accueil avec différentes URL pour chaque variation, la balise canonique suivante pour la page d’accueil doit être placée dans la balise `<head>` de chaque variation :
+* **Utiliser rel=« canonical »:** Parfois, un test A/B nécessite des URL différentes pour les variations. Dans ce cas, toutes les variations doivent inclure une balise rel=« canonical » référençant l’URL d’origine (contrôle). Par exemple, si [!DNL Adobe] teste sa page d’accueil avec différentes URL pour chaque variation, la balise canonique suivante pour la page d’accueil doit être placée dans la balise `<head>` de chaque variation :
 
   `<link rel="canonical" href="https://www.adobe.com/fr" />`
 
-* **Utiliser les redirections 302 (temporaires)** : lorsque des URL distinctes sont utilisées pour les pages de variation dans un test, [!DNL Google] recommande d’utiliser la redirection 302 pour diriger le trafic vers les variations de test. La redirection 302 informe les moteurs de recherche que la redirection est temporaire et active uniquement pendant l’exécution du test.
+* **Utiliser les redirections 302 (temporaires) :** Lorsque des URL distinctes sont utilisées pour les pages de variation dans un test, [!DNL Google] recommande d’utiliser la redirection 302 pour diriger le trafic vers les variations de test. La redirection 302 informe les moteurs de recherche que la redirection est temporaire et active uniquement pendant l’exécution du test.
 
-  Une redirection 302 est une redirection côté serveur, tandis que [!DNL Target] et la plupart des fournisseurs d’optimisation utilisent les fonctionnalités côté client. Par conséquent, [!DNL Target] n’est pas entièrement conforme aux recommandations de [!DNL Google] pour les redirections. Cependant, cela n’affecte qu’une petite partie des tests. L’approche standard pour l’exécution de tests via [!DNL Target] implique de modifier le contenu dans une seule URL, ce qui élimine le besoin de redirections. Dans les cas où plusieurs URL sont requises pour les variations de test, [!DNL Target] utilise la commande JavaScript `window.location`, qui ne spécifie pas si la redirection est une 301 ou une 302.
+  Une redirection 302 est une redirection côté serveur, tandis que [!DNL Target] et la plupart des fournisseurs d’optimisation utilisent les fonctionnalités côté client. Par conséquent, [!DNL Target] n&#39;est pas entièrement conforme aux recommandations de redirection de [!DNL Google]. Cependant, cela n’affecte qu’une petite partie des tests. L’approche standard pour l’exécution de tests via [!DNL Target] implique de modifier le contenu dans une seule URL, ce qui élimine le besoin de redirections. Lorsque plusieurs URL sont requises pour les variations de test, [!DNL Target] utilise la commande JavaScript `window.location`, qui ne spécifie pas si la redirection est une 301 ou une 302.
 
   [!DNL Adobe] recherche activement des solutions pour se conformer pleinement aux directives des moteurs de recherche. Pour les clients ayant besoin d&#39;URL distinctes pour les tests, [!DNL Adobe] estime que l&#39;implémentation correcte des balises canoniques réduit les risques associés.
 
-* **Exécuter des expériences uniquement aussi longtemps que nécessaire** : [!DNL Adobe] définit « aussi longtemps que nécessaire » comme le temps nécessaire pour atteindre la signification statistique. [!DNL Target] offre les bonnes pratiques et le [!DNL Adobe Target] [Calculateur de taille d’échantillon](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) pour déterminer à quel moment votre test a atteint ce point. [!DNL Adobe] recommande d’incorporer l’implémentation en codage en dur des tests concluants dans votre workflow de test et d’allouer les ressources appropriées.
+* **Exécuter des expériences uniquement aussi longtemps que nécessaire :** [!DNL Adobe] définit « aussi longtemps que nécessaire » comme le temps nécessaire pour atteindre la signification statistique. [!DNL Target] offre les bonnes pratiques et le [!DNL Adobe Target] [Calculateur de taille d’échantillon](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) pour déterminer quand un test a atteint ce point. [!DNL Adobe] recommande d’incorporer l’implémentation en codage en dur des tests concluants dans le workflow de test et d’allouer les ressources appropriées.
 
   L’utilisation de [!DNL Target] pour « publier » les tests gagnants n’est pas recommandée en tant que solution à long terme. Si le test gagnant est publié en permanence pour 100 % des utilisateurs, cette approche peut être utilisée temporairement lors du codage en dur du test gagnant.
 
-  Tenez compte de ce que votre test a changé. Les mises à jour mineures, telles que les couleurs des boutons, n’ont aucune incidence sur les classements organiques. Toutefois, les modifications de texte doivent être codées en dur.
+  Réfléchissez à ce que le test a changé. Les mises à jour mineures, telles que les couleurs des boutons, n’affectent pas les classements organiques, mais les modifications de texte doivent être codées en dur.
 
-  Tenez également compte de l’accessibilité de la page que vous testez. Si la page n’est pas accessible aux moteurs de recherche et n’a jamais été conçue pour être classée dans le référencement organique, ces considérations ne s’appliquent pas. Un bon exemple est une page de destination pour une campagne par e-mail.
+  Tenez également compte de l’accessibilité de la page testée. Si la page n’est pas accessible aux moteurs de recherche et n’a jamais été conçue pour être classée dans le référencement organique, ces considérations ne s’appliquent pas. Un bon exemple est une page de destination pour une campagne par e-mail.
 
-Google indique que les variations d’un test n’ont souvent que peu ou pas d’impact sur le fragment de résultat de recherche ou le classement d’une page.
-
-[!UICONTROL Adobe] estime qu’il serait difficile de modifier involontairement la signification du contenu original dans les variations de test. Cependant, [!UICONTROL Adobe] recommande de connaître les thèmes de mots-clés sur une page et de conserver ces thèmes. Les modifications apportées au contenu d’une page, en particulier l’ajout ou la suppression de mots-clés pertinents, peuvent donner lieu à des changements de classement pour l’URL dans les recherches organiques. [!DNL Adobe] recommande de consulter votre partenaire SEO dans le cadre de votre protocole de test.
+Google indique que les variations d’un test n’ont souvent que peu ou pas d’impact sur le fragment de résultat de recherche ou le classement d’une page. [!DNL Adobe] estime qu’il serait difficile de modifier involontairement la signification du contenu original dans les variations de test. Cependant, [!DNL Adobe] recommande de connaître les thèmes de mots-clés sur une page et de conserver ces thèmes. Les modifications apportées au contenu d’une page, notamment l’ajout ou la suppression de mots-clés pertinents, peuvent modifier le classement de l’URL dans la recherche organique. [!DNL Adobe] recommande également de collaborer avec un partenaire SEO dans le cadre du protocole de test.
 
 ## Robots {#bots}
 
@@ -272,20 +221,20 @@ Google indique que les variations d’un test n’ont souvent que peu ou pas d�
 
 >[!NOTE]
 >
-> Pour les requêtes [!DNL Server-Side], la valeur transmise dans le [nœud « Context » de la requête](https://developers.adobetarget.com/api/delivery-api/#tag/Delivery-API) est prioritaire sur la chaîne de l’agent utilisateur pour la détection des robots.
+>Pour les requêtes [!DNL Server-Side], la valeur transmise dans le [nœud « Context » de la requête](https://developers.adobetarget.com/api/delivery-api/#tag/Delivery-API) est prioritaire sur la chaîne de l’agent utilisateur pour la détection des robots.
 
-Le trafic identifié comme généré par les robots est toujours diffusé. Les robots sont traités comme des utilisateurs standard afin de s’assurer que [!DNL Target] s’aligne sur les directives SEO. Cependant, le trafic de robots peut fausser les tests A/B ou les algorithmes de personnalisation s’il est traité comme des utilisateurs normaux. Par conséquent, le trafic de robots connu dans votre activité [!DNL Target] est traité différemment. La suppression du trafic de robots permet de mesurer plus précisément l’activité des utilisateurs et utilisatrices.
+Le trafic identifié comme généré par les robots est toujours diffusé. Les robots sont traités comme des utilisateurs standard afin de s’assurer que [!DNL Target] s’aligne sur les directives SEO. Cependant, le trafic de robots peut fausser les tests A/B ou les algorithmes de personnalisation s’il est traité comme un trafic utilisateur normal, de sorte que le trafic de robots connu dans une activité [!DNL Target] est géré différemment. La suppression du trafic de robots permet de mesurer plus précisément l’activité des utilisateurs et utilisatrices.
 
 Pour le trafic de robots connu, [!DNL Target] ne :
 
 * Ne crée pas ni ne récupère de profil de visiteur
 * Consigner les attributs de profil ou exécuter les scripts de profil
 * Recherche des segments [!DNL Adobe Audience Manager] (AAM) (le cas échéant)
-* Utiliser de trafic de robots dans la modélisation ou la diffusion de contenu personnalisé pour les activités d’[!UICONTROL Recommendations], de [!UICONTROL ciblage automatique], d’[!UICONTROL Automated Personalization] ou d’[!UICONTROL affectation automatique]
+* Utiliser de trafic de robots dans la modélisation ou la diffusion de contenu personnalisé pour les activités d’**[!UICONTROL Recommendations]**, de **[!UICONTROL ciblage automatique]**, d’**[!UICONTROL Automated Personalization]** ou d’**[!UICONTROL affectation automatique]**
 * Ne consigne pas de visite d’activité pour la création de rapports
 * Ne consigne pas de données à envoyer à la plateforme [!DNL Adobe Experience Cloud]
 
-Pour le trafic de robots connu, lors de l’utilisation de [!UICONTROL Analytics for Target] (A4T), [!DNL Target] ne :
+Pour le trafic de robots connu, lors de l’utilisation de **[!UICONTROL Analytics for Target]** (A4T), [!DNL Target] ne :
 
 * d’événements à [!DNL Analytics]
 

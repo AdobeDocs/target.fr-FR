@@ -16,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: ed58f4a1-16eb-4c8c-b505-be9da766a9ec
     internal-label: Recommendations
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 62%
@@ -39,7 +39,7 @@ Si vous sélectionnez plusieurs critères, le trafic est réparti uniformément 
 
 1. Lors de la création d’une [recommandation](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity), dans la boîte de dialogue **[!UICONTROL Sélectionner les critères]**, recherchez et sélectionnez un ou plusieurs critères.
 
-   Vous pouvez utiliser le filtre [!UICONTROL Type de secteur], le filtre [!UICONTROL Type de page] et la case à cocher [!UICONTROL Compatible] pour filtrer la liste des critères. Ces options vous aident à localiser les critères souhaités.
+   Vous pouvez utiliser le filtre **[!UICONTROL Type de secteur]**, le filtre **[!UICONTROL Type de page]** et la case à cocher **[!UICONTROL Compatible]** pour filtrer la liste des critères. Ces options vous aident à localiser les critères souhaités.
 
    * **Type de secteur industriel :** le type de secteur industriel permet de classer les critères [!DNL Recommendations]. Pour modifier le secteur d’activité vertical par défaut, cliquez sur **[!UICONTROL Recommendations]** > **[!UICONTROL Paramètres]** et sélectionnez le paramètre **[!UICONTROL Secteur vertical]** par défaut souhaité.
    * **Type de page :** le type de page vous aide à classer les recommandations. Il existe également des critères intégrés que vous pouvez choisir pour chaque type de page.

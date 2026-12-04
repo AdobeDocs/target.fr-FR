@@ -1,7 +1,7 @@
 ---
 keywords: Administration, rôle d’approbateur, approbateur
 description: Effectuez les premières tâches que les administrateurs d’Adobe Target doivent effectuer après avoir reçu l’invitation par e-mail à Adobe Experience Cloud.
-title: Par Où Commencer L'Administration De [!DNL Target] ?
+title: Premières étapes de l’administrateur
 feature: Administration & Configuration
 role: Admin
 level: Beginner
@@ -23,76 +23,65 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
-source-wordcount: '556'
-ht-degree: 9%
+source-wordcount: '421'
+ht-degree: 4%
 ---
-# Premières étapes de l’administrateur
+# Premières étapes de l’administrateur {#start-target}
 
-Effectuez ces étapes après avoir reçu une invitation à rejoindre [!DNL Adobe Target] via le [!DNL Adobe Experience Cloud]. Lorsque vous êtes prêt à configurer les valeurs par défaut du compte, consultez [Comment administrer Target ?](/help/main/administrating-target/administrating-target.md). Pour obtenir de l’aide sur la recherche de **[!UICONTROL Administration]** dans l’interface utilisateur, consultez [Comprendre l’ [!DNL Target] interface utilisateur](/help/main/c-intro/understand-the-target-ui.md).
+>[!BEGINSHADEBOX]
 
-**Présentation des workflows**
+**Sur cette page :** Découvrez les premières tâches qu’un administrateur [!DNL Target] effectue après avoir reçu l’invitation à l’utilisateur [!DNL Adobe Experience Cloud].
 
-1. [Être invité à rejoindre Target](#task_3E0817630774431983FAA3D2CB2E75BD) : un administrateur système vous ajoute dans le [!DNL Adobe Admin Console].
-1. [Accepter l&#39;invitation](#task_24FE66659E634B24AB61DB8497772E17) : connectez-vous à [!DNL Experience Cloud] et liez votre compte [!DNL Target].
-1. [Attribuez-vous le rôle d’approbateur](#task_15CAA437A71444E2932B333D5E66A3C7) : confirmez l’accès et les autorisations pour votre type de licence.
-1. [Gestion des utilisateurs](/help/main/administrating-target/c-user-management/user-management.md) : ajoutez des utilisateurs et attribuez des rôles pour [!DNL Target Standard] ou [!DNL Target Premium].
+>[!ENDSHADEBOX]
 
-## Être invité à [!DNL Target] {#task_3E0817630774431983FAA3D2CB2E75BD}
+Les premières tâches consistent à recevoir une invitation, à accepter l&#39;invitation et à lier le compte [!DNL Target], puis à affecter le rôle **[!UICONTROL Approbateur]**. Après ces tâches, configurez les utilisateurs pour [!DNL Target Standard] ou [!DNL Target Premium] comme décrit dans [Gérer les utilisateurs](/help/main/administrating-target/c-user-management/c-user-management/user-management.md).
 
-Un administrateur système dans [!DNL Adobe Admin Console] doit vous ajouter en tant qu’utilisateur dans [!DNL Target] en vous invitant à rejoindre. L’administrateur doit également vous ajouter à un ou plusieurs profils de produit spécifiques au rôle (groupes d’utilisateurs). Les deux tâches sont effectuées dans le [Adobe Admin Console](https://adminconsole.adobe.com).
+Une fois prêt à configurer les valeurs par défaut du compte, consultez [Prise en main de l’administration de Target](/help/main/administrating-target/administrating-target.md). Pour obtenir de l’aide sur la recherche de **[!UICONTROL Administration]** dans l’interface utilisateur, consultez [Comprendre l’ [!DNL Target] interface utilisateur](/help/main/c-intro/understand-the-target-ui.md).
+
+## Être invité à [!DNL Target] {#get-invited}
+
+Un administrateur système dans [!DNL Adobe Admin Console] doit ajouter l’administrateur en tant qu’utilisateur dans [!DNL Target] en l’invitant à rejoindre. L’administrateur système doit également les ajouter à un ou plusieurs profils de produit spécifiques au rôle (groupes d’utilisateurs). Les deux tâches sont effectuées dans le [Adobe Admin Console](https://adminconsole.adobe.com).
 
 Pour obtenir des conseils détaillés, consultez [Découvrez comment gérer les utilisateurs et les profils de produit](https://helpx.adobe.com/fr/enterprise/using/users.html) dans la documentation Adobe Enterprise.
 
-Une fois que l’administrateur a effectué ces étapes, vous recevez un e-mail d’invitation.
+Une fois que l’administrateur système a effectué ces étapes, un e-mail d’invitation est envoyé.
 
-## Acceptation de l’invitation {#task_24FE66659E634B24AB61DB8497772E17}
+## Acceptation de l’invitation {#accept-invitation}
 
-Après avoir reçu l&#39;invitation à rejoindre le [!DNL Adobe Experience Cloud], acceptez-le, connectez-vous et acceptez le [!UICONTROL Contrat de licence de l&#39;utilisateur final] (CLUF).
+Une fois l’invitation à rejoindre le [!DNL Adobe Experience Cloud] reçue, acceptez-la, connectez-vous et acceptez le **[!UICONTROL Contrat de licence de l’utilisateur final]** (CLUF).
 
-Procédez comme suit pour accepter l’invitation et lier [!DNL Target] à votre compte [!DNL Experience Cloud] :
+Procédez comme suit pour accepter l’invitation et lier [!DNL Target] au compte [!DNL Experience Cloud] :
 
 1. Acceptez l’invitation à rejoindre [!DNL Adobe Experience Cloud].
-1. Si vous ne possédez pas déjà un Adobe ID, vous êtes invité à en créer un.
-
-   Si vous disposez déjà d’une Adobe ID, connectez-vous lorsque vous y êtes invité.
-
-1. Acceptez les [!UICONTROL conditions d&#39;utilisation].
-
-1. Vérifiez le résumé de ce que vous avez fait jusqu’à présent, puis cliquez sur **[!UICONTROL Continuer vers Experience Cloud]**.
-
+1. Lorsque vous y êtes invité, créez une Adobe ID si elle n’existe pas encore ou connectez-vous avec l’Adobe ID existante.
+1. Acceptez les **[!UICONTROL conditions d&#39;utilisation]**.
+1. Consultez le résumé des étapes effectuées jusqu’à présent, puis cliquez sur **[!UICONTROL Continuer vers Experience Cloud]**.
 1. Connectez-vous à [!DNL Adobe Experience Cloud] et cliquez sur **[!UICONTROL Lier le compte]**.
 
    >[!NOTE]
    >
-   >Si vous ne liez pas votre compte, vous ne pouvez pas accéder à [!DNL Target].
+   >Si le compte n&#39;est pas lié, [!DNL Target] n&#39;est pas accessible.
 
-   Tous les [!UICONTROL produits Experience Cloud] apparaissent sur la page de liaison. Cliquez sur **[!UICONTROL Lier Target]**, puis entrez votre nom d&#39;utilisateur et votre mot de passe [!DNL Target].
+   Tous les **[!UICONTROL produits Experience Cloud]** apparaissent sur la page de liaison. Cliquez sur **[!UICONTROL Lier Target]**, puis entrez le nom d&#39;utilisateur et le mot de passe [!DNL Target].
 1. Cliquez sur **[!UICONTROL Continuer vers Experience Cloud]**.
 
-   À ce stade, vous ne disposez peut-être pas encore de profils de produit avec des droits à lier ; votre administrateur système peut les attribuer dans le [!DNL Adobe Admin Console].
+   À ce stade, il se peut qu’il n’y ait pas encore de profils de produit avec des droits à lier. L’administrateur système peut les affecter dans le [!DNL Adobe Admin Console].
 1. Si vous le souhaitez, regardez la vidéo qui présente le [!DNL Adobe Experience Cloud].
-1. Pour actualiser vos privilèges et ouvrir le produit, déconnectez-vous de [!DNL Adobe Experience Cloud], puis reconnectez-vous.
-1. Continuer vers [Attribuez-vous le rôle d&#39;approbateur](#task_15CAA437A71444E2932B333D5E66A3C7).
+1. Pour actualiser les privilèges et ouvrir le produit, déconnectez-vous de [!DNL Adobe Experience Cloud], puis reconnectez-vous.
 
-## Attribution à vous-même du rôle d’approbateur {#task_15CAA437A71444E2932B333D5E66A3C7}
+La tâche suivante consiste à [attribuer le rôle d&#39;approbateur](#assign-approver).
 
-Après avoir accepté l’invitation et vous être connecté, confirmez que [!DNL Target] apparaît dans votre compte [!DNL Experience Cloud], puis attribuez-vous le rôle [!UICONTROL Approbateur] pour [!DNL Target].
+## Attribuer le rôle d’approbateur {#assign-approver}
 
-Sélectionnez les conseils correspondant à votre licence :
+Après avoir accepté l’invitation et s’être connecté, vérifiez que [!DNL Target] apparaît dans le compte [!DNL Experience Cloud], puis attribuez le rôle **[!UICONTROL Approbateur]** pour [!DNL Target].
 
-* Si votre organisation dispose d’une licence [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905), consultez [Découvrez comment spécifier des rôles et des autorisations](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions) dans *Utilisateurs*.
-* Si votre organisation dispose d’une licence [Target Premium](/help/main/c-intro/intro.md#premium), voir [Étape 6 : Spécification des rôles et autorisations](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_8C425E43E5DD4111BBFC734A2B7ABC80) dans *Configuration des autorisations d’Entreprise*.
+Les conseils dépendent de la licence de l’organisation :
 
-Vous pouvez ensuite configurer des utilisateurs pour [!DNL Target Standard] ou [!DNL Target Premium]. Consultez [Gestion des utilisateurs](/help/main/administrating-target/c-user-management/user-management.md) pour obtenir un aperçu et des liens vers le workflow approprié pour votre licence.
+* Pour une licence [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905), consultez [Découvrez comment spécifier des rôles et des autorisations](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions).
+* Pour une licence [Target Premium](/help/main/c-intro/intro.md#premium), voir [Étape 6 : spécifier les rôles et autorisations](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#specify-roles).
 
-## Autorisations requises pour la modification des paramètres de [!UICONTROL Administration] {#admin-permissions}
 
-**Avant le 22 avril 2025** : les utilisateurs disposant de [!UICONTROL droits d’approbateur] dans [!DNL Adobe Admin Console] pouvaient modifier ou changer tous les paramètres des pages [[!UICONTROL Administration]](/help/main/administrating-target/administrating-target.md) dans [!DNL Target], quel que soit leur rôle [!DNL Target].
-
-**À compter du 22 avril 2025** : seuls les administrateurs [!UICONTROL Produit] et [!UICONTROL Solutions] peuvent mettre à jour les paramètres des sections [[!UICONTROL Administration]](/help/main/administrating-target/administrating-target.md), quels que soient leurs rôles dans [!DNL Target] espaces de travail. Les utilisateurs ne disposant pas de cette autorisation ont un accès en lecture seule aux sections [!UICONTROL Administration].
-
-Cette modification améliore le contrôle organisationnel sur la configuration de l’instance [!DNL Target] et permet d’éviter les mises à jour accidentelles qui pourraient affecter la diffusion des activités entre les équipes de test et de personnalisation.
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-start-target.md}}

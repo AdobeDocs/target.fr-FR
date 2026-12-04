@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -33,7 +33,7 @@ ht-degree: 25%
 
 >[!ENDSHADEBOX]
 
-L’[!UICONTROL URL de l’activité] détermine la page utilisée dans l’activité. Il s’agit de la page qui s’ouvre dans le [!UICONTROL compositeur d’expérience visuelle] (VEC) ou dans le [!UICONTROL compositeur d’expérience d’après les formulaires] lorsque l’activité est conçue dans [!DNL Adobe Target].
+L’**[!UICONTROL URL de l’activité]** détermine la page utilisée dans l’activité. Il s’agit de la page qui s’ouvre dans le **[!UICONTROL compositeur d’expérience visuelle]** (VEC) ou dans le **[!UICONTROL compositeur d’expérience d’après les formulaires]** lorsque l’activité est conçue dans [!DNL Adobe Target].
 
 ## Spécifier l’URL de l’activité {#specify-url}
 

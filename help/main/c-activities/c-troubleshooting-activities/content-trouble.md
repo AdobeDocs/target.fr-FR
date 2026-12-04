@@ -31,10 +31,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1677'
-ht-degree: 55%
+source-wordcount: '1675'
+ht-degree: 54%
 ---
 # Résolution des problèmes liés à la diffusion de contenu {#content-trouble}
 
@@ -58,7 +58,7 @@ Vous devez disposer de l’une des autorisations utilisateur suivantes pour gén
 
 * Autorisation au moins **[!UICONTROL Éditeur]** (ou **[!UICONTROL Approbateur]**)
 
-  Pour plus d’informations concernant les clients [!DNL Target Standard], consultez [Spécifier les rôles et autorisations](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions) dans *Utilisateurs*. Pour plus d’informations concernant les clients [!DNL Target Premium], consultez [Configuration des autorisations d’Enterprise](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md).
+  Pour plus d’informations sur les clients [!DNL Target Standard], voir [Spécifier les rôles et autorisations](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions). Pour plus d’informations concernant les clients [!DNL Target Premium], consultez [Configuration des autorisations d’Enterprise](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md).
 
 * Rôle d’administrateur au niveau de l’espace de travail/du profil de produit
 
@@ -197,7 +197,7 @@ at.js ne déclenche pas les requêtes [!DNL Target] si vous utilisez un type doc
 
 L’**[!UICONTROL URL de l’activité]** détermine la page qui qualifie les visiteurs pour l’activité et effectue le rendu des expériences de l’activité aux utilisateurs. Lorsque vous y êtes invité au cours de la création de lʼactivité, la saisie de lʼURL dans son entièreté ne garantit pas toujours que le contenu sera diffusé sur la page du site, en particulier sʼil sʼagit dʼURL contenant des paramètres de chaîne de requête.
 
-Par défaut, le [!UICONTROL compositeur d’expérience visuelle] (VEC) ouvre la page spécifiée dans vos [paramètres du compositeur d’expérience visuelle](/help/main/administrating-target/visual-experience-composer-set-up.md). Vous pouvez également spécifier une autre page au cours de la création de lʼactivité.
+Par défaut, le **[!UICONTROL compositeur d’expérience visuelle]** (VEC) ouvre la page spécifiée dans vos [paramètres du compositeur d’expérience visuelle](/help/main/administrating-target/visual-experience-composer-set-up.md). Vous pouvez également spécifier une autre page au cours de la création de lʼactivité.
 
 Pour afficher une autre page après l’ouverture du compositeur d’expérience visuelle, cliquez sur **[!UICONTROL Configurer l’icône d’engrenage]** > sélectionnez **[!UICONTROL Diffusion de la page]** > puis spécifiez l’URL de votre choix dans le champ **[!UICONTROL URL de l’activité]**.
 

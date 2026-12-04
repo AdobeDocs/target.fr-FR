@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 19%
@@ -44,7 +44,7 @@ La page **[!UICONTROL Objectifs et paramètres]** de [!DNL Adobe Target] vous pe
 
 Les paramètres disponibles varient selon que vous utilisez Target ou [Analytics comme source de création de rapports](/help/main/c-integrating-target-with-mac/a4t/a4t.md).
 
-Les mêmes paramètres s’appliquent aux activités de [!UICONTROL ciblage d’expérience] (XT) et de [!UICONTROL test multivarié] (MVT), à l’exception de la [méthodologie statistique](#section_statistical-methodology), disponible uniquement pour les activités A/B.
+Les mêmes paramètres s’appliquent aux activités de **[!UICONTROL ciblage d’expérience]** (XT) et de **[!UICONTROL test multivarié]** (MVT), à l’exception de la [méthodologie statistique](#section_statistical-methodology), disponible uniquement pour les activités A/B.
 
 * [Paramètres d’activité](#section_DCBDC354261F420EBD4B43EA34947BAC) : objectif, priorité et durée
 * [Paramètres de création de rapports](#section_13119392051044FBA6387D9B3B1C43CF) : source de création de rapports, mesure d’objectif, mesures supplémentaires et audiences

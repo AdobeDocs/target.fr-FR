@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2194'
 ht-degree: 22%
@@ -27,11 +27,11 @@ ht-degree: 22%
 
 >[!BEGINSHADEBOX]
 
-**Sur cette page :** Découvrez comment afficher, modifier, supprimer et ajouter des modifications dans le panneau **[!UICONTROL Modifications]** du [!UICONTROL compositeur d’expérience visuelle] (VEC) et comment utiliser le code personnalisé.
+**Sur cette page :** Découvrez comment afficher, modifier, supprimer et ajouter des modifications dans le panneau **[!UICONTROL Modifications]** du **[!UICONTROL compositeur d’expérience visuelle]** (VEC) et comment utiliser le code personnalisé.
 
 >[!ENDSHADEBOX]
 
-Le panneau **[!UICONTROL Modifications]** dans [!DNL Adobe Target] affiche toutes les modifications apportées à la page dans le [!UICONTROL compositeur d’expérience visuelle] (VEC) et autorise des modifications supplémentaires en cliquant sur chaque élément de la page et [en sélectionnant une action](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md). Chaque modification apparaît comme une action ou un élément distinct dans la liste **[!UICONTROL Modifications]**. Vous pouvez également ajouter des modifications directement, avec l’un des types suivants : sélecteur CSS, mbox et code personnalisé.
+Le panneau **[!UICONTROL Modifications]** dans [!DNL Adobe Target] affiche toutes les modifications apportées à la page dans le **[!UICONTROL compositeur d’expérience visuelle]** (VEC) et autorise des modifications supplémentaires en cliquant sur chaque élément de la page et [en sélectionnant une action](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md). Chaque modification apparaît comme une action ou un élément distinct dans la liste **[!UICONTROL Modifications]**. Vous pouvez également ajouter des modifications directement, avec l’un des types suivants : sélecteur CSS, mbox et code personnalisé.
 
 ## Présentation des modifications {#modifications-overview}
 

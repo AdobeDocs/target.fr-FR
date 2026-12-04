@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '407'
 ht-degree: 43%
@@ -32,13 +32,13 @@ ht-degree: 43%
 
 Choisissez une mesure de succès qui qualifie l’utilisateur pour l’audience de rapport dans [!DNL Adobe Target].
 
-Pour toutes les activités, la liste déroulante [!UICONTROL S’applique à] permet d’appliquer une audience à une mesure de succès pour visualiser les nombres présentés dans les rapports une fois la mesure atteinte et pour les actions ultérieures.
+Pour toutes les activités, la liste déroulante **[!UICONTROL S’applique à]** permet d’appliquer une audience à une mesure de succès pour visualiser les nombres présentés dans les rapports une fois la mesure atteinte et pour les actions ultérieures.
 
 ![image success_metric](assets/success_metric.png)
 
 Imaginons, par exemple, que vous avez créé une activité pour tous les visiteurs qui entrent sur votre page d’accueil et qui accèdent ensuite à la page de conversion, mais que vous voulez également analyser plus en détails les visiteurs qui ont ajouté dans leur panier des produits pour un montant supérieur à 50 USD avant la conversion.
 
-La liste déroulante [!UICONTROL Appliqué à] fournit potentiellement trois catégories :
+La liste déroulante **[!UICONTROL Appliqué à]** fournit potentiellement trois catégories :
 
 * Tout visiteur ou visiteuse de l’activité
 * Seuls les visiteurs qui atteignent une certaine étape de l’activité
@@ -48,7 +48,7 @@ Autrement dit, vous pouvez spécifier qu’un visiteur doit avoir atteint une mb
 
 >[!NOTE]
 >
->[Les mesures de succès](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) sont disponibles uniquement si vous les avez configurées pour votre activité. Si vous n’avez pas défini de mesures de succès, vous ne voyez que deux options dans la liste déroulante : [!UICONTROL Entrée de campagne] et [!UICONTROL Conversion].
+>[Les mesures de succès](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) sont disponibles uniquement si vous les avez configurées pour votre activité. Si vous n’avez pas défini de mesures de succès, vous ne voyez que deux options dans la liste déroulante : **[!UICONTROL Entrée de campagne]** et **[!UICONTROL Conversion]**.
 
 
 ## Considérations
@@ -57,11 +57,11 @@ Prenez en compte les points suivants lorsque vous appliquez une audience de rapp
 
 * Seules les mesures de succès commençant par celle à laquelle l’audience est appliquée affichent les données de rapports segmentées par l’audience
 * Les mesures de succès précédant celles auxquelles l’audience est appliquée ne seront pas segmentées par l’audience et afficheront toutes les données du visiteur
-* Les mesures sont prises en compte en fonction de leur ordre dans la définition de l’activité, l’[!UICONTROL objectif de Principal] étant le dernier.
+* Les mesures sont prises en compte en fonction de leur ordre dans la définition de l’activité, l’**[!UICONTROL objectif de Principal]** étant le dernier.
 
 ## Afficher la segmentation dans les rapports
 
-Pour afficher la segmentation dans les rapports, sélectionnez l’audience souhaitée dans la liste déroulante [!UICONTROL Audience] du rapport de l’activité.
+Pour afficher la segmentation dans les rapports, sélectionnez l’audience souhaitée dans la liste déroulante **[!UICONTROL Audience]** du rapport de l’activité.
 
 ![image reporting_audience_dropdown](assets/reporting_audience_dropdown.png)
 

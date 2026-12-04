@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '193'
 ht-degree: 34%
@@ -37,7 +37,7 @@ ht-degree: 34%
 >
 >L&#39;équipe [!DNL Target] met actuellement à jour les adresses de passerelle NAT pour télécharger [!DNL Recommendations] flux. Lorsque la liste autorisée d’adresses IP est implémentée, procédez à la liste autorisée des nouveaux hôtes AWS suivants. La mise hors service des hôtes existants est prévue pour le 30 juin 2024. Pour assurer une transition en douceur, placez l’ensemble des neuf adresses sur la liste autorisée. La suppression des adresses existantes n’est pas urgente.
 
-Les activités [!DNL Target] [!UICONTROL Recommendations] utilisent les hôtes AWS suivants lors de l’accès aux serveurs FTP des clients.
+Les activités [!DNL Target] **[!UICONTROL Recommendations]** utilisent les hôtes AWS suivants lors de l’accès aux serveurs FTP des clients.
 
 **Nouveaux hôtes** :
 
@@ -58,4 +58,4 @@ Les activités [!DNL Target] [!UICONTROL Recommendations] utilisent les hôtes A
 | Oregon | `44.232.167.82` |
 | Oregon | `52.41.252.205` |
 
-Les API [!DNL Target] [!UICONTROL Recommendations] utilisent également les mêmes hôtes AWS.
+Les API [!DNL Target] **[!UICONTROL Recommendations]** utilisent également les mêmes hôtes AWS.

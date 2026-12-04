@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -23,11 +23,11 @@ Les rapports incluent plusieurs points de données et représentations de visual
 
 >[!NOTE]
 >
->Cette fonctionnalité est disponible uniquement lors de l&#39;affichage de rapports dans la vue [!UICONTROL Tableau]. Cette fonctionnalité n’est pas disponible pour les activités utilisant [Analytics comme source de rapports (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t).
+>Cette fonctionnalité est disponible uniquement lors de l&#39;affichage de rapports dans la vue **[!UICONTROL Tableau]**. Cette fonctionnalité n’est pas disponible pour les activités utilisant [Analytics comme source de rapports (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t).
 
 ## Interprétation des données {#section_62C0D7E76F3D49A7B3C371C82AEF27D5}
 
-L’illustration suivante présente les [!UICONTROL limites de l’effet élévateur et les informations sur le niveau de confiance] :
+L’illustration suivante présente les **[!UICONTROL limites de l’effet élévateur et les informations sur le niveau de confiance]** :
 
 ![Rapport élévateur moyen et degré de confiance](/help/main/c-reports/c-report-settings/assets/lift-screenshot-new.png)
 
@@ -122,6 +122,6 @@ Les limites de l’effet élévateur pour l’expérience B seraient alors :
 Dans certains cas, [!DNL Target] n’affiche pas les limites de l’effet élévateur :
 
 * Quelle que soit l’activité, lorsque le nombre total de visites ou de visiteurs est inférieur à 30.
-* Pour les activités d’[!UICONTROL affectation automatique], aucune limite d’effet élévateur ne s’affiche jusqu’à ce qu’une expérience atteigne un degré de confiance de 60 %.
+* Pour les activités d’**[!UICONTROL affectation automatique]**, aucune limite d’effet élévateur ne s’affiche jusqu’à ce qu’une expérience atteigne un degré de confiance de 60 %.
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

@@ -1,7 +1,7 @@
 ---
 keywords: implémenter, implémentation
-description: Découvrez comment implémenter Adobe [!DNL Target] sur votre site. Définissez vos paramètres globaux, votre méthode d’implémentation (AEP Web SDK ou at.js), etc.
-title: Comment mettre en œuvre [!DNL Target] sur mon site ?
+description: Découvrez comment implémenter Adobe [!DNL Target] sur un site, y compris les paramètres globaux et la méthode d’implémentation (AEP Web SDK ou at.js).
+title: Mise en œuvre
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -28,21 +28,27 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '186'
-ht-degree: 29%
+source-wordcount: '202'
+ht-degree: 11%
 ---
-# Mise en œuvre
+# Mise en œuvre {#implementation}
 
-Avant de commencer à utiliser [!DNL Adobe Target], vous devez l’implémenter sur votre site, comprendre quelques concepts et termes de base, connaître le fonctionnement de [!DNL Target] et son intégration à votre infrastructure, et comprendre comment les visiteurs sont suivis par le système [!DNL Target].
+>[!BEGINSHADEBOX]
 
-Pour plus d’informations, consultez les différentes rubriques sous [Implémentation de Target](/help/main/c-implementing-target/implementing-target.md).
+**Sur cette page :** Découvrez comment ouvrir la page **[!UICONTROL Implémentation]** et où trouver les conseils pour l’implémentation de [!DNL Target] sur un site.
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target] doit être implémenté sur le site avant de pouvoir être utilisé. L’implémentation nécessite une compréhension de quelques concepts et termes de base, du fonctionnement et de l’intégration de [!DNL Target] à l’infrastructure, ainsi que du suivi des visiteurs par le système [!DNL Target]. Pour plus d’informations, consultez les rubriques sous [Implémentation de Target](/help/main/c-implementing-target/implementing-target.md).
 
 >[!NOTE]
 >
->Les balises dans [!DNL Adobe Experience Platform] constituent la méthode privilégiée pour implémenter [!DNL Target]. Les balises dans [!DNL Adobe Experience Platform] représentent la nouvelle génération de fonctionnalités de gestion des balises proposées par [!DNL Adobe]. Les balises offrent aux clients un moyen simple de déployer et gérer les balises d’analyse, de marketing et de publicité nécessaires pour proposer des expériences client pertinentes. Pour plus d’informations, voir [Implémenter [!DNL Target] à l’aide de [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html?lang=fr){target=_blank}.
+>Les balises dans [!DNL Adobe Experience Platform] constituent la méthode privilégiée pour implémenter [!DNL Target]. Les balises représentent la nouvelle génération des fonctionnalités de gestion des balises de [!DNL Adobe]. Elles offrent aux clients un moyen simple de déployer et de gérer les balises d’analyse, de marketing et de publicité nécessaires pour offrir des expériences client pertinentes. Pour plus d’informations, voir [Implémenter [!DNL Target] à l’aide de [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html?lang=fr){target=_blank}.
 
-1. Pour accéder à la page [!UICONTROL Implémentation], cliquez sur **[!UICONTROL Administration]** > **[!UICONTROL Implémentation]**.
+1. Pour accéder à la page **[!UICONTROL Implémentation]**, cliquez sur **[!UICONTROL Administration]** > **[!UICONTROL Implémentation]**.
 
-1. Pour plus d’informations relatives aux paramètres de cette page, consultez [Implémentation de Target sans gestionnaire de balises](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html){target=_blank}.
+   ![Page de rapport](/help/main/administrating-target/assets/implementation.png)
+
+1. Pour plus d’informations sur les paramètres de cette page, consultez [Implémentation de Target sans gestionnaire de balises](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html){target=_blank}.

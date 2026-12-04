@@ -16,33 +16,47 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '336'
-ht-degree: 53%
+source-wordcount: '376'
+ht-degree: 3%
 ---
-# Exclusion des valeurs extrêmes
+# Exclusion des valeurs extrêmes {#exclude-extreme-values}
 
-Vous pouvez exclure des valeurs extrêmes de l&#39;impact sur les rapports dans [!DNL Adobe Target], de sorte que quelques commandes inhabituelles n&#39;affectent pas les résultats de votre activité. Exemple de commande inhabituelle : un entraîneur achetant des uniformes pour toute une équipe plutôt que des acheteurs individuels achetant individuellement des uniformes.
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment les valeurs d&#39;ordre extrêmes sont marquées dans [!DNL Adobe Target] rapports et comment les exclure de vos données de rapport.
+
+>[!ENDSHADEBOX]
+
+L&#39;exclusion des valeurs extrêmes empêche quelques commandes inhabituelles d&#39;affecter les résultats d&#39;une activité dans les rapports [!DNL Adobe Target]. Un exemple de commande inhabituelle est un entraîneur qui achète des uniformes pour toute une équipe, par opposition aux acheteurs individuels qui achètent des uniformes individuels.
 
 >[!NOTE]
 >
->L’indicateur [!UICONTROL Exclure les valeurs extrêmes] s’applique uniquement aux activités avec les types de mesures [!UICONTROL Chiffre d’affaires] et [!UICONTROL Engagement].
+>L’indicateur **[!UICONTROL Exclure les valeurs extrêmes]** est disponible uniquement pour les activités avec les types de mesures **[!UICONTROL Chiffre d’affaires]** et **[!UICONTROL Engagement]**.
 
-Les valeurs extrêmes sont automatiquement signalées, en fonction des règles décrites ci-dessous. Vous pouvez choisir d’afficher ou d’exclure les valeurs extrêmes de vos rapports. Les valeurs extrêmes d’une activité sont exclues une fois que celle-ci a été exécutée pendant une heure ou après 15 commandes, selon le critère qui survient en premier.
+## Marquage des valeurs extrêmes
 
-Une valeur est considérée comme extrême lorsqu’elle présente un écart de +/- 3 par rapport à la valeur de commande moyenne, en utilisant le dernier mois de données (jusqu’au moment où le calcul a été effectué).
+[!DNL Target] marque automatiquement les valeurs extrêmes, selon les règles suivantes. Vous pouvez basculer entre l’affichage et l’exclusion des valeurs marquées dans vos rapports.
 
-Par exemple, le filtre des valeurs extrêmes est souvent utile lors de l’utilisation des recettes par visiteur (RPV). RPV associe le taux de conversion et la valeur de commande moyenne et, souvent, révèle la volatilité de ces mesures. Si vous utilisez RPV et que vous déterminez que les commandes ne semblent pas être distribuées normalement, vous pouvez voir des résultats plus normaux si vous appliquez le filtre d&#39;ordre extrême.
+* Les valeurs extrêmes d’une activité sont exclues une fois que l’activité a été exécutée pendant une heure ou qu’elle a reçu 15 commandes, selon la première échéance.
+* Une valeur est extrême lorsqu’elle est supérieure ou inférieure de plus de 3 écarts types à la valeur d’ordre moyenne. Le calcul utilise le dernier mois de données, jusqu’à l’heure à laquelle il est effectué.
+* La valeur de commande d’une commande avec indicateur est remplacée par la valeur de commande moyenne de l’expérience du dernier mois, à l’exclusion des extrêmes. La commande est également marquée comme extrême dans le rapport **[!UICONTROL Détails de la commande]** et dans le téléchargement CSV pour les résultats quotidiens.
 
-Lorsqu’une valeur est désignée comme extrême, sa valeur est remplacée par la valeur de commande moyenne de l’expérience pour le dernier mois, extrêmes exclus. La commande est également marquée comme extrême dans le rapport [!UICONTROL Détails de la commande] et dans le téléchargement CSV pour les résultats quotidiens.
+## Quand utiliser le filtre
 
-**Pour exclure les valeurs extrêmes de vos rapports, procédez comme suit :**
+Le filtre est particulièrement utile avec RPV. Le RPV combine le taux de conversion et la valeur moyenne de l’ordre, ce qui expose souvent la volatilité des deux mesures. Si vous utilisez RPV et que les ordres ne semblent pas être distribués normalement, l&#39;application du filtre d&#39;ordre extrême peut produire des résultats plus normaux.
 
-1. Ouvrez une activité qui inclut des types de mesures [!UICONTROL Chiffre d’affaires] ou [!UICONTROL Engagement], puis cliquez sur l’onglet **[!UICONTROL Rapports]**.
-1. Cliquez sur l’icône Paramètres de rapport ( ![icône Paramètres de rapport](/help/main/assets/icons/Setting.svg) ) pour afficher la boîte de dialogue **[!UICONTROL Paramètres]**.
+## Exclure les valeurs extrêmes de vos rapports
 
-1. Faites glisser le bouton bascule **[!UICONTROL Exclure les valeurs extrêmes]** vers la position « activé » ou « désactivé », selon vos besoins.
+Activez le bouton (bascule) **[!UICONTROL Exclure les valeurs extrêmes]** dans les paramètres de rapport de l’activité.
+
+1. Ouvrez une activité avec le type de mesure **[!UICONTROL Chiffre d’affaires]** ou **[!UICONTROL Engagement]** et cliquez sur l’onglet **[!UICONTROL Rapports]**.
+1. Cliquez sur l’icône **[!UICONTROL Paramètres des rapports]** ( ![Icône Paramètres des rapports](/help/main/assets/icons/Setting.svg) ) pour ouvrir la boîte de dialogue **[!UICONTROL Paramètres]**.
+
+   Boîte de dialogue des paramètres ![avec le bouton (bascule) Exclure les valeurs extrêmes](/help/main/c-reports/c-report-settings/assets/exclude_extreme_values.png)
+
+1. Définissez le bouton (bascule) **[!UICONTROL Exclure les valeurs extrêmes]** sur Activé ou Désactivé, selon vos besoins.
 1. Cliquez sur **[!UICONTROL Enregistrer]**.
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-excluding-extreme-orders.md}}

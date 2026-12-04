@@ -21,9 +21,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1347'
+source-wordcount: '1341'
 ht-degree: 55%
 ---
 # Attributs d’entité personnalisés {#custom-entity-attributes}
@@ -71,7 +71,7 @@ Une fois qu’un attribut personnalisé est envoyé en tant que tableau JSON val
 
 >[!NOTE]
 >
->Pour modifier un attribut de plusieurs à une seule valeur, vous devez supprimer votre catalogue et télécharger les données de produit corrigées. La suppression du catalogue ne supprime pas les données historiques associées à vos ID de produit. Pour plus d’informations, reportez-vous à la section [Suppression de tous les éléments du système](/help/main/assets/adobe-recommendations-classic.pdf) dans la documentation d’*Adobe Recommendations Classic*.
+>Pour modifier un attribut de plusieurs à une seule valeur, vous devez supprimer votre catalogue et télécharger les données de produit corrigées. La suppression du catalogue ne supprime pas les données historiques associées à vos ID de produit. Voir [Suppression de tous les éléments du système](/help/main/assets/adobe-recommendations-classic.pdf) pour plus d&#39;informations.
 
 **Restrictions** :
 

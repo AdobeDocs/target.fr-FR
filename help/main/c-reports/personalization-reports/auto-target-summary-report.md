@@ -23,65 +23,69 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '666'
-ht-degree: 35%
+source-wordcount: '699'
+ht-degree: 5%
 ---
-# [!UICONTROL Rapport de synthèse de ciblage automatique]
+# [!UICONTROL Rapport de synthèse de ciblage automatique] {#auto-target-summary-report}
 
-Informations sur la façon d’interpréter les rapports de [!UICONTROL résumé de ciblage automatique] dans [!DNL Adobe Target].
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** découvrez comment afficher et interpréter le rapport **[!UICONTROL Résumé du ciblage automatique]**, qui compare les performances des expériences personnalisées et des expériences diffusées de manière aléatoire.
+
+>[!ENDSHADEBOX]
+
+Le rapport **[!UICONTROL Résumé de ciblage automatique]** montre les performances de l’algorithme de personnalisation d’une activité de **[!UICONTROL ciblage automatique]** par rapport aux expériences diffusées de manière aléatoire. Cela vous aide à évaluer les résultats de l’activité dans [!DNL Adobe Target].
 
 >[!NOTE]
 >
->Le [!UICONTROL ciblage automatique] est disponible dans le cadre de la solution [!DNL Target Premium]. Il n’est pas inclus dans [!DNL Target Standard] sans [licence Target Premium](/help/main/c-intro/intro.md#premium).
+>Le **[!UICONTROL ciblage automatique]** est disponible dans le cadre de la solution [!DNL Target Premium]. Il n’est pas inclus dans [!DNL Target Standard] sans [licence Target Premium](/help/main/c-intro/intro.md#premium).
 
-Pour afficher les rapports [!UICONTROL Résumé de ciblage automatique] :
+## Afficher le rapport
 
-1. Sur la page [!UICONTROL Activités], cliquez sur l’activité de [!UICONTROL ciblage automatique] souhaitée.
+Le rapport est disponible à partir de l’onglet **[!UICONTROL Rapports]** de l’activité.
 
-   Si vous avez de nombreuses activités, cliquez sur l’icône Filtrer ( ![icône Filtrer](/help/main/assets/icons/Filter.svg) ) pour filtrer la liste en sélectionnant des options dans les listes déroulantes [!UICONTROL Type], [!UICONTROL Statut], [!UICONTROL Reporting Source], [!UICONTROL Experience Composer], [!UICONTROL Type de mesures] et [!UICONTROL Activity Source].
+1. Sur la page **[!UICONTROL Activités]**, cliquez sur l’activité de **[!UICONTROL ciblage automatique]** souhaitée. Pour filtrer une longue liste d&#39;activités, consultez [Afficher un rapport](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B).
+1. Cliquez sur l&#39;onglet **[!UICONTROL Rapports]**, puis sur l&#39;icône de la vue que vous souhaitez afficher :
 
-1. Cliquez sur l’onglet **[!UICONTROL Rapports]**, puis sur l’icône souhaitée :
+   | Icône | Rapport |
+   |--- |--- |
+   | **[!UICONTROL Vue Tableau]** ( ![Icône Vue Tableau](/help/main/assets/icons/Table.svg) ) | Le rapport sous forme de tableau. Voir [Vue Tableau](#table-view). |
+   | **[!UICONTROL Vue Graphique]** ( ![Icône Vue Graphique](/help/main/assets/icons/GraphTrend.svg) ) | Le rapport sous forme de graphique. Voir La [Vue Graphique](#graph-view). |
+   | **[!UICONTROL Segments automatisés]** ( ![Rapport Segments automatisés](/help/main/assets/icons/AutomatedSegment.svg) ) | Le rapport [**[!UICONTROL Segments automatisés &#x200B;]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md). |
+   | **[!UICONTROL Attributs importants]** ( ![Icône Attributs importants](/help/main/assets/icons/ViewList.svg) ) | Le rapport [**[!UICONTROL Attributs importants &#x200B;]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). |
 
-   * **[!UICONTROL Vue Tableau]** ( ![Icône Vue Tableau](/help/main/assets/icons/Table.svg) )
-   * **[!UICONTROL Vue Graphique]** ( ![Icône Vue Graphique](/help/main/assets/icons/GraphTrend.svg) )
-   * **[!UICONTROL Segments automatisés]** ( ![Rapport Segments automatisés](/help/main/assets/icons/AutomatedSegment.svg) )
-   * [!UICONTROL Attributs importants]** ( ![Icône Attributs importants](/help/main/assets/icons/ViewList.svg) )
+## Vue Tableau {#table-view}
 
-## Vue Tableau
+Les sections suivantes fournissent des conseils et des considérations pour interpréter la **[!UICONTROL Vue Tableau]** d’un rapport de **[!UICONTROL ciblage automatique]**.
 
-Quelques conseils et considérations lors de l’interprétation de vos rapports de [!UICONTROL ciblage automatique] :
+### Lignes et colonnes du tableau
 
-* Les différentes lignes du tableau vous aident à comprendre les performances des activités.
+Les lignes du tableau vous aident à comprendre les performances de l’activité :
 
-  * Les deux premières lignes du tableau de la page de création de rapports affichent les résultats d’un test A/B entre les visiteurs affectés au contrôle (c’est-à-dire les expériences diffusées de manière aléatoire) et les visiteurs affectés à l’algorithme de personnalisation. Ces informations peuvent être utilisées pour mesurer la façon dont l’algorithme de personnalisation a été exécuté par rapport au contrôle diffusé de manière aléatoire.
-  * Les lignes restantes affichent les résultats au niveau de l’expérience. Pour chaque expérience, il existe une comparaison entre la réponse moyenne des visiteurs qui ont assisté à cette expérience servie par un contrôle au hasard et la réponse moyenne des visiteurs qui ont assisté à l’expérience via l’algorithme de personnalisation.
+* Les deux premières lignes affichent les résultats d’un test A/B entre les visiteurs affectés au contrôle (c’est-à-dire les expériences diffusées de manière aléatoire) et les visiteurs affectés à l’algorithme de personnalisation. Ces informations mesurent la façon dont l’algorithme de personnalisation s’est exécuté par rapport au contrôle diffusé aléatoirement.
+* Les lignes restantes affichent les résultats au niveau de l’expérience. Pour chaque expérience, ils comparent la réponse moyenne des visiteurs auxquels cette expérience a été présentée comme contrôle servi de manière aléatoire à la réponse moyenne des visiteurs auxquels l’expérience a été présentée par l’algorithme de personnalisation.
 
-* L’icône de vérification verte en regard du nom de chaque expérience dans le rapport indique qu’un modèle de machine learning personnalisé a été généré pour cette expérience. L’icône d’horloge indique que le trafic diffusé n’a pas été suffisant pour générer le modèle.
+Les colonnes du tableau indiquent le nombre de visites, le taux de conversion, l’effet élévateur moyen et le niveau de confiance, ainsi que le degré de confiance. Pour plus d&#39;informations, voir [Calculs statistiques dans les tests A/B](/help/main/c-reports/statistical-methodology/statistical-calculations.md).
 
-  * Étant donné que le modèle est construit par l’expérience, il est possible de voir un modèle avec certaines expériences comportant une coche verte et d’autres avec une icône d’horloge.
-  * Dans ce cas, pour augmenter la rapidité de construction des modèles par l’activité pour toutes les expériences, le trafic supplémentaire est envoyé aux expériences associées à des modèles non construits.
-  * Pour que la personnalisation commence, il doit y avoir au moins deux expériences avec des modèles créés (coche verte).
+### Icônes de modèle
 
-* Comparer le taux de conversion de l’expérience A à celui de l’expérience B n’est pas la bonne comparaison dans le [!UICONTROL ciblage automatique]. La question est de savoir si l’expérience A fonctionne mieux lorsqu’elle est servie de manière intelligente que de manière aléatoire (autrement dit, par rapport au témoin). Les spécialistes marketing doivent également être prudents dans leur interprétation des effets élévateurs émanant des expériences individuelles, car l’algorithme de personnalisation cherche à optimiser la mesure de succès sur l’ensemble de l’activité, et non sur chaque expérience individuelle.
-* Les expériences présentant l’effet élévateur le plus élevé peuvent être interprétées comme ayant la différenciation la plus élevée dans la population. En d’autres termes, l’algorithme a trouvé un segment qui aime le plus cette expérience particulière.
-* Les différentes colonnes du tableau indiquent le nombre de visites, le taux de conversion, l’effet élévateur moyen et le niveau de confiance, ainsi que le degré de confiance. Pour plus d&#39;informations, voir [Calculs statistiques dans les tests A/B](/help/main/c-reports/statistical-methodology/statistical-calculations.md).
+Une icône de vérification verte en regard d’une expérience indique qu’un modèle de machine learning personnalisé a été généré pour cette expérience. Une icône d’horloge indique que le trafic diffusé n’a pas été suffisant pour générer le modèle.
 
-## Vue graphique
+Le modèle est créé par expérience. Ainsi, certaines expériences peuvent afficher une coche verte et d’autres une icône d’horloge. Dans ce cas, du trafic supplémentaire est envoyé aux expériences avec des modèles non créés, afin d’accélérer la création de modèles pour toutes les expériences. Au moins deux expériences doivent avoir créé des modèles (vérification verte) pour que la personnalisation puisse commencer.
 
-Utilisez les deux listes déroulantes pour choisir les mesures souhaitées, la méthodologie de comptage, etc. Voir [Présentation des paramètres de rapport](/help/main/c-reports/c-report-settings/report-settings.md) pour plus d’informations :
+### Interprétation de l&#39;ascenseur
 
-## Segments automatisés
+* Comparer le taux de conversion de l’expérience A à celui de l’expérience B n’est pas la bonne comparaison dans le **[!UICONTROL ciblage automatique]**. La question est de savoir si l’expérience A est plus performante lorsqu’elle est diffusée de manière intelligente que lorsqu’elle est diffusée de manière aléatoire (en d’autres termes, par rapport au contrôle). Soyez prudent lorsque vous interprétez l’effet élévateur des expériences individuelles, car l’algorithme de personnalisation tente d’optimiser la mesure de succès sur l’ensemble de l’activité, et non sur chaque expérience individuelle.
+* Les expériences présentant l’effet élévateur le plus élevé peuvent être interprétées comme ayant la différenciation la plus élevée dans la population. En d’autres termes, l’algorithme a trouvé un segment qui préfère cette expérience particulière le plus.
 
-Ce rapport montre comment différents visiteurs réagissent différemment aux offres/expériences dans votre activité AP/AT. Ce rapport montre comment différents segments automatisés définis par les modèles de personnalisation [!DNL Target] ont répondu aux offres/expériences dans l’activité.
+## Vue graphique {#graph-view}
 
-Pour plus d&#39;informations, consultez le rapport [Segments automatisés](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md).
+Utilisez les deux listes déroulantes du graphique pour choisir les mesures souhaitées, la méthodologie de comptage, etc. Pour plus d&#39;informations, voir [Prise en main des paramètres des rapports](/help/main/c-reports/c-report-settings/report-settings.md).
 
-## Attributs importants
+## Rapports des informations de personnalisation
 
-Ce rapport montre comment, dans différentes activités, les différents attributs sont plus (ou moins) importants pour la manière dont le modèle décide d’effectuer la personnalisation. Ce rapport indique les attributs principaux qui ont influencé le modèle et leur importance relative.
-
-Pour plus d&#39;informations, consultez le rapport [Attributs importants](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md).
+Les icônes **[!UICONTROL Segments automatisés]** et **[!UICONTROL Attributs importants]** ouvrent les deux rapports **[!UICONTROL Personalization Insights]**. Le rapport **[!UICONTROL Segments automatisés]** montre comment les segments automatisés définis par les modèles de personnalisation [!DNL Target] ont répondu aux offres et aux expériences dans l’activité. Le rapport **[!UICONTROL Attributs importants]** affiche les principaux attributs qui ont influencé le modèle et leur importance relative. Pour plus d’informations, voir [Rapports Personalization Insights](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md).
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-personalization-reports-auto-target-summary-report.md}}

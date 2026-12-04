@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1365'
 ht-degree: 0%
@@ -36,7 +36,7 @@ ht-degree: 0%
 
 >[!ENDSHADEBOX]
 
-La prévisualisation des recommandations avant le lancement d’une activité confirme la disponibilité des résultats. Cela s’applique aux activités de [!UICONTROL ciblage d’expérience] (XT) de [Recommendations], de [!UICONTROL test A/B] et de [[!UICONTROL recommandations]](/help/main/c-recommendations/recommendations-as-an-offer.md). [!DNL Target Recommendations] offre plusieurs façons de prévisualiser les recommandations.
+La prévisualisation des recommandations avant le lancement d’une activité confirme la disponibilité des résultats. Cela s’applique aux activités de **[!UICONTROL ciblage d’expérience]** (XT) de [Recommendations ]&#x200B;**, de**&#x200B;[!UICONTROL &#x200B; test A/B &#x200B;]&#x200B;**et de**&#x200B;[[!UICONTROL &#x200B; recommandations]](/help/main/c-recommendations/recommendations-as-an-offer.md). [!DNL Target Recommendations] offre plusieurs façons de prévisualiser les recommandations.
 
 ## Vérifier le statut de l’algorithme {#check-status}
 

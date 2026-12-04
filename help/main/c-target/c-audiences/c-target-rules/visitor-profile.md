@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '251'
 ht-degree: 36%
@@ -35,13 +35,13 @@ Créez des audiences dans [!DNL Adobe Target] pour cibler les visiteurs qui resp
 
    Les paramètres de profil du visiteur sont transmis via la mbox (profil). Vous pouvez cibler les visiteurs nouveaux ou récurrents, ou inclure tous les utilisateurs.
 
-   * [!UICONTROL Nouveau visiteur]
-   * [!UICONTROL Visiteur récurrent]
-   * [!UICONTROL Dans D&#39;Autres Tests]
-   * [!UICONTROL Pas Dans Les Autres Tests]
-   * [!UICONTROL Première page de la session]
-   * [!UICONTROL Pas la première page de la session]
-   * [!UICONTROL Affinité catégorielle]
+   * **[!UICONTROL Nouveau visiteur]**
+   * **[!UICONTROL Visiteur récurrent]**
+   * **[!UICONTROL Dans D&#39;Autres Tests]**
+   * **[!UICONTROL Pas Dans Les Autres Tests]**
+   * **[!UICONTROL Première page de la session]**
+   * **[!UICONTROL Pas la première page de la session]**
+   * **[!UICONTROL Affinité catégorielle]**
 
    Un profil du visiteur est créé en local dans la mémoire périphérique pour chaque appel mbox comportant de nouvelles données `mboxPC`. Après 30 minutes d&#39;inactivité, le profil est enregistré dans la base de données [!DNL Target] et est accessible à partir d&#39;autres périphéries.
 

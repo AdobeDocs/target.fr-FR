@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '502'
+source-wordcount: '498'
 ht-degree: 2%
 ---
 # Utilisation des attributs à plusieurs valeurs {#multi-value-attributes}
@@ -44,7 +44,7 @@ Pour gérer les recommandations dans ces scénarios, les données à plusieurs v
 
 Pour permettre à [!DNL Recommendations] d&#39;identifier des données à plusieurs valeurs, elles doivent être envoyées sous la forme d&#39;un tableau JSON.
 
-Pour un paramètre à plusieurs valeurs dans JavaScript (`targetPageParams`), consultez [Implémentation d’attributs à plusieurs valeurs](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14) dans *Attributs d’entité personnalisés*.
+Pour un paramètre à plusieurs valeurs dans JavaScript (`targetPageParams`), consultez [Implémentation des attributs à plusieurs valeurs](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14).
 
 Dans un fichier CSV, un attribut d’entité à plusieurs valeurs est envoyé sous la forme d’un tableau JSON dans la cellule de l’attribut, comme dans l’exemple suivant.
 

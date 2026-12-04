@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1278'
 ht-degree: 6%
@@ -51,7 +51,7 @@ Voici quelques exemples d’offres distantes :
 
 >[!NOTE]
 >
->Les offres distantes peuvent être créées sur la page **[!UICONTROL Offres]** > **[!UICONTROL Offres de code]** ou dans le [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md). Ils ne peuvent pas être créés ni appliqués dans le [!UICONTROL compositeur d’expérience visuelle] (VEC), car le contenu est injecté dans les [!DNL Target] emplacements de requête, qui ne sont probablement pas appropriés pour une requête [!DNL Target] globale.
+>Les offres distantes peuvent être créées sur la page **[!UICONTROL Offres]** > **[!UICONTROL Offres de code]** ou dans le [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md). Ils ne peuvent pas être créés ni appliqués dans le **[!UICONTROL compositeur d’expérience visuelle]** (VEC), car le contenu est injecté dans les [!DNL Target] emplacements de requête, qui ne sont probablement pas appropriés pour une requête [!DNL Target] globale.
 
 ## Bonnes pratiques relatives à l’utilisation des offres distantes {#section_7718512D08E14121B6F6B8C38134F4BC}
 
@@ -71,7 +71,7 @@ Les bonnes pratiques suivantes s’appliquent aux offres distantes dans les acti
 * Lorsque l&#39;offre réside dans le même domaine que les [!DNL Target] requêtes, l&#39;option **[!UICONTROL Mise en cache sur site]** autorise les URL relatives pour l&#39;emplacement de l&#39;offre. Lorsque l’activité passe des serveurs d’évaluation à la production, le contenu reste alors accessible sans modification manuelle de l’URL.
 
 * Pour un test impliquant des données générées dynamiquement par le serveur, l&#39;option **[!UICONTROL Dynamique sur site]** peut être le bon choix.
-* Pour tester uniquement l’aspect du contenu d’offre distante existant, utilisez le [!UICONTROL compositeur d’expérience visuelle] afin de modifier l’aspect du contenu renvoyé par le système de gestion de contenu.
+* Pour tester uniquement l’aspect du contenu d’offre distante existant, utilisez le **[!UICONTROL compositeur d’expérience visuelle]** afin de modifier l’aspect du contenu renvoyé par le système de gestion de contenu.
 * La [matrice de sélection des offres distantes](#reference_B23BEDD29DDD47709A7651AFD27E776B) permet de choisir le type d’offre le mieux adapté à un cas spécifique. Pour toute question, consultez le représentant du compte.
 
 ## [!UICONTROL URL dynamiques sur site] et [!UICONTROL URL dynamiques sur site] {#url-type}
@@ -126,7 +126,7 @@ La matrice de sélection des offres à distance permet de choisir le type d’of
 
 ## Créez une offre distante à partir de la page [!UICONTROL Offres de code] {#create-from-code-offers}
 
-Une offre distante créée sur la page [!UICONTROL Offres de code] fait référence à du contenu hébergé dans un CMS ou dans un autre système, de sorte que [!DNL Target] puisse diffuser ce contenu dans des activités.
+Une offre distante créée sur la page **[!UICONTROL Offres de code]** fait référence à du contenu hébergé dans un CMS ou dans un autre système, de sorte que [!DNL Target] puisse diffuser ce contenu dans des activités.
 
 1. Cliquez sur **[!UICONTROL Offres]**, puis sélectionnez l’onglet **[!UICONTROL Offres (code)]**.
 1. Cliquez Sur **[!UICONTROL Créer Une Offre]** > **[!UICONTROL Offre Distante]**.
@@ -135,9 +135,9 @@ Une offre distante créée sur la page [!UICONTROL Offres de code] fait référe
 
 1. Dans la boîte de dialogue **[!UICONTROL Créer une offre distante]** , saisissez un nom explicite pour l’offre.
 
-   Un nom explicite permet aux utilisateurs de localiser rapidement l’offre dans la bibliothèque [!UICONTROL Offres].
+   Un nom explicite permet aux utilisateurs de localiser rapidement l’offre dans la bibliothèque **[!UICONTROL Offres]**.
 
-1. (Conditionnel) Pour un [[!DNL Target Premium] compte](/help/main/c-intro/intro.md#premium), sélectionnez l’[espace de travail](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
+1. (Conditionnel) Pour un [[!DNL Target Premium] compte](/help/main/c-intro/intro.md#premium), sélectionnez l’[espace de travail](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace).
 
 1. Sélectionnez le type d’URL : **[!UICONTROL Mise en cache sur site]** ou **[!UICONTROL Dynamique sur site]**. Voir [URL dynamiques sur site et mises en cache](#url-type).
 
@@ -163,9 +163,9 @@ Une offre distante peut également être créée lorsqu’une activité est cré
 
 1. Saisissez un nom explicite pour l’offre.
 
-   Un nom explicite permet aux utilisateurs de localiser rapidement l’offre dans la bibliothèque [!UICONTROL Assets].
+   Un nom explicite permet aux utilisateurs de localiser rapidement l’offre dans la bibliothèque **[!UICONTROL Assets]**.
 
-1. (Conditionnel) Pour un [[!DNL Target Premium] compte](/help/main/c-intro/intro.md#premium), sélectionnez l’[espace de travail](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
+1. (Conditionnel) Pour un [[!DNL Target Premium] compte](/help/main/c-intro/intro.md#premium), sélectionnez l’[espace de travail](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace).
 
 1. Sélectionnez le type d’URL : **[!UICONTROL Mise en cache sur site]** ou **[!UICONTROL Dynamique sur site]**. Voir [URL dynamiques sur site et mises en cache](#url-type).
 
@@ -177,9 +177,9 @@ Une offre distante peut également être créée lorsqu’une activité est cré
 
 ## Utilisation des offres distantes dans les activités {#use-remote-offers}
 
-Les offres distantes sont appliquées avec le [[!UICONTROL Compositeur d’expérience d’après les formulaires]](/help/main/c-experiences/form-experience-composer.md), une interface non visuelle pour la création d’expériences et d’offres. Le compositeur est utile dans les activités [!UICONTROL Tests A/B], [!UICONTROL Ciblage d’expérience] (XT), [!UICONTROL Automated Personalization] (AP) et [!UICONTROL Recommendations] lorsque le [!UICONTROL compositeur d’expérience visuelle] n’est pas disponible ou pratique, par exemple pour créer des expériences qui utilisent des offres distantes. Les offres distantes ne peuvent actuellement pas être appliquées dans le [!UICONTROL compositeur d’expérience visuelle] (VEC).
+Les offres distantes sont appliquées avec le [[!UICONTROL Compositeur d’expérience d’après les formulaires]](/help/main/c-experiences/form-experience-composer.md), une interface non visuelle pour la création d’expériences et d’offres. Le compositeur est utile dans les activités **[!UICONTROL Tests A/B]**, **[!UICONTROL Ciblage d’expérience]** (XT), **[!UICONTROL Automated Personalization]** (AP) et **[!UICONTROL Recommendations]** lorsque le **[!UICONTROL compositeur d’expérience visuelle]** n’est pas disponible ou pratique, par exemple pour créer des expériences qui utilisent des offres distantes. Les offres distantes ne peuvent actuellement pas être appliquées dans le **[!UICONTROL compositeur d’expérience visuelle]** (VEC).
 
-1. Créez ou modifiez une activité dans le [!UICONTROL Compositeur d’expérience d’après les formulaires].
+1. Créez ou modifiez une activité dans le **[!UICONTROL Compositeur d’expérience d’après les formulaires]**.
 
    Consultez [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md) pour obtenir des instructions détaillées.
 

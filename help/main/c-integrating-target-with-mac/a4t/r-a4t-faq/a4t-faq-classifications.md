@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '343'
 ht-degree: 7%
@@ -33,7 +33,7 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-Une fois que l’[!UICONTROL importateur de classifications] a été utilisé pour télécharger des classifications, la valeur `post_tnt_action` peut être mise en correspondance avec un nom d’activité. Cette page explique comment et décrit le format de la chaîne TNT.
+Une fois que l’**[!UICONTROL importateur de classifications]** a été utilisé pour télécharger des classifications, la valeur `post_tnt_action` peut être mise en correspondance avec un nom d’activité. Cette page explique comment et décrit le format de la chaîne TNT.
 
 ## Télécharger les classifications
 
@@ -50,7 +50,7 @@ Le format de la chaîne TNT dépend du type d&#39;activité.
 | **[!UICONTROL Test A/B standard]** et **[!UICONTROL Ciblage d’expérience]** (XT) | `activityID:experienceID:targettype\|event` |
 | **[!UICONTROL Affectation automatique]** et **[!UICONTROL Ciblage automatique]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-Les valeurs `targettype` et `algorithmId` sont des identifiants internes utilisés par les activités [!UICONTROL Affectation automatique] et [!UICONTROL Ciblage automatique].
+Les valeurs `targettype` et `algorithmId` sont des identifiants internes utilisés par les activités **[!UICONTROL Affectation automatique]** et **[!UICONTROL Ciblage automatique]**.
 
 La valeur `event` est l&#39;une des suivantes :
 

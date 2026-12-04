@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '944'
 ht-degree: 0%
@@ -29,23 +29,23 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**Sur cette page :** Découvrez comment ouvrir le [!UICONTROL compositeur d’expérience visuelle] (VEC), modifier des expériences et gérer le chargement des pages.
+**Sur cette page :** Découvrez comment ouvrir le **[!UICONTROL compositeur d’expérience visuelle]** (VEC), modifier des expériences et gérer le chargement des pages.
 
 >[!ENDSHADEBOX]
 
-Le [!UICONTROL compositeur d’expérience visuelle] (VEC) de [!DNL Adobe Target] est un éditeur WYSIWYG qui permet de créer et de tester des expériences personnalisées directement sur des sites web et des pages web mobiles, sans modifier le code.
+Le **[!UICONTROL compositeur d’expérience visuelle]** (VEC) de [!DNL Adobe Target] est un éditeur WYSIWYG qui permet de créer et de tester des expériences personnalisées directement sur des sites web et des pages web mobiles, sans modifier le code.
 
 Les expériences et offres pour les activités [!DNL Target] sont créées en faisant glisser et en déposant des éléments, en permutant le contenu et en modifiant les mises en page. Le compositeur fournit également des options de modification d’HTML et de JavaScript.
 
 ## Configuration requise du navigateur {#browser-requirements}
 
-[!DNL Safari] est pris en charge pour l’interface [!DNL Adobe Target]. Les activités basées sur des formulaires peuvent être créées dans [!DNL Safari] avec toutes les fonctionnalités, à l’exception du compositeur d’expérience visuelle et du [!UICONTROL compositeur d’expérience amélioré] (EEC). Si le compositeur d’expérience visuelle est ouvert dans [!DNL Safari], un recouvrement invite l’utilisateur à passer à [!DNL Google Chrome] pour modifier les expériences.
+[!DNL Safari] est pris en charge pour l’interface [!DNL Adobe Target]. Les activités basées sur des formulaires peuvent être créées dans [!DNL Safari] avec toutes les fonctionnalités, à l’exception du compositeur d’expérience visuelle et du **[!UICONTROL compositeur d’expérience amélioré]** (EEC). Si le compositeur d’expérience visuelle est ouvert dans [!DNL Safari], un recouvrement invite l’utilisateur à passer à [!DNL Google Chrome] pour modifier les expériences.
 
 Les navigateurs tels que [!DNL Firefox] peuvent empêcher l’affichage dans le VEC des pages contenant du contenu mixte, par exemple une page non sécurisée au sein d’un site sécurisé. Si une page ne s&#39;affiche pas, cliquez sur l&#39;icône en regard de l&#39;URL dans la barre d&#39;adresse du navigateur, puis cliquez sur **[!UICONTROL Désactiver la protection sur cette page]**. Ce problème n’affecte pas l’affichage des pages pour les visiteurs du site.
 
 ## Ouvrir le compositeur d’expérience visuelle {#open-the-vec}
 
-Pour définir la page qui s’ouvre par défaut dans le VEC, saisissez une URL de [!UICONTROL compositeur d’expérience visuelle] par défaut dans l’onglet [!DNL Target] **[!UICONTROL Administration]** > **[!UICONTROL Compositeur d’expérience visuelle]**. Si aucune URL par défaut n’est définie, le VEC s’ouvre avec une page vierge dans laquelle une URL peut être spécifiée.
+Pour définir la page qui s’ouvre par défaut dans le VEC, saisissez une URL de **[!UICONTROL compositeur d’expérience visuelle]** par défaut dans l’onglet [!DNL Target] **[!UICONTROL Administration]** > **[!UICONTROL Compositeur d’expérience visuelle]**. Si aucune URL par défaut n’est définie, le VEC s’ouvre avec une page vierge dans laquelle une URL peut être spécifiée.
 
 ![Page d’administration avec l’onglet Compositeur d’expérience visuelle mis en surbrillance, affichant l’URL par défaut, le compositeur d’expérience amélioré et les paramètres de chargement de contenu mixte](/help/main/c-experiences/c-visual-experience-composer/assets/vec-highlight-refresh.png)
 
@@ -105,7 +105,7 @@ L’annulation du chargement de la page dans le VEC permet de modifier l’activ
 * Corriger une URL de page saisie de manière incorrecte
 * Activer ou désactiver JavaScript avant de charger la page dans le compositeur d’expérience visuelle
 * Ajoutez des règles de test de modèle aux critères de **[!UICONTROL Diffusion de page]**
-* Remplacez le bouton (bascule) global [!UICONTROL Enhanced Experience Composer] (EEC) lors du chargement d’une page via EEC ou en mode iframe uniquement
+* Remplacez le bouton (bascule) global **[!UICONTROL Enhanced Experience Composer]** (EEC) lors du chargement d’une page via EEC ou en mode iframe uniquement
 
 Une fois le chargement de la page annulé, il est possible de basculer entre les expériences de l’activité sans attendre que la page se charge. Cliquez sur **[!UICONTROL Recharger]** pour afficher à nouveau la page dans le compositeur d’expérience visuelle.
 

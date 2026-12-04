@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -148,7 +148,7 @@ Le **[!UICONTROL ciblage automatique]** et **[!UICONTROL Automated Personalizati
 
 Envisagez le **[!UICONTROL ciblage automatique]** au lieu du **[!UICONTROL Automated Personalization]** lorsque vous souhaitez définir l’ensemble de l’expérience, utiliser l’ensemble des fonctionnalités du **[!UICONTROL compositeur d’expérience visuelle]** (VEC) ou apporter des modifications structurelles à votre page.
 
-| | [!UICONTROL ciblage automatique] | [!UICONTROL Automated Personalization] |
+| | **[!UICONTROL ciblage automatique]** | **[!UICONTROL Automated Personalization]** |
 |---|---|---|
 | **Définition de l’expérience** | Vous définissez l’expérience entière, qui peut contenir plusieurs modifications. | Les offres individuelles sont automatiquement combinées pour former une expérience. |
 | **[!UICONTROL Fonctionnalités du compositeur d’expérience visuelle]** | Le **[!UICONTROL ciblage automatique]** est incorporé dans le workflow d’activité A/B, afin de bénéficier du compositeur d’expérience visuelle plus mature et complet. Vous pouvez également utiliser les [liens d’assurance qualité](/help/main/c-activities/c-activity-qa/activity-qa.md). | L’éditeur de code personnalisé, plusieurs audiences d’expérience et d’autres fonctionnalités ne sont pas pris en charge. |

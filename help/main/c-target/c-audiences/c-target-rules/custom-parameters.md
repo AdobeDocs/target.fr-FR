@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 39%
@@ -36,13 +36,13 @@ Lors de la création d’une audience personnalisée basée sur un paramètre mb
    Pour sélectionner le paramètre désiré :
 
    * Lors de la création d’une audience, sélectionnez un nom de paramètre dans la liste, commencez à saisir les premiers caractères du nom de paramètre souhaité ou saisissez-en le nom complet.
-   * Si vous vous souvenez du nom de la mbox, mais pas du nom du paramètre, utilisez la liste déroulante [!UICONTROL Filtrer par] pour filtrer sur une mbox connue qui transmet le paramètre souhaité.
+   * Si vous vous souvenez du nom de la mbox, mais pas du nom du paramètre, utilisez la liste déroulante **[!UICONTROL Filtrer par]** pour filtrer sur une mbox connue qui transmet le paramètre souhaité.
 
    Quelle que soit la méthode, il n’existe aucun lien entre la mbox et le paramètre. L’audience fonctionne en fonction du paramètre sur toutes les mbox qui transmettent ce paramètre.
 
    >[!NOTE]
    >
-   >La mbox que vous sélectionnez dans la liste déroulante [!UICONTROL Filtrer par] n’est pas enregistrée lors de la création de l’activité. Cette option permet de filtrer les paramètres en fonction de la mbox sélectionnée.
+   >La mbox que vous sélectionnez dans la liste déroulante **[!UICONTROL Filtrer par]** n’est pas enregistrée lors de la création de l’activité. Cette option permet de filtrer les paramètres en fonction de la mbox sélectionnée.
 
    Si vous modifiez une audience existante, le critère de filtrage s’affiche avec le nom de mbox fourni lors de la création.
 

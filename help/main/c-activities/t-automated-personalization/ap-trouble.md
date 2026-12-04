@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 7%
@@ -39,7 +39,7 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-Les activités ne se déroulent pas toujours comme prévu. Utilisez la liste suivante pour identifier la cause des problèmes courants dans les activités [!UICONTROL Automated Personalization] (AP) et pour appliquer la solution suggérée.
+Les activités ne se déroulent pas toujours comme prévu. Utilisez la liste suivante pour identifier la cause des problèmes courants dans les activités **[!UICONTROL Automated Personalization]** (AP) et pour appliquer la solution suggérée.
 
 ## Modèles et ascenseur {#models-and-lift}
 

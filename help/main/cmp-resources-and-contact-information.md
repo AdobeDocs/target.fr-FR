@@ -1,6 +1,6 @@
 ---
 keywords: coordonnées;juridique;support technique;support;service;capacité;facturation;commentaires
-description: Découvrez des ressources supplémentaires pour en savoir plus sur les fonctionnalités de [!DNL Target] d’Adobe et sur la manière de contacter Adobe si vous avez besoin d’aide pour les [!DNL Target].
+description: Découvrez des ressources supplémentaires pour en savoir plus sur les fonctionnalités d’Adobe [!DNL Target] et sur la manière de contacter Adobe si vous avez besoin d’aide avec [!DNL Target].
 title: Où puis-je trouver des informations sur les ressources et les contacts pour Target ?
 feature: Release Notes,Overview
 exl-id: 0433133c-933a-4d30-bab6-589395f0c9d6
@@ -31,9 +31,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1334'
+source-wordcount: '1335'
 ht-degree: 76%
 ---
 # Informations sur les ressources et les contacts
@@ -42,12 +42,12 @@ Informations sur les ressources supplémentaires pouvant vous en apprendre plus 
 
 ## [!UICONTROL Forum de la communauté Target] {#concept_9C203A8AED054DFFA9A504811DB6BA42}
 
-Découvrez la [!UICONTROL Communauté &#x200B;] : votre hub pour obtenir des informations et collaborer.
+Découvrez la **[!UICONTROL Communauté Adobe Target]** : votre hub pour obtenir des informations et collaborer.
 
-Le [!UICONTROL Forum de la communauté &#x200B;]est votre destination de prédilection pour tout ce qui n’en [!DNL Adobe Targe] pas. Que vous débutiez ou que vous soyez un praticien chevronné, la communauté offre de précieuses possibilités pour :
+Le forum de la communauté **[!UICONTROL Adobe Target]**&#x200B;est votre destination de prédilection pour tout [!DNL Adobe Targe]t. Que vous débutiez ou que vous soyez un praticien chevronné, la communauté offre de précieuses possibilités pour :
 
-* **Explorer [!DNL Target] fonctionnalités** : découvrez les bonnes pratiques et de nouvelles façons d’utiliser [!DNL Target].
-* **Connecter et collaborer** : collaborez avec des pairs et des experts en [!DNL Adobe] pour partager des informations et résoudre des défis ensemble.
+* **Explorer les fonctionnalités [!DNL Target]** : découvrez les bonnes pratiques et de nouvelles façons d’utiliser [!DNL Target].
+* **Se connecter et collaborer** : interagir avec des pairs et [!DNL Adobe] experts pour partager des informations et résoudre des défis ensemble.
 * **Façonner l’avenir** : envoyez des idées ou votez sur les demandes de fonctionnalités pour influencer les prochaines versions de [!DNL Target].
 
 Prenez part à la conversation, apportez votre expertise et obtenez les réponses dont vous avez besoin, le tout en un seul endroit.
@@ -57,7 +57,7 @@ Visitez le [forum de la communauté Target](https://experienceleaguecommunities.
 ## Série de webinaires sur les bases de Target {#concept_11902FAC95C64479AABE020557A7EEE4}
 
 +++Afficher les détails
-Explorez la [[série de webinaires sur les bases de Target]](https://landing.adobe.com/acs/2018/na/adobe-target/registration.html){target=_blank}, une initiative sur le succès client qui vous a été présentée par la [!UICONTROL communauté Adobe Target]. Accédez aux détails d’inscription pour les sessions à venir et parcourez les enregistrements des webinaires précédents pour mieux comprendre [!DNL Target] fonctionnalités, les bonnes pratiques et les cas d’utilisation réels.
+Explorez la [[série de webinaires sur les bases de Target]](https://landing.adobe.com/acs/2018/na/adobe-target/registration.html){target=_blank}, une initiative de succès client qui vous a été présentée par la **[!UICONTROL communauté Adobe Target]**. Accédez aux détails d’inscription pour les sessions à venir et parcourez les enregistrements des webinaires précédents pour mieux comprendre les fonctionnalités de [!DNL Target], les bonnes pratiques et les cas d’utilisation réels.
 
 +++
 
@@ -71,11 +71,11 @@ Les sessions Target enregistrées actuelles incluent :
 
 | Rubrique/Exécution/Date d’enregistrement | Ce que vous apprendrez |
 |--- |--- |
-| [conseils et présentation d’at.js](https://helpx.adobe.com/fr/customer-care-office-hours/target/at-js-1x-Tips-and-Overview.html)<br>59:12<br>26 juin 2019 | Ce que vous apprendrez :<ul><li>Avantages de l’utilisation d’at.js</li><li>Paramètres d’at.js</li><li>Gestion du scintillement</li><li>Débogage d’at.js</li><li>Problèmes connus</li><li>FAQ</li></ul>Pour plus d’informations, consultez [Fonctionnement d’at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=fr){target=_blank}. |
-| [Espaces de travail &#x200B;](https://helpx.adobe.com/fr/customer-care-office-hours/target/premium-workspaces.html)<br>27:49<br>4 septembre 2018 | Ce que vous apprendrez :<ul><li>Création d’un espace de travail (profil produit)</li><li>Création de propriétés</li><li>Ajout d’utilisateurs</li><li>Mise à jour de l’implémentation</li></ul>Pour plus d’informations, voir [Autorisations des utilisateurs d’Enterprise](/help/main/administrating-target/c-user-management/property-channel/property-channel.md). |
+| [Conseils et aperçu d’at.js](https://helpx.adobe.com/fr/customer-care-office-hours/target/at-js-1x-Tips-and-Overview.html)<br>59:12<br>26 juin 2019 | Ce que vous apprendrez :<ul><li>Avantages de l’utilisation d’at.js</li><li>Paramètres d’at.js</li><li>Gestion du scintillement</li><li>Débogage d’at.js</li><li>Problèmes connus</li><li>FAQ</li></ul>Pour plus d’informations, consultez [Fonctionnement d’at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=fr){target=_blank}. |
+| [Espaces De Travail Target Premium](https://helpx.adobe.com/fr/customer-care-office-hours/target/premium-workspaces.html)<br>27:49<br>4 Septembre 2018 | Ce que vous apprendrez :<ul><li>Création d’un espace de travail (profil produit)</li><li>Création de propriétés</li><li>Ajout d’utilisateurs</li><li>Mise à jour de l’implémentation</li></ul>Pour plus d’informations, voir [Autorisations des utilisateurs d’Enterprise](/help/main/administrating-target/c-user-management/property-channel/property-channel.md). |
 | [Compositeur d’expérience visuelle (VEC)](https://helpx.adobe.com/fr/customer-care-office-hours/target/visual-experience-composer.html)<br>50:23<br>Décembre 2017 | Ce que vous apprendrez :<ul><li>Fonctionnement du VEC</li><li>Comment éviter les problèmes courants liés au VEC</li><li>Solutions de contournement utilisables avec le VEC</li></ul>Pour plus d’informations dans ce guide, voir [Expériences](/help/main/c-experiences/experiences.md). |
 | [Adobe Target : Intégration D’Analytics/De Target (A4T)](https://helpx.adobe.com/fr/customer-care-office-hours/target/analytics-target-A4T-integration.html)<br> 40:33<br>Janvier 2018 | Ce que vous apprendrez :<ul><li>Comment configurer et confirmer que l’intégration fonctionne </li><li>Fonctionnement de l’intégration</li><li>Découvrez les rapports idéaux à utiliser dans Analytics</li><li>Réponses aux questions courantes sur A4T</li></ul>Pour plus d’informations dans ce guide, voir [Adobe Analytics as a Reporting Source for Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md). |
-| [at.js : Avantages et bonnes pratiques d’implémentation](https://helpx.adobe.com/fr/customer-care-office-hours/target/at-js-advantages-implementation-best-practices.html)<br>26:43<br>Avril 2018 | Ce que vous apprendrez : <ul><li>Fonctionnement de la bibliothèque at.js</li><li>Avantages d’at.js par rapport à mbox.js aujourd’hui obsolète</li><li>Gestion du scintillement par at.js</li><li>Gestion des erreurs dans at.js</li><li>Méthodologies de débogage</li><li>Problèmes connus et feuille de route future</li></ul> |
+| [at.js : avantages et bonnes pratiques d’implémentation](https://helpx.adobe.com/fr/customer-care-office-hours/target/at-js-advantages-implementation-best-practices.html)<br>26:43<br>avril 2018 | Ce que vous apprendrez : <ul><li>Fonctionnement de la bibliothèque at.js</li><li>Avantages d’at.js par rapport à mbox.js aujourd’hui obsolète</li><li>Gestion du scintillement par at.js</li><li>Gestion des erreurs dans at.js</li><li>Méthodologies de débogage</li><li>Problèmes connus et feuille de route future</li></ul> |
 
 >[!NOTE]
 >
@@ -95,14 +95,14 @@ Pour toute question, vous pouvez contacter les experts Adobe Target de la [Commu
 
 Pour tout problème technique ou pour signaler un bogue, contactez le service d’assistance clientèle. Vous pouvez le joindre par téléphone au 1-800-497-0335. Vous trouverez les numéros gratuits en dehors des États-Unis sur la page [Adobe Digital Marketing Customer Care Regional Phone Numbers](https://helpx.adobe.com/fr/contact/dma-external/DMACustomeCareRegionalPhoneNumbers.html). Lorsque vous devez sélectionner une option pour votre produit, appuyez sur la touche 3 pour entrer en contact avec l’équipe de Target.
 
-Contactez [l’Assistance clientèle d’Adobe](https://helpx.adobe.com/fr/contact.html){target=_blank}.
+Contactez [L’Assistance Clientèle Adobe](https://helpx.adobe.com/fr/contact.html){target=_blank}.
 
 Pour que votre problème soit redirigé le plus rapidement possible, préparez les informations suivantes avant de nous contacter :
 
 | Informations | Détails |
 | --- | --- |
 | Résumé | Bref résumé du problème |
-| Informations du compte | Nom de la société<br>Numéro d’administrateur<br>Nom de la campagne<br><br> Type de suite de rapports/d’identifiant de suite de rapports de la campagne (s’il s’agit d’une intégration de Target à SiteCatalyst) |
+| Informations du compte | Nom de la société<br>Numéro d’administrateur<br>Nom de la campagne<br>Type de campagne<br>Identifiant de suite de rapports/suite de rapports (s’il s’agit d’une intégration de Target à SiteCatalyst) |
 | Étapes à reproduire | Donnez autant de détails que possible, y compris les URL nécessaires pour reproduire le problème ainsi que le résultat attendu.<br>Incluez suffisamment de détails pour qu’une personne ne connaissant pas bien Target puisse suivre les instructions et reproduire le problème. |
 | Priorité | P1 (le plus important) à P4 (le moins important). |
 | Impact sur l’entreprise | Quel est l’impact sur votre entreprise ? Par exemple, le problème est-il à l’origine d’une baisse du chiffre d’affaires ou rend-il le produit inutilisable ? Existe-t-il un palliatif viable ? |
@@ -142,7 +142,7 @@ En fonction de la configuration de votre solution, il est possible que vous n’
 
 ### Commentaires {#section_8154D6D712054220A90D85FA8E92933E}
 
-Vos suggestions et vos commentaires sur cette solution sont les bienvenus. Des idées et suggestions d’amélioration peuvent être ajoutées à la [Communauté Experience League d’Adobe Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=fr). Cliquez sur l’onglet [!UICONTROL Idées].
+Vos suggestions et vos commentaires sur cette solution sont les bienvenus. Des idées et suggestions d’amélioration peuvent être ajoutées à la [Communauté Experience League d’Adobe Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=fr). Cliquez sur l’onglet **[!UICONTROL Idées]**.
 
 ### Mentions légales {#section_A6E1844D4AC2485CADBF6D05116E3D59}
 

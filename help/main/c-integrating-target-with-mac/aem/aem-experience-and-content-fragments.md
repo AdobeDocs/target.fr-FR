@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Content and assets
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '390'
 ht-degree: 12%
@@ -35,21 +35,21 @@ ht-degree: 12%
 
 >[!BEGINSHADEBOX]
 
-**Sur cette page :** Découvrez comment [!DNL Adobe Experience Manager] (AEM) [!UICONTROL les fragments d’expérience] et [!UICONTROL les fragments de contenu] sont utilisés dans les activités [!DNL Target] et où chaque type de fragment est disponible.
+**Sur cette page :** Découvrez comment [!DNL Adobe Experience Manager] (AEM) **[!UICONTROL les fragments d’expérience]** et **[!UICONTROL les fragments de contenu]** sont utilisés dans les activités [!DNL Target] et où chaque type de fragment est disponible.
 
 >[!ENDSHADEBOX]
 
-Les [!UICONTROL fragments d’expérience] (XF) et les [!UICONTROL fragments de contenu] (CF) créés dans [!DNL Adobe Experience Manager] (AEM) peuvent être utilisés dans les activités [!DNL Target] pour faciliter l’optimisation et la personnalisation.
+Les **[!UICONTROL fragments d’expérience]** (XF) et les **[!UICONTROL fragments de contenu]** (CF) créés dans [!DNL Adobe Experience Manager] (AEM) peuvent être utilisés dans les activités [!DNL Target] pour faciliter l’optimisation et la personnalisation.
 
 ## Aperçu {#overview}
 
-L’utilisation des [!UICONTROL fragments d’expérience] et des [!UICONTROL fragments de contenu] créés dans [!DNL AEM] dans les activités [!DNL Target] combine la facilité d’utilisation et la puissance de [!DNL AEM] avec les fonctionnalités d’intelligence artificielle (AI) et de machine learning (ML) de [!DNL Target], afin de tester et de personnaliser des expériences à grande échelle.
+L’utilisation des **[!UICONTROL fragments d’expérience]** et des **[!UICONTROL fragments de contenu]** créés dans [!DNL AEM] dans les activités [!DNL Target] combine la facilité d’utilisation et la puissance de [!DNL AEM] avec les fonctionnalités d’intelligence artificielle (AI) et de machine learning (ML) de [!DNL Target], afin de tester et de personnaliser des expériences à grande échelle.
 
 [!DNL AEM] rassemble tous les contenus et ressources dans un emplacement central, ce qui alimente la stratégie de personnalisation. [!DNL AEM] permet de créer du contenu pour les ordinateurs de bureau, les tablettes et les appareils mobiles dans un emplacement sans avoir à écrire de code. Il n’est pas nécessaire de créer des pages pour chaque appareil, car [!DNL AEM] ajuste automatiquement chaque expérience pour chaque appareil à l’aide du contenu.
 
 [!DNL Target] offre des expériences personnalisées à grande échelle en combinant des approches de machine learning basées sur des règles et sur l’intelligence artificielle qui intègrent des variables comportementales, contextuelles et hors ligne.
 
-Les [!UICONTROL fragments d’expérience] et les [!UICONTROL fragments de contenu] lient les créateurs et les gestionnaires de contenu et d’expérience aux professionnels de l’optimisation et de la personnalisation qui génèrent les résultats commerciaux en utilisant [!DNL Target].
+Les **[!UICONTROL fragments d’expérience]** et les **[!UICONTROL fragments de contenu]** lient les créateurs et les gestionnaires de contenu et d’expérience aux professionnels de l’optimisation et de la personnalisation qui génèrent les résultats commerciaux en utilisant [!DNL Target].
 
 ## Disponibilité et configuration requise {#availability}
 
@@ -57,10 +57,10 @@ Ces fonctionnalités nécessitent un compte client [!DNL Adobe Experience Manage
 
 | Type de fragment | Conditions | Compositeurs pouvant utiliser le fragment |
 |---|---|---|
-| [!UICONTROL Fragments D’Expérience] | [Exigences relatives aux fragments d’expérience](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md#requirements) | Le [compositeur d’expérience visuelle](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) (VEC) et le [compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md) |
-| [!UICONTROL Fragments De Contenu] | [Exigences relatives aux fragments de contenu](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md#requirements) | Le [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md) uniquement |
+| **[!UICONTROL Fragments D’Expérience]** | [Exigences relatives aux fragments d’expérience](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md#requirements) | Le [compositeur d’expérience visuelle](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) (VEC) et le [compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md) |
+| **[!UICONTROL Fragments De Contenu]** | [Exigences relatives aux fragments de contenu](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md#requirements) | Le [Compositeur d’expérience d’après les formulaires](/help/main/c-experiences/form-experience-composer.md) uniquement |
 
-La disponibilité de [!UICONTROL Fragments d’expérience] et [!UICONTROL Fragments de contenu] dépend du type d’activité.
+La disponibilité de **[!UICONTROL Fragments d’expérience]** et **[!UICONTROL Fragments de contenu]** dépend du type d’activité.
 
 | Type d’activité | Disponible |
 |---|---|
@@ -74,8 +74,8 @@ La disponibilité de [!UICONTROL Fragments d’expérience] et [!UICONTROL Fragm
 
 ## Différence entre fragments d’expérience et fragments de contenu {#difference}
 
-[!DNL Adobe Experience Manager] [!UICONTROL Fragments d’expérience] et [!UICONTROL Fragments de contenu] peuvent sembler similaires à première vue, mais chaque type joue des rôles clés dans différents cas d’utilisation.
+[!DNL Adobe Experience Manager] **[!UICONTROL Fragments d’expérience]** et **[!UICONTROL Fragments de contenu]** peuvent sembler similaires à première vue, mais chaque type joue des rôles clés dans différents cas d’utilisation.
 
-Pour plus d’informations sur les similitudes et les différences des [!UICONTROL fragments d’expérience] et [!UICONTROL fragments de contenu], et pour savoir quand et comment utiliser chacun d’eux, voir [Comprendre les [!UICONTROL fragments de contenu] et les [!UICONTROL fragments d’expérience]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html?lang=fr){target=_blank}.
+Pour plus d’informations sur les similitudes et les différences des **[!UICONTROL fragments d’expérience]** et **[!UICONTROL fragments de contenu]**, et pour savoir quand et comment utiliser chacun d’eux, voir [Comprendre les [!UICONTROL fragments de contenu] et les [!UICONTROL fragments d’expérience]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html?lang=fr){target=_blank}.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-aem-experience-and-content-fragments.md}}

@@ -25,16 +25,16 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '2641'
+source-wordcount: '2627'
 ht-degree: 14%
 ---
 # FAQ sur l’affichage des rapports - A4T {#a4t-faq-viewing-reports}
 
 >[!BEGINSHADEBOX]
 
-**Sur cette page :** découvrez les réponses aux questions fréquentes sur l’affichage des rapports lorsque [!DNL Analytics] est utilisé comme source de création de rapports pour [!DNL Target] (A4T), y compris les activités de [!DNL Analysis Workspace], de comptage et d’attribution, de persistance et de [!UICONTROL ciblage automatique].
+**Sur cette page :** découvrez les réponses aux questions fréquentes sur l’affichage des rapports lorsque [!DNL Analytics] est utilisé comme source de création de rapports pour [!DNL Target] (A4T), y compris les activités de [!DNL Analysis Workspace], de comptage et d’attribution, de persistance et de **[!UICONTROL ciblage automatique]**.
 
 >[!ENDSHADEBOX]
 
@@ -46,7 +46,7 @@ Cette page répond aux questions fréquentes sur l’affichage des rapports lors
 
 [!DNL Analysis Workspace] peut être utilisé pour analyser [!DNL Target] activités et expériences. Le panneau [Analytics for Target](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/a4t-panel.html?lang=fr) affiche l’effet élévateur et le degré de confiance pour jusqu’à trois mesures de succès. Les tableaux et les visualisations peuvent être utilisés pour analyser plus en détail les données.
 
-Pour obtenir des informations détaillées et des exemples, ouvrez le tutoriel [Analytics et Target : bonnes pratiques relatives à l’analyse](https://express.adobe.com/page/Lo3Spm4oBOvwF/), fourni par [!UICONTROL Adobe Experience League].
+Pour obtenir des informations détaillées et des exemples, ouvrez le tutoriel [Analytics et Target : bonnes pratiques relatives à l’analyse](https://express.adobe.com/page/Lo3Spm4oBOvwF/), fourni par **[!UICONTROL Adobe Experience League]**.
 
 +++
 
@@ -105,7 +105,7 @@ Tenez compte des points suivants :
 * Les mesures précédentes se déclenchent lorsqu’un utilisateur remplit les conditions d’une activité et que le contenu est renvoyé par [!DNL Target]. Cela ne signifie pas pour autant que l’utilisateur a forcément vu l’offre. Si une expérience d’activité se trouve sous le pli et que l’utilisateur ne fait pas défiler la page vers le bas, l’offre a été diffusée par [!DNL Target], mais n’a pas été vue par l’utilisateur.
 * **[!UICONTROL Les impressions d’activité]** (mesurées par [!DNL Target]) et **[!UICONTROL les instances]** (mesurées par [!DNL Analytics]) sont égales, sauf s’il existe plusieurs appels de mbox sur la même page dans la même activité. Cela entraîne le comptage de plusieurs impressions d’activité, mais d’une seule instance.
 
-Pour plus d’informations, consultez [Comment configurer des rapports A4T dans Analysis Workspace pour les activités de ciblage automatique](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=fr) dans *Tutoriels Adobe Target*.
+Pour plus d’informations, consultez [Comment configurer des rapports A4T dans Analysis Workspace pour les activités de ciblage automatique](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=fr).
 
 +++
 
@@ -113,7 +113,7 @@ Pour plus d’informations, consultez [Comment configurer des rapports A4T dans 
 
 [!DNL Reports & Analytics] applique un modèle d’attribution de même touche aux « impressions d’activité » et aux « conversions d’activité », tandis que [!DNL Analysis Workspace] affiche les mesures brutes, qui peuvent sembler exagérées en raison de la persistance de la dimension [!DNL Target].
 
-Pour évaluer des mesures **[!UICONTROL Impressions d’activité]** et **[!UICONTROL Conversions d’activité]** précises dans [!DNL Analysis Workspace], assurez-vous que le modèle d’attribution **[!UICONTROL Même touche]** est appliqué aux deux mesures. Les modèles peuvent être appliqués en cliquant sur l’engrenage des paramètres de colonne, en activant **[!UICONTROL Modèles d’attribution non par défaut]**, puis en sélectionnant **[!UICONTROL Touche identique]**. Pour plus d’informations sur l’attribution, consultez [Présentation d’Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=fr) dans le *Guide des outils Analytics*.
+Pour évaluer des mesures **[!UICONTROL Impressions d’activité]** et **[!UICONTROL Conversions d’activité]** précises dans [!DNL Analysis Workspace], assurez-vous que le modèle d’attribution **[!UICONTROL Même touche]** est appliqué aux deux mesures. Les modèles peuvent être appliqués en cliquant sur l’engrenage des paramètres de colonne, en activant **[!UICONTROL Modèles d’attribution non par défaut]**, puis en sélectionnant **[!UICONTROL Touche identique]**. Pour plus d’informations sur l’attribution, consultez [Présentation d’Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=fr).
 
 +++
 
@@ -200,7 +200,7 @@ L’utilisateur revient alors le 1er avril, consulte cinq autres pages et effec
 
 Les deux expériences ont été vues avant la conversion, de sorte qu’elles sont toutes deux « créditées » pour la commande. Cependant, une seule commande a été passée dans le système, et le total en tient compte. Pour les rapports [!DNL Target], une activité [!DNL Target] n’est pas comparée à une autre activité pour déterminer celle qui réussit le mieux. Il n’est donc pas important que toutes les activités que l’utilisateur a vues aient été créditées. Les résultats de deux éléments au sein d’une seule activité sont comparés. Il n’est pas possible pour un utilisateur ou une utilisatrice de voir différentes expériences dans la même activité, de sorte que la contamination croisée du crédit de commande n’est pas un problème.
 
-Pour plus d’informations, voir [Variables de conversion (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=fr) dans le *Guide d’administration d’Analytics*.
+Pour plus d’informations, voir [Variables de conversion (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=fr).
 
 +++
 
@@ -244,7 +244,7 @@ Gardez les points suivants à l’esprit lors de l’affichage des rapports [!DN
 
 * En règle générale, il est recommandé que la période de création de rapports commence à la date de début de l’activité.
 * Si une conversion se produit en dehors de la fenêtre du rapport, elle n’est pas visible dans [!DNL Analytics].
-* Dans la partie « ciblée » du trafic pour les activités de [!UICONTROL ciblage automatique], les visiteurs peuvent voir différentes expériences d’une session à l’autre. Par exemple, le profil ou le contexte d’un visiteur peut avoir changé et les algorithmes de machine learning de [!DNL Target] décident que le visiteur est plus susceptible d’effectuer une conversion sur une nouvelle expérience. À mesure que les visiteurs passent d’une expérience à l’autre, le nombre de visites augmente pour chaque expérience vue. Cela diffère des activités de test A/B normales, où les expériences sont visibles pour un visiteur à travers les visites.
+* Dans la partie « ciblée » du trafic pour les activités de **[!UICONTROL ciblage automatique]**, les visiteurs peuvent voir différentes expériences d’une session à l’autre. Par exemple, le profil ou le contexte d’un visiteur peut avoir changé et les algorithmes de machine learning de [!DNL Target] décident que le visiteur est plus susceptible d’effectuer une conversion sur une nouvelle expérience. À mesure que les visiteurs passent d’une expérience à l’autre, le nombre de visites augmente pour chaque expérience vue. Cela diffère des activités de test A/B normales, où les expériences sont visibles pour un visiteur à travers les visites.
 * Si un visiteur voit plusieurs expériences au cours des visites, toute conversion est toujours attribuée à la dernière expérience qu’il a vue. Comme mentionné, le nombre de visites incrémente pour chaque expérience que le visiteur a vue. Cela peut réduire artificiellement les taux de conversion par expérience lors de l’affichage d’expériences sous la dimension **[!UICONTROL Ciblé]** dans les rapports [!DNL Adobe Analytics].
 
 +++

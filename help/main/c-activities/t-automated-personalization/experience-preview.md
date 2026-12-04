@@ -16,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: f0055dd2-93f3-4ac8-9abc-d69d4ed2d977
     internal-label: Automated personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '774'
 ht-degree: 39%
@@ -29,7 +29,7 @@ ht-degree: 39%
 
 >[!ENDSHADEBOX]
 
-Des URL d’aperçu d’expérience peuvent être générées pour les [!DNL Target] [!UICONTROL activités Automated Personalization] afin d’afficher le contenu d’expérience directement sur votre site avant que l’activité ne soit active à des fins d’aperçu et de QA. Les URL de prévisualisation d’expérience contournent le ciblage pour forcer l’affichage d’une expérience particulière.
+Des URL d’aperçu d’expérience peuvent être générées pour les [!DNL Target] **[!UICONTROL activités Automated Personalization]** afin d’afficher le contenu d’expérience directement sur votre site avant que l’activité ne soit active à des fins d’aperçu et de QA. Les URL de prévisualisation d’expérience contournent le ciblage pour forcer l’affichage d’une expérience particulière.
 
 >[!NOTE]
 >
@@ -45,8 +45,8 @@ Utilisez les URL d’aperçu d’expérience pour partager des expériences avec
 
 1. Passez en revue et/ou spécifiez vos adresses URL.
 
-   * Si vous utilisez le [!UICONTROL compositeur d’expérience visuelle] (VEC), l’URL par défaut que vous avez spécifiée pour l’activité est saisie automatiquement et un lien est généré pour chaque expérience de votre activité. Vous pouvez modifier cette URL et en ajouter d’autres si vous le souhaitez.
-   * Si vous utilisez le [!UICONTROL compositeur d’expérience d’après les formulaires], aucune URL par défaut n’est saisie automatiquement. Si vous n’avez pas encore créé d’URL d’aperçu d’expérience, cliquez sur **Ajouter une nouvelle URL**. Vous devez spécifier toutes les URL que vous souhaitez prévisualiser, ainsi qu’un nom pour chacune d’elles.
+   * Si vous utilisez le **[!UICONTROL compositeur d’expérience visuelle]** (VEC), l’URL par défaut que vous avez spécifiée pour l’activité est saisie automatiquement et un lien est généré pour chaque expérience de votre activité. Vous pouvez modifier cette URL et en ajouter d’autres si vous le souhaitez.
+   * Si vous utilisez le **[!UICONTROL compositeur d’expérience d’après les formulaires]**, aucune URL par défaut n’est saisie automatiquement. Si vous n’avez pas encore créé d’URL d’aperçu d’expérience, cliquez sur **Ajouter une nouvelle URL**. Vous devez spécifier toutes les URL que vous souhaitez prévisualiser, ainsi qu’un nom pour chacune d’elles.
 
    Vous pouvez ajouter plusieurs URL, ce qui s’avère utile lorsque vous effectuez un test multi-page ou de modèle et que vous souhaitez prévisualiser l’activité de plusieurs pages.
 
@@ -86,7 +86,7 @@ Utilisez les URL d’aperçu d’expérience pour partager des expériences avec
 
 * L’aperçu fonctionne pour toute activité enregistrée, tant que la page n’a pas été modifiée.
 * L’URL de prévisualisation de l’expérience est disponible, que l’activité soit active ou inactive.
-* Vous ne pouvez pas prévisualiser une expérience dont le statut est [!UICONTROL Brouillon].
+* Vous ne pouvez pas prévisualiser une expérience dont le statut est **[!UICONTROL Brouillon]**.
 * L’affichage des URL d’aperçu d’expérience n’a aucune incidence sur les rapports.
 
 **Résolution des problèmes liés aux URL d’aperçu d’expérience**

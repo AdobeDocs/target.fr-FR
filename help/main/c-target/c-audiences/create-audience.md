@@ -16,14 +16,14 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '539'
 ht-degree: 50%
 ---
 # Créer des audiences dans [!DNL Target]
 
-Créez des audiences personnalisées et enregistrez-les dans la bibliothèque [!DNL Adobe Target] [!UICONTROL Audiences] pour les utiliser dans vos activités. Vous pouvez également copier une audience existante, que vous pouvez ensuite modifier, afin de créer une audience similaire et de combiner plusieurs audiences.
+Créez des audiences personnalisées et enregistrez-les dans la bibliothèque [!DNL Adobe Target] **[!UICONTROL Audiences]** pour les utiliser dans vos activités. Vous pouvez également copier une audience existante, que vous pouvez ensuite modifier, afin de créer une audience similaire et de combiner plusieurs audiences.
 
 ## Présentation de l’audience
 
@@ -49,11 +49,11 @@ Par exemple, la règle suivante cible les visiteurs qui utilisent [!DNL Chrome] 
 
    ![image de la liste des audiences](assets/audiences_list.png)
 
-1. Dans la liste [!UICONTROL Audiences], cliquez sur **[!UICONTROL Créer une audience]**.
+1. Dans la liste **[!UICONTROL Audiences]**, cliquez sur **[!UICONTROL Créer une audience]**.
 
    Ou
 
-   Pour copier une audience existante, à partir de la liste [!UICONTROL Audiences], cliquez sur l’icône **[!UICONTROL Plus d’actions]** ( ![Icône Plus d’actions](/help/main/assets/icons/MoreSmallListVert.svg) ) de l’audience à copier, puis cliquez sur **[!UICONTROL Dupliquer]**. Vous pouvez ensuite modifier l’audience pour créer une audience similaire.
+   Pour copier une audience existante, à partir de la liste **[!UICONTROL Audiences]**, cliquez sur l’icône **[!UICONTROL Plus d’actions]** ( ![Icône Plus d’actions](/help/main/assets/icons/MoreSmallListVert.svg) ) de l’audience à copier, puis cliquez sur **[!UICONTROL Dupliquer]**. Vous pouvez ensuite modifier l’audience pour créer une audience similaire.
 
 1. Saisissez un nom d’audience unique et descriptif, ainsi qu’une description facultative.
 

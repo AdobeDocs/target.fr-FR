@@ -1,7 +1,7 @@
 ---
 keywords: kit de bienvenue;kit de bienvenue target;présentation;introduction;prise en main
 description: Utilisez le modèle Executive Summary Results pour vous aider à communiquer vos succès dans le cadre de vos activités Adobe [!DNL Target].
-title: Comment partager les résultats de mes activités [!DNL Target] avec mon organisation ?
+title: 'Chapitre 8 : Communication des résultats de votre activité'
 feature: Overview
 role: User
 level: Beginner
@@ -21,17 +21,35 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '221'
-ht-degree: 61%
+source-wordcount: '230'
+ht-degree: 10%
 ---
-# Chapitre 8 : Communication des résultats de votre activité
 
-Si vous exécutez une activité et que vous obtenez des résultats incroyables, vous devez les partager avec l’organisation. Vous venez peut-être d’acquérir plus de clients, d’augmenter votre chiffre d’affaires ou de réaliser des économies en réduisant l’activité du centre d’appels ou en augmentant la valeur de commande moyenne. Montrez aux parties prenantes les avantages pour l’entreprise de l’optimisation et de la personnalisation grâce à [!DNL Target].
+# Chapitre 8 : Communication des résultats de votre activité {#welcome-kit-8}
 
-Pour communiquer ces résultats, il est utile d’aborder la question comme si vous racontiez une histoire. Rendez-la intéressante et expliquez clairement ce qui a été testé ou personnalisé et pour quelles raisons. Indiquez également les résultats obtenus. Utilisez un langage et une terminologie adaptés aux personnes qui examinent les résultats.
+>[!BEGINSHADEBOX]
 
-Nous avons inclus un [modèle de résumé exécutif des résultats](/help/main/assets/executive-summary.zip) dans Microsoft PowerPoint. Ajoutez-y les couleurs et le logo de votre organisation et utilisez-le pour présenter les résultats de votre première activité de test ou de personnalisation. Comme le planificateur d’activités, il est inclus dans le kit de bienvenue sous forme de fichier autonome, mais nous en avons également ajouté une image ici, ainsi qu’un exemple du type d’informations à inclure dans chaque zone du modèle.
+**Sur cette page :** Découvrez comment communiquer les résultats d&#39;une activité à l&#39;organisation à l&#39;aide du modèle Executive Summary Results.
+
+>[!ENDSHADEBOX]
+
+Les résultats d’une activité, en particulier les résultats solides, doivent être partagés avec l’organisation. Elles peuvent afficher, par exemple :
+
+* Plus de clients acquis
+* Chiffre d’affaires accru
+* Économies réalisées en réduisant les appels au centre d&#39;appels
+* Une valeur de commande moyenne supérieure
+
+Le partage de ces résultats montre aux parties prenantes les avantages pour l’entreprise de l’optimisation et de la personnalisation avec [!DNL Target].
+
+Lors de la communication des résultats, il est utile d’aborder la tâche comme suit :
+
+* Rendez l&#39;histoire intéressante.
+* Expliquez clairement ce qui a été testé ou personnalisé, pourquoi et quels ont été les résultats.
+* Utilisez un langage et une terminologie que les personnes qui examinent les résultats comprennent.
+
+Le kit de bienvenue comprend un [modèle de résumé exécutif des résultats](/help/main/assets/executive-summary.zip) dans Microsoft PowerPoint. Ajoutez au modèle les couleurs et le logo de l’organisation et utilisez-le pour présenter les résultats d’une première activité de test ou de personnalisation. Comme le planificateur d’activités, le modèle est inclus dans le kit de bienvenue sous forme de fichier autonome. L’image suivante présente le modèle, avec un exemple du type d’informations à inclure dans chaque zone.
 
 ![Rapport du résumé exécutif](/help/main/c-intro/assets/executive-summary-report.png)

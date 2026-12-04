@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '571'
 ht-degree: 12%
@@ -29,11 +29,11 @@ ht-degree: 12%
 
 >[!BEGINSHADEBOX]
 
-**Sur cette page :** Découvrez comment ajouter, modifier et supprimer une recommandation en tant qu’offre dans les activités de [!UICONTROL Test A/B] et [!UICONTROL Ciblage d’expérience] (XT).
+**Sur cette page :** Découvrez comment ajouter, modifier et supprimer une recommandation en tant qu’offre dans les activités de **[!UICONTROL Test A/B]** et **[!UICONTROL Ciblage d’expérience]** (XT).
 
 >[!ENDSHADEBOX]
 
-Outre les activités [!UICONTROL Recommendations], les recommandations peuvent être incluses dans les activités [!UICONTROL Test A/B] (y compris les activités [!UICONTROL d’affectation automatique] et [!UICONTROL de ciblage automatique]) et [!UICONTROL Ciblage d’expérience] (XT). Cela permet ce qui suit :
+Outre les activités **[!UICONTROL Recommendations]**, les recommandations peuvent être incluses dans les activités **[!UICONTROL Test A/B]** (y compris les activités **[!UICONTROL d’affectation automatique]** et **[!UICONTROL de ciblage automatique]**) et **[!UICONTROL Ciblage d’expérience]** (XT). Cela permet ce qui suit :
 
 * Testez et ciblez le contenu des recommandations et des non-recommandations dans la même activité.
 * Testez le placement des recommandations sur la page, y compris l’ordre de plusieurs recommandations.
@@ -42,7 +42,7 @@ Outre les activités [!UICONTROL Recommendations], les recommandations peuvent �
 
 ## Ajouter une recommandation en tant qu’offre {#add-recs-offer}
 
-Une recommandation est ajoutée en tant qu’offre lors de la création d’une expérience avec le [!UICONTROL compositeur d’expérience visuelle] (VEC) dans une activité [!UICONTROL Test A/B] ou XT.
+Une recommandation est ajoutée en tant qu’offre lors de la création d’une expérience avec le **[!UICONTROL compositeur d’expérience visuelle]** (VEC) dans une activité **[!UICONTROL Test A/B]** ou XT.
 
 1. Démarrez le workflow guidé en trois étapes du compositeur d’expérience visuelle pour créer une activité de [test A/B](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md) ou de [ciblage d’expérience](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md) (XT).
 
@@ -71,7 +71,7 @@ Une recommandation est ajoutée en tant qu’offre lors de la création d’une 
 
 1. Cliquez sur **[!UICONTROL Enregistrer]**.
 
-1. Terminez la configuration de l’activité [!UICONTROL Test A/B] ou XT avec le workflow guidé en trois étapes.
+1. Terminez la configuration de l’activité **[!UICONTROL Test A/B]** ou XT avec le workflow guidé en trois étapes.
 
 ## Modification d’une offre de recommandations {#edit-recs-offer}
 
@@ -100,7 +100,7 @@ Cliquez sur l’offre à supprimer, puis sur l’icône bin ( ![Icône bin](asse
 
 ## Affichage du statut d’une offre de recommandations {#status}
 
-Le statut de l’offre de recommandations (algorithme) s’affiche au bas de la page **[!UICONTROL Aperçu]** pour les [!UICONTROL tests A/B] et les activités XT qui contiennent des offres de recommandations. Le statut est l’un des suivants :
+Le statut de l’offre de recommandations (algorithme) s’affiche au bas de la page **[!UICONTROL Aperçu]** pour les **[!UICONTROL tests A/B]** et les activités XT qui contiennent des offres de recommandations. Le statut est l’un des suivants :
 
 * **[!UICONTROL Résultats Prêts]**
 * **[!UICONTROL Résultats Non Prêts]**

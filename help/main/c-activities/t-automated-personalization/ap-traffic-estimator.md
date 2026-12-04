@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%
@@ -51,7 +51,7 @@ L’**[!UICONTROL estimateur de trafic]** détermine s’il y a suffisamment de 
 
 Lorsque vous créez une activité **[!UICONTROL Automated Personalization]**, l’**[!UICONTROL estimateur de trafic]** vous permet de vérifier si le trafic sur votre page est suffisant pour que les modèles personnalisés soient prêts à temps. L’exécution de cette vérification avant le lancement de l’activité vous permet d’éviter un test qui ne peut pas atteindre suffisamment de visiteurs pour diffuser du contenu personnalisé et vous montre comment ajuster le nombre de combinaisons d’offres ou la durée de l’activité si le trafic n’est pas suffisant.
 
-1. À partir de votre activité **[!UICONTROL Automated Personalization]**, accédez à la page **[!UICONTROL Expériences]** du **[!UICONTROL Compositeur d’expérience visuelle].
+1. Depuis votre activité **[!UICONTROL Automated Personalization]**, accédez à la page **[!UICONTROL Expériences]** du **[!UICONTROL Compositeur d’expérience visuelle]**.
 
 1. Cliquez sur l’icône **[!UICONTROL Trafic]** (![icône de l’estimateur de trafic](/help/main/assets/icons/Gauge2.svg)).
 

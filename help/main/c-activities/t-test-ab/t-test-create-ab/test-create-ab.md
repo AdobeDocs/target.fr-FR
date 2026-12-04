@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1114'
 ht-degree: 10%
 ---
 # Créer une activité de test A/B {#create-ab-activity}
@@ -46,7 +46,7 @@ Tirez parti du **[!UICONTROL compositeur d’expérience visuelle]** (VEC) dans 
 >
 >Outre l’activité de **[!UICONTROL test A/B]** **[!UICONTROL manuel]** (par défaut) (abordée dans cet article), [!DNL Target] fournit deux types supplémentaires d’**[!UICONTROL test A/B]** : **[!UICONTROL affectation automatique]** et **[!UICONTROL ciblage automatique]**.
 >
->Voir [Types d’activités de test A/B](/help/main/c-activities/t-test-ab/test-ab.md#types) dans la *Présentation du test A/B*.
+>Voir [Types d’activités de test A/B](/help/main/c-activities/t-test-ab/test-ab.md#types).
 
 L’activité suit le workflow guidé en trois étapes dans le compositeur d’expérience visuelle :
 

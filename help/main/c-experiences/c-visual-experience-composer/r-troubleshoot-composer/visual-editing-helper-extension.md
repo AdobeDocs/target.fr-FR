@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 5%
@@ -58,12 +58,12 @@ Un site web peut ne pas s’ouvrir de manière fiable dans le VEC pour les raiso
 * Le site Web se trouve dans un iframe.
 * Le site d’assurance qualité ou d’évaluation du client est interne et non disponible en dehors du réseau.
 
-L’extension résout ces problèmes de chargement du site, pour lesquels les clients se fient autrement au [compositeur d’expérience amélioré](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) ou à des extensions tierces telles que Requestly.
+L’extension résout ces problèmes de chargement du site, pour lesquels les clients se fient autrement au [compositeur d’expérience amélioré](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) ou à des extensions tierces telles que Requestly.
 
 ## Avantages de l’extension
 
 * **En-têtes qui démolissent un iframe supprimés :** l’extension supprime implicitement des en-têtes tels que `X-Frame-Options` et `Content-Security-Policy` du site web. Aucune règle complexes de type Requestly n’est donc nécessaire.
-* **injection at.js :** lorsqu’une page web ne contient pas encore la bibliothèque at.js [!DNL Target], l’extension peut l’injecter. Vous pouvez ensuite créer des expériences pour le site web et créer et vérifier les activités à l’aide de liens de prévisualisation. Avec le [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) (EEC), l’extension n’injecte pas at.js, mais la fonctionnalité de cookie SameSite est conservée. Pour injecter at.js sur la page web, désactivez l’Enhanced Experience Composer.
+* **injection at.js :** lorsqu’une page web ne contient pas encore la bibliothèque at.js [!DNL Target], l’extension peut l’injecter. Vous pouvez ensuite créer des expériences pour le site web et créer et vérifier les activités à l’aide de liens de prévisualisation. Avec le [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) (EEC), l’extension n’injecte pas at.js, mais la fonctionnalité de cookie SameSite est conservée. Pour injecter at.js sur la page web, désactivez l’Enhanced Experience Composer.
 * **Fenêtres d’affichage mobiles :** [les fenêtres d’affichage mobiles](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md) sont prises en charge même sans le **[!UICONTROL compositeur d’expérience amélioré]** (EEC).
 * **Nouveaux [!DNL Target] clients :** l’extension permet d’expérimenter avec [!DNL Target] même si les développeurs informatiques n’ont pas encore implémenté [!DNL Target] sur le site web.
 * **Partenaires :** partenaires qui traitent les sites web et [!DNL Target] comptes de plusieurs clients obtiennent un seul mécanisme pour prendre en charge le chargement du compositeur d’expérience visuelle, au lieu de plusieurs règles dans des outils tiers.
