@@ -105,7 +105,7 @@ Par défaut, tout hôte contenant une requête [!DNL Target] s’enregistre aupr
 
 >[!IMPORTANT]
 >
->**Bonnes pratiques de sécurité :** lorsque la fonctionnalité de boîte de réception de [!DNL Target] est utilisée, ce place sur la liste autorisée contrôle également la liste des domaines vers lesquels les [redirecteurs](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html){target=_blank} peuvent naviguer. Ajoutez les domaines vers lesquels des redirections sont souhaitées lorsque la boîte de réception fait partie de l’implémentation. Si la liste autorisée n’est pas spécifiée, [!DNL Adobe] ne peut pas vérifier les URL de redirection et se protéger contre les redirections malveillantes potentielles.
+>**Bonnes pratiques de sécurité :** lorsque la fonctionnalité de boîte de réception de [!DNL Target] est utilisée, ce place sur la liste autorisée contrôle également la liste des domaines vers lesquels les [redirecteurs](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html?lang=fr){target=_blank} peuvent naviguer. Ajoutez les domaines vers lesquels des redirections sont souhaitées lorsque la boîte de réception fait partie de l’implémentation. Si la liste autorisée n’est pas spécifiée, [!DNL Adobe] ne peut pas vérifier les URL de redirection et se protéger contre les redirections malveillantes potentielles.
 >
 >La liste autorisée prévaut sur les environnements. Effacez tous les hôtes avant d&#39;utiliser la fonction de place sur la liste autorisée, de sorte que seuls les hôtes autorisés par la place sur la liste autorisée apparaissent dans la liste des hôtes. Les hôtes peuvent ensuite être déplacés dans l’environnement souhaité.
 

@@ -2,7 +2,7 @@
 keywords: recommendations;implémenter des recommandations;code client;jeton d’authentification;secteur vertical;mode incompatible de filtre;groupe d’hôtes par défaut;base de miniatures;générer un jeton d’authentification;jeton d’authentification;
 description: Découvrez comment configurer les paramètres d’Adobe Target Recommendations.
 title: Configuration des paramètres de Recommendations
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -57,4 +57,4 @@ Les paramètres suivants peuvent être configurés :
 * URL de base de la miniature
 * Clés d’attribut personnalisées
 
-Pour plus d’informations, voir [Planification et implémentation de Recommendations](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}.
+Pour plus d’informations, voir [Planification et implémentation de Recommendations](https://experienceleague.adobe.com/fr/docs/target-dev/developer/recommendations){target=_blank}.

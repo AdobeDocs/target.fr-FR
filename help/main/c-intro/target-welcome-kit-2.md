@@ -108,7 +108,7 @@ Pour mieux comprendre quand et comment utiliser chaque fonctionnalité, consulte
 
 ### Côté client
 
-Avec une implémentation côté client, [!DNL Target] fournit les expériences directement associées à une activité dans le navigateur client. Le navigateur décide de l’expérience à afficher et l’affiche. Les expériences peuvent être créées avec un éditeur WYSIWYG, le **[!UICONTROL compositeur d’expérience visuelle]** (VEC), ou une interface non visuelle, le **[!UICONTROL compositeur d’expérience basé sur les formulaires]**. [En savoir plus](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}.
+Avec une implémentation côté client, [!DNL Target] fournit les expériences directement associées à une activité dans le navigateur client. Le navigateur décide de l’expérience à afficher et l’affiche. Les expériences peuvent être créées avec un éditeur WYSIWYG, le **[!UICONTROL compositeur d’expérience visuelle]** (VEC), ou une interface non visuelle, le **[!UICONTROL compositeur d’expérience basé sur les formulaires]**. [En savoir plus](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=fr){target=_blank}.
 
 ### Côté serveur
 

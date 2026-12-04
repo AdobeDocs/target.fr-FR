@@ -50,4 +50,4 @@ Le [Guide du développeur d’Adobe Target](https://experienceleague.adobe.com/d
 * API de création de rapports
 * API Recommendations
 
-Pour plus d’informations, consultez [Aperçu de l’API Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html){target=_blank}.
+Pour plus d’informations, consultez [Aperçu de l’API Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=fr){target=_blank}.

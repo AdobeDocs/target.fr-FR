@@ -56,7 +56,7 @@ Le pré-masquage du contenu est désactivé pour l’instance tant qu’il n’e
 
 1. Si nécessaire, mettez à jour le **[!UICONTROL délai d’expiration du masquage préalable]** en secondes.
 1. Cliquez sur **[!UICONTROL Enregistrer]** pour appliquer les paramètres de gestion du scintillement à l’instance.
-1. Cliquez sur **[!UICONTROL Télécharger]**, puis ajoutez le fichier à la page `<head>` afin qu’il se charge avant [!DNL at.js] ou le [!DNL Web SDK]. Pour obtenir des instructions d’implémentation complètes, consultez [SDK de pré-masquage du contenu](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/prehide-sdk).
+1. Cliquez sur **[!UICONTROL Télécharger]**, puis ajoutez le fichier à la page `<head>` afin qu’il se charge avant [!DNL at.js] ou le [!DNL Web SDK]. Pour obtenir des instructions d’implémentation complètes, consultez [SDK de pré-masquage du contenu](https://experienceleague.adobe.com/fr/docs/target-dev/developer/client-side/prehide-sdk).
 
    ![](assets/content-pre-hiding-2.png)
 

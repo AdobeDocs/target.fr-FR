@@ -56,7 +56,7 @@ L’activation de [!DNL Adobe Analytics] en tant que source de création de rapp
 
 >[!NOTE]
 >
->Cette page s’applique uniquement aux implémentations d’at.js. Pour plus d’informations sur l’implémentation de **[!UICONTROL Analytics for Target]** (A4T) avec [!DNL Adobe Experience Platform Web SDK], consultez la section [Connexion à Adobe Analytics for Target (A4T) dans la SDK Web Experience Platform](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html){target=_blank}.
+>Cette page s’applique uniquement aux implémentations d’at.js. Pour plus d’informations sur l’implémentation de **[!UICONTROL Analytics for Target]** (A4T) avec [!DNL Adobe Experience Platform Web SDK], consultez la section [Connexion à Adobe Analytics for Target (A4T) dans la SDK Web Experience Platform](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=fr){target=_blank}.
 
 ## Exigences d’implémentation {#section_A0D2EF18033D4C3997B08A6EBB34C17A}
 
@@ -123,7 +123,7 @@ L’augmentation de la latence commence après la mise en œuvre du service d’
 
 Pour que A4T fonctionne correctement, chaque appel [!DNL Target] qu’une activité A4T utilise pour diffuser du contenu ou enregistrer la mesure d’objectif doit avoir un accès [!DNL Analytics] correspondant qui partage l’ID supplémentaire.
 
-Les accès contenant des données de [!DNL Analytics] et [!DNL Target] sont accompagnés d’un ID de données supplémentaire. Cet identifiant est visible dans [Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html) comme paramètre `sdid`, par exemple `sdid=2F3C18E511F618CC-45F83E994AEE93A0`. L’identifiant est généré lorsque les critères suivants sont remplis :
+Les accès contenant des données de [!DNL Analytics] et [!DNL Target] sont accompagnés d’un ID de données supplémentaire. Cet identifiant est visible dans [Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html?lang=fr) comme paramètre `sdid`, par exemple `sdid=2F3C18E511F618CC-45F83E994AEE93A0`. L’identifiant est généré lorsque les critères suivants sont remplis :
 
 * Le service d’identification des visiteurs est implémenté.
 

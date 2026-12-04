@@ -90,13 +90,13 @@ Les notes de mise à jour suivantes portent sur les versions [!DNL Target] :
 
 +++ Existe-t-il une communauté/un forum dans lequel je peux trouver des réponses et plus d’informations sur [!DNL Target] ?[!DNL Adobe]
 
-Le [forum de la communauté Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank} connecte [!DNL Target] utilisateurs et utilisatrices. Les membres partagent leur expertise, posent des questions et collaborent avec d’autres personnes qui utilisent [!DNL Target] pour stimuler la personnalisation et l’expérimentation. Une communauté prospère dépend d&#39;une participation active, donc apporter des idées et des expériences aide les autres à réussir.
+Le [forum de la communauté Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=fr){target=_blank} connecte [!DNL Target] utilisateurs et utilisatrices. Les membres partagent leur expertise, posent des questions et collaborent avec d’autres personnes qui utilisent [!DNL Target] pour stimuler la personnalisation et l’expérimentation. Une communauté prospère dépend d&#39;une participation active, donc apporter des idées et des expériences aide les autres à réussir.
 
 +++
 
 +++ Quels navigateurs [!DNL Target] prend-il en charge ?
 
-La matrice [Navigateurs pris en charge](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} contient plus de détails. La prise en charge comporte deux aspects : l’interface [!DNL Target Standard] et [!DNL Target Premium], et la prise en charge du navigateur de l’utilisateur final sur les ordinateurs de bureau et les appareils.
+La matrice [Navigateurs pris en charge](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=fr){target=_blank} contient plus de détails. La prise en charge comporte deux aspects : l’interface [!DNL Target Standard] et [!DNL Target Premium], et la prise en charge du navigateur de l’utilisateur final sur les ordinateurs de bureau et les appareils.
 
 [!DNL Safari] est pris en charge pour l’interface [!DNL Target]. Les activités basées sur des formulaires peuvent être créées dans [!DNL Safari] avec toutes les fonctionnalités, à l’exception du **[!UICONTROL compositeur d’expérience visuelle]** (VEC) et du **[!UICONTROL compositeur d’expérience amélioré]** (EEC), qui ne sont pas pris en charge dans [!DNL Safari]. Pour modifier des expériences dans le VEC ou l’EEC, utilisez [!DNL Google Chrome].
 
@@ -348,7 +348,7 @@ Le site peut avoir des identifiants dynamiques, des identifiants en double ou de
 Les aspects suivants de l’intégration fournissent des fonctionnalités clés :
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [Attributs du client](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
+* [Attributs du client](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=fr)
 * [Audiences](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++

@@ -50,12 +50,12 @@ Le guide de développement contient des informations sur les types d’implémen
 
 | Type d’implémentation | Informations fournies |
 |---|---|
-| [Côté client](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/overview) | Implémentation avec [!DNL Adobe Experience Platform Web SDK] ou [!DNL Target Web SDK] (at.js). |
-| [Côté serveur](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview) | Implémentation avec les SDK Node.js, Java, .NET et Python. |
-| [Hybride](https://experienceleague.adobe.com/en/docs/target-dev/developer/hybrid-overview) | Implémentation avec une combinaison d’implémentations côté client et côté serveur. |
-| [Recommandations](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations) | Implémentation de [!DNL Recommendations], une offre [Target Premium](/help/main/c-intro/intro.md#premium). |
-| [Applications mobiles](https://experienceleague.adobe.com/en/docs/target-dev/developer/mobile-apps/overview) | Implémentation avec les SDK [!DNL Adobe Experience Platform Mobile]. |
-| [Courriel](https://experienceleague.adobe.com/en/docs/target-dev/developer/implement-email/overview) | Implémentation de [!DNL Target] dans les e-mails. |
+| [Côté client](https://experienceleague.adobe.com/fr/docs/target-dev/developer/client-side/overview) | Implémentation avec [!DNL Adobe Experience Platform Web SDK] ou [!DNL Target Web SDK] (at.js). |
+| [Côté serveur](https://experienceleague.adobe.com/fr/docs/target-dev/developer/server-side/server-side-overview) | Implémentation avec les SDK Node.js, Java, .NET et Python. |
+| [Hybride](https://experienceleague.adobe.com/fr/docs/target-dev/developer/hybrid-overview) | Implémentation avec une combinaison d’implémentations côté client et côté serveur. |
+| [Recommandations](https://experienceleague.adobe.com/fr/docs/target-dev/developer/recommendations) | Implémentation de [!DNL Recommendations], une offre [Target Premium](/help/main/c-intro/intro.md#premium). |
+| [Applications mobiles](https://experienceleague.adobe.com/fr/docs/target-dev/developer/mobile-apps/overview) | Implémentation avec les SDK [!DNL Adobe Experience Platform Mobile]. |
+| [Courriel](https://experienceleague.adobe.com/fr/docs/target-dev/developer/implement-email/overview) | Implémentation de [!DNL Target] dans les e-mails. |
 
 Pour plus d’informations, consultez le [Guide du développeur d’Adobe Target](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=fr){target=_blank}. Pour connaître les API disponibles, consultez [Prise en main des SDK et API d’Adobe Target](/help/main/api/api-overview.md#get-started-api).
 

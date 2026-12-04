@@ -99,7 +99,7 @@ Pour définir l’environnement par défaut pour la création de rapports, dans 
 >
 >Les utilisateurs [!DNL Recommendations] doivent reconstruire leur base de données de comportement et leur base de données de produits si les hôtes changent de groupes d’hôtes.
 >
->Lorsqu’un environnement [par défaut est spécifié dans un [!DNL Adobe Experience Platform] flux de données](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}, ce paramètre remplace le paramètre dans [!DNL Target].
+>Lorsqu’un environnement [par défaut est spécifié dans un [!DNL Adobe Experience Platform] flux de données](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=fr#target){target=_blank}, ce paramètre remplace le paramètre dans [!DNL Target].
 
 ## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."} Recommendations : filtrer les collections et exclusions par environnement (groupe d’hôtes) {#recs-environment}
 

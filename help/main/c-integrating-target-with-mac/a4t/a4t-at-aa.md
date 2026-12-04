@@ -57,7 +57,7 @@ L’intégration [!DNL Adobe Target] à [!DNL Adobe Analytics], connue sous le n
 
 ## Avant de commencer {#before-you-begin}
 
-A4T doit être [implémenté pour être utilisé avec les activités de test A/B et de ciblage d’expérience](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Lorsque `analyticsLogging = client_side` est utilisé, la valeur `sessionId` doit également être transmise à [!DNL Analytics]. Pour plus d’informations, voir [Rapports Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}.
+A4T doit être [implémenté pour être utilisé avec les activités de test A/B et de ciblage d’expérience](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Lorsque `analyticsLogging = client_side` est utilisé, la valeur `sessionId` doit également être transmise à [!DNL Analytics]. Pour plus d’informations, voir [Rapports Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=fr){target=_blank}.
 
 ## Configurer l’activité {#set-up-activity}
 
@@ -189,7 +189,7 @@ Envisagez d’utiliser l’**[!UICONTROL Affectation automatique]** au lieu du *
 
 Lorsque [!DNL Analytics] est la source de données d’une activité de **[!UICONTROL ciblage automatique]**, les sessions se terminent après six heures. Les conversions qui se produisent après six heures ne sont pas comptabilisées.
 
-Pour plus d’informations, voir [Modèles d’attribution et intervalles de recherche en amont](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html).
+Pour plus d’informations, voir [Modèles d’attribution et intervalles de recherche en amont](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=fr).
 
 +++
 
