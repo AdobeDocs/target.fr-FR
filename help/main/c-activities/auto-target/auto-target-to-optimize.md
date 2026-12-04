@@ -2,7 +2,7 @@
 keywords: ciblage automatique;ciblage;affectation de trafic;questions fréquentes;faq;dépannage;dépannage
 description: Découvrez comment une activité de [!UICONTROL ciblage automatique] offre à chaque visiteur l’expérience la plus adaptée en fonction des profils du client et du comportement de visiteurs similaires.
 title: Qu’est-ce qu’une activité de [!UICONTROL ciblage automatique] ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Auto-Target
 role: User
 level: Intermediate
@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -97,7 +97,7 @@ Les termes suivants sont utiles pour aborder le **[!UICONTROL ciblage automatiqu
 | [Random Forest](/help/main/c-activities/t-automated-personalization/algo-random-forest.md) | La forêt aléatoire est l’une des approches les plus utilisées dans le domaine de l’apprentissage automatique. En termes de science des données, il s’agit d’une classification d’ensemble, ou méthode de régression, qui fonctionne en construisant de nombreux arbres de décision en fonction des attributs du visiteur et de la visite. Dans [!DNL Target], la forêt aléatoire est utilisée pour déterminer quelle expérience devrait avoir la plus forte probabilité de conversion (ou le chiffre d’affaires le plus élevé par visite) pour chaque visiteur spécifique. |
 | [Échantillonnage De Thompson](https://en.wikipedia.org/wiki/Thompson_sampling){target=_blank} | L’objectif de l’échantillonnage de Thompson est de déterminer quelle expérience est la meilleure globalement (non personnalisée), tout en réduisant le « coût » de la recherche de cette expérience. L’échantillonnage de Thompson sélectionne toujours un gagnant, même s’il n’existe aucune différence statistique entre deux expériences. |
 
-## Fonctionnement du ciblage automatique [!UICONTROL 1&rbrace;] {#section_77240E2DEB7D4CD89F52BE0A85E20136}
+## Fonctionnement du ciblage automatique [!UICONTROL 1}] {#section_77240E2DEB7D4CD89F52BE0A85E20136}
 
 Les pages suivantes décrivent les données et algorithmes sous-jacents au **[!UICONTROL ciblage automatique]** et à l’**[!UICONTROL Automated Personalization]** :
 
@@ -148,7 +148,7 @@ Le **[!UICONTROL ciblage automatique]** et **[!UICONTROL Automated Personalizati
 
 Envisagez le **[!UICONTROL ciblage automatique]** au lieu du **[!UICONTROL Automated Personalization]** lorsque vous souhaitez définir l’ensemble de l’expérience, utiliser l’ensemble des fonctionnalités du **[!UICONTROL compositeur d’expérience visuelle]** (VEC) ou apporter des modifications structurelles à votre page.
 
-| | [!UICONTROL ciblage automatique] | [!UICONTROL Automated Personalization] |
+| | **[!UICONTROL ciblage automatique]** | **[!UICONTROL Automated Personalization]** |
 |---|---|---|
 | **Définition de l’expérience** | Vous définissez l’expérience entière, qui peut contenir plusieurs modifications. | Les offres individuelles sont automatiquement combinées pour former une expérience. |
 | **[!UICONTROL Fonctionnalités du compositeur d’expérience visuelle]** | Le **[!UICONTROL ciblage automatique]** est incorporé dans le workflow d’activité A/B, afin de bénéficier du compositeur d’expérience visuelle plus mature et complet. Vous pouvez également utiliser les [liens d’assurance qualité](/help/main/c-activities/c-activity-qa/activity-qa.md). | L’éditeur de code personnalisé, plusieurs audiences d’expérience et d’autres fonctionnalités ne sont pas pris en charge. |

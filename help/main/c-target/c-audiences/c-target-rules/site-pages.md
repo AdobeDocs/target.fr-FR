@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '930'
 ht-degree: 19%
@@ -35,46 +35,46 @@ Vous pouvez cibler les visiteurs et visiteuses utilisant [!DNL Adobe Target] qui
 
 1. Cliquez sur la liste déroulante **[!UICONTROL Sélectionner]**, sélectionnez l&#39;une des options suivantes, puis configurez la règle selon vos besoins.
 
-   Les options et les évaluateurs disponibles dans les listes déroulantes suivantes de la règle varient en fonction de l’option choisie. L&#39;illustration suivante présente les options disponibles si vous choisissez [!UICONTROL Page actuelle] :
+   Les options et les évaluateurs disponibles dans les listes déroulantes suivantes de la règle varient en fonction de l’option choisie. L&#39;illustration suivante présente les options disponibles si vous choisissez **[!UICONTROL Page actuelle]** :
 
    ![Page Actuelle](assets/current-page.png)
 
-   Les options suivantes sont disponibles dans la liste déroulante initiale lorsque vous choisissez [!UICONTROL Sélectionner].
+   Les options suivantes sont disponibles dans la liste déroulante initiale lorsque vous choisissez **[!UICONTROL Sélectionner]**.
 
    * **[!UICONTROL Page actuelle]:** Page que l’utilisateur consulte.
 
      Si vous choisissez cette option, les options suivantes sont disponibles dans la deuxième liste déroulante :
 
-     * [!UICONTROL URL] (Pour plus d’informations sur la manière dont [!DNL Target] évalue les URL, voir [FAQ sur les cibles et les audiences](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
-     * [!UICONTROL Domaine]
-     * [!UICONTROL Requête]
-     * [!UICONTROL Sous-Domaine]
-     * [!UICONTROL Domaine De Niveau Supérieur]
-     * [!UICONTROL Chemin]
-     * [!UICONTROL Fragment de hachage (#)]
+     * **[!UICONTROL URL]** (Pour plus d’informations sur la manière dont [!DNL Target] évalue les URL, voir [FAQ sur les cibles et les audiences](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
+     * **[!UICONTROL Domaine]**
+     * **[!UICONTROL Requête]**
+     * **[!UICONTROL Sous-Domaine]**
+     * **[!UICONTROL Domaine De Niveau Supérieur]**
+     * **[!UICONTROL Chemin]**
+     * **[!UICONTROL Fragment de hachage (#)]**
 
    * **[!UICONTROL Page précédente] :** page sur laquelle l’utilisateur a été consulté avant de cliquer sur la page active. L’utilisateur doit cliquer de la page précédente à la page actuelle pour que la page soit suivie. La page précédente n’est pas suivie si l’utilisateur saisit une nouvelle URL dans le navigateur. Le contenu réel de cette page dépend de la conception de votre site. Par exemple, si la page en cours affiche des informations sur un produit spécifique, la page précédente peut être une page de catégorie sur laquelle le visiteur sélectionne l’élément spécifique. Par exemple, une page affichant plusieurs caméras d’un certain type, ou il peut s’agir de la page d’accueil qui mène à la dernière page.
 
      Si vous choisissez cette option, les options suivantes sont disponibles dans la deuxième liste déroulante :
 
-     * [!UICONTROL URL] (Pour plus d’informations sur la manière dont Target évalue les URL, consultez la [FAQ sur les cibles et les audiences](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)).
-     * [!UICONTROL Domaine]
-     * [!UICONTROL Requête]
-     * [!UICONTROL Sous-Domaine]
-     * [!UICONTROL Domaine De Niveau Supérieur]
-     * [!UICONTROL Chemin]
+     * **[!UICONTROL URL]** (Pour plus d’informations sur la manière dont Target évalue les URL, consultez la [FAQ sur les cibles et les audiences](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)).
+     * **[!UICONTROL Domaine]**
+     * **[!UICONTROL Requête]**
+     * **[!UICONTROL Sous-Domaine]**
+     * **[!UICONTROL Domaine De Niveau Supérieur]**
+     * **[!UICONTROL Chemin]**
 
    * **[!UICONTROL Page de destination]:** La page de destination est la première page que le visiteur voit lorsqu’il accède à votre site. Par exemple, si le visiteur clique sur un lien Google menant à une page de catégorie, la page de catégorie devient la page d’entrée. Si le lien mène à la page d’accueil, cette dernière est la page d’entrée. La page d’entrée est mémorisée pour toute la session du visiteur. Vous pouvez encore affiner le ciblage au sein du site en fonction de la page d’entrée du visiteur dans cette session.
 
      Si vous choisissez cette option, les options suivantes sont disponibles dans la deuxième liste déroulante :
 
-     * [!UICONTROL URL] (Pour plus d’informations sur la manière dont Target évalue les URL, consultez la [FAQ sur les cibles et les audiences](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)).
-     * [!UICONTROL Domaine]
-     * [!UICONTROL Requête]
-     * [!UICONTROL Sous-Domaine]
-     * [!UICONTROL Domaine De Niveau Supérieur]
-     * [!UICONTROL Chemin]
-     * [!UICONTROL Fragment de hachage (#)]
+     * **[!UICONTROL URL]** (Pour plus d’informations sur la manière dont Target évalue les URL, consultez la [FAQ sur les cibles et les audiences](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)).
+     * **[!UICONTROL Domaine]**
+     * **[!UICONTROL Requête]**
+     * **[!UICONTROL Sous-Domaine]**
+     * **[!UICONTROL Domaine De Niveau Supérieur]**
+     * **[!UICONTROL Chemin]**
+     * **[!UICONTROL Fragment de hachage (#)]**
 
      >[!NOTE]
      >
@@ -84,37 +84,37 @@ Vous pouvez cibler les visiteurs et visiteuses utilisant [!DNL Adobe Target] qui
 
      Si vous choisissez cette option, les options suivantes sont disponibles dans la deuxième liste déroulante :
 
-     * [!UICONTROL Accepter]
-     * [!UICONTROL Accept-Charset]
-     * [!UICONTROL Accepter-L&#39;Encodage]
-     * [!UICONTROL Accept-Language]
-     * [!UICONTROL Autorisation]
-     * [!UICONTROL Contrôle De Cache]
-     * [!UICONTROL Connexion]
-     * [!UICONTROL Longueur-Contenu]
-     * [!UICONTROL Content-MDS]
-     * [!UICONTROL Type De Contenu]
-     * [!UICONTROL Date]
-     * [!UICONTROL Attendu]
-     * [!UICONTROL De]
-     * [!UICONTROL Host]
-     * [!UICONTROL Si Correspondance]
-     * [!UICONTROL Si-Modifié-Depuis]
-     * [!UICONTROL Si-Aucune-Correspondance]
-     * [!UICONTROL If-Range]
-     * [!UICONTROL Si-Non-Modifié-Depuis]
-     * [!UICONTROL Transferts-Max]
-     * [!UICONTROL Pragma]
-     * [!UICONTROL Proxy-Authorization]
-     * [!UICONTROL Plage]
-     * [!UICONTROL Referrer]
-     * [!UICONTROL TE]
-     * [!UICONTROL Mettre à niveau]
-     * [!UICONTROL User-Agent]
-     * [!UICONTROL Via]
-     * [!UICONTROL Avertissement]
+     * **[!UICONTROL Accepter]**
+     * **[!UICONTROL Accept-Charset]**
+     * **[!UICONTROL Accepter-L&#39;Encodage]**
+     * **[!UICONTROL Accept-Language]**
+     * **[!UICONTROL Autorisation]**
+     * **[!UICONTROL Contrôle De Cache]**
+     * **[!UICONTROL Connexion]**
+     * **[!UICONTROL Longueur-Contenu]**
+     * **[!UICONTROL Content-MDS]**
+     * **[!UICONTROL Type De Contenu]**
+     * **[!UICONTROL Date]**
+     * **[!UICONTROL Attendu]**
+     * **[!UICONTROL De]**
+     * **[!UICONTROL Host]**
+     * **[!UICONTROL Si Correspondance]**
+     * **[!UICONTROL Si-Modifié-Depuis]**
+     * **[!UICONTROL Si-Aucune-Correspondance]**
+     * **[!UICONTROL If-Range]**
+     * **[!UICONTROL Si-Non-Modifié-Depuis]**
+     * **[!UICONTROL Transferts-Max]**
+     * **[!UICONTROL Pragma]**
+     * **[!UICONTROL Proxy-Authorization]**
+     * **[!UICONTROL Plage]**
+     * **[!UICONTROL Referrer]**
+     * **[!UICONTROL TE]**
+     * **[!UICONTROL Mettre à niveau]**
+     * **[!UICONTROL User-Agent]**
+     * **[!UICONTROL Via]**
+     * **[!UICONTROL Avertissement]**
 
-   Si vous avez choisi [!UICONTROL Page actuelle], [!UICONTROL Page précédente] ou [!UICONTROL Page de destination], les options [!UICONTROL Domaine] et [!UICONTROL Requête] sont disponibles. Tenez compte des points suivants lors du choix de ces options :
+   Si vous avez choisi **[!UICONTROL Page actuelle]**, **[!UICONTROL Page précédente]** ou **[!UICONTROL Page de destination]**, les options **[!UICONTROL Domaine]** et **[!UICONTROL Requête]** sont disponibles. Tenez compte des points suivants lors du choix de ces options :
 
    * **Domaine :** domaine complet de la page. Lors de la spécification d’un domaine, la bonne pratique consiste à utiliser « contains ». Par exemple, « Domaine égal à facebook.com » n’accepte ni `m.facebook.com` ni `www.facebook.com`. « Le domaine contient facebook.com » accepte toute variante de facebook.com.
    * **Requête :** contenu de l’URL après le premier point d’interrogation (?).
@@ -128,7 +128,7 @@ Vous pouvez également créer des audiences des pages du site en utilisant votre
 
 Utilisez un :
 
-* Paramètre de requête si la règle sélectionnée par l’utilisateur est [!UICONTROL Page actuelle], [!UICONTROL Page de destination] ou [!UICONTROL Page précédente]
+* Paramètre de requête si la règle sélectionnée par l’utilisateur est **[!UICONTROL Page actuelle]**, **[!UICONTROL Page de destination]** ou **[!UICONTROL Page précédente]**
 * En-tête si la règle sélectionnée par l’utilisateur est un en-tête HTTP
 
 ## Résolution des problèmes {#ts}
@@ -154,6 +154,6 @@ Cette vidéo fournit des informations sur l’utilisation des catégories d’au
 * Créer des audiences
 * Définir des catégories d’audiences
 
->[!VIDEO](https://video.tv.adobe.com/v/3507772?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-site-pages.md}}

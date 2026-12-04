@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1114'
 ht-degree: 10%
 ---
 # Créer une activité de test A/B {#create-ab-activity}
@@ -46,7 +46,7 @@ Tirez parti du **[!UICONTROL compositeur d’expérience visuelle]** (VEC) dans 
 >
 >Outre l’activité de **[!UICONTROL test A/B]** **[!UICONTROL manuel]** (par défaut) (abordée dans cet article), [!DNL Target] fournit deux types supplémentaires d’**[!UICONTROL test A/B]** : **[!UICONTROL affectation automatique]** et **[!UICONTROL ciblage automatique]**.
 >
->Voir [Types d’activités de test A/B](/help/main/c-activities/t-test-ab/test-ab.md#types) dans la *Présentation du test A/B*.
+>Voir [Types d’activités de test A/B](/help/main/c-activities/t-test-ab/test-ab.md#types).
 
 L’activité suit le workflow guidé en trois étapes dans le compositeur d’expérience visuelle :
 
@@ -145,7 +145,7 @@ Le diagramme de flux vous guide tout au long de l’attribution d’une audience
    | Méthode | Ce qu&#39;il fait |
    |---|---|
    | **[!UICONTROL Manuel (Par Défaut)]** | Indiquez le pourcentage de participants qui doivent voir chaque expérience. Vous pouvez fractionner les pourcentages de manière uniforme entre tous les contenus ou spécifier des pourcentages supérieurs ou inférieurs pour chaque contenu. Le total de toutes les expériences doit être égal à 100 %. |
-   | **[!UICONTROL Affectation automatique à la meilleure expérience]** | La plupart des participants aux activités sont automatiquement redirigés vers des expériences plus performantes. Certains visiteurs sont affectés à toutes les expériences afin de garantir l’exploration des expériences et de reconnaître les changements dans les tendances des performances. Pour plus d’informations, consultez [**[!UICONTROL Aperçu de l’affectation automatique &#x200B;]**](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview). |
+   | **[!UICONTROL Affectation automatique à la meilleure expérience]** | La plupart des participants aux activités sont automatiquement redirigés vers des expériences plus performantes. Certains visiteurs sont affectés à toutes les expériences afin de garantir l’exploration des expériences et de reconnaître les changements dans les tendances des performances. Pour plus d’informations, consultez [**[!UICONTROL Aperçu de l’affectation automatique ]**](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview). |
    | **[!UICONTROL Ciblage automatique pour les expériences personnalisées]** | [!DNL Target] utilise le machine learning avancé pour personnaliser le contenu et générer des conversions en identifiant plusieurs expériences hautement performantes définies par des spécialistes marketing, puis en offrant l’expérience la plus personnalisée aux visiteurs selon leurs profils clients individuels et les comportements passés de visiteurs similaires. Pour plus d’informations, consultez [Aperçu du ciblage automatique](/help/main/c-activities/auto-target/auto-target-to-optimize.md). |
 
    +++

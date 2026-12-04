@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2420'
-ht-degree: 7%
+source-wordcount: '2411'
+ht-degree: 8%
 ---
 # [!UICONTROL Bonnes pratiques et limites du compositeur d’expérience visuelle] {#vec-best-practices}
 
@@ -65,7 +65,7 @@ Si le **[!UICONTROL service d’API visiteur]** est également utilisé, placez 
 
 +++ Placez sur la liste autorisée les adresses IP si le [!UICONTROL compositeur d’expérience amélioré] ne se charge pas sur les pages sécurisées du site.
 
-Le fait de Placer sur la liste autorisée les adresses IP des serveurs [!DNL Adobe] utilisés pour le proxy **[!UICONTROL Enhanced Experience Composer]** résout les problèmes de chargement. Ces adresses IP ne sont requises que pour la modification d’activités. Les visiteurs et visiteuses du site n’en ont pas besoin. Les adresses IP sont répertoriées dans [L’EEC ne chargera pas d’URL d’assurance qualité interne non accessible sur une adresse IP publique](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses) dans *Résolution des problèmes liés au compositeur d’expérience amélioré*.
+Le fait de Placer sur la liste autorisée les adresses IP des serveurs [!DNL Adobe] utilisés pour le proxy **[!UICONTROL Enhanced Experience Composer]** résout les problèmes de chargement. Ces adresses IP ne sont requises que pour la modification d’activités. Les visiteurs et visiteuses du site n’en ont pas besoin. Les adresses IP sont répertoriées dans [L’EEC ne chargera pas d’URL d’assurance qualité interne non accessible sur l’adresse IP publique](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses).
 
 +++
 

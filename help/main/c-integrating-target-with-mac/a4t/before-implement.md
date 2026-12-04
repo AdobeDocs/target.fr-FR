@@ -39,9 +39,9 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '929'
+source-wordcount: '924'
 ht-degree: 8%
 ---
 # Avant d’implémenter Analytics for Target (A4T) avec at.js {#before-implement-a4t}
@@ -56,7 +56,7 @@ L’activation de [!DNL Adobe Analytics] en tant que source de création de rapp
 
 >[!NOTE]
 >
->Cette page s’applique uniquement aux implémentations d’at.js. Pour plus d’informations sur l’implémentation de [!UICONTROL Analytics for Target] (A4T) avec [!DNL Adobe Experience Platform Web SDK], consultez la section [Connexion à Adobe Analytics for Target (A4T) dans la SDK Web Experience Platform](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=fr){target=_blank}.
+>Cette page s’applique uniquement aux implémentations d’at.js. Pour plus d’informations sur l’implémentation de **[!UICONTROL Analytics for Target]** (A4T) avec [!DNL Adobe Experience Platform Web SDK], consultez la section [Connexion à Adobe Analytics for Target (A4T) dans la SDK Web Experience Platform](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html){target=_blank}.
 
 ## Exigences d’implémentation {#section_A0D2EF18033D4C3997B08A6EBB34C17A}
 
@@ -88,15 +88,15 @@ La configuration de [!DNL Analytics] en tant que source de création de rapports
 
 ### Audiences partagées {#shared-audiences}
 
-Le formulaire d’attribution de privilèges d’accès inclut l’option **[!UICONTROL Audiences partagées]** sous « [!UICONTROL Pour quelles fonctionnalités demandez-vous une attribution de privilèges d’accès] ? ». Notez les informations suivantes avant de remplir le formulaire.
+Le formulaire d’attribution de privilèges d’accès inclut l’option **[!UICONTROL Audiences partagées]** sous « **[!UICONTROL Pour quelles fonctionnalités demandez-vous une attribution de privilèges d’accès]** ? ». Notez les informations suivantes avant de remplir le formulaire.
 
 ![Formulaire de demande](/help/main/c-integrating-target-with-mac/a4t/assets/request-form.png)
 
-La demande de **[!UICONTROL audiences partagées]** permet à [!UICONTROL Target] et [!UICONTROL Adobe Audience Manager] (AAM) de partager des informations, dans ce cas des audiences.
+La demande de **[!UICONTROL audiences partagées]** permet à **[!UICONTROL Target]** et **[!UICONTROL Adobe Audience Manager]** (AAM) de partager des informations, dans ce cas des audiences.
 
 >[!IMPORTANT]
 >
->Cette intégration entre [!UICONTROL Target] et AAM s&#39;accompagne de coûts supplémentaires. Chaque appel [!UICONTROL Target] dans AAM est facturé.
+>Cette intégration entre **[!UICONTROL Target]** et AAM s&#39;accompagne de coûts supplémentaires. Chaque appel **[!UICONTROL Target]** dans AAM est facturé.
 
 ## Modifications de la collecte de données {#data-collection-changes}
 
@@ -123,7 +123,7 @@ L’augmentation de la latence commence après la mise en œuvre du service d’
 
 Pour que A4T fonctionne correctement, chaque appel [!DNL Target] qu’une activité A4T utilise pour diffuser du contenu ou enregistrer la mesure d’objectif doit avoir un accès [!DNL Analytics] correspondant qui partage l’ID supplémentaire.
 
-Les accès contenant des données de [!DNL Analytics] et [!DNL Target] sont accompagnés d’un ID de données supplémentaire. Cet identifiant est visible dans [Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html?lang=fr) comme paramètre `sdid`, par exemple `sdid=2F3C18E511F618CC-45F83E994AEE93A0`. L’identifiant est généré lorsque les critères suivants sont remplis :
+Les accès contenant des données de [!DNL Analytics] et [!DNL Target] sont accompagnés d’un ID de données supplémentaire. Cet identifiant est visible dans [Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html) comme paramètre `sdid`, par exemple `sdid=2F3C18E511F618CC-45F83E994AEE93A0`. L’identifiant est généré lorsque les critères suivants sont remplis :
 
 * Le service d’identification des visiteurs est implémenté.
 
@@ -133,6 +133,6 @@ Lors de la [résolution des problèmes](/help/main/c-integrating-target-with-mac
 
 Lorsqu’at.js, [!DNL Experience Cloud Visitor ID Service] et appMeasurement.js sont sur la page, [!DNL Analytics] et [!DNL Target] assemblent correctement les événements sur le serveur principal à des fins de création de rapports et d’analyse, à condition que l’ID supplémentaire correct soit inclus à partir de la page. Aucune opération supplémentaire n’est nécessaire pour que A4T fonctionne correctement.
 
-Dans certains cas, il peut être utile de mieux contrôler quand et comment les données d’analyse liées à [!DNL Target] sont envoyées à [!DNL Analytics]. Par exemple, un outil d’analyse interne peut être utilisé à des fins internes, tandis que les données doivent également être envoyées à [!DNL Analytics] par l’intermédiaire de cet outil afin que d’autres membres de l’organisation puissent continuer à utiliser [!DNL Analytics] comme source de création de rapports visuelle. Pour plus d’informations, reportez-vous à l’étape qui fait référence à at.js sur toutes les pages du site dans [Étapes d’implémentation pour at.js](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#section_73961BAD5BB4430A95E073DE5C026277) dans *Implémentation d’Analytics for Target*.
+Dans certains cas, il peut être utile de mieux contrôler quand et comment les données d’analyse liées à [!DNL Target] sont envoyées à [!DNL Analytics]. Par exemple, un outil d’analyse interne peut être utilisé à des fins internes, tandis que les données doivent également être envoyées à [!DNL Analytics] par l’intermédiaire de cet outil afin que d’autres membres de l’organisation puissent continuer à utiliser [!DNL Analytics] comme source de création de rapports visuelle. Pour plus d’informations, reportez-vous à l’étape qui référence at.js sur toutes les pages du site dans la section [Étapes d’implémentation pour at.js](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#section_73961BAD5BB4430A95E073DE5C026277).
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-before-implement.md}}

@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 24%
@@ -36,7 +36,7 @@ ht-degree: 24%
 
 >[!ENDSHADEBOX]
 
-Utilisez des mesures dans une activité [!DNL Adobe Target] A/B, [!UICONTROL Ciblage d’expérience] (XT) ou [!UICONTROL Test multivarié] (MVT) pour déterminer le moment où une visite est réussie. Pour plus d’informations sur les mesures de succès, voir [Mesures de succès](/help/main/c-activities/r-success-metrics/success-metrics.md#overview).
+Utilisez des mesures dans une activité [!DNL Adobe Target] A/B, **[!UICONTROL Ciblage d’expérience]** (XT) ou **[!UICONTROL Test multivarié]** (MVT) pour déterminer le moment où une visite est réussie. Pour plus d’informations sur les mesures de succès, voir [Mesures de succès](/help/main/c-activities/r-success-metrics/success-metrics.md#overview).
 
 >[!NOTE]
 >

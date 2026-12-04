@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1357'
+source-wordcount: '1347'
 ht-degree: 3%
 ---
 # Interprétation des rapports d’[!UICONTROL affectation automatique] {#interpret-auto-allocate-reports}
@@ -106,7 +106,7 @@ L’une des raisons suivantes explique pourquoi 0 % s’affiche dans la colonne 
 
 Les badges « Pas encore de gagnant » et « Gagnant » apparaissent dans le pop-up d’informations sur l’activité de la liste **[!UICONTROL Activités]**. Ils n’apparaissent pas dans le panneau **[!UICONTROL A4T]** dans [!DNL Analysis Workspace] ou lorsque vous affichez le même rapport dans [!DNL Target]. Si un rapport [!DNL Target] pour une activité A4T **[!UICONTROL Affectation automatique]** affiche un badge « étoile » gagnant, ignorez-le.
 
-Pour plus d’informations à ce sujet et sur d’autres limites et notes, consultez [Affectation automatique](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa) dans la prise en charge de *A4T pour les activités d’[!UICONTROL Affectation automatique] et de [!UICONTROL Ciblage automatique]*.
+Pour plus d’informations à ce sujet et sur d’autres limites et notes, voir [Affectation automatique](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa).
 
 +++
 

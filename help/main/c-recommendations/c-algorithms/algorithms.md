@@ -2,7 +2,7 @@
 keywords: recommendations;activité recommendations;critères;algorithme;clé de recommandation;clé personnalisée;secteur vertical;vente au détail;commerce électronique;génération de pistes;b2b;services financiers;médias;publication
 description: Découvrez comment utiliser les critères dans Adobe [!DNL Target] [!DNL Recommendations].
 title: Comment utiliser les critères dans les recommandations [!DNL Target] ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
 role: User
 level: Beginner, Intermediate
@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '743'
+source-wordcount: '735'
 ht-degree: 6%
 ---
 # Prise en main de [!UICONTROL Critères] {#get-started-criteria}
@@ -61,7 +61,7 @@ Le type d’algorithme sélectionné détermine les algorithmes disponibles. Le 
 
 | Type d&#39;algorithme | Quand l’utiliser | Algorithmes disponibles |
 | --- | --- | --- |
-| **[!UICONTROL Basé Sur Le Panier]** | Faites des recommandations en fonction du contenu du panier de l’utilisateur. | <ul><li>**[!UICONTROL Les Personnes Qui Ont Consulté Ces/Ces Ont Également Consulté]**</li><li>**[!UICONTROL Les Personnes Qui Les Ont Consultés Ont Également Acheté]**</li><li>**[!UICONTROL Les Personnes Qui Ont Acheté Ces Ont Également Acheté]**</li></ul>Pour plus d’informations, voir [Basé sur le panier](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based) dans *Baser la recommandation sur une clé de recommandation*. |
+| **[!UICONTROL Basé Sur Le Panier]** | Faites des recommandations en fonction du contenu du panier de l’utilisateur. | <ul><li>**[!UICONTROL Les Personnes Qui Ont Consulté Ces/Ces Ont Également Consulté]**</li><li>**[!UICONTROL Les Personnes Qui Les Ont Consultés Ont Également Acheté]**</li><li>**[!UICONTROL Les Personnes Qui Ont Acheté Ces Ont Également Acheté]**</li></ul>Pour plus d&#39;informations, voir [Basé sur le panier](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based). |
 | **[!UICONTROL Basé Sur La Popularité]** | Faites des recommandations en fonction de la popularité globale d’un élément sur le site ou de la popularité des éléments dans la catégorie, la marque, le genre, la catégorie préférée ou la plus consultée, etc. de l’utilisateur. | <ul><li>**[!UICONTROL Les plus consultés sur le site]**</li><li>**[!UICONTROL Les plus consultés par catégorie]**</li><li>**[!UICONTROL Éléments les plus consultés par attribut d&#39;élément]**</li><li>**[!UICONTROL Les plus consultés par attribut de profil]**</li><li>**[!UICONTROL Meilleurs vendeurs sur le site]**</li><li>**[!UICONTROL Meilleurs vendeurs par catégorie]**</li><li>**[!UICONTROL Meilleurs vendeurs par attribut d&#39;article]**</li><li>**[!UICONTROL Meilleurs vendeurs par attribut de profil]**</li><li>**[!UICONTROL Meilleure mesure par Analytics]**</li></ul> |
 | **[!UICONTROL Basé Sur Un Élément]** | Faites des recommandations basées sur des éléments similaires à un élément que l’utilisateur consulte actuellement ou a récemment consulté. | <ul><li>**[!UICONTROL Les Personnes Qui Ont Consulté Ceci Ont Consulté Cela]**</li><li>**[!UICONTROL Les Personnes Qui Ont Consulté Ceci Ont Acheté Cela]**</li><li>**[!UICONTROL Les Personnes Qui Ont Acheté Ceci Ont Acheté Cela]**</li><li>**[!UICONTROL Éléments avec des attributs similaires]**</li></ul> |
 | **[!UICONTROL Basé Sur L&#39;Utilisateur]** | Faites des recommandations basées sur le comportement de l’utilisateur. | <ul><li>**[!UICONTROL Éléments récemment consultés]**</li><li>**[!UICONTROL Recommandé]**</li></ul> |

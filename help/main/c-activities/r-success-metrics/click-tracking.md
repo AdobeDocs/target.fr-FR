@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1004'
-ht-degree: 50%
+source-wordcount: '999'
+ht-degree: 49%
 ---
 # Suivi des clics {#click-tracking}
 
@@ -98,7 +98,7 @@ Si vous connaissez déjà le chemin d’accès DOM vers le sélecteur, vous pouv
 
   ![Sélecteur de chemin DOM](../assets/click-tracking-5.png)
 
-  Pour plus d’informations, voir [Navigation dans les éléments à l’aide du chemin d’accès DOM](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path) dans *Options du compositeur d’expérience visuelle*.
+  Pour plus d’informations, voir [Parcourir les éléments à l’aide du chemin d’accès DOM](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path).
 
 * Vous pouvez accéder à une autre page pour effectuer le suivi des clics sur une page pour laquelle vous ne modifiez pas le contenu. Cette autre page doit être incluse dans l’activité à l’aide de la fonction [multipage](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md) et [!DNL at.js] doit y être implémentée.
 * Veillez à sélectionner le niveau de l’élément dont vous souhaitez effectuer le suivi. Par exemple, lorsque vous spécifiez un bouton, veillez à sélectionner le lien et non le texte du bouton.
@@ -152,6 +152,6 @@ Cette vidéo comporte des informations sur la création de mesures de suivi des 
 * Comprendre et créer les mesures **[!UICONTROL Conversion]**, **[!UICONTROL Chiffre d’affaires]** et **[!UICONTROL Engagement]**
 * Créer une mesure de suivi des clics
 
->[!VIDEO](https://video.tv.adobe.com/v/3507817?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17380)
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-click-tracking.md}}

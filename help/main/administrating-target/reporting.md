@@ -1,7 +1,7 @@
 ---
 keywords: rapport;rapports;reporting;solution experience cloud;fuseau horaire;fuseau horaire;devise;exclure les adresses IP;effet élévateur estimé dans le chiffre d’affaires;effet élévateur dans le chiffre d’affaires;priorités affinées;affiné
 description: Utilisez [!DNL Target], [!DNL Adobe Analytics] ou [!DNL Adobe Customer Journey Analytics] comme source de création de rapports, spécifiez le fuseau horaire et le format de devise par défaut, ajoutez des adresses IP à exclure des rapports, etc.
-title: Comment configurer les rapports dans [!DNL Target] ?
+title: Configurer les rapports dans [!DNL Target]
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -25,91 +25,67 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '825'
-ht-degree: 21%
+source-wordcount: '686'
+ht-degree: 6%
 ---
-# Configurer les rapports dans [!DNL Target]
+# Configurer les rapports dans [!DNL Target] {#reporting}
 
-Configurez les paramètres généraux à utiliser dans les rapports [!DNL Adobe Target] qui s&#39;appliquent à l&#39;ensemble de votre compte [!DNL Target].
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer les paramètres de création de rapports à l’échelle du compte : la solution de création de rapports, le fuseau horaire et la devise, les adresses IP à exclure, l’effet élévateur estimé pour le chiffre d’affaires et les priorités affinées.
+
+>[!ENDSHADEBOX]
+
+Configurez les paramètres généraux utilisés dans les rapports [!DNL Adobe Target]. Ces paramètres s&#39;appliquent à l&#39;ensemble du compte [!DNL Target].
 
 {{permissions-update}}
 
-Pour accéder à la page de configuration du [!UICONTROL reporting], cliquez sur **[!UICONTROL Administration]** > **[!UICONTROL Reporting].**
-
-Vous pouvez définir les paramètres suivants sur cette page :
-
-* La solution Adobe Experience Cloud à utiliser pour le reporting
-* Fuseau horaire à utiliser pour la création de rapports
-* Devise à utiliser pour la création de rapports
-* Adresses IP à exclure des rapports
-* Permet d’afficher ou non l’effet élévateur estimé dans le chiffre d’affaires dans les rapports
-* Permet d’activer les priorités affinées.
+Pour accéder à la page de configuration du **[!UICONTROL reporting]**, cliquez sur **[!UICONTROL Administration]** > **[!UICONTROL Reporting].**
 
 >[!NOTE]
 >
->Gardez à l&#39;esprit que les paramètres de fuseau horaire, de devise et d&#39;adresses IP à exclure s&#39;appliquent aux activités qui utilisent les rapports [!DNL Target]. Ces paramètres ne s’appliquent pas aux activités qui utilisent [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) ou [!DNL Customer Journey Analytics] comme source de création de rapports.
+>Les paramètres de fuseau horaire, de devise et d&#39;adresses IP à exclure s&#39;appliquent aux activités qui utilisent les rapports [!DNL Target]. Ces paramètres ne s’appliquent pas aux activités qui utilisent [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) ou [!DNL Customer Journey Analytics] comme source de création de rapports.
 
 ![Page de rapport](/help/main/administrating-target/assets/reporting.png)
 
-## Solution Reporting Cloud {#solution}
+Les paramètres suivants sont disponibles sur cette page, en plus de la [solution de création de rapports](#solution) :
 
-Définissez des options qui déterminent les données utilisées pour vos résultats et rapports.
+* **Fuseau horaire pour la création de rapports :** Spécifiez le fuseau horaire à utiliser pour la création de rapports.
+* **Devise pour la création de rapports :** Indiquez la devise à utiliser pour la création de rapports.
+* **IP à exclure des données de rapports [!DNL Target] :** indiquez les adresses IP à exclure des données de rapports, en saisissant chaque adresse IP sur une nouvelle ligne. Par exemple, l’exclusion des adresses internes de la société permet de s’assurer que les données de rapport reflètent les interactions des clients sur le site web.
+* **Afficher l’effet élévateur estimé dans le chiffre d’affaires :** L’effet élévateur estimé dans le chiffre d’affaires peut être affiché lorsqu’une valeur monétaire est saisie pour l’objectif. [!DNL Target] peut estimer l’effet élévateur sur les recettes qui serait obtenu si tous les utilisateurs visualisaient l’expérience gagnante. La fonctionnalité d’effet élévateur estimé est désactivée par défaut.
 
-Sélectionnez la source de création de rapports pour vos activités, soit [!DNL Target], [!DNL Adobe Analytics] ou [!DNL Adobe Customer Journey Analytics]. Vous pouvez également choisir de sélectionner la source de création de rapports par activité dans le cadre d’un workflow guidé en trois parties lors de la création de l’activité.
+  Seuls [!DNL Experience Cloud] utilisateurs administrateurs peuvent activer ou désactiver cette fonctionnalité. Lorsque l’effet élévateur estimé est désactivé, les champs correspondants n’apparaissent pas dans l’interface. La désactivation de la fonction ne provoque pas de perte de données, y compris les données utilisées pour les estimations, car les estimations sont basées sur les données collectées, que la fonction soit activée ou non. Pour plus d’informations, voir [Effet élévateur d’estimation dans les recettes](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md).
 
-Tenez compte des informations suivantes pour le choix de votre source de création de rapports :
+* **Activer les priorités affinées :** autorise les entrées de priorité numérique comprises entre 0 et 999. Selon les paramètres, l’interface utilisateur et les options de **[!UICONTROL Priorité]** varient : les paramètres hérités de Faible, Medium ou Élevé sont disponibles, ou des priorités affinées comprises entre 0 et 999 peuvent être activées.
 
-* **[!DNL Adobe Target]** : si la source de création de rapports est définie sur **[!DNL Target]** ici, vous n’êtes pas autorisé à créer ou activer une activité qui utilise [!DNL Analytics] ou [!DNL Customer Journey Analytics] comme source de création de rapports. Vous devez modifier la source de création de rapports en **[!UICONTROL Sélectionner par activité]**.
-* **[!DNL Adobe Analytics]** : si la source de création de rapports est définie sur **[!DNL Analytics]** ici, vous n’êtes pas autorisé à créer ou activer une activité qui utilise [!DNL Target] ou [!DNL Customer Journey Analytics] comme source de création de rapports. Vous devez modifier la source de création de rapports en **[!UICONTROL Sélectionner par activité]**.
-* **[!DNL Adobe Customer Journey Analytics]** : si la source de création de rapports est définie sur **[!DNL Customer Journey Analytics]** ici, vous n’êtes pas autorisé à créer ou activer une activité qui utilise [!DNL Target] ou [!DNL Analytics] comme source de création de rapports. Vous devez modifier la source de création de rapports en **[!UICONTROL Sélectionner par activité]**.
-* **Sélectionner par activité** : si la source de création de rapports est définie sur **[!UICONTROL Sélectionner par activité]** ici, vous pouvez créer et activer des activités prises en charge par la source de création de rapports sélectionnée.
+  Le niveau de priorité est utilisé lorsque plusieurs activités sont affectées à un emplacement identique avec une même audience. Si deux activités ou davantage sont affectées au même emplacement, l’activité dont le niveau de priorité est le plus élevé s’affiche.
 
-Lorsque vous déterminez votre source de création de rapports, tenez compte des informations suivantes :
+## Solution de reporting {#solution}
 
-* **[!DNL Analytics]** : pour une matrice des activités prises en charge utilisant [!DNL Analytics] comme source de création de rapports (A4T), consultez la section [Types d’activités pris en charge](/help/main/c-integrating-target-with-mac/a4t/a4t.md#section_F487896214BF4803AF78C552EF1669AA) dans *Adobe Analytics comme source de création de rapports pour Adobe Target (A4T)*.
+Définissez les options qui déterminent les données utilisées pour les résultats et les rapports.
 
-  La création et l’activation d’activités [!UICONTROL Automated Personalization] (AP) sont autorisées, quelle que soit la source de création de rapports sélectionnée. Les activités [!UICONTROL Automated Personalization] ne sont pas prises en charge lorsque vous choisissez [Adobe Analytics comme source de création de rapports pour Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md).
+Select de la source de création de rapports pour les activités : [!DNL Target], [!DNL Adobe Analytics] ou [!DNL Adobe Customer Journey Analytics]. La source de création de rapports peut également être sélectionnée par activité dans le workflow en trois parties guidé lors de la création de l’activité.
 
-  Même si vous spécifiez [!DNL Analytics] comme source de création de rapports, [!DNL Target] est utilisé comme source de création de rapports pour les activités [!DNL Automated Personalization].
+Le paramètre au niveau du compte détermine les activités qui peuvent être créées et activées :
 
-* **[!DNL Customer Journey Analytics]** : pour une matrice des activités prises en charge à l’aide des rapports [!DNL Target] dans [!DNL Customer Journey Analytics], voir [Types d’activités pris en charge](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#supported-activities) dans les rapports *[!DNL Target]dans[!DNL Adobe Customer Journey Analytics]*.
+| Paramètre au niveau du compte | Activités pouvant être créées et activées |
+|---|---|
+| **[!DNL Adobe Target]** | Activités qui utilisent la création de rapports [!DNL Target] |
+| **[!DNL Adobe Analytics]** | Activités qui utilisent les rapports [!DNL Analytics] (A4T) |
+| **[!DNL Adobe Customer Journey Analytics]** | Activités qui utilisent la création de rapports [!DNL Customer Journey Analytics] |
+| **[!UICONTROL Select par activité]** | Toute activité prise en charge par la source de création de rapports sélectionnée |
 
-  La création et l’activation d’activités de [!UICONTROL Automated Personalization] (AP) et de [!UICONTROL ciblage automatique] sont autorisées, quelle que soit la source de création de rapports sélectionnée au niveau du compte. Ces types d’activité ne sont pas pris en charge lorsque vous choisissez [Adobe Customer Journey Analytics comme source de création de rapports](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md) pour une activité.
+Pour utiliser une activité avec une source de création de rapports différente du paramètre au niveau du compte, définissez le paramètre sur **[!UICONTROL Select par activité]**.
 
-  Même si vous spécifiez [!DNL Customer Journey Analytics] comme source de création de rapports au niveau du compte, [!DNL Target] est utilisé comme source de création de rapports pour les activités [!DNL Automated Personalization].
+Certains types d’activité comportent des exceptions :
 
-  Les activités d’[!UICONTROL affectation automatique] peuvent utiliser [!DNL Customer Journey Analytics] comme source de création de rapports. Voir [Créer une activité qui utilise [!DNL Customer Journey Analytics] comme source de création de rapports](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source) dans les rapports *[!DNL Target]dans[!DNL Adobe Customer Journey Analytics]*. Si vous spécifiez [!DNL Customer Journey Analytics] comme source de création de rapports pour les activités de [!UICONTROL ciblage automatique], [!DNL Target] ou [!DNL Analytics] peuvent être utilisés comme source de création de rapports.
+* **[!UICONTROL Automated Personalization]** (AP) : la création et l’activation sont autorisées, quelle que soit la source de création de rapports sélectionnée. Les activités AP ne sont pas prises en charge lorsque [!DNL Analytics] ([Adobe Analytics comme source de création de rapports pour Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)) ou [!DNL Customer Journey Analytics] ([Adobe Customer Journey Analytics comme source de création de rapports](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)) est choisi pour une activité. Même lorsque l&#39;un d&#39;eux est spécifié comme source de création de rapports, [!DNL Target] est utilisé comme source de création de rapports pour les activités AP.
+* **[!UICONTROL Ciblage automatique]** : la création et l’activation sont autorisées, quelle que soit la source de création de rapports sélectionnée au niveau du compte. Les activités de ciblage automatique ne sont pas prises en charge lorsque [!DNL Customer Journey Analytics] est choisi comme source de création de rapports pour une activité. Lorsque [!DNL Customer Journey Analytics] est spécifié comme source de création de rapports pour les activités de ciblage automatique, [!DNL Target] ou [!DNL Analytics] peut être utilisé comme source de création de rapports.
+* **[!UICONTROL Affectation automatique]** : ces activités peuvent utiliser [!DNL Customer Journey Analytics] comme source de création de rapports. Voir [Créer une activité qui utilise [!DNL Customer Journey Analytics] comme source de création de rapports](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source).
 
-## Fuseau horaire pour la création de rapports
-
-Spécifiez le fuseau horaire à utiliser pour la création de rapports.
-
-## Devise pour la création de rapports
-
-Spécifiez la devise à utiliser pour la création de rapports.
-
-## Adresses IP à exclure des données de rapports [!DNL Target]
-
-Spécifiez les adresses IP que vous souhaitez exclure des données de rapport. Par exemple, l’exclusion des adresses internes de l’entreprise est un bon moyen de s’assurer que vos données de rapport reflètent les interactions des clients sur votre site web.
-
-Saisissez chaque adresse IP sur une nouvelle ligne.
-
-## Afficher l’effet élévateur estimé dans les recettes
-
-Vous pouvez choisir d’afficher l’effet élévateur estimé dans le chiffre d’affaires si vous saisissez une valeur monétaire pour votre objectif. [!DNL Target] peut estimer l’effet élévateur dans les recettes que vous atteindriez si tous les utilisateurs consultaient l’expérience gagnante. La fonctionnalité d’effet élévateur estimé est désactivée par défaut.
-
-Seuls [!DNL Experience Cloud] utilisateurs administrateurs peuvent activer ou désactiver cette fonctionnalité. Si l’effet élévateur estimé est activé, les champs correspondants ne s’affichent pas dans l’interface. La désactivation de cette fonctionnalité n’entraîne pas une perte des données, notamment des données utilisées pour les estimations. Celles-ci reposent sur les données collectées, que la fonctionnalité soit activée ou non.
-
-Pour plus d’informations, voir [Estimation de l’effet élévateur dans les recettes](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md).
-
-## Activation des priorités affinées
-
-Autorise les entrées numériques pour une priorité comprise entre 0 et 999.
-
-Selon vos paramètres, l’interface utilisateur et les options de Priorité varient. Vous pouvez utiliser les anciens paramètres (Faible, Moyen ou Élevé) ou vous pouvez activer les priorités affinées de 0 à 999.
-
-Le niveau de priorité est utilisé lorsque plusieurs activités sont affectées à un emplacement identique avec une même audience. Si deux activités ou davantage sont affectées au même emplacement, l’activité dont le niveau de priorité est le plus élevé s’affiche.
+Pour obtenir une matrice des activités prises en charge, voir [Types d’activités pris en charge](/help/main/c-integrating-target-with-mac/a4t/a4t.md#section_F487896214BF4803AF78C552EF1669AA) pour [!DNL Analytics] (A4T) et [Types d’activités pris en charge](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#supported-activities) pour [!DNL Customer Journey Analytics].
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-reporting.md}}

@@ -2,7 +2,7 @@
 keywords: recommandations;paramètres;nom;objectif;priorité;durée;paramètres de création de rapports;autres métadonnées
 description: Découvrez comment configurer les paramètres utilisés pour décrire et contrôler une activité Recommendations dans Adobe Target.
 title: Comment Configurer Les Paramètres D’Activité De Recommendations ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 13%
@@ -47,7 +47,7 @@ Cliquez sur l’icône Plus d’actions (![Icône Plus d’actions](/help/main/a
 
 Les caractères suivants ne sont pas autorisés dans un nom d’activité : `/`, `?`, `#`, `:`, `=`, `+`, `-` et `@`.
 
-Si le nom d’une activité [!DNL Recommendations] existe déjà pour une autre activité dans [!UICONTROL Recommendations Classic], la nouvelle activité est resynchronisée avec un nouveau nom. Le nouveau nom est le nom d’origine avec un horodatage ajouté, pour le rendre unique. Elle s’affiche à la fois dans [!DNL Target Standard/Premium] et [!UICONTROL Recommendations Classic].
+Si le nom d’une activité [!DNL Recommendations] existe déjà pour une autre activité dans **[!UICONTROL Recommendations Classic]**, la nouvelle activité est resynchronisée avec un nouveau nom. Le nouveau nom est le nom d’origine avec un horodatage ajouté, pour le rendre unique. Elle s’affiche à la fois dans [!DNL Target Standard/Premium] et **[!UICONTROL Recommendations Classic]**.
 
 ## Intention
 
@@ -97,6 +97,6 @@ Cette vidéo couvre les paramètres d’activité suivants :
 * Ajoutez des audiences pour la création de rapports afin de créer des filtres de rapport.
 * Saisissez les notes de l’activité.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507945?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17381)
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-recs-activity-settings.md}}

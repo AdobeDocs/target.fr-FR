@@ -24,10 +24,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '2523'
-ht-degree: 86%
+source-wordcount: '2513'
+ht-degree: 87%
 ---
 # Attributs de profil
 
@@ -51,7 +51,7 @@ Pour configurer les attributs de profil :
 
    | Type de paramètre | Description |
    |--- |--- |
-   | mbox | Transmis directement au moyen du code de page lors de la création de la mbox. Voir [Transmettre des paramètres à une mbox globale](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=fr){target=_blank} dans le *Guide du développeur de Target*..<P>**Remarque** : [!DNL Target] est limité à 50 attributs de profil uniques par appel de mbox. Si vous devez transmettre plus de 50 attributs de profil à [!DNL Target], transmettez-les à l’aide de la méthode [!UICONTROL API de mise à jour du profil]. Pour plus d’informations, consultez [Mise à jour des profils](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=fr){target=_blank} dans le *Guide du développeur de Target*. |
+   | mbox | Transmis directement au moyen du code de page lors de la création de la mbox. Voir [Transmettre des paramètres à une mbox globale](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=fr){target=_blank}.<P>**Remarque** : [!DNL Target] est limité à 50 attributs de profil uniques par appel de mbox. Si vous devez transmettre plus de 50 attributs de profil à [!DNL Target], transmettez-les à l’aide de la méthode **[!UICONTROL API de mise à jour du profil]**. Pour plus d&#39;informations, voir [Mettre à jour les profils](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=fr){target=_blank}. |
    | Profil | Défini directement avec un extrait de code JavaScript. Ces extraits peuvent stocker les totaux en cours, tel que le total des dépenses d’un client ou d’une cliente. Ils sont exécutés pour chaque requête de mbox. Voir *Attributs de script de profil* ci-dessous. |
 
 ## Attributs de script de profil {#concept_8C07AEAB0A144FECA8B4FEB091AED4D2}
@@ -64,13 +64,13 @@ Les scripts de profil sont différents des paramètres de profil. Les paramètre
 
 ## Création de scripts de profil {#section_CB02F8B97CAF407DA84F7591A7504810}
 
-Les scripts de profil sont disponibles sous l’onglet [!UICONTROL Audiences] dans l’interface [!DNL Target].
+Les scripts de profil sont disponibles sous l’onglet **[!UICONTROL Audiences]** dans l’interface [!DNL Target].
 
 Pour ajouter un script de profil, cliquez sur l’onglet **[!UICONTROL Scripts de profil]**, **[!UICONTROL Créer un script]**, puis écrivez votre script.
 
 Ou
 
-Pour copier un script de profil existant, à partir de la liste [!UICONTROL Scripts de profil], cliquez sur l’icône représentant des points de suspension pour sélectionner le script souhaité, puis cliquez sur **[!UICONTROL Dupliquer]**.
+Pour copier un script de profil existant, à partir de la liste **[!UICONTROL Scripts de profil]**, cliquez sur l’icône représentant des points de suspension pour sélectionner le script souhaité, puis cliquez sur **[!UICONTROL Dupliquer]**.
 
 Vous pouvez ensuite modifier l’audience pour créer une audience similaire.
 
@@ -103,9 +103,9 @@ Gardez à l’esprit les informations suivantes :
 
 Vous pouvez afficher des cartes pop-up d’informations de script de profil similaires aux cartes d’informations d’offre. Ces cartes d’informations de script de profil vous permettent d’afficher la liste des activités faisant référence au script de profil sélectionné, ainsi que d’autres métadonnées utiles.
 
-Par exemple, la carte d’informations de script de profil suivante est accessible en cliquant sur l’icône [!UICONTROL Info] pour le script de profil souhaité dans la liste ([!UICONTROL Audiences] > [!UICONTROL Scripts de profil]).
+Par exemple, la carte d’informations de script de profil suivante est accessible en cliquant sur l’icône **[!UICONTROL Info]** pour le script de profil souhaité dans la liste (**[!UICONTROL Audiences]** > **[!UICONTROL Scripts de profil]**).
 
-L&#39;onglet [!UICONTROL Informations du script] contient les informations suivantes : nom, description et code de script.
+L&#39;onglet **[!UICONTROL Informations du script]** contient les informations suivantes : nom, description et code de script.
 
 ![Carte d’informations du script de profil](assets/profile_script_info_card.png)
 
@@ -115,9 +115,9 @@ Cliquez sur **[!UICONTROL Afficher tous les détails]** pour afficher les audien
 
 >[!NOTE]
 >
->L’onglet [!UICONTROL Utilisation du script] n’affiche pas les activités qui font référence au script de profil sélectionné dans les situations suivantes :
+>L’onglet **[!UICONTROL Utilisation du script]** n’affiche pas les activités qui font référence au script de profil sélectionné dans les situations suivantes :
 >
-> * L’activité est à l’état [!UICONTROL Brouillon].
+> * L’activité est à l’état **[!UICONTROL Brouillon]**.
 > * Le contenu ou l’offre utilisé dans l’activité utilise des variables de script (une offre insérée au sein de l’activité ou une offre dans la bibliothèque d’offres).
 
 ## Désactivation par Target des scripts de profil dans certaines situations {#section_C0FCB702E60D4576AD1174D39FBBE1A7}
@@ -182,7 +182,7 @@ Les méthodes suivantes permettent de déboguer les scripts de profil :
 
 * **Utiliser l’outil de débogage mboxTrace pour déboguer les scripts de profil.**
 
-  Cette méthode nécessite un jeton d’autorisation que vous pouvez générer en cliquant sur **[!UICONTROL Target]** > **[!UICONTROL Administration]** > **[!UICONTROL Implémentation]** > **[!UICONTROL Générer un jeton d’autorisation]** dans la section [!UICONTROL Outils de débogage].
+  Cette méthode nécessite un jeton d’autorisation que vous pouvez générer en cliquant sur **[!UICONTROL Target]** > **[!UICONTROL Administration]** > **[!UICONTROL Implémentation]** > **[!UICONTROL Générer un jeton d’autorisation]** dans la section **[!UICONTROL Outils de débogage]**.
 
   Vous ajoutez ensuite ces deux paramètres à l’URL de votre page après le « ? » : `mboxTrace=window&authorization=YOURTOKEN`.
 
@@ -303,6 +303,6 @@ Cette vidéo fournit des informations sur l’utilisation et la création des sc
 * Utilisation du menu Jeton disponible pour accéder aux options disponibles
 * Activation et désactivation des scripts de profil
 
->[!VIDEO](https://video.tv.adobe.com/v/3507909?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17394)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

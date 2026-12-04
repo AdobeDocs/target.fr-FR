@@ -1,8 +1,8 @@
 ---
 keywords: recommendations;implémenter des recommandations;code client;jeton d’authentification;secteur vertical;mode incompatible de filtre;groupe d’hôtes par défaut;base de miniatures;générer un jeton d’authentification;jeton d’authentification;
-description: Découvrez comment configurer les paramètres de [!DNL Adobe Target Recommendations].
-title: Comment configurer les paramètres de Recommendations ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+description: Découvrez comment configurer les paramètres d’Adobe Target Recommendations.
+title: Configuration des paramètres de Recommendations
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -26,27 +26,35 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '133'
-ht-degree: 0%
+source-wordcount: '155'
+ht-degree: 4%
 ---
-# Configurer les paramètres pour [!DNL Recommendations]
+# Configurer les paramètres pour [!DNL Recommendations] {#recommendations-settings}
 
-Découvrez comment configurer les paramètres de [!DNL Adobe Target Recommendations].
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ouvrir les paramètres [!DNL Recommendations] et les paramètres configurables pour [!DNL Adobe Target Recommendations].
+
+>[!ENDSHADEBOX]
+
+Les paramètres [!DNL Recommendations] définissent les valeurs par défaut que [!DNL Adobe Target Recommendations] utilise, telles que le code client, le jeton d’autorisation pour les API et le groupe d’hôtes.
 
 {{permissions-update}}
 
-Pour accéder aux options des paramètres [!DNL Recommendations], ouvrez [!DNL Target] dans le [!DNL Adobe Experience Cloud], puis cliquez sur [!UICONTROL Administration] > [!UICONTROL Recommandations].
+Pour accéder aux paramètres [!DNL Recommendations], ouvrez [!DNL Target] dans [!DNL Adobe Experience Cloud], puis cliquez sur **[!UICONTROL Administration]** > **[!UICONTROL Recommandations]**.
 
-Vous pouvez configurer les paramètres suivants :
+![Sélection du profil produit](assets/recommendation.png)
 
-* Spécifiez votre code client
-* Générer un jeton d’autorisation pour les API [!DNL Target]
-* Spécifiez votre secteur ou votre secteur vertical
+Les paramètres suivants peuvent être configurés :
+
+* Code client
+* Jeton d’autorisation pour les API [!DNL Target]
+* Secteur ou secteur vertical
 * Filtrer les critères incompatibles
-* Spécifiez votre groupe d’hôtes par défaut
-* Spécifiez l’URL de base de votre miniature
-* Configuration de clés d’attribut personnalisées
+* Groupe d’hôtes par défaut
+* URL de base de la miniature
+* Clés d’attribut personnalisées
 
-Pour plus d’informations, voir [Planification et implémentation de Recommendations](https://experienceleague.adobe.com/fr/docs/target-dev/developer/recommendations){target=_blank} dans le **[!DNL Adobe Target]guide de développement**.
+Pour plus d’informations, voir [Planification et implémentation de Recommendations](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}.

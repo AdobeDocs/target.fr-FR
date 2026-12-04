@@ -1,7 +1,7 @@
 ---
 keywords: kit de bienvenue;kit de bienvenue target;présentation;introduction;prise en main
 description: Découvrez les six étapes d’un processus éprouvé pour améliorer vos idées de test et de personnalisation avant de créer des activités dans Adobe Target.
-title: Comment puis-je développer mes idées de test et de personnalisation ?
+title: 'Chapitre 3 : Développement de vos idées de test et de personnalisation'
 feature: Overview
 role: User
 level: Beginner
@@ -31,86 +31,81 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '726'
-ht-degree: 88%
+source-wordcount: '731'
+ht-degree: 32%
 ---
-# Chapitre 3 : Développement de vos idées de test et de personnalisation
 
-Pour votre première activité, vous pouvez tester une opération très simple, comme changer la couleur ou le texte d’un bouton d’appel à l’action. Simplement pour prendre vos marques. À plus long terme, cependant, vous souhaiterez établir un processus formel et répétable pour émettre des idées d’activités de test et de personnalisation qui permettront de faire évoluer votre programme d’optimisation et de personnalisation. Les six étapes suivantes présentent un processus éprouvé pour y parvenir, ainsi que des instructions détaillées pour chaque étape.
+# Chapitre 3 : Développement de vos idées de test et de personnalisation {#welcome-kit-3}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez un processus en six étapes pour développer et améliorer les idées de test et de personnalisation avant de créer des activités dans [!DNL Target].
+
+>[!ENDSHADEBOX]
+
+Une première activité peut être un test simple, comme modifier la couleur ou la copie d’un bouton call to action. À plus long terme, un processus formel et répétable permettant de trouver des idées pour les activités de test et de personnalisation permet de faire évoluer un programme d’optimisation et de personnalisation. Les six étapes suivantes décrivent un processus éprouvé, avec des détails sur ce qu&#39;il faut faire à chaque étape.
 
 ![Diagramme de l’exécution itérative de la stratégie d’optimisation et de personnalisation](/help/main/c-intro/assets/six-steps.png)
 
 ## Étape 1 : élaboration de stratégies
 
-Identification des opportunités des activités conformes aux objectifs commerciaux.
-
-Instructions :
+Identification des opportunités des activités conformes aux objectifs commerciaux. Les principales actions sont les suivantes :
 
 * Réfléchissez aux activités potentielles de [!DNL Target] sur la base des données de performance du site, de l’analyse de la concurrence et des résultats des tests précédents.
 * Émettez des idées d’activités à examiner, commenter et approuver.
 
-Par exemple, recherchez une page de votre site présentant un taux de rebond élevé, réfléchissez aux causes possibles du problème et trouvez des moyens de réduire le taux de rebond.
+Par exemple, recherchez une page du site présentant un taux de rebond élevé, réfléchissez aux causes possibles du problème et trouvez des moyens de réduire le taux de rebond.
 
 ## Étape 2 : définition des priorités
 
-Classez et planifiez les activités en fonction de la conformité aux objectifs commerciaux, du niveau d’effort et de l’impact potentiel.
-
-Instructions :
+Classez et planifiez les activités en fonction de la conformité aux objectifs commerciaux, du niveau d’effort et de l’impact potentiel. Les principales actions sont les suivantes :
 
 * Classez les activités potentielles en fonction de plusieurs critères afin d’augmenter les chances de réussite et de respecter les objectifs commerciaux.
-* Effectuez des recherches sur les résultats d’expériences antérieures afin de déterminer le potentiel des tests de suivi.
+* Effectuer des recherches sur les résultats des tests antérieurs pour déterminer le potentiel des tests de suivi.
 * Examinez et partagez la feuille de route des tests prioritaires avec les parties prenantes internes.
 
-Par exemple, privilégiez une activité facile à implémenter et susceptible de donner de bons résultats, sur la base d’activités similaires antérieures, plutôt qu’une activité susceptible de donner de bons résultats, mais exigeant beaucoup d’efforts et de ressources techniques, ou d’être repoussée par les parties prenantes.
+Par exemple, privilégiez une activité facile à mettre en œuvre et susceptible de donner de bons résultats, sur la base d’activités similaires précédentes, par rapport à une activité susceptible de donner de bons résultats, mais exigeant beaucoup d’efforts et de ressources techniques, ou d’être repoussée par les parties prenantes.
 
 ## Étape 3 : conception
 
-Concevez et élaborez un plan d’activité avec des informations détaillées et des visuels d’expérience approuvés.
+Concevez et développez le plan d’activité avec des informations détaillées et des visuels d’expérience approuvés. Les principales actions sont les suivantes :
 
-Instructions :
-
-* Mettez au point les mesures et les critères d’entrée de l’activité nécessaires pour déterminer les performances de l’activité.
+* Mettez au point les critères d’entrée de l’activité et les mesures nécessaires pour déterminer les performances de l’activité.
 * Achevez et approuvez les conceptions finales des expériences d’activité.
-* Documentez les exigences de l’activité de [!DNL Target], y compris les critères d’entrée de test, les mesures de rapports et les changements d’expérience.
+* Documentez les exigences de l’activité [!DNL Target], y compris les critères d’entrée de test, les mesures de rapports et les changements d’expérience.
 
-Utilisez le planificateur d’activités, fourni ultérieurement dans le kit de bienvenue, pour documenter les détails de l’activité, y compris les mesures que vous utiliserez pour mesurer les performances de l’activité, telles que le nombre de clics sur un bouton call to action, les lancements vidéo ou les recettes générées. Veillez à inclure des copies d’écran ou des images des conceptions d’expérience que vous prévoyez de tester ou de personnaliser.
+Utilisez le planificateur d’activités, décrit au [chapitre 7 : Création et exécution de votre première activité Target](/help/main/c-intro/target-welcome-kit-7.md), pour documenter les détails de l’activité, y compris les mesures qui mesurent les performances de l’activité, telles que les clics sur un bouton call to action, les lancements vidéo ou les recettes générées. Incluez des captures d’écran ou des images des conceptions d’expérience à tester ou à personnaliser.
 
 ## Étape 4 : création et exécution
 
-Créez et exécutez l’activité dans [!DNL Target], développez du code si nécessaire, réalisez des tests d’assurance qualité et lancez l’activité.
+Créez et exécutez l’activité dans [!DNL Target], développez du code si nécessaire, réalisez des tests d’assurance qualité et lancez l’activité. Les principales actions sont les suivantes :
 
-Instructions :
-
-* Créez une activité, en appliquant les audiences et le code nécessaires, ainsi que des mesures à votre activité.
+* Créez une activité, en appliquant les audiences et le code nécessaires, ainsi que des mesures à l’activité.
 * Obtenez l’approbation de toutes les parties prenantes requises.
 * Lancez l’activité et examinez les mesures au bout d’une heure, de 24 heures et périodiquement pendant toute la durée de l’activité.
 
-Par exemple, si vous souhaitez cibler les nouveaux visiteurs avec une offre de boîte lumineuse de 10 % de remise sur leur première commande, vous demanderez à vos talents créatifs de s’occuper de la conception et du texte de la boîte lumineuse. Ensuite, vous obtiendrez l’approbation des parties prenantes sur la conception, demanderez aux développeurs d’écrire le code, effectuerez un contrôle qualité dans un environnement d’évaluation et lancerez votre activité. Vous surveillerez ensuite l’activité pour vous assurer qu’elle ne provoque aucun impact négatif majeur.
+Par exemple, pour cibler les nouveaux visiteurs avec une offre de boîte lumineuse de 10 % de remise sur leur première commande, les créatifs développent la conception et la copie de la boîte lumineuse, les parties prenantes approuvent la conception, les développeurs écrivent le code et l’activité est testée dans un environnement d’évaluation, puis lancée. L’activité est ensuite contrôlée afin de s’assurer qu’elle n’a pas d’impact négatif majeur.
 
 ## Étape 5 : analyse
 
-Analysez les performances des activités et résumez les résultats, les informations et les recommandations des activités.
+Analysez les performances des activités et résumez les résultats, les informations et les recommandations des activités. Les principales actions sont les suivantes :
 
-Instructions :
-
-* Utilisez l’analyse des données et des bonnes pratiques pour comprendre les résultats des activités.
+* Utilisation de l’analyse des données et des bonnes pratiques pour comprendre les résultats des activités.
 * Analysez les performances des audiences pour trouver de précieux segments de visiteurs.
 * Documentez les informations, les résultats et les recommandations.
 
-Par exemple, vous pouvez découvrir que vos visiteurs récurrents préfèrent une expérience différente de celle de vos nouveaux visiteurs.
+Par exemple, l’analyse peut montrer que les visiteurs récurrents préfèrent une expérience différente des nouveaux visiteurs.
 
 ## Étape 6 : action et itération
 
-Mettez en œuvre des expériences gagnantes afin d’augmenter la valeur commerciale et de tirer parti des informations obtenues.
-
-Instructions :
+Mettez en œuvre des expériences gagnantes afin d’augmenter la valeur commerciale et de tirer parti des informations obtenues. Les principales actions sont les suivantes :
 
 * Transmettez les informations, les résultats et les recommandations des activités aux parties prenantes.
 * Obtenez l’approbation des parties prenantes pour mettre en œuvre les recommandations d’activités.
 * Définissez et exécutez le plan pour mettre en œuvre l’expérience gagnante.
 
-Par exemple, si votre activité de boîte lumineuse a permis d’augmenter les achats des nouveaux visiteurs, vous souhaiterez peut-être poursuivre cette activité. Assurez-vous de communiquer la valeur du test aux parties prenantes et aux cadres à l’aide du modèle de résumé exécutif inclus dans le kit de bienvenue. Réfléchissez à la façon dont vous pouvez appliquer ces connaissances. Vous pouvez peut-être cibler les nouveaux clients avec une deuxième offre afin de rentabiliser davantage chaque client.
+Par exemple, si l’activité Lightbox a réussi à augmenter les achats des nouveaux visiteurs, il peut être utile de maintenir l’activité. Communiquez la valeur du test aux parties prenantes et aux cadres à l’aide du modèle de résumé exécutif décrit dans le [Chapitre 8 : Communiquez les résultats de votre activité](/help/main/c-intro/target-welcome-kit-8.md). Pensez également à la manière de réappliquer l’apprentissage : les nouveaux acheteurs peuvent éventuellement être ciblés par une deuxième offre afin d’obtenir plus de valeur de la part de chaque client.
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-3.md}}

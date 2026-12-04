@@ -2,7 +2,7 @@
 keywords: estimateur de trafic;automated personalization;ap;estimer le trafic
 description: Utilisez l’[!UICONTROL estimateur de trafic] pour évaluer si vous avez suffisamment de trafic pour qu’une activité [!UICONTROL Automated Personalization] réussisse.
 title: Quelle est la quantité de trafic nécessaire pour réussir une activité [!UICONTROL Automated Personalization] ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate
@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%
@@ -37,7 +37,7 @@ ht-degree: 8%
 
 >[!ENDSHADEBOX]
 
-L’[!DNL Adobe Target]&#x200B;**[!UICONTROL estimateur de trafic]** fournit des commentaires qui vous permettent de savoir si vous disposez d’un trafic suffisant pour que votre activité **[!UICONTROL Automated Personalization]** (AP) réussisse. Les activités AP utilisent plusieurs combinaisons d’offres. Il est donc important de connaître la quantité de trafic requise pour fournir des résultats significatifs. L’**[!UICONTROL estimateur de trafic]** utilise des statistiques sur votre page et le nombre d’expériences testées afin d’estimer la quantité de trafic et la durée de test nécessaires pour que l’activité réussisse.
+L’[!DNL Adobe Target]**[!UICONTROL estimateur de trafic]** fournit des commentaires qui vous permettent de savoir si vous disposez d’un trafic suffisant pour que votre activité **[!UICONTROL Automated Personalization]** (AP) réussisse. Les activités AP utilisent plusieurs combinaisons d’offres. Il est donc important de connaître la quantité de trafic requise pour fournir des résultats significatifs. L’**[!UICONTROL estimateur de trafic]** utilise des statistiques sur votre page et le nombre d’expériences testées afin d’estimer la quantité de trafic et la durée de test nécessaires pour que l’activité réussisse.
 
 L’**[!UICONTROL estimateur de trafic]** détermine s’il y a suffisamment de trafic pour générer des modèles personnalisés en comparant l’estimation des impressions de page et le taux de conversion type des pages. Idéalement, pour une activité réussie, la taille d’échantillon appropriée garantit que le contenu personnalisé est prêt au bout de 50 % de la durée de l’activité ou 14 jours, selon la durée la plus courte. Ce processus laisse suffisamment de temps pour obtenir du contenu personnalisé et apprendre quel contenu diffuser.
 
@@ -51,7 +51,7 @@ L’**[!UICONTROL estimateur de trafic]** détermine s’il y a suffisamment de 
 
 Lorsque vous créez une activité **[!UICONTROL Automated Personalization]**, l’**[!UICONTROL estimateur de trafic]** vous permet de vérifier si le trafic sur votre page est suffisant pour que les modèles personnalisés soient prêts à temps. L’exécution de cette vérification avant le lancement de l’activité vous permet d’éviter un test qui ne peut pas atteindre suffisamment de visiteurs pour diffuser du contenu personnalisé et vous montre comment ajuster le nombre de combinaisons d’offres ou la durée de l’activité si le trafic n’est pas suffisant.
 
-1. À partir de votre activité **[!UICONTROL Automated Personalization]**, accédez à la page **[!UICONTROL Expériences]** du **[!UICONTROL Compositeur d’expérience visuelle].
+1. Depuis votre activité **[!UICONTROL Automated Personalization]**, accédez à la page **[!UICONTROL Expériences]** du **[!UICONTROL Compositeur d’expérience visuelle]**.
 
 1. Cliquez sur l’icône **[!UICONTROL Trafic]** (![icône de l’estimateur de trafic](/help/main/assets/icons/Gauge2.svg)).
 
@@ -61,7 +61,7 @@ Lorsque vous créez une activité **[!UICONTROL Automated Personalization]**, l�
 
 1. Spécifiez le taux de conversion type (ou le taux de conversion attendu de cette activité), les impressions d’activité estimées par jour et la durée du test.
 
-   L’estimateur de trafic **&#x200B;**&#x200B;utilise ces mesures pour déterminer les ajustements nécessaires à l’exécution réussie d’un test.
+   L’estimateur de trafic **** utilise ces mesures pour déterminer les ajustements nécessaires à l’exécution réussie d’un test.
 
    | Mesure | Description |
    | --- | --- |

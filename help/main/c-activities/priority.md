@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1043'
 ht-degree: 22%
@@ -64,7 +64,7 @@ Si votre société utilise exclusivement le compositeur d’expérience visuelle
 
 ## [!UICONTROL Compositeur d’expérience d’après les formulaires] et VEC {#section_4620253E1CE942DD830724C7822B175F}
 
-Si votre entreprise utilise le [!UICONTROL compositeur d’expérience d’après les formulaires] *et* le compositeur d’expérience visuelle, le contenu de plusieurs [!UICONTROL activités du compositeur d’expérience d’après les formulaires] et du compositeur d’expérience visuelle peut être diffusé. Auparavant, une seule activité du workflow basé sur les formulaires pouvait être diffusée. Il n’existe plus de limite au nombre d’activités basées sur les formulaires pouvant être diffusées.
+Si votre entreprise utilise le **[!UICONTROL compositeur d’expérience d’après les formulaires]** *et* le compositeur d’expérience visuelle, le contenu de plusieurs **[!UICONTROL activités du compositeur d’expérience d’après les formulaires]** et du compositeur d’expérience visuelle peut être diffusé. Auparavant, une seule activité du workflow basé sur les formulaires pouvait être diffusée. Il n’existe plus de limite au nombre d’activités basées sur les formulaires pouvant être diffusées.
 
 La diffusion des activités est déterminée selon le flux décisionnel suivant :
 
@@ -74,7 +74,7 @@ La diffusion des activités est déterminée selon le flux décisionnel suivant�
 
    {{visitor-matching}}
 
-1. [!DNL Target] vérifie laquelle des activités correspondantes a la priorité la plus élevée et si cette activité a été créée dans le [!UICONTROL Compositeur d’expérience d’après les formulaires] ou dans le compositeur d’expérience visuelle.
+1. [!DNL Target] vérifie laquelle des activités correspondantes a la priorité la plus élevée et si cette activité a été créée dans le **[!UICONTROL Compositeur d’expérience d’après les formulaires]** ou dans le compositeur d’expérience visuelle.
 1. Si une activité basée sur des formulaires a la priorité la plus élevée, son contenu est renvoyé avec le contenu de toutes les activités du compositeur d’expérience visuelle correspondantes.
 1. Si une activité du compositeur d’expérience visuelle a la priorité la plus élevée, le contenu de toutes les activités du compositeur d’expérience visuelle correspondantes est renvoyé, mais aucun contenu d’activité basé sur des formulaires n’est renvoyé.
 1. Les résultats de toutes les activités qui s’exécutent sur la page sont comptabilisés et reflétés dans les rapports.
@@ -128,6 +128,6 @@ Cette vidéo comporte des informations sur les paramètres d’activité.
 * Ajouter des audiences pour la création de rapport afin de créer des filtres de rapport
 * Saisir des notes pour vos activités
 
->[!VIDEO](https://video.tv.adobe.com/v/3507945?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17381)
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-priority.md}}

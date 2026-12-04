@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1016'
-ht-degree: 24%
+source-wordcount: '1011'
+ht-degree: 23%
 ---
 # Résolution des problèmes d’intégration d’Analytics et de [!DNL Target] (A4T) {#troubleshoot-a4t}
 
@@ -67,13 +67,13 @@ Si la ligne « non spécifié » est divisée par la dimension **[!UICONTROL Ana
 
 **Cela est attendu avec des mesures qui ne sont pas spécifiques à [!DNL Target].**
 
-Une ligne d’événements « [!UICONTROL Non spécifiés] » peut être affichée dans un rapport, selon la mesure utilisée pour afficher les données.
+Une ligne d’événements **[!UICONTROL Non spécifiés]** peut être affichée dans un rapport, selon la mesure utilisée pour afficher les données.
 
-En règle générale, cette ligne s’affiche lorsqu’une mesure commune qui n’est pas spécifique à [!DNL Target] est choisie dans le rapport (par exemple, **[!UICONTROL Pages vues]**, **[!UICONTROL Visites]** ou **[!UICONTROL Visiteurs uniques]**). Dans ce cas, la ligne « [!UICONTROL Non spécifié] » comprend toutes les pages vues, visites et visiteurs uniques qui ne sont pas associés aux activités [!DNL Target].
+En règle générale, cette ligne s’affiche lorsqu’une mesure commune qui n’est pas spécifique à [!DNL Target] est choisie dans le rapport (par exemple, **[!UICONTROL Pages vues]**, **[!UICONTROL Visites]** ou **[!UICONTROL Visiteurs uniques]**). Dans ce cas, la ligne **[!UICONTROL Non spécifié]** inclut toutes les pages vues, visites et visiteurs uniques qui ne sont pas associés aux activités [!DNL Target].
 
-Cette ligne ne contient aucune information associée à [!DNL Target] (par exemple, aucun visiteur, aucune visite ou impression). Pour plus d’informations, consultez la section [« Non spécifié », « Aucun », « Autre » et « Inconnu » dans les rapports](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=fr) dans les *notes techniques d’Analytics*.
+Cette ligne ne contient aucune information associée à [!DNL Target] (par exemple, aucun visiteur, aucune visite ou impression). Pour plus d&#39;informations, voir [« Non spécifié », « Aucun », « Autre » et « Inconnu » dans les rapports](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=fr).
 
-Lorsqu’une mesure spécifique à [!DNL Target] est choisie dans le rapport, la ligne « [!UICONTROL Non spécifié] » ne s’affiche pas. La seule façon d&#39;éviter la ligne dans le rapport consiste à définir un appel [!DNL Target] à chaque requête envoyée à partir de cette page, ce qui n&#39;est ni courant ni nécessaire.
+Lorsqu’une mesure spécifique à [!DNL Target] est choisie dans le rapport, la ligne **[!UICONTROL Non spécifié]** ne s’affiche pas. La seule façon d&#39;éviter la ligne dans le rapport consiste à définir un appel [!DNL Target] à chaque requête envoyée à partir de cette page, ce qui n&#39;est ni courant ni nécessaire.
 
 +++
 

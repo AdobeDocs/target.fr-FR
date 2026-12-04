@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -33,7 +33,7 @@ ht-degree: 25%
 
 >[!ENDSHADEBOX]
 
-L’[!UICONTROL URL de l’activité] détermine la page utilisée dans l’activité. Il s’agit de la page qui s’ouvre dans le [!UICONTROL compositeur d’expérience visuelle] (VEC) ou dans le [!UICONTROL compositeur d’expérience d’après les formulaires] lorsque l’activité est conçue dans [!DNL Adobe Target].
+L’**[!UICONTROL URL de l’activité]** détermine la page utilisée dans l’activité. Il s’agit de la page qui s’ouvre dans le **[!UICONTROL compositeur d’expérience visuelle]** (VEC) ou dans le **[!UICONTROL compositeur d’expérience d’après les formulaires]** lorsque l’activité est conçue dans [!DNL Adobe Target].
 
 ## Spécifier l’URL de l’activité {#specify-url}
 
@@ -41,9 +41,9 @@ Lorsque vous y êtes invité au cours de la création de l’activité, spécifi
 
 >[!NOTE]
 >
->[!DNL Target] ne fait pas de distinction entre les protocoles d&#39;URL ([!DNL https] et [!DNL http]). Par conséquent, [!DNL `http://www.adobe.com/fr`] et [!DNL `https://www.adobe.com/fr`] correspondent.
+>[!DNL Target] ne fait pas de distinction entre les protocoles d&#39;URL ([!DNL https] et [!DNL http]). Par conséquent, [!DNL `http://www.adobe.com`] et [!DNL `https://www.adobe.com`] correspondent.
 
-Si vous spécifiez une URL pour un site qui n’inclut pas la bibliothèque JavaScript [!DNL Target] [at.js ou [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html?lang=fr){target=_blank}, vous ne pouvez pas sélectionner d’éléments de page.
+Si vous spécifiez une URL pour un site qui n’inclut pas la bibliothèque JavaScript [!DNL Target] [at.js ou [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html){target=_blank}, vous ne pouvez pas sélectionner d’éléments de page.
 
 ## Afficher une autre page {#different-page}
 

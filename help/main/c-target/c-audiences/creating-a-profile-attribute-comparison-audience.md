@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '444'
 ht-degree: 55%
@@ -35,7 +35,7 @@ Définissez une audience dans [!DNL Adobe Target] pour comparer deux attributs d
 
 ## Aperçu {#section_303CBC78194D49A2A004945D425441E1}
 
-Les audiences sont définies par des règles qui déterminent qui est inclus ou exclu d’une activité [!DNL Target]. Une définition d’audience peut inclure de multiples règles, et chaque règle peut inclure des paramètres multiples. Si l’une des règles que vous incluez utilise la catégorie [!UICONTROL Profil du visiteur], vous pouvez définir une règle en fonction de la valeur spécifique d’un attribut de profil du visiteur ou comparer la valeur de cet attribut à un autre attribut de profil du visiteur.
+Les audiences sont définies par des règles qui déterminent qui est inclus ou exclu d’une activité [!DNL Target]. Une définition d’audience peut inclure de multiples règles, et chaque règle peut inclure des paramètres multiples. Si l’une des règles que vous incluez utilise la catégorie **[!UICONTROL Profil du visiteur]**, vous pouvez définir une règle en fonction de la valeur spécifique d’un attribut de profil du visiteur ou comparer la valeur de cet attribut à un autre attribut de profil du visiteur.
 
 Supposons, par exemple, que vous travailliez pour une entreprise de meubles et que vous ayez chargé deux scores de propension des clients dans [!DNL Target] :
 
@@ -79,6 +79,6 @@ Pour plus d’informations, voir [Méthodes pour obtenir des données dans Targe
 
 Pour plus d’informations et obtenir un scénario dans lequel vous pourriez utiliser cette fonction, regardez la vidéo suivante :
 
->[!VIDEO](https://video.tv.adobe.com/v/328089?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/23218/)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-creating-a-profile-attribute-comparison-audience.md}}

@@ -2,7 +2,7 @@
 keywords: Recommendations;algorithmes de recommandations;activité Recommendations;Recommendations Classic
 description: Consultez les informations pour vous aider à comprendre les différences entre l’ancienne version Recommendations Classic et les activités Recommendations dans [!DNL Target] Premium.
 title: Quelle est la différence entre Recommendations Classic et les recommandations dans [!DNL Target] Premium ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '629'
 ht-degree: 19%
@@ -57,7 +57,7 @@ L’activité [!DNL Recommendations] dans [!DNL Target] s’améliore par rappor
 
 ## Recommandations en tant qu’offre {#recs-as-offer}
 
-Les recommandations peuvent être incluses dans les activités de [!UICONTROL test A/B] (y compris les activités d’[!UICONTROL affectation automatique] et de [!UICONTROL ciblage automatique]) et de [!UICONTROL ciblage d’expérience] (XT). Cela permet, entre autres fonctionnalités, de tester et de cibler le contenu recommandé et non recommandé au sein de la même activité. Pour plus d’informations, voir [Recommandations en tant qu’offre](/help/main/c-recommendations/recommendations-as-an-offer.md).
+Les recommandations peuvent être incluses dans les activités de **[!UICONTROL test A/B]** (y compris les activités d’**[!UICONTROL affectation automatique]** et de **[!UICONTROL ciblage automatique]**) et de **[!UICONTROL ciblage d’expérience]** (XT). Cela permet, entre autres fonctionnalités, de tester et de cibler le contenu recommandé et non recommandé au sein de la même activité. Pour plus d’informations, voir [Recommandations en tant qu’offre](/help/main/c-recommendations/recommendations-as-an-offer.md).
 
 ## Critères {#criteria-comparison}
 

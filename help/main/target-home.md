@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 25f5877bbdb513b3a57efbbd207b13312322b9e1
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '728'
 ht-degree: 28%
@@ -58,7 +58,7 @@ L&#39;interface utilisateur est conçue pour être claire et efficace et vous ai
 
 *[!DNL *Targe]FAQ sur la mise à jour de l’interface utilisateur**
 
-Cette FAQ répond aux questions courantes sur la nouvelle interface utilisateur [!DNL Target] et le [!UICONTROL compositeur d’expérience visuelle] (VEC), y compris les modifications de navigation, l’emplacement des fonctionnalités et l’obsolescence du bouton (bascule) de version temporaire de l’interface utilisateur. Que vous soyez spécialiste du marketing, développeur ou administrateur, cette FAQ vous aide à effectuer une transition en douceur et à tirer le meilleur parti de l’interface utilisateur mise à jour.
+Cette FAQ répond aux questions courantes sur la nouvelle interface utilisateur [!DNL Target] et le **[!UICONTROL compositeur d’expérience visuelle]** (VEC), y compris les modifications de navigation, l’emplacement des fonctionnalités et l’obsolescence du bouton (bascule) de version temporaire de l’interface utilisateur. Que vous soyez spécialiste du marketing, développeur ou administrateur, cette FAQ vous aide à effectuer une transition en douceur et à tirer le meilleur parti de l’interface utilisateur mise à jour.
 
 [![Icône En savoir plus](/help/main/assets/learn-more.svg)](/help/main/c-intro/updated-ui-faq.md)
 
@@ -100,7 +100,7 @@ Marketeurs, développeurs, administrateurs, analystes et ingénieurs d’assuran
 - Intégrer [!DNL Target] à [!DNL Adobe Experience Cloud] : explique comment intégrer [!DNL Target] à d’autres solutions [!DNL Experience Cloud], y compris [[!UICONTROL Analytics for Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), [[!DNL Experience Cloud Audiences]](/help/main/c-integrating-target-with-mac/mmp.md) et [[!DNL Adobe Campaign]](/help/main/c-integrating-target-with-mac/campaign-and-target.md).
 - [[!DNL Adobe Target] Tutoriels](https://experienceleague.adobe.com/docs/target-learn/tutorials/overview.html?lang=fr) : fournit des tutoriels et des vidéos pour vous aider à tirer le meilleur parti de [!DNL Target].
 - [Dépannage [!DNL Target]](r-troubleshooting-target/troubleshooting-target.md) : fournit des liens vers les informations de dépannage contenues dans ce guide, y compris des informations sur les limites de caractères et autres limites (taille de l’offre, audiences, profils, valeurs, paramètres, etc.) qui affectent les activités et autres éléments dans [!DNL Target].
-- [[!DNL Target] pour les applications mobiles](https://experienceleague.adobe.com/docs/target-dev/developer/mobile-apps/overview.html?lang=fr){target=_blank} : explique comment [!DNL Target] peut être utilisé pour l’optimisation et la personnalisation des applications mobiles.
+- [[!DNL Target] pour les applications mobiles](https://experienceleague.adobe.com/docs/target-dev/developer/mobile-apps/overview.html){target=_blank} : explique comment [!DNL Target] peut être utilisé pour l’optimisation et la personnalisation des applications mobiles.
 - [Ressources et coordonnées](cmp-resources-and-contact-information.md) : fournit des informations sur les ressources supplémentaires afin de vous aider à découvrir les fonctionnalités de [!DNL Target] et à contacter [!DNL Adobe] si vous avez besoin d’aide.
 
 ## Spécialistes marketing {#marketers}
@@ -131,4 +131,4 @@ Marketeurs, développeurs, administrateurs, analystes et ingénieurs d’assuran
 
 | Aide relative aux solutions Adobe [!DNL Target] | Ressources [!DNL Adobe Experience Cloud] |
 |--- |--- |
-| <ul><li>[[!DNL Adobe Target] Formation et assistance](https://helpx.adobe.com/fr/support/target.html)</li><li>[Premium [!DNL Recommendations]](c-recommendations/recommendations.md)</li><li>[[!DNL Adobe Recommendations Classic]](/help/main/assets/adobe-recommendations-classic.pdf)</li><li>[[!DNL Target] Documentation d’API](https://experienceleague.adobe.com/docs/target-dev/developer/api/target-api-overview.html?lang=fr){target=_blank}</li></ul> | <ul><li>[[!UICONTROL Forum De La Communauté Target]](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=fr)</li><li>[[!DNL Experience Cloud] Notes de mise à jour](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=fr)</li><li>[[!DNL Experience Cloud] Page d’accueil de l’aide](https://helpx.adobe.com/fr/support/experience-cloud.html)</li><li>[[!DNL Adobe] Formations et tutoriels](https://helpx.adobe.com/fr/learning.html?promoid=KAUDK)</li></ul> |
+| <ul><li>[[!DNL Adobe Target] Formation et assistance](https://helpx.adobe.com/fr/support/target.html)</li><li>[Premium [!DNL Recommendations]](c-recommendations/recommendations.md)</li><li>[[!DNL Adobe Recommendations Classic]](/help/main/assets/adobe-recommendations-classic.pdf)</li><li>[[!DNL Target] Documentation d’API](https://experienceleague.adobe.com/docs/target-dev/developer/api/target-api-overview.html){target=_blank}</li></ul> | <ul><li>[[!UICONTROL Forum De La Communauté Target]](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community)</li><li>[[!DNL Experience Cloud] Notes de mise à jour](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=fr)</li><li>[[!DNL Experience Cloud] Page d’accueil de l’aide](https://helpx.adobe.com/fr/support/experience-cloud.html)</li><li>[[!DNL Adobe] Formations et tutoriels](https://helpx.adobe.com/fr/learning.html?promoid=KAUDK)</li></ul> |

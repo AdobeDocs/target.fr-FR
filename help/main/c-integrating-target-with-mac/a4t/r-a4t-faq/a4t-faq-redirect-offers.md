@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1316'
 ht-degree: 14%
@@ -146,7 +146,7 @@ Certaines incohérences de données sont attendues. Pour plus d’informations, 
 
 +++ Réduire les incohérences dans la distribution du trafic avec les offres de redirection dans les activités A4T
 
-Un nombre limité de clients ont signalé des degrés de variance plus élevés dans la distribution du trafic lors de l’utilisation d’offres de redirection dans les activités configurées avec [!UICONTROL Analytics for Target] (A4T).
+Un nombre limité de clients ont signalé des degrés de variance plus élevés dans la distribution du trafic lors de l’utilisation d’offres de redirection dans les activités configurées avec **[!UICONTROL Analytics for Target]** (A4T).
 
 Tenez compte des points suivants :
 

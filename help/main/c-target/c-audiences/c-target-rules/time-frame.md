@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '456'
 ht-degree: 26%
@@ -33,7 +33,7 @@ Par exemple, à l’aide de la fonction d’audiences ad hoc [combinées](/help/
 
    ![image target_timeframe_dialog](assets/target_timeframe_dialog.png)
 
-1. Spécifiez les dates et heures de [!UICONTROL début] et de [!UICONTROL fin] pour l’audience.
+1. Spécifiez les dates et heures de **[!UICONTROL début]** et de **[!UICONTROL fin]** pour l’audience.
 
    Laissez la date de début vide pour lancer le ciblage conformément à la planification de l’activité. Laissez la date de fin vide pour poursuivre le ciblage jusqu’aux date et heure de fin de l’activité.
 
@@ -51,13 +51,13 @@ Par exemple, à l’aide de la fonction d’audiences ad hoc [combinées](/help/
 
    ![Partage de semaine et de journée](assets/week_and_day_parting.png)
 
-   Vous pouvez utiliser les options [!UICONTROL Fréquence], par exemple, pour afficher une option « Chat Now » aux visiteurs uniquement pendant les jours et heures où votre centre d’appels dispose de personnel.
+   Vous pouvez utiliser les options **[!UICONTROL Fréquence]**, par exemple, pour afficher une option « Chat Now » aux visiteurs uniquement pendant les jours et heures où votre centre d’appels dispose de personnel.
 
    Sélectionnez un ou plusieurs jours de la semaine, puis définissez les heures de début et de fin. Cliquez sur **[!UICONTROL Ajouter une fréquence]** pour spécifier des modèles supplémentaires, selon vos besoins.
 
    >[!NOTE]
    >
-   >Le fuseau horaire pour le [!UICONTROL Partage de la semaine et de la journée] s’affiche sous la forme GMT +/- NN:NN, où NN:NN est le décalage par rapport à GMT et reflète le fuseau horaire au niveau du compte plutôt que le fuseau horaire du visiteur. Par exemple, le fuseau horaire de la Californie pour l’heure d’été du Pacifique s’affiche sous la forme GMT -07:00.
+   >Le fuseau horaire pour le **[!UICONTROL Partage de la semaine et de la journée]** s’affiche sous la forme GMT +/- NN:NN, où NN:NN est le décalage par rapport à GMT et reflète le fuseau horaire au niveau du compte plutôt que le fuseau horaire du visiteur. Par exemple, le fuseau horaire de la Californie pour l’heure d’été du Pacifique s’affiche sous la forme GMT -07:00.
 
 1. (Facultatif) Configurez des règles supplémentaires pour l’audience.
 
@@ -72,6 +72,6 @@ Cette vidéo fournit des informations sur l’utilisation des catégories d’au
 * Créer des audiences
 * Définir des catégories d’audiences
 
->[!VIDEO](https://video.tv.adobe.com/v/3507772?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

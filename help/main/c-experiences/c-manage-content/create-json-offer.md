@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '540'
 ht-degree: 3%
@@ -42,15 +42,15 @@ ht-degree: 3%
 
 >[!ENDSHADEBOX]
 
-Les offres JSON sont créées dans la [!UICONTROL bibliothèque des offres] sur [!DNL Adobe Target] pour être utilisées dans le [!UICONTROL compositeur d’expérience d’après les formulaires]. Dans les activités basées sur des formulaires, elles prennent en charge les cas d’utilisation où la prise de décision [!DNL Target] doit envoyer une offre au format JSON, pour une consommation dans un framework SPA ou dans des intégrations côté serveur.
+Les offres JSON sont créées dans la **[!UICONTROL bibliothèque des offres]** sur [!DNL Adobe Target] pour être utilisées dans le **[!UICONTROL compositeur d’expérience d’après les formulaires]**. Dans les activités basées sur des formulaires, elles prennent en charge les cas d’utilisation où la prise de décision [!DNL Target] doit envoyer une offre au format JSON, pour une consommation dans un framework SPA ou dans des intégrations côté serveur.
 
 ## Considérations relatives aux fichiers JSON
 
 Les informations suivantes s’appliquent aux offres JSON :
 
-* Actuellement, les offres JSON sont disponibles uniquement pour les activités de [!UICONTROL test A/B], [!UICONTROL Automated Personalization] (AP) et [!UICONTROL ciblage d’expérience] (XT).
+* Actuellement, les offres JSON sont disponibles uniquement pour les activités de **[!UICONTROL test A/B]**, **[!UICONTROL Automated Personalization]** (AP) et **[!UICONTROL ciblage d’expérience]** (XT).
 * Les offres JSON ne peuvent être utilisées que dans les [activités basées sur des formulaires](/help/main/c-experiences/form-experience-composer.md).
-* Les offres JSON peuvent être récupérées directement avec les [API côté serveur et les SDK Mobile Node.js, Java, .NET et Python](https://experienceleague.adobe.com/fr/docs/target-dev/developer/server-side/server-side-overview){target=_blank}.
+* Les offres JSON peuvent être récupérées directement avec les [API côté serveur et les SDK Mobile Node.js, Java, .NET et Python](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview){target=_blank}.
 * Dans le navigateur, les offres JSON ne peuvent être récupérées qu’avec at.js 1.2.3 ou une version ultérieure, via [getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}, en filtrant les actions sur l’action `setJson`.
 * Les offres JSON sont diffusées sous forme d’objets JSON natifs plutôt que de chaînes. Les consommateurs de ces objets n’ont plus besoin de les traiter comme des chaînes et de les convertir en objets JSON.
 * Contrairement à d’autres offres telles que les offres HTML, les offres JSON ne sont pas appliquées automatiquement, car elles sont non visuelles. Les développeurs doivent écrire du code qui obtient explicitement l’offre avec [getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}.
@@ -67,7 +67,7 @@ Une offre JSON contient le contenu JSON que la prise de décision [!DNL Target] 
 
 1. Saisissez le nom de l’offre.
 
-1. (Conditionnel) Pour un [[!DNL Target Premium] compte](/help/main/c-intro/intro.md#premium), sélectionnez l’[espace de travail](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#workspace).
+1. (Conditionnel) Pour un [[!DNL Target Premium] compte](/help/main/c-intro/intro.md#premium), sélectionnez l’[espace de travail](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms).
 1. (Conditionnel) Sélectionnez les attributs de profil.
 
    Les attributs de profil Real-Time CDP peuvent être partagés avec [!DNL Target] pour être utilisés dans les offres HTML et JSON. Voir [Partager les attributs de profil Real-Time CDP avec [!DNL Target]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#rtcdp-profile-attributes).
@@ -78,7 +78,7 @@ Une offre JSON contient le contenu JSON que la prise de décision [!DNL Target] 
 
 1. Cliquez sur **[!UICONTROL Créer]**.
 
-Pour afficher uniquement les offres JSON dans la bibliothèque [!UICONTROL Offres], cliquez sur l’icône **[!UICONTROL Afficher les filtres]** ( ![Afficher l’icône Filtres](/help/main/assets/icons/Filter.svg) ), puis cochez la case **[!UICONTROL Offres JSON]**.
+Pour afficher uniquement les offres JSON dans la bibliothèque **[!UICONTROL Offres]**, cliquez sur l’icône **[!UICONTROL Afficher les filtres]** ( ![Afficher l’icône Filtres](/help/main/assets/icons/Filter.svg) ), puis cochez la case **[!UICONTROL Offres JSON]**.
 
 ## Structure du tableau d’actions {#section_A54F7BB2B55D4B7ABCD5002E0C72D8C9}
 

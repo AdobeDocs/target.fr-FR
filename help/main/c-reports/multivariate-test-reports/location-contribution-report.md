@@ -18,37 +18,51 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 35%
+source-wordcount: '370'
+ht-degree: 10%
 ---
-# Rapport [!UICONTROL Contribution de l’emplacement] (MVT)
+# Rapport [!UICONTROL Contribution de l’emplacement] (MVT) {#location-contribution-report}
 
-Le rapport [!UICONTROL Contribution de l’emplacement] présente les performances de chaque élément et de chaque offre.
+>[!BEGINSHADEBOX]
 
-La partie supérieure du rapport présente la mesure, les dates de début et de fin et l’audience utilisées dans le rapport. Vous pouvez modifier n’importe lequel de ces facteurs.
+**Sur cette page :** Découvrez comment lire le rapport **[!UICONTROL Contribution de l’emplacement]** d’un test multivarié, y compris sa table d’éléments et sa table d’offres.
 
->[!NOTE]
->
->Gardez à l’esprit les informations suivantes lorsque vous utilisez le rapport [!UICONTROL Contribution de l’emplacement] :
->
->* Les sélecteurs d’audience et de mesures ne sont disponibles que si [!DNL Analytics] est utilisé comme source de création de rapports (A4T).
->
->* Les données du rapport [!UICONTROL Contribution de l’emplacement] sont extraites du serveur principal [!DNL Target] même si l’activité est configurée pour utiliser [!UICONTROL Analytics comme source de création de rapports] (A4T).
->
->* Les données du rapport [!UICONTROL Contribution de l’emplacement] sont récupérées pour l’environnement de « production », même si un autre environnement par défaut est défini au niveau du compte [!DNL Target].
+>[!ENDSHADEBOX]
 
-Le rapport [!UICONTROL Contribution de l’emplacement] comprend deux tableaux.
+Le rapport **[!UICONTROL Contribution de l’emplacement]** présente les performances de chaque élément et de chaque offre d’une activité de test multivarié (MVT). La partie supérieure du rapport affiche la mesure, les dates de début et de fin, ainsi que l’audience utilisée dans le rapport. Vous pouvez modifier n’importe lequel de ces facteurs.
 
-Le premier tableau présente l’influence relative de chaque élément. Ce tableau indique les éléments pour lesquels vous avez ajouté des offres qui génèrent le plus de conversions.
+Pour afficher le rapport, cliquez sur l’icône **[!UICONTROL Contribution de l’emplacement]** ( ![icône Contribution de l’emplacement](/help/main/assets/icons/LocationContribution.svg) ) dans l’onglet **[!UICONTROL Rapports]** de l’activité. Pour les autres vues et rapports, voir [Afficher un rapport](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B).
 
-Le deuxième tableau fournit un rapport au niveau de l’offre. Il présente le taux de conversion, l’effet élévateur et la confiance pour chaque offre dans chaque élément. Ce tableau vous aide à déterminer les offres les plus réussies. La deuxième colonne affiche des valeurs pour la mesure sélectionnée (taux de conversion, Recettes par visiteur (RPV), Valeur de commande moyenne (AOV), commandes ou engagement) de l’offre ainsi qu’une normalisation.
+## Considérations
+
+Gardez à l’esprit les informations suivantes lorsque vous utilisez le rapport **[!UICONTROL Contribution de l’emplacement]** :
+
+* Les sélecteurs d’audience et de mesures ne sont disponibles que si [!DNL Analytics] est utilisé comme source de création de rapports (A4T).
+* Les données du rapport sont extraites du serveur principal [!DNL Target], même si l’activité est configurée pour utiliser **[!UICONTROL Analytics comme source de création de rapports]** (A4T).
+* Les données du rapport sont récupérées pour l’environnement « de production », même si un environnement par défaut différent est défini au niveau du compte [!DNL Target].
+
+## Tableaux de rapports
+
+Le rapport **[!UICONTROL Contribution de l’emplacement]** comprend deux tableaux.
+
+### Table des éléments
+
+Le premier tableau présente l’influence relative de chaque élément. Il indique lequel des éléments auxquels vous avez ajouté des offres génère le plus de conversions.
+
+![Rapport Contribution des emplacements avec le graphique d&#39;influence et le tableau d&#39;éléments](/help/main/c-reports/assets/locationcontributiontop.png)
+
+### Table des offres
+
+Le deuxième tableau fournit un rapport au niveau de l’offre. Il affiche le taux de conversion, l’effet élévateur et le degré de confiance de chaque offre dans chaque élément. Ce tableau vous aide à déterminer les offres les plus réussies. La deuxième colonne affiche les valeurs de la mesure sélectionnée (taux de conversion, RPV, AOV, commandes ou mesures d’engagement) pour l’offre et une normalisation.
+
+![Rapport Contribution des emplacements avec la table des offres](/help/main/c-reports/assets/locationcontributionbottom.png)
 
 ## Vidéo de formation : Création d’un test multivarié
 
-Cette vidéo montre comment créer un test multivarié à l’aide du workflow guidé en trois étapes [!DNL Target]. Le rapport Contribution des emplacements est décrit dans la vidéo à partir de 08:45.
+Cette vidéo montre comment créer un test multivarié à l’aide du workflow guidé en trois étapes [!DNL Target]. Le rapport **[!UICONTROL Contribution de l’emplacement]** est décrit à partir de 8 h 45.
 
->[!VIDEO](https://video.tv.adobe.com/v/30144?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-location-contribution-report.md}}

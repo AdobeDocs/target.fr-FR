@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 69%
@@ -64,7 +64,7 @@ Vous pouvez créer des audiences dans [!DNL Adobe Target] en fonction des détai
 1. (Facultatif) Configurez des règles supplémentaires pour l’audience.
 1. Cliquez sur **[!UICONTROL Done]** (Terminé).
 
-L’illustration suivante présente une audience qui cible les visiteurs utilisant AT&amp;T avec une vitesse de connexion de [!UICONTROL Mobile].
+L’illustration suivante présente une audience qui cible les visiteurs utilisant AT&amp;T avec une vitesse de connexion de **[!UICONTROL Mobile]**.
 
 ![Ciblage de réseau](assets/target_network.png)
 
@@ -75,6 +75,6 @@ Cette vidéo fournit des informations sur l’utilisation des catégories d’au
 * Créer des audiences
 * Définir des catégories d’audiences
 
->[!VIDEO](https://video.tv.adobe.com/v/3507772?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-network.md}}

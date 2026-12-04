@@ -39,156 +39,96 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '556'
-ht-degree: 77%
+source-wordcount: '557'
+ht-degree: 35%
 ---
-# Résolution des problèmes liés à Target
 
-Liste des rubriques destinées à vous aider à résoudre les problèmes liés à [!DNL Adobe Target] : rubriques de dépannage, forums aux questions (FAQ) et autres rubriques utiles.
+# Résolution Des Problèmes [!DNL Target] {#troubleshoot-target}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** recherchez les rubriques de dépannage, les questions fréquentes (FAQ) et d&#39;autres ressources qui vous aident à résoudre les problèmes dans [!DNL Adobe Target], en les regroupant par zone sur laquelle vous travaillez.
+
+>[!ENDSHADEBOX]
+
+Chaque section regroupe les ressources qui s&#39;appliquent à une zone de [!DNL Adobe Target], de sorte que vous puissiez accéder directement aux rubriques liées au problème que vous résolvez.
+
+## Ressources générales
+
+La [[!DNL Target] FAQ sur l’optimisation et la personnalisation](/help/main/c-intro/cmp-target-standard-cheatsheet.md) répond à des questions générales sur les activités, les audiences, le contenu, les expériences, les rapports et le [!DNL Visual Experience Composer] (compositeur d’expérience visuelle).
+
+Les vidéos « Office Hours », une initiative menée par l’équipe de l’assistance clientèle d’Adobe, sont disponibles dans [Adobe Analytics as a Reporting Source for Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) et [le compositeur d’expérience visuelle (VEC)](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md).
 
 ## Activités
 
-Les sections suivantes contiennent des informations de dépannage sur les activités, séparées par type :
+Le tableau suivant répertorie les informations de dépannage sur les activités, par type d’activité.
 
-### Résolution des problèmes liés aux activités générales
+| Type d’activité | Ressources |
+|---|---|
+| Général | [Résolution des problèmes liés aux activités](/help/main/c-activities/c-troubleshooting-activities/troubleshooting-activities.md) |
+| Test A/B | [Neuf pièges courants des tests A/B et comment les éviter](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md) |
+| Affectation automatique | [FAQ sur l’affectation automatique](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#faq) |
+| Ciblage automatique | [Ciblage automatique pour des expériences personnalisées](/help/main/c-activities/auto-target/auto-target-to-optimize.md)<br>[Résolution des problèmes de ciblage automatique et questions fréquentes](/help/main/c-activities/auto-target/auto-target-troubleshooting-faqs.md) |
+| Automated Personalization (AP) | [FAQ Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization-faq.md)<br>[Dépannage des rapports récapitulatifs Automated Personalization](/help/main/c-activities/t-automated-personalization/ap-trouble.md)<br>[Automated Personalization](/help/main/c-reports/personalization-reports/reports-ap.md) |
+| Ciblage automatique et API | [Rapports Personalization Insights](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md) |
+| Test multivarié (MVT) | [Bonnes pratiques relatives aux tests multivariés](/help/main/c-activities/c-multivariate-testing/best-practices.md)<br>[Dépannage des tests multivariés](/help/main/c-activities/c-multivariate-testing/best-practices.md#follow-up)<br>[Estimation du trafic requis pour un test réussi](/help/main/c-activities/c-multivariate-testing/t-create-multivariate-test/traffic-estimator.md) |
+| Recommandations | [FAQ sur Recommendations](/help/main/c-recommendations/c-recommendations-faq/recommendations-faq.md)<br>[FAQ sur la conception](/help/main/c-recommendations/c-design-overview/template-faq.md) |
 
-* [FAQ relative à l’optimisation et la personnalisation de Target](/help/main/c-intro/cmp-target-standard-cheatsheet.md)
-* [Résolution des problèmes liés aux activités](/help/main/c-activities/c-troubleshooting-activities/troubleshooting-activities.md)
+## Expériences, contenu et audiences
 
-### Test A/B
+Les rubriques suivantes vous aident à résoudre les problèmes liés aux expériences, à la diffusion de contenu, aux cibles et aux audiences.
 
-* [Neuf écueils courants des tests A/B et comment les éviter](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md)
-* [Affectation automatique](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)
-* [Ciblage automatique pour les expériences personnalisées](/help/main/c-activities/auto-target/auto-target-to-optimize.md)
-
-### Affectation automatique
-
-* [Aperçu de l’affectation automatique](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#faq)
-
-### Ciblage automatique
-
-* [Résolution des problèmes de ciblage automatique et questions fréquentes](/help/main/c-activities/auto-target/auto-target-troubleshooting-faqs.md)
-* [Rapports des informations de personnalisation](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)
-
-### Automated Personalization (AP)
-
-* [FAQ sur Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization-faq.md)
-* [Résolution des problèmes liés à Automated Personalization](/help/main/c-activities/t-automated-personalization/ap-trouble.md)
-* [Rapports de synthèse d’Automated Personalization](/help/main/c-reports/personalization-reports/reports-ap.md)
-* [Rapports des informations de personnalisation](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)
-
-### Test multivarié (MVT)
-
-* [Bonnes pratiques pour les tests multivariés](/help/main/c-activities/c-multivariate-testing/best-practices.md)
-* [Résolution des problèmes liés aux tests multivariés](/help/main/c-activities/c-multivariate-testing/best-practices.md#follow-up)
-* [Estimation du trafic requis pour un test réussi](/help/main/c-activities/c-multivariate-testing/t-create-multivariate-test/traffic-estimator.md)
-
-### Recommandations
-
-* [Forum aux questions (FAQ) de Recommandations](/help/main/c-recommendations/c-recommendations-faq/recommendations-faq.md)
-* [Questions fréquentes sur la conception](/help/main/c-recommendations/c-design-overview/template-faq.md)
-
-## Intégration d’Analytics et de [!DNL Target] (A4T)
-
-* [Résolution des problèmes d’intégration d’Analytics et de Target](/help/main/c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)
-* Vidéo « Office Hours », une initiative menée par l’équipe de l’assistance clientèle d’Adobe. [Adobe Analytics comme source de création de rapports pour Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)
-* Questions fréquentes sur A4T
-  * [FAQ sur l&#39;approvisionnement initial - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-initial-provisioning.md)
-  * [FAQ sur la configuration des activités - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-activity-setup.md)
-  * [FAQ sur l’affichage des rapports - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-viewing-reports.md)
-  * [FAQ sur les offres de redirection - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)
-  * [FAQ sur l’effet élévateur et le degré de confiance - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-lift-and-confidence.md)
-  * [FAQ sur les définitions de mesures - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-metric-definition.md)
-  * [FAQ sur le partage de mesures, d’audiences et de rapports - A4T](/help/main/c-target/c-troubleshooting-targets-and-audiences/a4t-faq-sharing-metrics-audiences-reports.md)
-  * [FAQ sur les classifications – A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-classifications.md)
-  * [FAQ sur l’intégration héritée de SiteCatalyst à Test&amp;Target - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-old-integration.md)
-
-## Audiences et cibles
-
-* [FAQ relative à l’optimisation et la personnalisation de Target](/help/main/c-intro/cmp-target-standard-cheatsheet.md)
-* [FAQ sur le ciblage et les audiences](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
-* [Attributs de script de profil](/help/main/c-target/c-visitor-profile/profile-parameters.md)
-* [Pages du site](/help/main/c-target/c-audiences/c-target-rules/site-pages.md)
-
-## Contenu
-
-* [FAQ relative à l’optimisation et la personnalisation de Target](/help/main/c-intro/cmp-target-standard-cheatsheet.md)
-* [Résolution des problèmes liés à la diffusion de contenu](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md)
-
-## Autorisations d’Enterprise
-
-* [Autorisations des utilisateurs d’Enterprise](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)
-
-## Expériences
-
-* [FAQ relative à l’optimisation et la personnalisation de Target](/help/main/c-intro/cmp-target-standard-cheatsheet.md)
 * [Résolution des problèmes du compositeur d’expérience visuelle](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md)
-* [Collisions d’activités](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md)
-
-## mbox globale
-
-* [mbox globale](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/global-mbox-faq.html?lang=fr)
-
-## Hôtes/Environnements
-
-* [Résolution des problèmes liés aux hôtes](/help/main/administrating-target/hosts.md)
-
-## Mise en œuvre
-
-Les sections suivantes contiennent des informations de dépannage sur l’implémentation de Target :
-
-### Implémentation globale
-
-* [Navigateurs pris en charge](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=fr)
-* [Utilisation d’instances basées sur le cloud avec Target](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targeting-using-cloud-based-instances.html)
-
-### mbox globales
-
-* [FAQ sur la mbox globale](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/global-mbox-faq.html?lang=fr)
-
-### at.js
-
-* [FAQ sur at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-faq.html?lang=fr)
-* [Déboguer at.js à l’aide du débogueur Adobe Experience Cloud](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html)
-* [Informations détaillées sur les versions du fichier at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=fr)
-* Vidéo « Office Hours », une initiative menée par l’équipe de l’assistance clientèle d’Adobe.
-
-## Applications mobiles
-
-* [FAQ sur Target pour les applications mobiles](https://experienceleague.adobe.com/docs/target-dev/developer/mobile-apps/mobile-faq.html?lang=fr)
-
-## Création de rapports
-
-* [FAQ relative à l’optimisation et la personnalisation de Target](/help/main/c-intro/cmp-target-standard-cheatsheet.md)
-* [FAQ sur la création de rapports](/help/main/c-reports/reporting-frequently-asked-questions.md)
-
-## Optimisation pour moteurs de recherche
-
-* [Tests adaptés à l’optimisation du moteur de recherche (SEO)](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=fr)
-
-## Sécurité
-
-* [Directives relatives aux CSP (Content Security Policy, politique de sécurité du contenu)](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/privacy/content-security-policy.html?lang=fr)
-
-## État du système
-
-* [Mises à jour d’état du système](/help/main/r-release-notes/system-status-updates.md)
-
-## Ciblage
-
-* [Géo](/help/main/c-target/c-audiences/c-target-rules/geo.md)
-
-## Utilisateurs
-
-* [Résolution des problèmes liés à la gestion des utilisateurs](/help/main/administrating-target/c-user-management/c-user-management/troubleshooting-user-management.md)
-
-## Compositeur d’expérience visuelle (VEC)
-
-* [FAQ relative à l’optimisation et la personnalisation de Target](/help/main/c-intro/cmp-target-standard-cheatsheet.md)
-* [Résolution des problèmes du Compositeur d’expérience visuelle](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md)
 * [Bonnes pratiques et limites du compositeur d’expérience visuelle](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md)
 * [Modifications](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md)
 * [Extension Visual Editing Helper](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)
-* Vidéo « Office Hours », une initiative menée par l’équipe de l’assistance clientèle d’Adobe. Voir [Compositeur d’expérience visuelle (VEC)](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md)
+* [Collisions d’activités](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md)
+* [Résolution des problèmes liés à la diffusion de contenu](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md)
+* [FAQ sur le ciblage et les audiences](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
+* [Attributs de script de profil](/help/main/c-target/c-visitor-profile/profile-parameters.md)
+* [Pages du site](/help/main/c-target/c-audiences/c-target-rules/site-pages.md)
+* [Géo](/help/main/c-target/c-audiences/c-target-rules/geo.md)
+
+## Intégration de Reporting and Analytics (A4T)
+
+Les rubriques suivantes vous aident à résoudre les problèmes liés aux rapports et à l’intégration de [!DNL Analytics] et [!DNL Target] (A4T).
+
+* [FAQ sur la création de rapports](/help/main/c-reports/reporting-frequently-asked-questions.md)
+* [Résolution des problèmes d’intégration d’Analytics et de Target](/help/main/c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)
+
+### Questions fréquentes sur A4T
+
+* [FAQ sur l&#39;approvisionnement initial - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-initial-provisioning.md)
+* [FAQ sur la configuration des activités - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-activity-setup.md)
+* [FAQ sur l’affichage des rapports - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-viewing-reports.md)
+* [FAQ sur les offres de redirection - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)
+* [FAQ sur l’effet élévateur et le degré de confiance - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-lift-and-confidence.md)
+* [FAQ sur les définitions de mesures - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-metric-definition.md)
+* [FAQ sur le partage de mesures, d’audiences et de rapports - A4T](/help/main/c-target/c-troubleshooting-targets-and-audiences/a4t-faq-sharing-metrics-audiences-reports.md)
+* [FAQ sur les classifications – A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-classifications.md)
+* [FAQ sur l’intégration héritée de SiteCatalyst à Test&amp;Target - A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-old-integration.md)
+
+## Mise en œuvre
+
+Les rubriques suivantes contiennent des informations de dépannage sur l&#39;implémentation de [!DNL Target]. Elles sont publiées dans le [!DNL Adobe Target Developer Guide].
+
+* [Navigateurs pris en charge](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html)
+* [Utilisation d’instances basées sur le cloud avec Target](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targeting-using-cloud-based-instances.html)
+* [FAQ sur la mbox globale](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/global-mbox-faq.html)
+* [FAQ sur at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-faq.html?lang=fr)
+* [Déboguer at.js à l’aide du débogueur Adobe Experience Cloud](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html)
+* [Informations détaillées sur les versions du fichier at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=fr)
+* [FAQ sur Target pour les applications mobiles](https://experienceleague.adobe.com/docs/target-dev/developer/mobile-apps/mobile-faq.html)
+* [Tests adaptés à l’optimisation du moteur de recherche (SEO)](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [Directives relatives aux CSP (Content Security Policy, politique de sécurité du contenu)](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/privacy/content-security-policy.html?lang=fr)
+
+## Administration
+
+Les rubriques suivantes vous aident à résoudre les problèmes liés aux hôtes, aux utilisateurs, aux autorisations et au statut du service [!DNL Target].
+
+* [Résolution des problèmes liés aux hôtes](/help/main/administrating-target/hosts.md)
+* [Résolution des problèmes liés à la gestion des utilisateurs](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#troubleshoot-user-management)
+* [Autorisations des utilisateurs d’Enterprise](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)
+* [Mises à jour d’état du système](/help/main/r-release-notes/system-status-updates.md)

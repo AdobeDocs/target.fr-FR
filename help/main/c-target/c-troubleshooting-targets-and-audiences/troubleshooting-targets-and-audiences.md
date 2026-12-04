@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1007'
 ht-degree: 49%
@@ -51,11 +51,11 @@ Le ciblage des URL d’audience recherche une correspondance d’URL exacte. Si 
 
 Outre le ciblage d’audience sur l’URL, vous pouvez également spécifier des valeurs spécifiques qui peuvent se trouver dans la requête.
 
-Le ciblage des URL d’audience et le ciblage des URL ajoutés via [!UICONTROL Règles de modèle] sont évalués en tant que ciblage d’URL (voir Ciblage d’URL ci-dessous).
+Le ciblage des URL d’audience et le ciblage des URL ajoutés via **[!UICONTROL Règles de modèle]** sont évalués en tant que ciblage d’URL (voir Ciblage d’URL ci-dessous).
 
 ### Ciblage des URL {#url-targeting}
 
-Pour appliquer le ciblage d’URL, lors de la création d’une audience, cliquez sur **[!UICONTROL Pages du site]** et déposez-la dans le volet [!UICONTROL Créer des audiences], cliquez sur **[!UICONTROL Pages du site]**, sélectionnez une option dans la première liste déroulante ([!UICONTROL Page actuelle], [!UICONTROL Page précédente] ou [!UICONTROL Page de destination]), sélectionnez [!UICONTROL URL] dans la deuxième liste déroulante, spécifiez un évaluateur, puis spécifiez l’URL souhaitée.
+Pour appliquer le ciblage d’URL, lors de la création d’une audience, cliquez sur **[!UICONTROL Pages du site]** et déposez-la dans le volet **[!UICONTROL Créer des audiences]**, cliquez sur **[!UICONTROL Pages du site]**, sélectionnez une option dans la première liste déroulante (**[!UICONTROL Page actuelle]**, **[!UICONTROL Page précédente]** ou **[!UICONTROL Page de destination]**), sélectionnez **[!UICONTROL URL]** dans la deuxième liste déroulante, spécifiez un évaluateur, puis spécifiez l’URL souhaitée.
 
 ![Pages du site > Page actuelle > URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/site-url.png)
 
@@ -92,7 +92,7 @@ Par défaut, le trafic est divisé uniformément entre les expériences. Cependa
 
 ## Quelle expérience s’affiche si un utilisateur remplit les conditions requises pour une activité contenant plusieurs expériences avec plusieurs audiences admissibles ? {#section_94A60B11212D48FD8AB0803C6C7E7253}
 
-L’utilisateur est admissible pour la première expérience/audience qui s’affiche sur la page [!UICONTROL Target] de l’activité.
+L’utilisateur est admissible pour la première expérience/audience qui s’affiche sur la page **[!UICONTROL Target]** de l’activité.
 
 Supposons, par exemple, que l’expérience/audience classe Windows comme expérience A, iOS comme expérience B et la Californie comme expérience C. Un utilisateur californien utilisant un appareil Windows est éligible à la fois à l’Experience A (audience Windows) et à l’Experience C (audience Californie). Cet utilisateur verra s’afficher l’expérience A parce qu’elle figure plus haut que l’expérience C dans la liste de la page Target.
 
@@ -108,7 +108,7 @@ Certaines audiences Target sont prédéfinies ; « Nouveaux visiteurs » et �
 
 ## Pourquoi tous les paramètres de profil ne s’affichent-ils pas dans l’interface utilisateur [!DNL Target] ? {#section_3CD947D15C984EE9AD19550220E0E8BD}
 
-[!DNL Target] est limitée à 50 attributs de profil uniques par appel de mbox. Si vous devez transmettre plus de 50 attributs de profil à [!DNL Target], vous pouvez le faire à l&#39;aide de la méthode API [!UICONTROL Mise à jour du profil]. Pour en savoir plus, voir [Mise à jour du profil](https://developers.adobetarget.com/api/#authentication-tokens) dans la documentation des API Adobe Target.
+[!DNL Target] est limitée à 50 attributs de profil uniques par appel de mbox. Si vous devez transmettre plus de 50 attributs de profil à [!DNL Target], vous pouvez le faire à l&#39;aide de la méthode API **[!UICONTROL Mise à jour du profil]**. Pour en savoir plus, voir [Mise à jour du profil](https://developers.adobetarget.com/api/#authentication-tokens) dans la documentation des API Adobe Target.
 
 ## Pourquoi les visiteurs voient-ils des expériences pour une activité AP qu’ils ne devraient pas voir ? {#section_41CECEAE0881446A8D9F3B016857914B}
 

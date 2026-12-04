@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '641'
 ht-degree: 9%
@@ -47,7 +47,7 @@ Pour obtenir une liste complète, consultez les « Types d’activité pris en 
 
 N’utilisez pas le même nom d’activité pour deux activités provenant d’[espaces de travail](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) distincts qui utilisent les rapports A4T.
 
-Bien que cela soit pris en charge lorsque [!DNL Target] est la source de création de rapports, l’utilisation du même nom d’activité pour deux activités n’est pas prise en charge lorsque [!UICONTROL Analytics for Target] est la source de création de rapports.
+Bien que cela soit pris en charge lorsque [!DNL Target] est la source de création de rapports, l’utilisation du même nom d’activité pour deux activités n’est pas prise en charge lorsque **[!UICONTROL Analytics for Target]** est la source de création de rapports.
 
 +++
 
@@ -102,7 +102,7 @@ Si les pourcentages ne sont pas ajustés en milieu d’activité, un visiteur qu
 
 +++ Mesure Analytics binomiale avec un segment comme objectif d’optimisation dans une activité Affectation automatique
 
-Une mesure [!DNL Analytics] avec un segment appliqué ne peut pas être utilisée comme objectif d’optimisation dans une activité [!UICONTROL Affectation automatique]. Pour pallier ce problème, définissez un événement personnalisé qui atteint le même objectif et utilisez-le comme mesure d’objectif d’optimisation.
+Une mesure [!DNL Analytics] avec un segment appliqué ne peut pas être utilisée comme objectif d’optimisation dans une activité **[!UICONTROL Affectation automatique]**. Pour pallier ce problème, définissez un événement personnalisé qui atteint le même objectif et utilisez-le comme mesure d’objectif d’optimisation.
 
 +++
 

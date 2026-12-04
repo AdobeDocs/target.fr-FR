@@ -1,7 +1,7 @@
 ---
 keywords: ;offre distante;administration;modèles d’URL;validation;activités;offres;caractère générique;regex
 description: Découvrez comment afficher, rechercher, ajouter et supprimer des URL placées sur la liste autorisée pour les offres distantes dans la section Administration d’Adobe Target, y compris le comportement de validation et la portée à l’échelle du compte.
-title: Gestion des URL d’offres distantes placées sur la liste autorisée
+title: URL PLACÉES SUR LA LISTE AUTORISÉE
 feature: Administration & Configuration
 topic: Implementation
 role: Admin
@@ -20,39 +20,45 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '206'
+source-wordcount: '235'
 ht-degree: 0%
 ---
-# URL PLACÉES SUR LA LISTE AUTORISÉE
+# URL PLACÉES SUR LA LISTE AUTORISÉE {#allowlisted-urls}
 
-Les URL Placées sur la liste autorisée définissent des modèles d’URL de confiance où votre entreprise peut créer et exécuter des expériences [!DNL Adobe Target], y compris lorsque vous utilisez des offres distantes ou de redirection. La liste fonctionne avec [gestion des hôtes](/help/main/administrating-target/hosts.md) et [environnements](/help/main/administrating-target/environments.md), mais s’applique spécifiquement aux modèles d’URL d’offre distante autorisés et aux validations associées.
+>[!BEGINSHADEBOX]
 
-Pour gérer les URL placées sur la liste autorisée, cliquez sur **[!UICONTROL Administration]** > **[!UICONTROL URL]**.
+**Sur cette page :** Découvrez comment afficher, rechercher, ajouter et supprimer les modèles d’URL placés sur la liste autorisée pour les offres distantes.
 
-Page ![URL Placées sur la liste autorisée affichant la liste des URL, le champ de recherche et le contrôle Ajouter une URL](../administrating-target/assets/allowlist-1.png)
+>[!ENDSHADEBOX]
+
+Les URL Placées sur la liste autorisée définissent les modèles d’URL de confiance dans lesquels une organisation peut créer et exécuter des expériences [!DNL Adobe Target], y compris lorsque des offres distantes ou de redirection sont utilisées. La liste fonctionne avec [la gestion des hôtes](/help/main/administrating-target/hosts.md) et [les environnements](/help/main/administrating-target/environments.md), mais s’applique spécifiquement aux modèles d’URL d’offre distante autorisés et aux validations associées.
+
+Pour gérer les URL placées sur la liste autorisée, cliquez sur **[!UICONTROL Administration]** > **[!UICONTROL URL Placées sur la liste autorisée]**.
+
+![page des URL Placées sur la liste autorisée affichant la liste des URL, le champ de recherche et le contrôle Ajouter une URL](../administrating-target/assets/allowlist-1.png)
 
 ## Gérer les URLs placées sur la liste autorisée {#add-url}
 
-Le tableau principal répertorie chaque modèle placé sur la liste autorisée dans une seule colonne. Les entrées prises en charge peuvent inclure des URL exactes, des chemins d’accès par des caractères génériques ou des formats de modèle acceptés par votre entreprise pour les expériences distantes.
+Le tableau principal répertorie chaque modèle placé sur la liste autorisée dans une seule colonne. Les entrées prises en charge peuvent inclure des URL exactes, des chemins d’accès par des caractères génériques ou d’autres formats de modèle acceptés par l’entreprise pour les expériences distantes.
+
+Pour ajouter une URL :
 
 1. Cliquez sur **[!UICONTROL Ajouter une URL]**.
 
    ![](../administrating-target/assets/allowlist-2.png)
 
-1. Dans la boîte de dialogue, saisissez l’URL ou le modèle que votre organisation doit autoriser.
+1. Dans la boîte de dialogue, saisissez l’URL ou le modèle que l’organisation doit autoriser.
 
    ![](../administrating-target/assets/allowlist-3.png)
 
-1. Enregistrez vos modifications.
+1. Enregistrez les modifications.
 
-   Une fois le modèle placé sur la liste autorisée, les utilisateurs et utilisatrices peuvent créer ou exécuter des activités et des offres qui reposent sur cette URL, sous réserve de vos autres règles de [!DNL Target].
+   Une fois le modèle placé sur la liste autorisée, les utilisateurs peuvent créer ou exécuter des activités et des offres qui reposent sur cette URL, sous réserve des autres règles [!DNL Target].
 
-1. Utilisez le champ **[!UICONTROL URL de recherche]** pour filtrer le tableau.
+Pour effectuer une recherche dans la liste, utilisez le champ **[!UICONTROL Rechercher des URL]** pour filtrer le tableau.
 
-1. Pour supprimer une URL, recherchez la ligne du modèle dont vous n’avez plus besoin et cliquez sur l’icône ![Supprimer](../administrating-target/assets/do-not-localize/Smock_Delete_18_N.svg).
+Pour supprimer une URL, recherchez la ligne du modèle qui n’est plus nécessaire et cliquez sur l’icône ![Supprimer](../administrating-target/assets/do-not-localize/Smock_Delete_18_N.svg).
 
-   ![](../administrating-target/assets/allowlist-4.png)
-
-
+![](../administrating-target/assets/allowlist-4.png)
