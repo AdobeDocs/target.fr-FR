@@ -37,7 +37,7 @@ Le pré-masquage du contenu fonctionne à partir de la valeur par défaut du com
 
 1. Le pré-masquage du contenu est activé pour que le compte définisse la valeur par défaut globale. Cette option est désactivée par défaut. Pour plus d&#39;informations, voir [Activer le pré-masquage du contenu pour le compte](#content-pre-hiding-enable-account).
 1. La bibliothèque de pré-masquage du contenu est ajoutée à `<head>` de toutes les pages sur lesquelles s’exécutent les activités de personnalisation.
-1. [!DNL Target] crée un ensemble de règles à partir des activités **[!UICONTROL compositeur d’expérience visuelle]** et **[!UICONTROL compositeur d’expérience amélioré]** en direct. L’ensemble de règles répertorie les sélecteurs et les régions que la diffusion peut modifier. Les activités, le code personnalisé et les expériences de redirection du compositeur basé sur les formulaires **** ne sont pas pris en charge.
+1. [!DNL Target] crée un ensemble de règles à partir des activités **[!UICONTROL compositeur d’expérience visuelle]** et **[!UICONTROL compositeur d’expérience amélioré]** en direct. L’ensemble de règles répertorie les sélecteurs et les régions que la diffusion peut modifier. Les activités, le code personnalisé et les expériences de redirection du compositeur basé sur les formulaires **&#x200B;**&#x200B;ne sont pas pris en charge.
 1. La bibliothèque récupère cet ensemble de règles à partir du réseau CDN Adobe et prémasque les éléments correspondants uniquement pendant que le contenu personnalisé est toujours en cours de chargement.
 1. Dans **[!UICONTROL Objectifs et paramètres]**, le **[!UICONTROL pré-masquage du contenu]** peut être désactivé pour des activités individuelles, mais uniquement s’il est activé au niveau du compte. Pour plus d&#39;informations, voir [Activer le pré-masquage du contenu pour une activité](#content-pre-hiding-activity).
 
@@ -50,7 +50,7 @@ Le pré-masquage du contenu fonctionne à partir de la valeur par défaut du com
 Le pré-masquage du contenu est désactivé pour l’instance tant qu’il n’est pas activé. Utilisez **[!UICONTROL Administration]** > **[!UICONTROL Implémentation]** pour activer la fonctionnalité, définir les valeurs par défaut et accéder au téléchargement pour l’équipe d’implémentation.
 
 1. Dans [!DNL Target], cliquez sur **[!UICONTROL Administration]** > **[!UICONTROL Implémentation]**.
-1. Dans le menu Pré-masquage du contenu **[!UICONTROL 1}, activez l’option Pré-masquage du contenu .]**
+1. Dans le menu Pré-masquage du contenu **[!UICONTROL 1&rbrace;, activez l’option Pré-masquage du contenu .]**
 
    ![](assets/content-pre-hiding-1.png)
 

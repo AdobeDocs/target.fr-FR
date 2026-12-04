@@ -151,7 +151,7 @@ Cette vidéo fournit des informations sur l’utilisation des catégories d’au
 
 À partir de la version [!DNL Target] Standard/Premium 24.3.1 (4-6 mars 2024), les audiences intégrées créées à l’aide de l’interface utilisateur de Target, telles que `Browser:iPad` et `Browser:iPhone`, ont été mises à jour afin d’effectuer un ciblage approprié pour [!DNL iPad] et [!DNL iPhone] à l’aide de `profile.mobile.deviceVendor`, `profile.mobile.isMobilePhone` et `profile.mobile.isTablet`.
 
-Les audiences intégrées créées à l’aide de l’interface utilisateur [!DNL Target], telles que `Browser:iPad` et `Browser:iPhone`, seront automatiquement déplacées vers la nouvelle définition d’audience et ne nécessitent aucune action de la part des clients. Toutefois, à l’avenir, vous devrez utiliser les paramètres [ décrits ci-dessous](#ui).
+Les audiences intégrées créées à l’aide de l’interface utilisateur [!DNL Target], telles que `Browser:iPad` et `Browser:iPhone`, seront automatiquement déplacées vers la nouvelle définition d’audience et ne nécessitent aucune action de la part des clients. Toutefois, à l’avenir, vous devrez utiliser les paramètres [&#x200B; décrits ci-dessous](#ui).
 
 Si vous utilisez `user.browserType` dans des scripts de profil pour vérifier s’il s’agit d’un [!DNL iPhone] ou d’un [!DNL iPad] (par exemple, `user.browserType == 'iphone'` ou `user.browserType != 'ipad'`), ces scripts de profil doivent être modifiés comme [indiqué ci-dessous](#profile-scripts) avant le 30 avril 2024 afin de vous assurer que ces audiences continuent de fonctionner comme prévu.
 

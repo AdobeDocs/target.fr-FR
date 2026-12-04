@@ -65,7 +65,7 @@ Une fois les tâches précédentes effectuées, le **[!UICONTROL fragment de con
 Les points suivants décrivent comment les **[!UICONTROL fragments de contenu]** sont importés dans [!DNL Target] :
 
 * [!DNL Target] recherche actuellement **[!UICONTROL fragments de contenu]** à importer toutes les dix minutes. Le **[!UICONTROL fragment de contenu]** importé doit être disponible dans [!DNL Target] dans les dix minutes qui suivent, mais cette période devrait être réduite à l’avenir.
-* Le **[!UICONTROL fragment de contenu]** est importé dans [!DNL Target] en tant qu’offre JSON. La version « principale » du **[!UICONTROL fragment de contenu]** reste dans [!DNL AEM]. Impossible de modifier le fragment de contenu **[!UICONTROL 1} dans [!DNL Target].]**
+* Le **[!UICONTROL fragment de contenu]** est importé dans [!DNL Target] en tant qu’offre JSON. La version « principale » du **[!UICONTROL fragment de contenu]** reste dans [!DNL AEM]. Impossible de modifier le fragment de contenu **[!UICONTROL 1&rbrace; dans [!DNL Target].]**
 * Impossible de créer **[!UICONTROL les fragments de contenu]** à l’aide de [!DNL Adobe I/O]. Créez **[!UICONTROL des fragments de contenu]** à l’aide d’AEM, comme expliqué ci-dessus.
 * Si le **[!UICONTROL fragment de contenu]** est mis à jour dans AEM, il doit être publié et exporté vers [!DNL Target] de nouveau afin que [!DNL Target] puisse utiliser les dernières modifications.
 

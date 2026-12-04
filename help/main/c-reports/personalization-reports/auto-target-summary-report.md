@@ -53,8 +53,8 @@ Le rapport est disponible à partir de l’onglet **[!UICONTROL Rapports]** de l
    |--- |--- |
    | **[!UICONTROL Vue Tableau]** ( ![Icône Vue Tableau](/help/main/assets/icons/Table.svg) ) | Le rapport sous forme de tableau. Voir [Vue Tableau](#table-view). |
    | **[!UICONTROL Vue Graphique]** ( ![Icône Vue Graphique](/help/main/assets/icons/GraphTrend.svg) ) | Le rapport sous forme de graphique. Voir La [Vue Graphique](#graph-view). |
-   | **[!UICONTROL Segments automatisés]** ( ![Rapport Segments automatisés](/help/main/assets/icons/AutomatedSegment.svg) ) | Le rapport [**[!UICONTROL Segments automatisés ]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md). |
-   | **[!UICONTROL Attributs importants]** ( ![Icône Attributs importants](/help/main/assets/icons/ViewList.svg) ) | Le rapport [**[!UICONTROL Attributs importants ]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). |
+   | **[!UICONTROL Segments automatisés]** ( ![Rapport Segments automatisés](/help/main/assets/icons/AutomatedSegment.svg) ) | Le rapport [**[!UICONTROL Segments automatisés &#x200B;]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md). |
+   | **[!UICONTROL Attributs importants]** ( ![Icône Attributs importants](/help/main/assets/icons/ViewList.svg) ) | Le rapport [**[!UICONTROL Attributs importants &#x200B;]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). |
 
 ## Vue Tableau {#table-view}
 

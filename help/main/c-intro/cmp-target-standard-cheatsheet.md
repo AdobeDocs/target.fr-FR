@@ -283,7 +283,7 @@ Utilisez la fonctionnalité [Fenêtres d’affichage mobiles](/help/main/c-exper
 
 +++ J’exploite plusieurs domaines. Pour un domaine, le compositeur d’expérience avancé doit être activé, tandis que pour les autres, il doit être désactivé. Comment faire ?
 
-Utilisez l’option du compositeur d’expérience amélioré [ au niveau de l’activité](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) pour remplacer le paramètre par défaut (**[!UICONTROL Administration]** > **[!UICONTROL Compositeur d’expérience visuelle]**).
+Utilisez l’option du compositeur d’expérience amélioré [&#x200B; au niveau de l’activité](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) pour remplacer le paramètre par défaut (**[!UICONTROL Administration]** > **[!UICONTROL Compositeur d’expérience visuelle]**).
 
 +++
 
@@ -415,7 +415,7 @@ La page [Statut du système Adobe](/help/main/r-release-notes/system-status-upda
 
 +++ Pourquoi est-ce que je ne vois pas l’offre ou l’expérience souhaitée et que je vois plutôt une autre activité ?
 
-Utilisez le débogueur [1} et recherchez les [collisions d’activités](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions).](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools)
+Utilisez le débogueur [&#128279;](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools)1&rbrace; et recherchez les [collisions d’activités](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions).
 
 +++
 

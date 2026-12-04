@@ -171,7 +171,7 @@ La formule de confiance que les activités d’**[!UICONTROL Affectation automat
 
 +++ Statut de gagnant
 
-Actuellement, les badges [ « Pas encore de gagnant » et « Gagnant »](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) ne sont pas disponibles dans le panneau **[!UICONTROL A4T]** dans [!DNL Analysis Workspace]. Ces badges ne sont pas disponibles non plus lorsque le même rapport est affiché dans [!DNL Target]. Le badge « étoile » gagnant affiché dans un rapport [!DNL Target] pour une activité **[!UICONTROL Affectation automatique]** qui utilise A4T doit être ignoré. Ce badge reflète les calculs de confiance standard, et non les calculs utilisés par l’**[!UICONTROL Affectation automatique]**.
+Actuellement, les badges [&#x200B; « Pas encore de gagnant » et « Gagnant »](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) ne sont pas disponibles dans le panneau **[!UICONTROL A4T]** dans [!DNL Analysis Workspace]. Ces badges ne sont pas disponibles non plus lorsque le même rapport est affiché dans [!DNL Target]. Le badge « étoile » gagnant affiché dans un rapport [!DNL Target] pour une activité **[!UICONTROL Affectation automatique]** qui utilise A4T doit être ignoré. Ce badge reflète les calculs de confiance standard, et non les calculs utilisés par l’**[!UICONTROL Affectation automatique]**.
 
 +++
 

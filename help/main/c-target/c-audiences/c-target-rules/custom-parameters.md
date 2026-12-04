@@ -70,7 +70,7 @@ Lors de la création d’une audience personnalisée basée sur un paramètre mb
 1. (Facultatif) Configurez des règles supplémentaires pour l’audience.
 1. Cliquez sur **[!UICONTROL Done]** (Terminé).
 
-La carte pop-up des détails de la définition [ de l’audience](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780) affiche le nom du paramètre dans la section **[!UICONTROL Règles]**. Il n’y a aucune référence à la mbox utilisée pour le filtrage.
+La carte pop-up des détails de la définition [&#x200B; de l’audience](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780) affiche le nom du paramètre dans la section **[!UICONTROL Règles]**. Il n’y a aucune référence à la mbox utilisée pour le filtrage.
 
 >[!NOTE]
 >

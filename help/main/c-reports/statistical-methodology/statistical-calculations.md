@@ -120,7 +120,7 @@ L’intervalle de confiance à 95 % de l’effet élévateur est alors :
 
 <p style="text-align:center;"><img width="40%" src="img/lift_CI.png"></p>
 
-Ce calcul utilise la méthode « Delta », qui est décrite [ plus en détail dans ce document](/help/main/assets/confidence_interval_lift.pdf).
+Ce calcul utilise la méthode « Delta », qui est décrite [&#x200B; plus en détail dans ce document](/help/main/assets/confidence_interval_lift.pdf).
 
 ### [!UICONTROL Confiance]
 

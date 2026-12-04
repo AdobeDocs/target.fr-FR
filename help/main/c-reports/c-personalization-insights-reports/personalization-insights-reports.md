@@ -46,7 +46,7 @@ ht-degree: 19%
 
 >[!ENDSHADEBOX]
 
-Deux rapports spécialisés sont disponibles pour les utilisateurs des activités **[!UICONTROL Automated Personalization]** (AP) et **[!UICONTROL Ciblage automatique]** (AT) : le rapport [**[!UICONTROL Segments automatisés ]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md) et le rapport [**[!UICONTROL Attributs importants]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). Ensemble, ils fournissent plus d’informations sur la manière dont les modèles de personnalisation [!DNL Target] derrière vos activités AP et AT personnalisent le trafic des visiteurs. L&#39;algorithme [Forêt aléatoire](/help/main/c-activities/t-automated-personalization/algo-random-forest.md) est la base de ces modèles.
+Deux rapports spécialisés sont disponibles pour les utilisateurs des activités **[!UICONTROL Automated Personalization]** (AP) et **[!UICONTROL Ciblage automatique]** (AT) : le rapport [**[!UICONTROL Segments automatisés &#x200B;]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md) et le rapport [**[!UICONTROL Attributs importants]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). Ensemble, ils fournissent plus d’informations sur la manière dont les modèles de personnalisation [!DNL Target] derrière vos activités AP et AT personnalisent le trafic des visiteurs. L&#39;algorithme [Forêt aléatoire](/help/main/c-activities/t-automated-personalization/algo-random-forest.md) est la base de ces modèles.
 
 Deux rapports **[!UICONTROL Personalization Insights]** sont disponibles :
 

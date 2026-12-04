@@ -139,7 +139,7 @@ Les options disponibles varient en fonction du type d’activité sélectionné.
 
    Tenez compte des avertissements suivants :
 
-   * Pour les [**[!UICONTROL activités de ciblage automatique ]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md), il n’est pas possible de sélectionner**[!UICONTROL  Visiteurs ]**comme méthode de comptage. Le**[!UICONTROL  ciblage automatique ]**est le seul type d’activité que vous ne pouvez pas tracer pour les visiteurs.
+   * Pour les [**[!UICONTROL activités de ciblage automatique &#x200B;]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md), il n’est pas possible de sélectionner&#x200B;**[!UICONTROL &#x200B; Visiteurs &#x200B;]**&#x200B;comme méthode de comptage. Le&#x200B;**[!UICONTROL &#x200B; ciblage automatique &#x200B;]**&#x200B;est le seul type d’activité que vous ne pouvez pas tracer pour les visiteurs.
    * Pour les activités qui utilisent [Analytics comme source de création de rapports (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md), vous ne pouvez pas tracer de manière cumulative les visiteurs, les visites ou les impressions.
 
    +++

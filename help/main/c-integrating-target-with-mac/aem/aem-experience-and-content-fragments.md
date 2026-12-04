@@ -67,8 +67,8 @@ La disponibilité de **[!UICONTROL Fragments d’expérience]** et **[!UICONTROL
 | [**[!UICONTROL Test A/B]**](/help/main/c-activities/t-test-ab/test-ab.md) | Oui |
 | [**[!UICONTROL affectation automatique]**](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | Oui |
 | [**[!UICONTROL ciblage automatique]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | Oui |
-| [**[!UICONTROL Automated Personalization ]**(AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | Oui |
-| [**[!UICONTROL Ciblage d’expérience ]**(XT)](/help/main/c-activities/t-experience-target/experience-target.md) | Oui |
+| [**[!UICONTROL Automated Personalization &#x200B;]**(AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | Oui |
+| [**[!UICONTROL Ciblage d’expérience &#x200B;]**(XT)](/help/main/c-activities/t-experience-target/experience-target.md) | Oui |
 | [**[!UICONTROL Test multivarié&#x200B;]**(MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | Non |
 | [**[!UICONTROL Recommandations]**](/help/main/c-recommendations/recommendations.md) | Non |
 
