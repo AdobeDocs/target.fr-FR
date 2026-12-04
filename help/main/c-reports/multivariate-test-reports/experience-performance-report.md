@@ -62,6 +62,6 @@ Affichez les cinq meilleurs et les pires afin de déterminer le succès de vos e
 
 Cette vidéo montre comment créer un test multivarié à l’aide du workflow guidé en trois étapes [!DNL Target]. Le rapport **[!UICONTROL Performances de l’expérience]** est décrit à partir de 8 h 20.
 
->[!VIDEO](https://video.tv.adobe.com/v/17395)
+>[!VIDEO](https://video.tv.adobe.com/v/30144?captions=fre_fr)
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-experience-performance-report.md}}

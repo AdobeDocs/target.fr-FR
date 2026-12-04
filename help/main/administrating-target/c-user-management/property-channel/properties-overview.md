@@ -211,7 +211,7 @@ Cette vidéo explique comment créer des espaces de travail :
   * Ajout de propriétés à des espaces de travail
 * Utilisation des espaces de travail par défaut
 
->[!VIDEO](https://video.tv.adobe.com/v/19463/)
+>[!VIDEO](https://video.tv.adobe.com/v/3421731?captions=fre_fr)
 
 +++
 

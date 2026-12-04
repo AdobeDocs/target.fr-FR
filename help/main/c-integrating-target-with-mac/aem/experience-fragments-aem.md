@@ -182,7 +182,7 @@ Pour plus d’informations, voir [AEM 6.5 : suppression des bibliothèques clien
 
 La vidéo suivante montre comment configurer et utiliser **[!UICONTROL les fragments d’expérience]** :
 
->[!VIDEO](https://video.tv.adobe.com/v/22383)
+>[!VIDEO](https://video.tv.adobe.com/v/38081?captions=fre_fr)
 
 >[!NOTE]
 >

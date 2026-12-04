@@ -147,7 +147,7 @@ Cette vidéo montre comment personnaliser l’accès suivant avec [!DNL Real-Tim
 
 Pour plus d’informations, voir [Personnalisation de l’accès suivant avec Real-Time CDP et Adobe Target](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=fr){target=_blank}.
 
->[!VIDEO](https://video.tv.adobe.com/v/340091?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/342977?captions=fre_fr&quality=12&learn=on)
 
 +++
 
@@ -155,7 +155,7 @@ Pour plus d’informations, voir [Personnalisation de l’accès suivant avec Re
 
 Cette vidéo montre comment configurer la destination [!DNL Adobe Target] dans [!DNL Real-Time Customer Data Platform] pour commencer à envoyer des segments et des attributs de profil de [!DNL Real-Time CDP] à [!DNL Target].
 
->[!VIDEO](https://video.tv.adobe.com/v/3418799/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3449795/?captions=fre_fr&learn=on)
 
 +++
 
@@ -163,7 +163,7 @@ Cette vidéo montre comment configurer la destination [!DNL Adobe Target] dans [
 
 Cette vidéo montre comment activer les segments et les attributs de profil de [!DNL Adobe Real-Time Customer Data Platform] à [!DNL Adobe Target] pour afficher du contenu personnalisé en temps réel sur des sites web, des applications mobiles et d’autres propriétés numériques.
 
->[!VIDEO](https://video.tv.adobe.com/v/3419036/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3447357/?captions=fre_fr&learn=on)
 
 +++
 
@@ -171,7 +171,7 @@ Cette vidéo montre comment activer les segments et les attributs de profil de [
 
 Cette vidéo montre comment utiliser [!DNL Real-Time Customer Data Platform] segments dans [!DNL Adobe Target] pour offrir des expériences personnalisées sur des sites web et des applications mobiles.
 
->[!VIDEO](https://video.tv.adobe.com/v/3419149/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3446829/?captions=fre_fr&learn=on)
 
 +++
 
@@ -179,7 +179,7 @@ Cette vidéo montre comment utiliser [!DNL Real-Time Customer Data Platform] seg
 
 Cette vidéo montre comment utiliser les attributs de profil [!DNL Adobe Real-Time Customer Data Platform] dans [!DNL Adobe Target] pour offrir des expériences personnalisées sur des sites web et des applications mobiles.
 
->[!VIDEO](https://video.tv.adobe.com/v/3419318/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3451895/?captions=fre_fr&learn=on)
 
 +++
 

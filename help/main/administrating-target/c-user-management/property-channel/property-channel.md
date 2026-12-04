@@ -306,7 +306,7 @@ Objectifs de la formation :
 * Concepts relatifs aux propriétés et aux espaces de travail, ainsi qu’au fonctionnement de ces limites et regroupements pour permettre le contrôle des niveaux d’accès des utilisateurs
 * Différents exemples de propriétés à prendre en compte par une organisation
 
->[!VIDEO](https://video.tv.adobe.com/v/19042/)
+>[!VIDEO](https://video.tv.adobe.com/v/3421737?captions=fre_fr)
 
 +++
 

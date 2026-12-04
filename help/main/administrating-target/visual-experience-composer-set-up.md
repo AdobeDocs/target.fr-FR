@@ -113,7 +113,7 @@ L’interface utilisateur du menu [!DNL Target] **[!UICONTROL Administration]** 
 
 Cette vidéo décrit les paramètres du compte disponibles dans [!DNL Target Standard].
 
->[!VIDEO](https://video.tv.adobe.com/v/17379)
+>[!VIDEO](https://video.tv.adobe.com/v/3507627?captions=fre_fr)
 
 +++
 

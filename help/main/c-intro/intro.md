@@ -198,6 +198,6 @@ La vidéo suivante décrit les types d’activités disponibles dans [!DNL Targe
 * Sélectionnez le type d’activité approprié pour atteindre vos objectifs.
 * Décrivez le workflow guidé en trois étapes qui s’applique à tous les types d’activité.
 
->[!VIDEO](https://video.tv.adobe.com/v/17386)
+>[!VIDEO](https://video.tv.adobe.com/v/29340?captions=fre_fr)
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-intro.md}}
