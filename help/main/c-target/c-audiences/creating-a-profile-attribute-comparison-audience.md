@@ -89,7 +89,7 @@ Créez l’audience pour comparer dynamiquement deux attributs du profil du visi
 
 Regardez la vidéo suivante pour plus d’informations et un scénario dans lequel cette fonctionnalité peut être utilisée :
 
->[!VIDEO](https://video.tv.adobe.com/v/23218/)
+>[!VIDEO](https://video.tv.adobe.com/v/328089?captions=fre_fr)
 
 +++
 

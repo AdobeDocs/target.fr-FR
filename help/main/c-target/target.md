@@ -53,7 +53,7 @@ Cette vidéo contient des informations sur la configuration du ciblage et des au
 * Select de la méthode d’affectation du trafic
 * Affecter du trafic entre différentes expériences
 
->[!VIDEO](https://video.tv.adobe.com/v/17385)
+>[!VIDEO](https://video.tv.adobe.com/v/3507591?captions=fre_fr)
 
 +++
 

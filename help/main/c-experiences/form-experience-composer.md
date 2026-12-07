@@ -151,6 +151,6 @@ Cette vidéo présente les sujets suivants :
 * Découvrez quand utiliser le **[!UICONTROL compositeur d’expérience d’après les formulaires]** au lieu du **[!UICONTROL compositeur d’expérience visuelle]**.
 * Utilisez des améliorations pour cibler un emplacement.
 
->[!VIDEO](https://video.tv.adobe.com/v/17390)
+>[!VIDEO](https://video.tv.adobe.com/v/3507882?captions=fre_fr)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

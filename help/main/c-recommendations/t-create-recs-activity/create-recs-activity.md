@@ -178,6 +178,6 @@ Deux pages supplémentaires sont disponibles à partir de l’activité :
 
 ## Vidéo de formation : créer une activité Recommendations (7:15) ![Badge du tutoriel](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/27688)
+>[!VIDEO](https://video.tv.adobe.com/v/33899?captions=fre_fr)
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-create-recs-activity.md}}
