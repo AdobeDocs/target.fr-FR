@@ -67,7 +67,7 @@ Créez l’audience pour cibler les visiteurs en fonction de la valeur d’un pa
 
 ## Carte de définition d’audience {#definition-card}
 
-La carte pop-up des détails de la définition [](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780) de l’audience affiche le nom du paramètre dans la section **[!UICONTROL Règles]**. Il n’y a aucune référence à la mbox utilisée pour le filtrage.
+La carte pop-up des détails de la définition [&#128279;](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780) de l’audience affiche le nom du paramètre dans la section **[!UICONTROL Règles]**. Il n’y a aucune référence à la mbox utilisée pour le filtrage.
 
 >[!NOTE]
 >

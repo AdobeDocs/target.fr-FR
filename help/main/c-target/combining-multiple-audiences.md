@@ -77,7 +77,7 @@ L’opérateur entre les deux audiences de type navigateur est « AND ». Sélec
 
 Pour ajouter une exclusion à une règle, cliquez sur **[!UICONTROL Exclure]**.
 
-![image {combine_multiple_audiences3a](assets/combine_multiple_audiences3a.png)
+![image &lbrace;combine_multiple_audiences3a](assets/combine_multiple_audiences3a.png)
 
 Glissez-déposez une audience. Par exemple, pour exclure les visiteurs des États-Unis des nouveaux visiteurs, faites glisser l’audience Marché : États-Unis dans la zone.
 
