@@ -78,7 +78,7 @@ Les impressions d’activité sont comptabilisées avec précision dans [!DNL An
 
 1. Dans l’interface utilisateur [!DNL Target], cliquez sur **[!UICONTROL Afficher dans Analytics]**.
 
-1. Ajoutez la colonne **[!UICONTROL Impressions d’activité]** au rapport [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html){target=_blank}.
+1. Ajoutez la colonne **[!UICONTROL Impressions d’activité]** au rapport [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html?lang=fr){target=_blank}.
 
 1. Sur la colonne **[!UICONTROL Impressions d’activité]**, cliquez sur l’icône **[!UICONTROL Engrenage]**.
 
@@ -113,7 +113,7 @@ Pour plus d’informations, consultez [Comment configurer des rapports A4T dans 
 
 [!DNL Reports & Analytics] applique un modèle d’attribution de même touche aux « impressions d’activité » et aux « conversions d’activité », tandis que [!DNL Analysis Workspace] affiche les mesures brutes, qui peuvent sembler exagérées en raison de la persistance de la dimension [!DNL Target].
 
-Pour évaluer des mesures **[!UICONTROL Impressions d’activité]** et **[!UICONTROL Conversions d’activité]** précises dans [!DNL Analysis Workspace], assurez-vous que le modèle d’attribution **[!UICONTROL Même touche]** est appliqué aux deux mesures. Les modèles peuvent être appliqués en cliquant sur l’engrenage des paramètres de colonne, en activant **[!UICONTROL Modèles d’attribution non par défaut]**, puis en sélectionnant **[!UICONTROL Touche identique]**. Pour plus d’informations sur l’attribution, consultez [Présentation d’Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html).
+Pour évaluer des mesures **[!UICONTROL Impressions d’activité]** et **[!UICONTROL Conversions d’activité]** précises dans [!DNL Analysis Workspace], assurez-vous que le modèle d’attribution **[!UICONTROL Même touche]** est appliqué aux deux mesures. Les modèles peuvent être appliqués en cliquant sur l’engrenage des paramètres de colonne, en activant **[!UICONTROL Modèles d’attribution non par défaut]**, puis en sélectionnant **[!UICONTROL Touche identique]**. Pour plus d’informations sur l’attribution, consultez [Présentation d’Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=fr).
 
 +++
 
@@ -200,7 +200,7 @@ L’utilisateur revient alors le 1er avril, consulte cinq autres pages et effec
 
 Les deux expériences ont été vues avant la conversion, de sorte qu’elles sont toutes deux « créditées » pour la commande. Cependant, une seule commande a été passée dans le système, et le total en tient compte. Pour les rapports [!DNL Target], une activité [!DNL Target] n’est pas comparée à une autre activité pour déterminer celle qui réussit le mieux. Il n’est donc pas important que toutes les activités que l’utilisateur a vues aient été créditées. Les résultats de deux éléments au sein d’une seule activité sont comparés. Il n’est pas possible pour un utilisateur ou une utilisatrice de voir différentes expériences dans la même activité, de sorte que la contamination croisée du crédit de commande n’est pas un problème.
 
-Pour plus d’informations, voir [Variables de conversion (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html).
+Pour plus d’informations, voir [Variables de conversion (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=fr).
 
 +++
 
