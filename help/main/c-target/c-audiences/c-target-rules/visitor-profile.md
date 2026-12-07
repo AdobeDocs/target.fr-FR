@@ -1,7 +1,7 @@
 ---
 keywords: profil du visiteur, profil du visiteur target
 description: Découvrez comment créer des audiences dans [!DNL Adobe Target] pour cibler les visiteurs qui respectent des paramètres de profil spécifiques tels que les nouveaux visiteurs ou les visiteurs récurrents, l’affinité catégorielle, etc.
-title: Puis-Je Cibler Les Visiteurs Qui Répondent À Des Paramètres De Profil Spécifiques ?
+title: Profil du visiteur
 feature: Audiences
 role: User
 level: Beginner, Intermediate
@@ -16,24 +16,30 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '251'
-ht-degree: 36%
+source-wordcount: '285'
+ht-degree: 16%
 ---
-# Profil du visiteur
+# Profil du visiteur {#visitor-profile}
 
-Créez des audiences dans [!DNL Adobe Target] pour cibler les visiteurs qui respectent des paramètres de profil spécifiques.
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des audiences qui ciblent les visiteurs qui respectent des paramètres de profil spécifiques.
+
+>[!ENDSHADEBOX]
+
+La catégorie [!UICONTROL Profil du visiteur] du créateur d’audience dans [!DNL Adobe Target] cible les visiteurs qui répondent à des paramètres de profil spécifiques, tels que les visiteurs nouveaux ou récurrents, l’affinité catégorielle, etc. Les paramètres de profil du visiteur sont transmis via la mbox (profil).
 
 1. Dans l’interface [!DNL Target], cliquez sur **[!UICONTROL Audiences]** > **[!UICONTROL Créer une audience]**.
+
 1. Nommez l’audience et ajoutez une description facultative.
+
 1. Faites glisser **[!UICONTROL Profil du visiteur]** dans le volet du créateur d’audiences.
 
-1. Cliquez sur **[!UICONTROL Sélectionner]**, puis sélectionnez l’une des options suivantes :
+   ![Catégorie de profil du visiteur dans le créateur d’audiences](assets/target_visitor_profile.png)
 
-   ![image target_visitor_profile](assets/target_visitor_profile.png)
-
-   Les paramètres de profil du visiteur sont transmis via la mbox (profil). Vous pouvez cibler les visiteurs nouveaux ou récurrents, ou inclure tous les utilisateurs.
+1. Cliquez sur **[!UICONTROL Select]**, puis sélectionnez l&#39;une des options suivantes. Les nouveaux visiteurs et les visiteurs récurrents peuvent être ciblés, ou tous les utilisateurs peuvent être inclus.
 
    * **[!UICONTROL Nouveau visiteur]**
    * **[!UICONTROL Visiteur récurrent]**
@@ -47,18 +53,24 @@ Créez des audiences dans [!DNL Adobe Target] pour cibler les visiteurs qui resp
 
    Lorsqu’un visiteur du site se connecte en milieu de session et obtient un `3rdpartyId`, tous les attributs de profil précédemment chargés liés à `3rdPartyId` sont immédiatement disponibles.
 
-   Vous pouvez cibler des paramètres de profil personnalisés et des paramètres `user.`. Sélectionnez le paramètre que vous souhaitez utiliser pour cibler votre activité. Si le paramètre souhaité ne s’affiche pas, il n’a pas été déclenché par une mbox.
+   Les paramètres de profil personnalisés et les paramètres `user.` peuvent également être ciblés. Sélectionnez le paramètre à utiliser pour cibler l’activité. Si le paramètre souhaité ne s’affiche pas, il n’a pas été déclenché par une mbox.
+
+   ![Catégorie de profil du visiteur dans le créateur d’audiences](assets/target_visitor_profile_2.png)
 
 1. (Facultatif) Configurez des règles supplémentaires pour l’audience.
 1. Cliquez sur **[!UICONTROL Done]** (Terminé).
 
-## Vidéo de formation : création d’audiences ![Badge d’aperçu](/help/main/assets/overview.png)
+## Vidéo de formation {#training-video}
 
-Cette vidéo fournit des informations sur l’utilisation des catégories d’audiences.
++++ Création d’audiences
+
+Cette vidéo contient des informations sur l’utilisation des catégories d’audience :
 
 * Créer des audiences
 * Définir des catégories d’audiences
 
->[!VIDEO](https://video.tv.adobe.com/v/3507772?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-visitor-profile.md}}

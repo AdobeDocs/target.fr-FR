@@ -3,9 +3,9 @@ user-guide-title: Guide du spécialiste d’Adobe Target
 breadcrumb-title: Guide de Target
 user-guide-description: Découvrez comment personnaliser les expériences clientèle sur les sites web, les applications et les canaux sociaux pour augmenter le chiffre d’affaires.
 feature-set: Target
-source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '1324'
+source-wordcount: '1321'
 ht-degree: 70%
 ---
 
@@ -189,7 +189,7 @@ ht-degree: 70%
 + Audiences {#audiences}
   + [Commencer avec les audiences](c-target/target.md)
   + Créer des audiences {#create-audiences}
-    + [Prise en main de la création d’audiences](c-target/c-audiences/audiences.md)
+    + [Prise en main de la liste des Audiences](c-target/c-audiences/audiences.md)
     + [Création d’audiences dans Target](c-target/c-audiences/create-audience.md)
     + Catégories d’audiences {#categories-audiences}
       + [Prise en main des catégories pour les audiences](c-target/c-audiences/c-target-rules/target-rules.md)
@@ -218,8 +218,7 @@ ht-degree: 70%
     + [Attributs du client](c-target/c-visitor-profile/working-with-customer-attributes.md)
     + [Synchronisation des profils en temps réel pour mbox3rdPartyId](c-target/c-visitor-profile/3rd-party-id.md)
     + [Glossaire des profils et variables](c-target/c-visitor-profile/variables-profiles-parameters-methods.md)
-  + FAQ sur le ciblage et les audiences {#faq-audiences}
-    + [FAQ sur le ciblage et les audiences](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
+  + [FAQ sur le ciblage et les audiences](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
 + Offres et expériences {#experiences}
   + [Prise en main des expériences et des offres](c-experiences/experiences.md)
   + Compositeur d’expérience visuelle (VEC) {#vec}
@@ -332,4 +331,4 @@ ht-degree: 70%
   + [Limites](r-troubleshooting-target/target-limits.md)
 + API de Target {#apis}
   + [Prise en main des SDK et API d’Adobe Target](/help/main/api/api-overview.md)
-+ [Informations sur les ressources et les contacts &#x200B;](cmp-resources-and-contact-information.md)
++ [Informations sur les ressources et les contacts ](cmp-resources-and-contact-information.md)

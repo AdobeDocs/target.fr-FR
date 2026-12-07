@@ -1,7 +1,7 @@
 ---
 keywords: ciblage;catégories target;conditions target;gestionnaire d’audience;paramètres de profil personnalisés;profil du visiteur;paramètres utilisateur personnalisés;règles target
 description: Découvrez comment utiliser des catégories (par exemple, navigateur, zone géographique, réseau, système d’exploitation, profil du visiteur) pour cibler le contenu.
-title: Quelles sont les catégories pour les audiences ?
+title: Prise en main des catégories pour les audiences
 feature: Audiences
 role: User
 level: Beginner
@@ -16,38 +16,53 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '388'
-ht-degree: 49%
+source-wordcount: '431'
+ht-degree: 11%
 ---
-# Prise en main des catégories pour les audiences
+# Prise en main des catégories pour les audiences {#get-started-categories}
 
-Vous pouvez cibler plusieurs attributs de catégorie à l’aide de [!DNL Adobe Target]. Pour créer des règles de ciblage (ou des groupes) pour chaque attribut, faites glisser et déposez les attributs de votre choix dans le volet du Créateur d’audience.
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment cibler les visiteurs avec les catégories du créateur d’audiences, comment les règles sont combinées et comment rechercher et trier la liste des audiences.
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target] peut cibler l&#39;un des attributs de catégorie. Pour créer des règles de ciblage (ou des groupes) pour chaque attribut, faites glisser et déposez les attributs de votre choix dans le volet du créateur d’audiences.
 
 ![Attributs pour les audiences](/help/main/c-target/c-audiences/assets/attributes.png)
 
-Lorsqu’une catégorie spécifique est sélectionnée, vous pouvez appliquer une ou plusieurs conditions de ciblage. Par exemple, dans la catégorie Géo, définissez une règle comme Ville=San Francisco. L’ajout de plusieurs valeurs crée une condition OU. Le visiteur doit correspondre uniquement à l’une des valeurs pour satisfaire à la condition de ciblage. Pour les conditions ET sur le même paramètre, créez une cible d’expression personnalisée.
+Lorsqu&#39;une catégorie particulière est sélectionnée, une ou plusieurs conditions de ciblage peuvent être appliquées. Par exemple, dans la catégorie **[!UICONTROL Géolocalisation]**, définissez une règle telle que City=San Francisco. Une fois une règle créée, cliquez sur **[!UICONTROL Terminé]**. Un résumé de la règle s’affiche en regard du lien de ciblage pour le niveau ciblé.
 
-Une fois une règle créée, cliquez sur **[!UICONTROL Terminé]**. Une synthèse de la règle s’affiche en regard du lien de ciblage pour le niveau ciblé.
+## Combinaison de conditions et de règles {#combine-rules}
 
-Vous pouvez affiner davantage une règle en ajoutant d’autres conditions ou en créant des règles supplémentaires dans d’autres catégories. Par exemple, vous ne pouvez cibler que les utilisateurs Firefox de San Francisco qui accèdent à votre site à partir de Google. Définissez la catégorie **[!UICONTROL Geo]** pour cibler les utilisateurs de San Francisco, la catégorie **[!UICONTROL Browser]** pour cibler les utilisateurs à l’aide de Firefox et la catégorie **[!UICONTROL Sources de trafic]** pour cibler les utilisateurs provenant de **[!UICONTROL De Google]**. Les règles créées dans les catégories sont combinées avec l’opérateur AND.
+Une règle peut être affinée en ajoutant d’autres conditions ou en créant des règles supplémentaires dans d’autres catégories :
 
-Pour créer des règles de ciblage complexes qui incluent des opérations OU dans plusieurs catégories, créez une cible d’expression.
+* **Valeurs multiples dans une catégorie :** L’ajout de plusieurs valeurs crée une condition OR. Le visiteur doit correspondre uniquement à l’une des valeurs pour satisfaire à la condition de ciblage. Pour les conditions ET sur le même paramètre, créez une cible d’expression personnalisée.
+* **Règles entre les catégories :** Les règles créées entre les catégories sont combinées avec l&#39;opérateur AND. Par exemple, pour cibler uniquement les utilisateurs Firefox de San Francisco qui accèdent au site à partir de Google, définissez la catégorie **[!UICONTROL Geo]** pour cibler les utilisateurs de San Francisco, la catégorie **[!UICONTROL Navigateur]** pour cibler les utilisateurs qui utilisent Firefox et la catégorie **[!UICONTROL Sources de trafic]** pour cibler les utilisateurs qui proviennent de **[!UICONTROL De Google]**. Pour créer des règles de ciblage complexes qui incluent des opérations OU dans plusieurs catégories, créez une cible d’expression.
 
-Vous pouvez également cibler des paramètres de profil personnalisés et des paramètres `user.`. Lors de l’ajout d’une audience, faites glisser et déposez **[!UICONTROL Profil du visiteur]**, puis choisissez le paramètre que vous souhaitez utiliser pour cibler votre activité. Si le paramètre souhaité ne s’affiche pas, il n’a pas été déclenché par une mbox.
+## Paramètres du profil cible {#profile-parameters}
 
-Utilisez la zone de recherche pour effectuer des recherches dans votre liste d’**[!UICONTROL audiences]**. Vous pouvez effectuer une recherche sur une partie du nom de l’audience ou placer une chaîne spécifique entre guillemets.
+Les paramètres de profil personnalisés et les paramètres `user.` peuvent également être ciblés. Lors de l’ajout d’une audience, effectuez un glisser-déposer du **[!UICONTROL profil du visiteur]**, puis choisissez le paramètre à utiliser pour cibler l’activité. Si le paramètre souhaité ne s’affiche pas, il n’a pas été déclenché par une mbox.
 
-Vous pouvez trier la liste **[!UICONTROL Audience]** par nom d’audience ou par date de sa dernière modification. Pour trier par nom ou date, cliquez sur l’en-tête de la colonne, puis choisissez d’afficher les audiences par ordre croissant ou décroissant.
+## Rechercher et trier la liste des audiences {#search-sort}
 
-## Vidéo de formation : création d’audiences ![Badge de tutoriel](/help/main/assets/tutorial.png)
+Utilisez la zone de recherche pour rechercher dans la liste **[!UICONTROL Audiences]**. Une recherche peut utiliser n’importe quelle partie d’un nom d’audience ou une chaîne spécifique placée entre guillemets.
 
-Cette vidéo fournit des informations sur l’utilisation des catégories d’audiences.
+La liste **[!UICONTROL Audience]** peut être triée par nom d&#39;audience ou par la date de sa dernière modification. Pour trier par nom ou date, cliquez sur l’en-tête de colonne, puis sélectionnez pour afficher les audiences par ordre croissant ou décroissant.
+
+## Vidéo de formation {#training-video}
+
++++ Création d’audiences
+
+Cette vidéo contient des informations sur l’utilisation des catégories d’audience :
 
 * Créer des audiences
 * Définir des catégories d’audiences
 
->[!VIDEO](https://video.tv.adobe.com/v/3507772?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-rules.md}}

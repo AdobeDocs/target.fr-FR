@@ -1,7 +1,7 @@
 ---
 keywords: audience;sélection de l’audience;choix de l’audience;sélecteurs
 description: Définissez les visiteurs du site qui rejoignent votre activité Adobe [!DNL Target] en fonction des critères d’audience.
-title: Comment sélectionner une audience dans une activité A/B [!DNL Target] ?
+title: Comment Select une audience dans une activité A/B [!DNL Target] ?
 feature: A/B Tests
 role: User
 level: Intermediate
@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 2%
@@ -42,7 +42,7 @@ L’étape de **[!UICONTROL ciblage]** du workflow guidé en trois parties lors 
 
 Pour plus d’informations sur toutes les options du diagramme de flux, consultez [Création d’une activité de test A/B](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md).
 
-## Sélectionner une audience pour l’activité
+## Select une audience pour l’activité
 
 L’audience contrôle qui voit votre activité. Seuls les visiteurs correspondant à l’audience peuvent y accéder et vous décidez de la part de ces visiteurs à laquelle ils participent. Par défaut, l’activité cible tous les visiteurs.
 
@@ -72,7 +72,7 @@ L’audience contrôle qui voit votre activité. Seuls les visiteurs corresponda
 
    Pour créer une audience qui ne figure pas encore dans la **[!UICONTROL Bibliothèque d’audiences]**, cliquez sur **[!UICONTROL Créer une audience]**, définissez l’audience, puis cliquez sur **[!UICONTROL Terminé]**.
 
-   Pendant le [workflow de création d’audience](/help/main/c-target/c-audiences/audiences.md), vous pouvez choisir parmi les options suivantes :
+   Pendant le [workflow de création d’audience](/help/main/c-target/c-audiences/create-audience.md), vous pouvez choisir parmi les options suivantes :
 
    * **[!UICONTROL Bibliothèque d’audiences]** : créez une audience à la demande qui est enregistrée dans la **[!UICONTROL Bibliothèque d’audiences]** et peut être réutilisée dans d’autres activités.
    * **[!UICONTROL Cette activité uniquement]** : créez une [audience spécifique à l’activité](/help/main/c-target/creating-activity-only-audience.md) qui n’est pas enregistrée dans la **[!UICONTROL bibliothèque d’audiences]** et qui ne peut être utilisée que dans l’activité actuelle.

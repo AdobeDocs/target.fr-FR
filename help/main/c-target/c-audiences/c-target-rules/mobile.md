@@ -23,43 +23,34 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '829'
-ht-degree: 31%
+source-wordcount: '873'
+ht-degree: 23%
 ---
-# Mobile
+# Mobile {#mobile}
 
-Créez des audiences dans [!DNL Adobe Target] pour cibler les appareils mobiles en fonction de paramètres tels que l’appareil mobile, le type d’appareil, le fournisseur d’appareil, les dimensions d’écran, etc.
+>[!BEGINSHADEBOX]
 
-Par exemple, vous pouvez vouloir montrer un contenu différent aux utilisateurs qui visitent votre page à l’aide d’un téléphone par rapport à celui que vous afficheriez s’ils visitent à l’aide d’un ordinateur. Dans ce cas, vous pouvez sélectionner l’audience **[!UICONTROL Mobile]**, puis sélectionner l’option **[!UICONTROL Est un téléphone mobile]**. Vous pouvez ensuite ajouter des détails spécifiques qui sont importants pour vous, tels que le type de téléphone, la taille de l’écran (en pixels), etc.
+**Sur cette page :** Découvrez comment cibler des appareils mobiles dans une audience, comment fonctionne le ciblage mobile et ce qu’il faut prendre en compte lors du ciblage d’appareils spécifiques.
 
-Le ciblage mobile est fourni par [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester), un service de DotMobi. DeviceAtlas est une base de données complète de périphériques mobiles créée à partir des données compilées provenant de nombreuses sources, dont les fabricants et les opérateurs réseau. Ces données sont alors vérifiées, référencées et validées pour mettre à disposition une importante base de données des périphériques mobiles.
+>[!ENDSHADEBOX]
 
-Les périphériques sont détectés en analysant les chaînes d’agent-utilisateur. Certains fabricants de périphériques, notamment Apple, inhibent cette fonctionnalité en ne fournissant pas suffisamment d’informations dans l’agent-utilisateur.
+La catégorie [!UICONTROL Mobile] du créateur d’audiences cible les appareils mobiles en fonction de paramètres tels que l’appareil mobile, le type d’appareil, le fournisseur d’appareil, les dimensions d’écran, etc.
 
-Par exemple, les appareils Apple ne partagent pas de jetons spécifiques au modèle d’appareil dans l’interface utilisateur. Il en résulte qu’il n’est pas possible de détecter des modèles iPhone (tels qu’iPhone 12 Pro, iPhone 12, iPhone 11 Pro Max, etc.) à l’aide d’une méthode simple basée sur des mots-clés.
+Par exemple, pour afficher un contenu différent pour les utilisateurs qui consultent une page à l’aide d’un téléphone et pour les utilisateurs qui consultent à l’aide d’un ordinateur, sélectionnez l’audience **[!UICONTROL Mobile]**, puis sélectionnez l’option **[!UICONTROL Est un téléphone mobile]**. Vous pouvez ensuite ajouter des détails spécifiques importants pour l’activité, tels que le type de téléphone et la taille de l’écran (en pixels).
 
-Pour résoudre ce problème, [!DNL Target] collecte des données supplémentaires afin de détecter avec précision les iPhone et les autres appareils Apple à l’aide des paramètres suivants :
+## Créer une audience qui cible les appareils mobiles {#create}
 
-| Paramètre | Type | Description |
-|--- |--- |--- |
-| devicePixelRatio | Chaîne | Rapport entre les pixels physiques et les pixels indépendants de l’appareil (dips) sur le navigateur. Par exemple, « 1,5 » ou « 2 » |
-| screenOrientation | Chaîne | L’appareil et le moteur JavaScript du navigateur prennent en charge l’orientation d’appareil. Peut être Paysage ou Portrait. |
-| webGLRenderer | Chaîne | Rendu de navigateur du pilote graphique. |
-
->[!NOTE]
->
->Les clients qui utilisent Mobile SDK n’ont rien à faire pour appliquer cette fonctionnalité. Les clients utilisant at.js doivent [procéder à une mise à niveau vers at.js version 1.5.0](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=fr){target=_blank} (ou version ultérieure).
-
-Vous pouvez choisir plusieurs propriétés d’appareil mobile. Plusieurs sélections sont reliées par un opérateur OR.
-
-Les clients qui utilisent une intégration personnalisée (n’utilisant pas at.js ou le SDK mobile) peuvent collecter ces paramètres eux-mêmes et les transmettre en tant que paramètres mbox.
+Créez l’audience afin d’afficher un contenu différent aux visiteurs selon l’appareil qu’ils utilisent.
 
 1. Dans l’interface [!DNL Target], cliquez sur **[!UICONTROL Audiences]** > **[!UICONTROL Créer une audience]**.
+
 1. Nommez l’audience et ajoutez une description facultative.
+
 1. Glissez-déposez **[!UICONTROL Mobile]** dans le volet du créateur d’audiences.
-1. Cliquez sur **[!UICONTROL Sélectionner]**, puis sélectionnez l’une des options suivantes :
+
+1. Cliquez sur **[!UICONTROL Select]**, puis sélectionnez l&#39;une des options suivantes. Plusieurs propriétés d’appareil mobile peuvent être sélectionnées, et plusieurs sélections sont reliées par un opérateur OR.
 
    * Nom marketing du périphérique
    * Modèle de périphérique
@@ -73,24 +64,47 @@ Les clients qui utilisent une intégration personnalisée (n’utilisant pas at.
 
    >[!NOTE]
    >
-   >Vous pouvez effectuer un ciblage selon l’opérateur de téléphonie mobile à l’aide des [paramètres de géolocalisation](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670).
+   >Le ciblage par opérateur d’appareil mobile est disponible dans les [Paramètres géographiques](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo).
 
 1. (Facultatif) Configurez des règles supplémentaires pour l’audience.
+
 1. Cliquez sur **[!UICONTROL Done]** (Terminé).
 
 L’illustration suivante présente une audience ciblant des visiteurs utilisant des appareils fabriqués par Google qui sont des appareils mobiles.
 
 ![Ciblage d’appareils mobiles](assets/target_mobile.png)
 
-## Considérations
+## Fonctionnement du ciblage mobile {#how-it-works}
 
-Tenez compte des informations suivantes lors du ciblage des appareils mobiles :
+Le ciblage mobile est fourni par [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester), un service de DotMobi. DeviceAtlas est une base de données complète de périphériques mobiles créée à partir des données compilées provenant de nombreuses sources, dont les fabricants et les opérateurs réseau. Ces données sont ensuite vérifiées, référencées de manière croisée et validées afin de créer une base de données d’appareils mobiles vaste et précise.
+
+Les périphériques sont détectés en analysant les chaînes d’agent-utilisateur. Certains fabricants de périphériques, notamment Apple, inhibent cette fonctionnalité en ne fournissant pas suffisamment d’informations dans l’agent-utilisateur. Par exemple, les appareils Apple ne partagent pas de jetons spécifiques au modèle d’appareil dans l’interface utilisateur. Par conséquent, il n’est pas possible de détecter les modèles iPhone (tels qu’iPhone 12 Pro, iPhone 12 et iPhone 11 Pro Max) à l’aide d’une méthode simple basée sur des mots-clés.
+
+### Paramètres collectés pour les appareils Apple {#apple-parameters}
+
+Pour détecter les iPhone et les autres appareils Apple avec précision, [!DNL Target] collecte des données supplémentaires à l’aide des paramètres suivants :
+
+| Paramètre | Type | Description |
+|--- |--- |--- |
+| devicePixelRatio | Chaîne | Rapport entre les pixels physiques et les pixels indépendants de l’appareil (dips) sur le navigateur. Par exemple, « 1,5 » ou « 2 » |
+| screenOrientation | Chaîne | L’appareil et le moteur JavaScript du navigateur prennent en charge l’orientation d’appareil. Peut être Paysage ou Portrait. |
+| webGLRenderer | Chaîne | Rendu de navigateur du pilote graphique. |
+
+>[!NOTE]
+>
+>Les clients qui utilisent Mobile SDK n’ont rien à faire pour appliquer cette fonctionnalité. Les clients utilisant at.js doivent [procéder à une mise à niveau vers at.js version 1.5.0](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=fr){target=_blank} (ou version ultérieure).
+
+Les clients qui utilisent une intégration personnalisée (n’utilisant pas at.js ou le SDK mobile) peuvent collecter ces paramètres eux-mêmes et les transmettre en tant que paramètres mbox.
+
+## Considérations {#considerations}
+
+Tenez compte des informations suivantes lors du ciblage des appareils mobiles.
 
 ### Ciblage des appareils exécutant iOS 12.2 ou une version ultérieure
 
 En raison des nouvelles modifications introduites dans iOS 12.2, la création d’une audience avec des règles définies par **[!UICONTROL Nom marketing de l’appareil]** et **[!UICONTROL Modèle de l’appareil]** qui spécifient les modèles iPhone est affectée. [!DNL Target] ne peut plus cibler les utilisateurs et utilisatrices disposant d’iPhones sur lesquels iOS 12.2 (ou version ultérieure) est installé. Cependant, si ces utilisateurs ne disposent pas d’iOS 12.2 (ou version ultérieure), le ciblage du modèle iPhone continue de fonctionner correctement.
 
-La mise à jour d’iOS 12.2 (ou version ultérieure) n’affecte pas l’identification des modèles suivants, car ces modèles ne prennent pas en charge la mise à niveau vers iOS 12.2 : iPhone, iPhone 3G, iPhone 3GS, iPhone 4, iPhone 4s, iPhone 5, iPhone 5c, iPad, iPad 2, iPad / Retina display, iPad Retina (4e génération), iPod Touch 4 et iPod Touch 5.
+La mise à jour d’iOS 12.2 (ou version ultérieure) n’affecte pas l’identification des modèles suivants, car ces modèles ne prennent pas en charge la mise à niveau vers iOS 12.2 : iPhone, iPhone 3G, iPhone 3GS, iPhone 4, iPhone 4s, iPhone 5, iPhone 5c, iPad, iPad 2, iPad/Retina display, iPad Retina (4e génération), iPod Touch 4 et iPod Touch 5.
 
 ### Ciblage des appareils exécutant Safari 14.0.2 (ou version ultérieure)
 
@@ -98,19 +112,23 @@ Lors de l’utilisation de règles mobiles pour cibler des appareils exécutant 
 
 ### Scripts personnalisés qui remplacent l’agent utilisateur {#custom-scripts-overwrite-user-agent}
 
-Comme le ciblage des appareils mobiles repose sur la chaîne Agent-utilisateur, tout script personnalisé de votre page qui modifie `navigator.userAgent` avant que [!DNL Target] ne le lise peut entraîner l’échec du ciblage des appareils.
+Le ciblage des appareils mobiles repose sur la chaîne Agent-utilisateur. De ce fait, tout script personnalisé sur la page qui modifie `navigator.userAgent` avant que [!DNL Target] ne le lise peut entraîner l’échec du ciblage des appareils.
 
-Si votre site web comporte un script personnalisé qui écoute tous les événements au lieu de l’événement spécifique dont il a besoin, il peut involontairement intercepter un événement [!DNL Web SDK] et remplacer `navigator.userAgent`. Par conséquent, [!DNL Target] reçoit des informations incorrectes sur l’appareil au lieu de l’appareil réel du visiteur, et l’expérience attendue n’est pas diffusée.
+Si un site web possède un script personnalisé qui écoute tous les événements au lieu de l’événement spécifique dont il a besoin, le script peut involontairement intercepter un événement [!DNL Web SDK] et remplacer `navigator.userAgent`. Par conséquent, [!DNL Target] reçoit des informations incorrectes sur l’appareil au lieu de l’appareil réel du visiteur, et l’expérience attendue n’est pas diffusée.
 
-Si le ciblage des appareils mobiles ne se comporte pas comme prévu, vérifiez si des scripts personnalisés ou des écouteurs d’événement sur la page modifient `navigator.userAgent` et définissez ces écouteurs de la manière la plus étroite possible afin qu’ils n’interceptent pas involontairement [!DNL Target] ou les événements Web SDK.
+Si le ciblage des appareils mobiles ne se comporte pas comme prévu, vérifiez si des scripts personnalisés ou des écouteurs d&#39;événement sur la page modifient `navigator.userAgent` et définissez ces écouteurs de manière aussi étroite que possible afin qu&#39;ils n&#39;interceptent pas involontairement [!DNL Target] ou les événements Web SDK.
 
-## Vidéo de formation : Création d’audiences
+## Vidéo de formation {#training-video}
 
-Cette vidéo fournit des informations sur l’utilisation des catégories d’audiences.
++++ Création d’audiences
+
+Cette vidéo contient des informations sur l’utilisation des catégories d’audience :
 
 * Créer des audiences
 * Définir des catégories d’audiences
 
->[!VIDEO](https://video.tv.adobe.com/v/3507772?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-mobile.md}}

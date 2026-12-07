@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
 source-wordcount: '2434'
 ht-degree: 23%
@@ -90,13 +90,13 @@ Les notes de mise à jour suivantes portent sur les versions [!DNL Target] :
 
 +++ Existe-t-il une communauté/un forum dans lequel je peux trouver des réponses et plus d’informations sur [!DNL Target] ?[!DNL Adobe]
 
-Le [forum de la communauté Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=fr){target=_blank} connecte [!DNL Target] utilisateurs et utilisatrices. Les membres partagent leur expertise, posent des questions et collaborent avec d’autres personnes qui utilisent [!DNL Target] pour stimuler la personnalisation et l’expérimentation. Une communauté prospère dépend d&#39;une participation active, donc apporter des idées et des expériences aide les autres à réussir.
+Le [forum de la communauté Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank} connecte [!DNL Target] utilisateurs et utilisatrices. Les membres partagent leur expertise, posent des questions et collaborent avec d’autres personnes qui utilisent [!DNL Target] pour stimuler la personnalisation et l’expérimentation. Une communauté prospère dépend d&#39;une participation active, donc apporter des idées et des expériences aide les autres à réussir.
 
 +++
 
 +++ Quels navigateurs [!DNL Target] prend-il en charge ?
 
-La matrice [Navigateurs pris en charge](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=fr){target=_blank} contient plus de détails. La prise en charge comporte deux aspects : l’interface [!DNL Target Standard] et [!DNL Target Premium], et la prise en charge du navigateur de l’utilisateur final sur les ordinateurs de bureau et les appareils.
+La matrice [Navigateurs pris en charge](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} contient plus de détails. La prise en charge comporte deux aspects : l’interface [!DNL Target Standard] et [!DNL Target Premium], et la prise en charge du navigateur de l’utilisateur final sur les ordinateurs de bureau et les appareils.
 
 [!DNL Safari] est pris en charge pour l’interface [!DNL Target]. Les activités basées sur des formulaires peuvent être créées dans [!DNL Safari] avec toutes les fonctionnalités, à l’exception du **[!UICONTROL compositeur d’expérience visuelle]** (VEC) et du **[!UICONTROL compositeur d’expérience amélioré]** (EEC), qui ne sont pas pris en charge dans [!DNL Safari]. Pour modifier des expériences dans le VEC ou l’EEC, utilisez [!DNL Google Chrome].
 
@@ -217,25 +217,25 @@ Il existe deux options :
 
 +++ Puis-je créer un segment d’audience dans une activité spécifique à cette activité ? Une telle audience ne doit pas être créée dans la bibliothèque d’audiences, car il n’y a pas de réutilisation.
 
-La fonction [Audience d’activité seule](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) définit les audiences locales de l’activité.
+La fonction [Audience d’activité seule](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience) définit les audiences locales de l’activité.
 
 +++
 
 +++ Comment puis-je cibler des utilisateurs d’après leur emplacement ?
 
-[Les audiences géographiques](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670) ciblent les utilisateurs en fonction de leur emplacement. La page décrit également les niveaux de précision de cette fonction.
+[Les audiences géographiques](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo) ciblent les utilisateurs en fonction de leur emplacement. La page décrit également les niveaux de précision de cette fonction.
 
 +++
 
 +++ Puis-je cibler des utilisateurs d’après certains des attributs présents sur la page de session ?
 
-Le meilleur moyen est d’utiliser des mbox et des [audiences personnalisées](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B) pour offrir une expérience adaptée.
+Le meilleur moyen est d’utiliser des mbox et des [audiences personnalisées](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#custom-parameters) pour offrir une expérience adaptée.
 
 +++
 
 +++ Puis-je fournir des expériences d’après les attributs des visiteurs au cours de plusieurs visites ? Puis-je répartir le trafic au hasard entre deux lots ?
 
-La fonctionnalité [Scripts de profil](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2) est un moyen puissant de personnaliser les expériences, bien qu’elle nécessite l’écriture de code.
+La fonctionnalité [Scripts de profil](/help/main/c-target/c-visitor-profile/profile-parameters.md#profile-scripts) est un moyen puissant de personnaliser les expériences, bien qu’elle nécessite l’écriture de code.
 
 +++
 
@@ -283,7 +283,7 @@ Utilisez la fonctionnalité [Fenêtres d’affichage mobiles](/help/main/c-exper
 
 +++ J’exploite plusieurs domaines. Pour un domaine, le compositeur d’expérience avancé doit être activé, tandis que pour les autres, il doit être désactivé. Comment faire ?
 
-Utilisez l’option du compositeur d’expérience amélioré [&#x200B; au niveau de l’activité](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) pour remplacer le paramètre par défaut (**[!UICONTROL Administration]** > **[!UICONTROL Compositeur d’expérience visuelle]**).
+Utilisez l’option du compositeur d’expérience amélioré [ au niveau de l’activité](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) pour remplacer le paramètre par défaut (**[!UICONTROL Administration]** > **[!UICONTROL Compositeur d’expérience visuelle]**).
 
 +++
 
@@ -348,7 +348,7 @@ Le site peut avoir des identifiants dynamiques, des identifiants en double ou de
 Les aspects suivants de l’intégration fournissent des fonctionnalités clés :
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [Attributs du client](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=fr)
+* [Attributs du client](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [Audiences](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -403,7 +403,7 @@ La fonctionnalité [Jetons de réponse](/help/main/administrating-target/respons
 
 +++ Comment puis-je connaître le statut de disponibilité de [!DNL Target] ?
 
-La page [Statut du système Adobe](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD) affiche le statut de [!DNL Adobe] produits et [!DNL Experience Cloud] solutions, y compris [!DNL Target]. Cette page permet de déterminer si un problème est dû à des mises à jour du système ou à des tâches de maintenance périodique.
+La page [Statut du système Adobe](/help/main/r-release-notes/system-status-updates.md) affiche le statut de [!DNL Adobe] produits et [!DNL Experience Cloud] solutions, y compris [!DNL Target]. Cette page permet de déterminer si un problème est dû à des mises à jour du système ou à des tâches de maintenance périodique.
 
 +++
 
@@ -415,7 +415,7 @@ La page [Statut du système Adobe](/help/main/r-release-notes/system-status-upda
 
 +++ Pourquoi est-ce que je ne vois pas l’offre ou l’expérience souhaitée et que je vois plutôt une autre activité ?
 
-Utilisez le débogueur [&#128279;](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools)1&rbrace; et recherchez les [collisions d’activités](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions).
+Utilisez le débogueur [1} et recherchez les [collisions d’activités](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions).](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools)
 
 +++
 

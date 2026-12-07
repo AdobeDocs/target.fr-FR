@@ -1,7 +1,7 @@
 ---
 keywords: ciblage;sources de trafic;cibler des sources de trafic;cibler un moteur de recherche;moteur de recherche;page de destination;cibler une page de destination;page de destination de référence
-description: Découvrez comment créer des audiences dans Adobe [!DNL Target] pour cibler les visiteurs en fonction du moteur de recherche ou de la page de destination qui les renvoie à votre site.
-title: Puis-je cibler les visiteurs et visiteuses en fonction du moteur de recherche ou du site de référence ?
+description: Découvrez comment créer des audiences dans Adobe Target qui ciblent les visiteurs et visiteuses en fonction du moteur de recherche ou de la page de destination qui les renvoie au site.
+title: Sources de trafic
 feature: Audiences
 role: User
 level: Beginner, Intermediate
@@ -16,27 +16,30 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '268'
-ht-degree: 51%
+source-wordcount: '261'
+ht-degree: 12%
 ---
-# Sources de trafic
+# Sources de trafic {#traffic-sources}
 
-Créez des audiences dans [!DNL Adobe Target] pour cibler les visiteurs en fonction du moteur de recherche ou de la page de destination qui les renvoie à votre site.
+>[!BEGINSHADEBOX]
 
-Par exemple, vous pouvez cibler en fonction du navigateur, du moteur de recherche ou de la page de destination référente du visiteur. La page de destination de référence est la page sur laquelle le visiteur a cliqué pour atteindre le site actif pendant cette session. (Par exemple, si le visiteur clique sur une publicité dans Google et que cela le mène à la page d’accueil de `adobe.com`, la page de destination de référence est `google.com`.)
+**Sur cette page :** Découvrez comment créer des audiences qui ciblent les visiteurs en fonction du moteur de recherche ou de la page de destination qui les renvoie au site.
 
-Vous pouvez combiner plusieurs sources de trafic pour créer une règle de ciblage complexe.
+>[!ENDSHADEBOX]
+
+La catégorie [!UICONTROL Sources de trafic] du créateur d’audiences dans [!DNL Adobe Target] cible les visiteurs en fonction du moteur de recherche ou de la page de destination de référence qui les dirige vers le site. La page de destination de référence est la page à partir de laquelle le visiteur a cliqué pour accéder au site actuel au cours de cette session. Par exemple, si le visiteur a cliqué sur une annonce sur Google et qu’elle mène à la page d’accueil `adobe.com`, la page de destination de référence est `google.com`.
+
+Plusieurs sources de trafic peuvent être combinées pour créer une règle de ciblage complexe.
 
 1. Dans l’interface [!DNL Target], cliquez sur **[!UICONTROL Audiences]** > **[!UICONTROL Créer une audience]**.
-1. &#x200B;
-   1. Nommez l’audience et ajoutez une description facultative.
+1. Nommez l’audience et ajoutez une description facultative.
 1. Faites glisser **[!UICONTROL Sources de trafic]** dans le volet du créateur d’audiences.
 
-   ![image target_traffic_source](assets/target_traffic_source.png)
+   ![Catégorie de sources de trafic dans le créateur d’audiences](assets/target_traffic_source.png)
 
-1. Cliquez sur **[!UICONTROL Sélectionner]**, puis sélectionnez l’une des options suivantes :
+1. Cliquez sur **[!UICONTROL Select]**, puis sélectionnez l&#39;une des options suivantes :
 
    * **[!UICONTROL De Baidu]**
    * **[!UICONTROL De Bing]**
@@ -46,20 +49,24 @@ Vous pouvez combiner plusieurs sources de trafic pour créer une règle de cibla
    * **[!UICONTROL Page De Destination De Référence : Domaine]**
    * **[!UICONTROL Page De Destination De Référence : Requête]**
 
-   Selon votre sélection, vous devrez peut-être fournir des informations supplémentaires (évaluateur et/ou valeurs).
+   Selon la sélection, des informations supplémentaires (évaluateur et valeurs) peuvent être nécessaires.
+
+   ![Catégorie de sources de trafic dans le créateur d’audiences](assets/target_traffic_source_2.png)
 
 1. (Facultatif) Configurez des règles supplémentaires pour l’audience.
 1. Cliquez sur **[!UICONTROL Done]** (Terminé).
 
-Vous pouvez cibler des utilisateurs qui sont référencés sur votre site par un moteur de recherche spécifique ou depuis une page de destination spécifique.
+## Vidéo de formation {#training-video}
 
-## Vidéo de formation : création d’audiences ![Badge d’aperçu](/help/main/assets/overview.png)
++++ Création d’audiences
 
-Cette vidéo fournit des informations sur l’utilisation des catégories d’audiences.
+Cette vidéo contient des informations sur l’utilisation des catégories d’audience :
 
 * Créer des audiences
 * Définir des catégories d’audiences
 
->[!VIDEO](https://video.tv.adobe.com/v/3507772?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-traffic-sources.md}}

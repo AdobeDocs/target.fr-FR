@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '1932'
 ht-degree: 15%
@@ -103,7 +103,7 @@ La barre d’outils du rapport vous permet de choisir ce que le rapport affiche 
 | 1 | **[!UICONTROL Préréglages]** | Select un paramètre prédéfini enregistré dans la liste déroulante. Voir [Création et gestion des paramètres prédéfinis](#create-and-manage-presets). |
 | 2 | **[!UICONTROL Autres options]** ( ![Icône Autres options](/help/main/assets/icons/MoreSmallListVert.svg) ) | Accédez aux options **[!UICONTROL Enregistrer en tant que nouveau]** et **[!UICONTROL Supprimer]**. |
 | 3 | **[!UICONTROL Mesure du rapport]** | Select une ou plusieurs [mesures de succès](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) différentes à afficher dans le graphique et le graphique. Par défaut, la mesure principale est celle qui est déterminée dans la configuration des mesures de succès lorsque vous créez l’activité. Si vous modifiez la configuration et enregistrez à nouveau l’activité, la mesure principale pour le compte rendu des performances est mise à jour. Pour plus d’informations sur la sélection de plusieurs mesures, voir [Afficher plusieurs mesures dans un rapport](/help/main/c-reports/c-report-settings/view-multiple-metrics.md#view-multiple-metrics). |
-| 4 | **[!UICONTROL Audience]** | Modifiez l’audience affichée dans le rapport. Pour plus d’informations, consultez la page [Audiences](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522). |
+| 4 | **[!UICONTROL Audience]** | Modifiez l’audience affichée dans le rapport. Pour plus d’informations, consultez la page [Audiences](/help/main/c-target/target.md#get-started-audiences). |
 | 5 | **[!UICONTROL Plage De Dates Prédéfinie]** | Choisissez une période prédéfinie. Voir [Période](#date-range). |
 | 6 | **[!UICONTROL Date de début]** | Affiche la date de début de la période actuelle du rapport. |
 | 7 | **[!UICONTROL Date De Fin]** | Affiche la date de fin de la période actuelle du rapport. Cliquez sur l’icône **[!UICONTROL Calendrier]** ( ![icône de calendrier](/help/main/assets/icons/Calendar.svg) ) pour sélectionner de nouvelles dates de **[!UICONTROL début]** et de **[!UICONTROL fin]**. |
@@ -139,7 +139,7 @@ Les options disponibles varient en fonction du type d’activité sélectionné.
 
    Tenez compte des avertissements suivants :
 
-   * Pour les [**[!UICONTROL activités de ciblage automatique &#x200B;]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md), il n’est pas possible de sélectionner&#x200B;**[!UICONTROL &#x200B; Visiteurs &#x200B;]**&#x200B;comme méthode de comptage. Le&#x200B;**[!UICONTROL &#x200B; ciblage automatique &#x200B;]**&#x200B;est le seul type d’activité que vous ne pouvez pas tracer pour les visiteurs.
+   * Pour les [**[!UICONTROL activités de ciblage automatique ]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md), il n’est pas possible de sélectionner**[!UICONTROL  Visiteurs ]**comme méthode de comptage. Le**[!UICONTROL  ciblage automatique ]**est le seul type d’activité que vous ne pouvez pas tracer pour les visiteurs.
    * Pour les activités qui utilisent [Analytics comme source de création de rapports (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md), vous ne pouvez pas tracer de manière cumulative les visiteurs, les visites ou les impressions.
 
    +++
@@ -154,7 +154,7 @@ Les options disponibles varient en fonction du type d’activité sélectionné.
 
    Select de l’environnement (groupe d’hôtes) à utiliser pour le rapport. Pour plus d’informations, voir [Hôtes](/help/main/administrating-target/hosts.md#hosts).
 
-   Si votre organisation utilise [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=fr){target=_blank} (AEP) pour envoyer des données de mesures à [!DNL Target], l’environnement du flux de données AEP doit correspondre à l’environnement dans les paramètres de votre rapport [!DNL Target].
+   Si votre organisation utilise [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} (AEP) pour envoyer des données de mesures à [!DNL Target], l’environnement du flux de données AEP doit correspondre à l’environnement dans les paramètres de votre rapport [!DNL Target].
 
    +++
 

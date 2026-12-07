@@ -16,24 +16,31 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '539'
-ht-degree: 50%
+source-wordcount: '544'
+ht-degree: 18%
 ---
-# Créer des audiences dans [!DNL Target]
+# Créer des audiences dans [!DNL Target] {#create-audience}
 
-Créez des audiences personnalisées et enregistrez-les dans la bibliothèque [!DNL Adobe Target] **[!UICONTROL Audiences]** pour les utiliser dans vos activités. Vous pouvez également copier une audience existante, que vous pouvez ensuite modifier, afin de créer une audience similaire et de combiner plusieurs audiences.
+>[!BEGINSHADEBOX]
 
-## Présentation de l’audience
+**Sur cette page :** Découvrez le fonctionnement des règles d’audience et comment créer une audience ou copier une audience existante et l’enregistrer dans la bibliothèque **[!UICONTROL Audiences]**.
 
-Les audiences sont définies par des règles qui déterminent qui est inclus ou exclu d’une activité [!DNL Target]. Une définition d’audience peut contenir plusieurs règles. De plus, chaque règle peut inclure plusieurs paramètres. Les définitions d’audience complexes utilisent les opérateurs booléens ET et OU pour associer les règles et les paramètres afin que vous puissiez contrôler avec précision quels visiteurs sont comptabilisés comme participants à l’activité.
+>[!ENDSHADEBOX]
 
-Lorsque vous combinez des règles ou des paramètres avec ET, tout membre potentiel de l’audience doit remplir les conditions définies *all* pour être inclus en tant que participant. Par exemple, si vous définissez une règle de système d’exploitation ET une règle de navigateur, seuls les visiteurs qui utilisent le système d’exploitation défini *et* le navigateur défini sont inclus dans l’activité.
+Les audiences personnalisées enregistrées dans la bibliothèque [!DNL Adobe Target] **[!UICONTROL Audiences]** peuvent être réutilisées dans n’importe quelle activité. Une audience existante peut également être copiée et modifiée pour créer une audience similaire, et plusieurs audiences peuvent être [combinées](/help/main/c-target/combining-multiple-audiences.md).
 
-Lorsque vous associez des règles ou des paramètres à l’aide de l’opérateur OU, les membres potentiels de l’audience ne doivent respecter qu’une des conditions définies pour être inclus comme participants. Par exemple, si vous définissez plusieurs règles mobiles liées par OU, les visiteurs qui respectent *un* des critères définis sont inclus dans l’activité.
+## Fonctionnement des règles d’audience {#audience-rules}
 
-Vous pouvez mélanger les deux opérateurs booléens pour créer des règles complexes. Les opérateurs à un même niveau de règle doivent toutefois correspondre. L’interface utilisateur applique automatiquement l’opérateur correct.
+Les audiences sont définies par des règles qui déterminent qui est inclus ou exclu d’une activité [!DNL Target]. Une définition d’audience peut inclure de multiples règles, et chaque règle peut inclure des paramètres multiples. Les définitions d’audience complexes utilisent les opérateurs booléens ET et OU pour combiner des règles et des paramètres, ce qui permet de contrôler en détail quels visiteurs du site sont comptabilisés comme des entrants dans l’activité.
+
+| Opérateur | Un membre potentiel de l’audience est inclus en tant que participant lorsque | Exemple |
+| --- | --- | --- |
+| ET | Le visiteur remplit les conditions définies *all*. | Avec une règle de système d’exploitation ET une règle de navigateur, seuls les visiteurs utilisant le système d’exploitation défini *et* le navigateur défini sont inclus dans l’activité. |
+| OU | Le visiteur remplit *any* seule condition définie. | Avec plusieurs règles mobiles connectées par OU, les visiteurs répondant à *n’importe lequel* des critères définis sont inclus dans l’activité. |
+
+Les deux opérateurs booléens peuvent être mélangés pour créer des règles complexes, mais les opérateurs du même niveau de règle doivent correspondre. L’interface utilisateur applique automatiquement l’opérateur correct.
 
 Par exemple, la règle suivante cible les visiteurs qui utilisent [!DNL Chrome] *ou* [!DNL Firefox] sur un ordinateur [!DNL Windows] :
 
@@ -43,33 +50,31 @@ Par exemple, la règle suivante cible les visiteurs qui utilisent [!DNL Chrome] 
 >
 >Veillez à ne pas créer de règles qui excluent tous les membres potentiels de l’audience. Par exemple, il n’est pas possible pour une personne de consulter une page à l’aide de [!DNL Chrome] *et* [!DNL Firefox] simultanément.
 
-## Création d’une audience
+## Création d’une audience {#create}
+
+Créez une audience pour définir une fois qui doit voir une expérience et pour réutiliser cette définition dans d’autres activités de la bibliothèque **[!UICONTROL Audiences]**.
 
 1. Cliquez sur **[!UICONTROL Audiences]** dans la barre de menus supérieure.
 
    ![image de la liste des audiences](assets/audiences_list.png)
 
-1. Dans la liste **[!UICONTROL Audiences]**, cliquez sur **[!UICONTROL Créer une audience]**.
+1. Dans la liste **[!UICONTROL Audiences]**, choisissez l’une des options suivantes :
 
-   Ou
+   * **Créer une audience :** cliquez sur **[!UICONTROL Créer une audience]**.
+   * **Copier une audience existante :** Cliquez sur l’icône **[!UICONTROL Plus d’actions]** ( ![Icône Plus d’actions](/help/main/assets/icons/MoreSmallListVert.svg) ) pour l’audience à copier, puis cliquez sur **[!UICONTROL Dupliquer]**. La copie peut ensuite être modifiée pour créer une audience similaire.
 
-   Pour copier une audience existante, à partir de la liste **[!UICONTROL Audiences]**, cliquez sur l’icône **[!UICONTROL Plus d’actions]** ( ![Icône Plus d’actions](/help/main/assets/icons/MoreSmallListVert.svg) ) de l’audience à copier, puis cliquez sur **[!UICONTROL Dupliquer]**. Vous pouvez ensuite modifier l’audience pour créer une audience similaire.
+1. Saisissez un nom d’audience unique et descriptif, ainsi qu’une description facultative. Les noms des audiences doivent respecter les règles suivantes :
 
-1. Saisissez un nom d’audience unique et descriptif, ainsi qu’une description facultative.
-
-   Les noms d’audience ne peuvent pas commencer par les caractères suivants :
-
-   `=  +  -  !  @`
-
-   Les noms d’audience ne peuvent pas contenir l’une des séquences de caractères suivantes :
-
-   `;=  ;+  ;-  ;@  ,=  ,+  ,-  ,@  ["  "]  ['  ]'`
+   | Règle | Caractères |
+   | --- | --- |
+   | Les noms ne peuvent pas commencer par | `=  +  -  !  @` |
+   | Les noms ne peuvent pas contenir les séquences de caractères suivantes | `;=  ;+  ;-  ;@  ,=  ,+  ,-  ,@  ["  "]  ['  ]'` |
 
 1. Faites glisser et déposez les attributs de votre choix depuis la liste **[!UICONTROL Attributs]** sur la gauche vers le volet du créateur d’audiences.
 
    ![Glisser-déposer les attributs](assets/drag-attribute.png)
 
-   Chaque type de règle possède ses propres paramètres. Voir [Catégories d’audiences](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#concept_E3A77E42F1644503A829B5107B20880D) pour plus d’informations sur la configuration de chaque type de règle d’audience.
+   Chaque type de règle possède ses propres paramètres. Pour plus d&#39;informations, voir [Catégories d&#39;audiences](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#get-started-categories).
 
 1. Définissez les paramètres des règles.
 
@@ -77,21 +82,25 @@ Par exemple, la règle suivante cible les visiteurs qui utilisent [!DNL Chrome] 
 
    ![Audience Utah/Macintosh](assets/adience-builder.png)
 
-1. (Conditionnel) Continuez à ajouter et à définir les attributs souhaités.
+1. (Facultatif) Continuez à ajouter et à définir les attributs souhaités.
 
-   Pour créer un autre conteneur, cliquez sur **[!UICONTROL Ajouter un conteneur]** ou faites simplement glisser un autre attribut dans le volet du Créateur d’audience. Vous pouvez ensuite ajuster l’opérateur (ET ou OU) à l’aide de la liste déroulante.
+   Pour créer un autre conteneur, cliquez sur **[!UICONTROL Ajouter un conteneur]** ou faites glisser un autre attribut dans le volet du créateur d’audiences. Modifiez ensuite l’opérateur (AND ou OR) dans la liste déroulante.
 
 1. Cliquez sur **[!UICONTROL Done]** (Terminé).
 
-   Les audiences nouvellement créées s’affichent dans la liste après un délai de traitement de quelques secondes. Si l’audience ne s’affiche pas immédiatement dans la liste, recherchez-la ou actualisez la liste.
+   Les audiences nouvellement créées s’affichent dans la liste après un délai de traitement de quelques secondes. Si l’audience ne s’affiche pas immédiatement, recherchez-la ou actualisez la liste.
 
-## Vidéo de formation : création d’audiences ![Badge d’aperçu](/help/main/assets/overview.png)
+## Vidéo de formation {#training-video}
 
-Cette vidéo comprend des informations sur la création des audiences.
++++ Création d’audiences
+
+Cette vidéo contient des informations sur la création d’audiences :
 
 * Créer des audiences
 * Définir des catégories d’audiences
 
->[!VIDEO](https://video.tv.adobe.com/v/3507772?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

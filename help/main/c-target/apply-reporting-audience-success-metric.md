@@ -23,57 +23,52 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '407'
-ht-degree: 43%
+source-wordcount: '415'
+ht-degree: 6%
 ---
-# Application d’une audience de rapport à une mesure de succès
+# Application d’une audience de rapport à une mesure de succès {#apply-reporting-audience}
 
-Choisissez une mesure de succès qui qualifie l’utilisateur pour l’audience de rapport dans [!DNL Adobe Target].
+>[!BEGINSHADEBOX]
 
-Pour toutes les activités, la liste déroulante **[!UICONTROL S’applique à]** permet d’appliquer une audience à une mesure de succès pour visualiser les nombres présentés dans les rapports une fois la mesure atteinte et pour les actions ultérieures.
+**Sur cette page :** Découvrez comment appliquer une audience de rapport à une mesure de succès, de sorte que les rapports affichent les données de cette audience à partir du point choisi de l’activité.
+
+>[!ENDSHADEBOX]
+
+Pour toutes les activités, la liste déroulante **[!UICONTROL Appliqué à]** applique une audience à une mesure de succès, de sorte que les numéros de rapport puissent être affichés une fois la mesure atteinte et pour les actions suivantes. Par exemple, une activité cible tous les visiteurs et visiteuses qui accèdent à la page d’accueil et à la page de conversion. Pour analyser en profondeur les visiteurs qui ont ajouté plus de 50 $ au panier avant la conversion, appliquez l’audience à la mesure de succès atteinte à ce stade.
 
 ![image success_metric](assets/success_metric.png)
 
-Imaginons, par exemple, que vous avez créé une activité pour tous les visiteurs qui entrent sur votre page d’accueil et qui accèdent ensuite à la page de conversion, mais que vous voulez également analyser plus en détails les visiteurs qui ont ajouté dans leur panier des produits pour un montant supérieur à 50 USD avant la conversion.
+## Choisir l’endroit où l’audience s’applique {#applied-at}
 
-La liste déroulante **[!UICONTROL Appliqué à]** fournit potentiellement trois catégories :
+La liste déroulante **[!UICONTROL Appliqué à]** fournit potentiellement trois catégories. Chaque catégorie correspond à une mbox que le visiteur doit avoir atteinte.
 
-* Tout visiteur ou visiteuse de l’activité
-* Seuls les visiteurs qui atteignent une certaine étape de l’activité
-* Uniquement les visiteurs qui atteignent la conversion
-
-Autrement dit, vous pouvez spécifier qu’un visiteur doit avoir atteint une mbox sur la page d’entrée de l’activité, une mbox qui définit un point donné au cours de l’activité, ou encore la mbox de conversion à la fin de l’activité.
+| Catégorie | Le visiteur doit avoir atteint . |
+| --- | --- |
+| Tout visiteur ou visiteuse de l’activité | mbox sur la page d’entrée de l’activité |
+| Seuls les visiteurs qui atteignent une certaine étape de l’activité | Une mbox qui définit un point au milieu de l’activité |
+| Uniquement les visiteurs qui atteignent la conversion | La mbox de conversion à la fin de l’activité |
 
 >[!NOTE]
 >
->[Les mesures de succès](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) sont disponibles uniquement si vous les avez configurées pour votre activité. Si vous n’avez pas défini de mesures de succès, vous ne voyez que deux options dans la liste déroulante : **[!UICONTROL Entrée de campagne]** et **[!UICONTROL Conversion]**.
+>[Les mesures de succès](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) ne sont disponibles que si elles sont configurées pour l’activité. Si aucune mesure de succès n’est définie, la liste déroulante affiche uniquement deux options : **[!UICONTROL Entrée de campagne]** et **[!UICONTROL Conversion]**.
 
+## Filtrage des données par l’audience {#how-it-filters}
 
-## Considérations
+Les mesures sont prises en compte dans leur ordre dans la définition d’activité, l’**[!UICONTROL Objectif de Principal]** étant le dernier. Seules les mesures de succès commençant par celle à laquelle l’audience est appliquée affichent les données de rapports segmentées par l’audience. Les mesures de succès qui le précèdent ne sont pas segmentées par l’audience et affichent toutes les données du visiteur.
 
-Prenez en compte les points suivants lorsque vous appliquez une audience de rapport à une mesure de succès :
+Prenons l’exemple d’une activité qui a la mesure de succès 1, la mesure de succès 2, la mesure de succès 3 et l’objectif du Principal. L’Audience1 de création de rapports est définie sur « Entrée » et l’Audience2 de création de rapports est définie sur la Mesure de succès 2. Les audiences filtrent les données de rapport comme suit :
 
-* Seules les mesures de succès commençant par celle à laquelle l’audience est appliquée affichent les données de rapports segmentées par l’audience
-* Les mesures de succès précédant celles auxquelles l’audience est appliquée ne seront pas segmentées par l’audience et afficheront toutes les données du visiteur
-* Les mesures sont prises en compte en fonction de leur ordre dans la définition de l’activité, l’**[!UICONTROL objectif de Principal]** étant le dernier.
+|  | Visiteurs | Mesure De Succès 1 | Mesure de succès 2 | Mesure De Succès 3 | Objectif du Principal |
+|---|---|---|---|---|---|
+| Audience1 | Appliqué | Appliqué | Appliqué | Appliqué | Appliqué |
+| Audience2 | Non appliqué | Non appliqué | Appliqué | Appliqué | Appliqué |
 
-## Afficher la segmentation dans les rapports
+## Afficher la segmentation dans les rapports {#view-segmentation}
 
 Pour afficher la segmentation dans les rapports, sélectionnez l’audience souhaitée dans la liste déroulante **[!UICONTROL Audience]** du rapport de l’activité.
 
 ![image reporting_audience_dropdown](assets/reporting_audience_dropdown.png)
-
-## Exemple
-
-Prenons l’exemple d’une activité qui a la mesure de succès 1, la mesure de succès 2, la mesure de succès 3 et l’objectif du Principal.
-
-Supposons que l’Audience1 de création de rapports soit définie sur « Entrée » et que l’Audience2 de création de rapports soit définie sur la Mesure de succès 2. Les audiences filtreront les données de rapport comme suit :
-
-|  | Visiteurs | Mesure De Succès 1 | Mesure de succès 2 | Mesure De Succès 3 | Objectif du Principal |
-| --- | --- | --- | --- | --- | --- |
-| Audience1 | Appliqué | Appliqué | Appliqué | Appliqué | Appliqué |
-| Audience2 | Non appliqué | Non appliqué | Appliqué | Appliqué | Appliqué |
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-apply-reporting-audience-success-metric.md}}

@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
+source-git-commit: 696be0b630b9d9519623ea6198ca15b98ccfba0f
 workflow-type: tm+mt
 source-wordcount: '230'
 ht-degree: 10%
@@ -53,3 +53,5 @@ Lors de la communication des résultats, il est utile d’aborder la tâche comm
 Le kit de bienvenue comprend un [modèle de résumé exécutif des résultats](/help/main/assets/executive-summary.zip) dans Microsoft PowerPoint. Ajoutez au modèle les couleurs et le logo de l’organisation et utilisez-le pour présenter les résultats d’une première activité de test ou de personnalisation. Comme le planificateur d’activités, le modèle est inclus dans le kit de bienvenue sous forme de fichier autonome. L’image suivante présente le modèle, avec un exemple du type d’informations à inclure dans chaque zone.
 
 ![Rapport du résumé exécutif](/help/main/c-intro/assets/executive-summary-report.png)
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-8.md}}

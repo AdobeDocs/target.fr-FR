@@ -20,20 +20,33 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '742'
-ht-degree: 78%
+source-wordcount: '781'
+ht-degree: 31%
 ---
-# Synchronisation des profils en temps réel pour mbox3rdPartyId
+# Synchronisation des profils en temps réel pour mbox3rdPartyId {#real-time-profile-syncing}
 
-Dans [!DNL Adobe Target], le `mbox3rdPartyId` représente l’identifiant visiteur de votre société. Il s’agit par exemple de l’identifiant d’abonnement pour le programme de fidélité de votre société.
+>[!BEGINSHADEBOX]
 
-Lorsqu’un visiteur se connecte au site de votre entreprise, cette dernière crée généralement un identifiant qui est associé au compte du visiteur, à sa carte de fidélité, à son numéro de membre ou à tout autre identifiant applicable de l’entreprise.
+**Sur cette page :** Découvrez comment [!DNL Adobe Target] fusionne le profil d’un visiteur qui se connecte avec `mbox3rdPartyId` et comment envoyer des ID de client à [!DNL Target].
 
-Lorsqu’un visiteur accède à une page sur laquelle [!DNL Target] est activé, il se voit attribuer un PCID [!DNL Target]. Si le visiteur se connecte par la suite et si l’implémentation transmet le `mbox3rdPartyId` à [!DNL Target], [!DNL Target] associe le `mbox3rdPartyId` de ce visiteur au PCID [!DNL Target].
+>[!ENDSHADEBOX]
 
-Les mises à jour sont synchronisées avec la banque de profils toutes les 5 à 10 minutes. Lorsque la session du visiteur se termine, les données fusionnées remplacent les données précédentes associées à `mbox3rdPartyId`, ce qui crée un enregistrement complet des actions du visiteur. Si un même attribut existe dans les deux ID (par exemple, le PCID possède l’attribut category=hats et `mbox3rdPartyId` possède l’attribut category=skis ou si le visiteur affiche l’expérience A avant de se connecter mais que l’expérience B est stockée dans `mbox3rdPartyId`), l’attribut stocké dans `mbox3rdPartyId` remplace l’attribut de PCID. Si le visiteur était dans une activité ou une expérience avant de se connecter et si une activité et une expérience différentes sont stockées dans `mbox3rdPartyId`, ce visiteur est placé dans l’activité et l’expérience de `mbox3rdPartyId` une fois connecté.
+Le `mbox3rdPartyId` dans [!DNL Adobe Target] est l’identifiant visiteur d’une société, tel que l’identifiant d’abonnement pour le programme de fidélité de la société.
+
+Lorsqu’un visiteur se connecte au site d’une entreprise, celle-ci crée généralement un identifiant lié au compte, à la carte de fidélité, au numéro d’abonnement ou à d’autres identifiants applicables du visiteur.
+
+Lorsqu’un visiteur accède à une page sur laquelle [!DNL Target] est activé, il se voit attribuer un PCID [!DNL Target]. Si le visiteur se connecte par la suite et que l’implémentation transmet le `mbox3rdPartyId` à [!DNL Target], [!DNL Target] connecte le `mbox3rdPartyId` de ce visiteur au PCID [!DNL Target].
+
+## Fusion des profils {#how-merged}
+
+Les règles suivantes s’appliquent lorsque le PCID et le `mbox3rdPartyId` d’un visiteur sont connectés :
+
+* Les mises à jour sont synchronisées avec la banque de profils toutes les 5 à 10 minutes.
+* Lorsque la session du visiteur se termine, les données fusionnées remplacent les données précédentes associées au `mbox3rdPartyId`, créant un enregistrement complet des actions de ce visiteur.
+* Si un même attribut existe dans les deux ID, l’attribut stocké dans le `mbox3rdPartyId` remplace l’attribut du PCID. Par exemple, le PCID possède l’attribut category=hats et `mbox3rdPartyId` possède l’attribut category=skis ou le visiteur a vu l’expérience A avant de se connecter mais l’expérience B est stockée dans `mbox3rdPartyId`.
+* Si le visiteur était dans une activité ou une expérience avant de se connecter et si une activité et une expérience différentes sont stockées dans `mbox3rdPartyId`, ce visiteur est placé dans l’activité et l’expérience de `mbox3rdPartyId` une fois connecté.
 
 | PCID (session fermée) | mbox3rdPartyId (connecté) | Fusion et enregistrement dans mbox3rdPartyId |
 |---|---|---|
@@ -44,42 +57,36 @@ Les mises à jour sont synchronisées avec la banque de profils toutes les 5 à 
 
 Quand le visiteur se déconnecte, le profil fusionné est conservé.
 
->[!NOTE]
->
->Si vous souhaitez faire la distinction entre les utilisateurs authentifiés (connectés) et non authentifiés, utilisez [!DNL Adobe Experience Cloud Identity Service] (ECID) au lieu de mbox3rdPartyID. Une fois qu’un utilisateur est associé à mbox3rdPartyID, celui-ci reste associé à l’utilisateur même après sa déconnexion.
+## Limitations avec d’autres identifiants {#limitations}
 
->[!NOTE]
->
->Les objectifs [!DNL Adobe Analytics] ne sont pas suivis dans les cas où l’identifiant [!DNL Adobe Experience Cloud] (ECID) change (par exemple, lorsque le visiteur change d’appareil), même si le profil [!DNL Target] peut être fusionné en fonction de mbox3rdPartyId et comporte toujours des informations sur l’activité. Pour les visiteurs identifiés avec le même ECID (ceux qui accèdent à la page avec le même appareil), [!DNL Analytics for Target] (A4T) doit fonctionner comme prévu.
+Pour faire la distinction entre les utilisateurs authentifiés (connectés) et non authentifiés, utilisez [!DNL Adobe Experience Cloud Identity Service] (ECID) au lieu de mbox3rdPartyID. Une fois qu’un utilisateur est associé à mbox3rdPartyID, celui-ci reste associé à l’utilisateur même après sa déconnexion.
+
+Les objectifs [!DNL Adobe Analytics] ne sont pas suivis dans les cas où l’identifiant [!DNL Adobe Experience Cloud] (ECID) change (par exemple, lorsque le visiteur change d’appareil), même si le profil [!DNL Target] peut être fusionné en fonction de mbox3rdPartyId et comporte toujours des informations sur l’activité. Pour les visiteurs identifiés avec le même ECID (ceux qui accèdent à la page avec le même appareil), [!DNL Analytics for Target] (A4T) doit fonctionner comme prévu.
 
 ## Considérations {#considerations}
 
-* Si votre page contient plusieurs mbox et que certaines utilisent uniquement `3rdPartyID`, [!DNL Target] ne dispose pas d’un profil/contexte de visiteur distinct pour chaque requête de visiteur. Le contexte `3rdPartyID` a la priorité sur le contexte PCID. Il suffit qu’une mbox transmette `3rdPartyId` pour que son contexte ait la priorité sur PCID.
+### Pages comportant plusieurs mbox {#several-mboxes}
 
-  Supposons, par exemple, qu’un visiteur accède à une page avant de se connecter et de voir une expérience. La mbox globale n’utilise pas `3rdPartyID`. Après s’être connecté, le visiteur voit l’une des trois expériences avec des mbox enfants, dont certaines utilisent `3rdPartyID`. Le visiteur consulte plusieurs pages du site, puis utilise le bouton Précédent pour revenir à la page principale à laquelle il a accédé avant de se connecter et voit une expérience différente. Dans ce scénario, la mbox globale n’avait pas transmis `3rdPartyID`, mais une ou plusieurs des mbox enfants l’avaient fait. `3rdPartyID` a pris la priorité sur PCID.
+Si une page contient plusieurs mbox et que certaines utilisent uniquement `3rdPartyID`, [!DNL Target] ne dispose pas d’un profil/contexte de visiteur distinct pour chaque requête de visiteur. Le contexte `3rdPartyID` a la priorité sur le contexte PCID. Il suffit qu’une mbox transmette `3rdPartyId` pour que son contexte ait la priorité sur PCID.
 
-* Vous pouvez envoyer les ID client des visiteurs à [!DNL Target] à l’aide de deux approches :
+Par exemple, un visiteur accède à une page avant de se connecter et voit une expérience. La mbox globale n’utilise pas `3rdPartyID`. Après s’être connecté, le visiteur voit l’une des trois expériences avec des mbox enfants, dont certaines utilisent `3rdPartyID`. Le visiteur consulte plusieurs pages du site, puis utilise le bouton Précédent pour revenir à la page principale à laquelle il a accédé avant de se connecter et voit une expérience différente. Dans ce scénario, la mbox globale n’avait pas transmis `3rdPartyID`, mais une ou plusieurs des mbox enfants l’avaient fait. `3rdPartyID` a pris la priorité sur PCID.
 
-  1. Utilisez `mbox3rdPartyId`/`thirdPartyId`.
+### Envoyer les ID de client à [!DNL Target] {#send-customer-ids}
 
-     * `mbox3rdPartyId` est le nom du paramètre lorsque vous utilisez `targetPageParams` ou `targetPageParamsAll`.
-     * `thirdPartyId` est le nom du paramètre que vous définissez directement dans la payload de l’API de diffusion.
-     * Vous ne pouvez envoyer qu’une seule valeur dans ce paramètre.
+Les ID de client des visiteurs peuvent être envoyés à [!DNL Target] en utilisant deux approches :
 
-  1. Utilisez la fonction `setCustomerId`/`customerIds` du service ECID.
+| | `mbox3rdPartyId`/`thirdPartyId` | `setCustomerId`/`customerIds` |
+| --- | --- | --- |
+| **Noms des paramètres** | `mbox3rdPartyId` est le nom du paramètre lors de l’utilisation de `targetPageParams` ou `targetPageParamsAll`. `thirdPartyId` est le nom du paramètre défini directement dans la payload de l’API de diffusion. | `setCustomerId` est une fonction qui peut être utilisée sur les implémentations côté client (navigateur) lorsque VisitorAPI.js est disponible sur la page. `customerIds` est le nom du paramètre utilisé lorsqu’il est défini directement dans la payload de l’API de diffusion, généralement sur les implémentations côté serveur ou IOT (Internet des objets). |
+| **Nombre d&#39;identifiants** | Une seule valeur peut être envoyée dans ce paramètre. | Plusieurs identifiants peuvent être envoyés sous forme de liste. [!DNL Target] ne prend en charge qu&#39;un seul ID client par ID TnT. Il utilise donc le premier ID de la liste avec un alias connu (alias configuré dans l&#39;interface utilisateur Attributs du client). |
+| **Utilisation** | Si [!DNL Target] est la seule solution [!DNL Adobe Experience Cloud] et que les attributs du client ne sont pas utilisés. | Pour tous les autres cas, utilisez `setCustomerId`/`customerIds` pour envoyer les ID de client. |
 
-     * `setCustomerId` est une fonction que vous pouvez utiliser dans les implémentations côté client (navigateur) lorsque VisitorAPI.js est disponible sur la page.
-     * `customerIds` est le nom du paramètre utilisé lorsque vous le définissez directement dans la payload de l’API de diffusion. Il est généralement utilisé sur les implémentations côté serveur ou IOT (Internet des objets).
-     * Contrairement à `mbox3rdPartyId`/`thirdPartyId`, cette approche vous permet d’envoyer plusieurs ID sous forme de liste. Toutefois, étant donné que [!DNL Target] ne prend en charge qu’un seul ID client par ID TnT, il utilise le premier ID de la liste avec un alias connu (alias configuré dans l’interface utilisateur Attributs du client).
-
-  Vous pouvez utiliser `mbox3rdPartyId`/`thirdPartyId` si [!DNL Target] est votre seule solution [!DNL Adobe Experience Cloud] et que vous ne souhaitez pas utiliser les attributs du client. Dans tous les autres cas, nous vous recommandons d’utiliser `setCustomerId`/`customerIds` pour envoyer vos ID de client.
-
-  >[!IMPORTANT]
-  >
-  > L’utilisation des deux approches mentionnées ci-dessus de manière interchangeable pour une seule personne peut entraîner des fusions de profils incorrectes entre les profils [!DNL Target] authentifiés et non authentifiés.
-  >
-  >Adobe vous déconseille d’utiliser à la fois `mbox3rdPartyId`/`thirdPartyId` et `setCustomerID`/`customerIds`.
-  >
-  >Si vous devez utiliser les deux approches de manière interchangeable, assurez-vous que le premier ID de la liste utilisé par `setCustomerID`/`customerIds` est celui utilisé par `thirdPartyId`/`mbox3rdPartyId` et vice versa.
+>[!IMPORTANT]
+>
+>L’utilisation interchangeable des deux approches pour un seul visiteur peut entraîner des fusions de profils incorrectes entre les profils [!DNL Target] authentifiés et non authentifiés.
+>
+>Adobe ne recommande pas d’utiliser à la fois `mbox3rdPartyId`/`thirdPartyId` et `setCustomerID`/`customerIds`.
+>
+>Si les deux approches doivent être utilisées de manière interchangeable, assurez-vous que le premier ID de la liste utilisé par `setCustomerID`/`customerIds` est celui utilisé par `thirdPartyId`/`mbox3rdPartyId` et vice versa.
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-3rd-party-id.md}}
