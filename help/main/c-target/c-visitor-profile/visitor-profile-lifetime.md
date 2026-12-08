@@ -1,7 +1,7 @@
 ---
 keywords: Aperçu et référence
-description: En savoir plus sur le moment auquel un profil de visiteur expire dans [!DNL Adobe Target].
-title: Quelle est la durée de vie du profil du visiteur et puis-je la prolonger ?
+description: Découvrez quand un profil de visiteur expire dans Adobe Target et comment étendre la durée de vie du profil.
+title: Durée de vie du profil du visiteur
 feature: Audiences
 role: Admin
 level: Beginner
@@ -16,17 +16,25 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '147'
-ht-degree: 62%
+source-wordcount: '150'
+ht-degree: 35%
 ---
-# Durée de vie du profil du visiteur
+# Durée de vie du profil du visiteur {#visitor-profile-lifetime}
 
-Par défaut, un profil de visiteur dans [!DNL Adobe Target] expire après 14 jours d’inactivité pour ce visiteur. Cette durée de vie peut être prolongée.
+>[!BEGINSHADEBOX]
 
-[Contactez le service à la clientèle ou votre consultant Adobe](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) pour prolonger la durée de vie du profil sans frais supplémentaires. La durée de vie peut être fixée à 90 jours.
+**Sur cette page :** Découvrez quand un profil de visiteur expire dans [!DNL Adobe Target] et comment prolonger la durée de vie du profil.
 
-Vous n’avez pas besoin de télécharger un nouveau fichier [!DNL Platform Web SDK] ou un nouveau fichier at.js si votre profil est étendu au-delà de la valeur par défaut.
+>[!ENDSHADEBOX]
 
-La date d’expiration n’est pas réinitialisée pour les profils existants. Si un ancien visiteur ne revient pas pendant 15 jours, ce profil expire. Si un ancien visiteur revient avant que le profil initial de deux semaines n’expire, le profil est réinitialisé avec la durée de vie prolongée. Tous les nouveaux profils de visiteur sont définis avec la durée de vie de profil prolongée.
+Par défaut, un profil de visiteur dans [!DNL Adobe Target] expire après 14 jours d’inactivité pour ce visiteur. La durée de vie de ce profil peut être étendue jusqu’à 90 jours sans coût supplémentaire. Pour l’étendre, [contactez l’Assistance clientèle ou le consultant Adobe](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+
+L’extension de la durée de vie du profil ne nécessite pas le téléchargement d’un nouveau fichier [!DNL Platform Web SDK] ou at.js.
+
+La date d’expiration n’est pas réinitialisée pour les profils existants :
+
+* Si un ancien visiteur ne revient pas pendant 15 jours, ce profil expire.
+* Si un ancien visiteur revient avant que le profil initial de deux semaines n’expire, le profil est réinitialisé avec la durée de vie prolongée.
+* Tous les nouveaux profils de visiteur sont définis avec la durée de vie de profil prolongée.

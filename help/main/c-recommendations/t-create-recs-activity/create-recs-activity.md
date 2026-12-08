@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '1169'
 ht-degree: 3%
@@ -152,7 +152,7 @@ Examiner les recommandations et le flux d’activité avant d’enregistrer perm
 
    Le diagramme de flux couvre l’audience de l’activité, les expériences et les mesures de succès. Les modifications suivantes peuvent être apportées à partir du diagramme :
 
-   * **Audience** : tous les visiteurs voient les recommandations par défaut, mais il est possible de sélectionner une audience existante à la place. Au lieu de créer une audience, vous pouvez créer une [audience d’activité unique](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) ou [plusieurs audiences](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77) pour créer une audience ad hoc.
+   * **Audience** : tous les visiteurs voient les recommandations par défaut, mais il est possible de sélectionner une audience existante à la place. Au lieu de créer une audience, vous pouvez créer une [audience d’activité unique](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience) ou [plusieurs audiences](/help/main/c-target/combining-multiple-audiences.md#combine) pour créer une audience ad hoc.
    * **Critères** : affichez les critères ou modifiez la collection (en regard du libellé **[!UICONTROL Critères]**).
    * **Population témoin** : modifiez le pourcentage de participants qui voient l’expérience de contrôle. Dans une activité [!DNL Recommendations], la population témoin voit la page sans aucune recommandation.
    * **Conception** : affichez le code de conception ou modifiez ou supprimez la conception.

@@ -1,7 +1,7 @@
 ---
 keywords: Aperçu et référence
-description: Découvrez les profils des visiteurs qui contiennent des informations sur la manière dont vos visiteurs utilisent vos pages et d’autres emplacements de contenu optimisés.
-title: Que sont les profils des visiteurs ?
+description: Découvrez les profils des visiteurs dans Adobe Target et où obtenir plus d’informations à leur sujet.
+title: Prise en main des profils des visiteurs
 feature: Audiences
 role: User
 level: Beginner
@@ -22,24 +22,34 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0c265c27dbce4051d3973fd5cfc9125523a523e5
 workflow-type: tm+mt
-source-wordcount: '121'
-ht-degree: 33%
+source-wordcount: '238'
+ht-degree: 9%
 ---
-# Prise en main des profils des visiteurs
+# Prise en main des profils des visiteurs {#get-started-visitor-profiles}
 
-Les profils des visiteurs dans [!DNL Adobe Target] contiennent des informations sur la manière dont vos visiteurs utilisent vos pages et d’autres emplacements de contenu optimisés.
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez les profils des visiteurs, où [!DNL Target] les stocke et où trouver plus d’informations à leur sujet.
+
+>[!ENDSHADEBOX]
+
+Les profils des visiteurs dans [!DNL Adobe Target] contiennent des informations sur la manière dont les visiteurs utilisent les pages et d’autres emplacements de contenu optimisés d’une marque.
 
 Si [!DNL Target] est utilisé avec d’autres solutions [!DNL Adobe Experience Cloud], telles que [!DNL Adobe Analytics], [!DNL Experience Cloud Audiences] partage les informations sur les visiteurs entre les solutions.
 
 Par défaut, les informations de profil [!DNL Target] sont stockées dans un seul cookie propriétaire. Cette configuration peut facilement être modifiée afin d’utiliser également des cookies tiers.
 
-Les sections suivantes comprennent davantage d’informations :
+Les pages suivantes contiennent des informations supplémentaires :
 
-- [Durée de vie du profil du visiteur](visitor-profile-lifetime.md)
-- [Attributs de profil](profile-parameters.md)
-- [Affinité catégorielle](category-affinity.md)
-- [Attributs du client](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=fr)
-- [Synchronisation des profils en temps réel pour mbox3rdPartyID](3rd-party-id.md)
-- [Glossaire des profils et variables](variables-profiles-parameters-methods.md)
+| Page | Description |
+|---|---|
+| [Durée de vie du profil du visiteur](visitor-profile-lifetime.md) | Le moment où le profil d’un visiteur expire et comment prolonger sa durée de vie. |
+| [Attributs de profil](profile-parameters.md) | Paramètres spécifiques à un visiteur, stockés dans le profil du visiteur et utilisés dans les activités pour personnaliser le contenu. |
+| [Affinité catégorielle](category-affinity.md) | Comment [!DNL Target] capture les catégories qu’un visiteur ou une visiteuse consulte et calcule l’affinité du visiteur ou de la visiteuse pour chaque catégorie, afin qu’il ou elle puisse être ciblé(e) et segmenté(e). |
+| [Attributs du client](working-with-customer-attributes.md) | Utilisation des données client d’entreprise d’une base de données de gestion de la relation client (GRC) pour le ciblage du contenu. |
+| [Synchronisation des profils en temps réel pour mbox3rdPartyID](3rd-party-id.md) | Comment utiliser `mbox3rdPartyId`, l’identifiant visiteur d’une organisation, tel que l’identifiant d’abonnement d’un programme de fidélité. |
+| [Glossaire des profils et variables](variables-profiles-parameters-methods.md) | Liste des profils, variables et paramètres utiles dans les scripts de profil. |
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-visitor-profile.md}}

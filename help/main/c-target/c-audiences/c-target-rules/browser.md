@@ -16,16 +16,20 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
-source-wordcount: '1117'
-ht-degree: 35%
+source-wordcount: '831'
+ht-degree: 21%
 ---
-# [!UICONTROL Navigateur]
+# [!UICONTROL Navigateur] {#browser}
 
-Vous pouvez cibler les visiteurs qui utilisent un navigateur spécifique ou des options de navigateur spécifiques lors de l’accès à votre page.
+>[!BEGINSHADEBOX]
 
-Les navigateurs suivants peuvent être ciblés :
+**Sur cette page :** Découvrez comment cibler ou exclure des visiteurs dans une audience en fonction du navigateur qu’ils utilisent, de sa langue ou de sa version, et comment les attributs iPad et iPhone ont été mis à jour.
+
+>[!ENDSHADEBOX]
+
+La catégorie [!UICONTROL Navigateur] du créateur d’audiences cible les utilisateurs qui utilisent un navigateur spécifique ou des options de navigateur spécifiques lorsqu’ils visitent une page. Les navigateurs suivants peuvent être ciblés :
 
 * **[!UICONTROL Chrome]**
 * **[!UICONTROL Firefox]**
@@ -36,130 +40,71 @@ Les navigateurs suivants peuvent être ciblés :
 * [!DNL iPad]
 * [!DNL iPhone]
 
->[!IMPORTANT]
->
->À partir de la version [!DNL Target] Standard/Premium 24.3.1 (4-6 mars 2024), les audiences intégrées créées à l’aide de l’interface utilisateur de Target, telles que `Browser:iPad` et `Browser:iPhone`, ont été mises à jour afin d’effectuer un ciblage approprié pour [!DNL iPad] et [!DNL iPhone] à l’aide de `profile.mobile.deviceVendor`, `profile.mobile.isMobilePhone` et `profile.mobile.isTablet`.
->
->Cette mise à jour ne nécessite aucune action du côté de la clientèle. Les libellés de l’interface utilisateur [!DNL Target] seront modifiés à l’avenir et seront annoncés dans les [[!DNL Target] notes de mise à jour (actuelles)](/help/main/r-release-notes/release-notes.md) lorsque ces modifications seront effectuées.
->
->Pour les paramètres de solution, voir [Mises à jour pour [!DNL iPad] et [!DNL iPhone] dans les attributs d’audience [!UICONTROL Browser] (30 avril 2024)](#updates) ci-dessous.
+## Choisir comment cibler les navigateurs {#how-to-target}
 
-Il existe deux façons de cibler les navigateurs :
+Il existe deux manières de cibler les navigateurs.
 
-* **Audience prédéfinie :** Utilisez l’audience prédéfinie si vous souhaitez cibler uniquement les visiteurs qui utilisent un navigateur spécifique pour accéder à votre site. Par exemple, si vous proposez une extension [!DNL Chrome], vous ne cibleriez que [!DNL Chrome] utilisateurs.
+### Audience préconfigurée {#pre-built-audience}
 
-  1. Lors de la configuration de votre activité, sélectionnez le navigateur dans la liste déroulante.
+Utilisez l’audience préconfigurée pour cibler uniquement les visiteurs qui utilisent un navigateur spécifique pour visiter le site. Par exemple, pour une extension [!DNL Chrome], ciblez uniquement [!DNL Chrome] utilisateurs.
 
-     Cette option cible l’activité uniquement pour les visiteurs qui utilisent le navigateur spécifié.
+Lors de la configuration de l’activité, sélectionnez le navigateur dans la liste déroulante. Cette option cible l’activité uniquement pour les visiteurs qui utilisent le navigateur spécifié.
 
-     ![Utilisateurs de Target Chrome](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
+![Utilisateurs de Target Chrome](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
 
-* **Règle d’audience de navigateur personnalisée :** une audience personnalisée vous permet de cibler plusieurs navigateurs ou de configurer des règles ou des exclusions pour des navigateurs spécifiques, des versions de navigateur ou des langues de navigateur. Cette fonctionnalité offre une grande flexibilité lors du ciblage d’une activité en fonction des attributs du navigateur.
+### Règle d’audience de navigateur personnalisée {#customized-rule}
 
-  1. Dans l’interface [!DNL Target], cliquez sur **[!UICONTROL Audiences]** > **[!UICONTROL Créer une audience]**.
-  1. Nommez l’audience et ajoutez une description facultative.
-  1. Effectuez un glisser-déposer de **[!UICONTROL Navigateur]** dans le Créateur d’audience.
+Une audience personnalisée cible plusieurs navigateurs ou définit des règles ou des exclusions pour des navigateurs spécifiques, des versions de navigateur ou des langues de navigateur. Cette fonctionnalité offre une grande flexibilité lors du ciblage d’une activité en fonction des attributs du navigateur.
 
-     ![Règles > Navigateur](assets/target_browser.png)
+1. Dans l’interface [!DNL Target], cliquez sur **[!UICONTROL Audiences]** > **[!UICONTROL Créer une audience]**.
 
-  1. Cliquez sur **[!UICONTROL Sélectionner]**, puis sélectionnez l’une des options suivantes :
+1. Nommez l’audience et ajoutez une description facultative.
 
-     * **Type :** cibler ou exclure un navigateur spécifique. Voir [Type](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56).
-     * **Langue :** cible ou exclut certains navigateurs configurés pour utiliser des langues spécifiques. Voir [Langue](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1).
-     * **Version :** cibler ou exclure certaines versions de navigateur. Voir [Version](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF).
+1. Faites glisser **[!UICONTROL Navigateur]** dans le volet du créateur d’audiences.
 
-  1. (Facultatif) Configurez des règles supplémentaires pour l’audience.
-  1. Cliquez sur **[!UICONTROL Done]** (Terminé).
+   ![Règles > Navigateur](assets/target_browser.png)
 
-  L’exemple suivant illustre une audience qui comprend [!DNL Microsoft Edge] utilisateurs des versions 91 ou 92 :
+1. Cliquez sur **[!UICONTROL Select]**, puis sélectionnez l&#39;une des options suivantes. Pour plus d&#39;informations, voir [Options de navigateur](#browser-options).
 
-  ![Target Edge 91 ou 92](assets/target_edge.png)
+   * **Type :** cibler ou exclure un navigateur spécifique.
+   * **Langue :** cible ou exclut certains navigateurs configurés pour utiliser des langues spécifiques.
+   * **Version :** cibler ou exclure certaines versions de navigateur.
 
-## Options du navigateur {#concept_221D8EEF53CC45AEACEB17CF336A3658}
+1. (Facultatif) Configurez des règles supplémentaires pour l’audience.
 
-Ciblez ou excluez des participants aux activités en fonction du type, de la langue ou de la version de leur navigateur.
+1. Cliquez sur **[!UICONTROL Done]** (Terminé).
 
-### Type {#section_6ADC758F23F145B3A310151546D83D56}
+L’exemple suivant illustre une audience qui comprend [!DNL Microsoft Edge] utilisateurs des versions 91 ou 92 :
 
-Ciblez ou excluez un navigateur spécifique.
+![Target Edge 91 ou 92](assets/target_edge.png)
 
-Sélectionnez **[!UICONTROL Type]**, puis choisissez « est égal à » ou « n’est pas égal à ».
+## Options du navigateur {#browser-options}
 
-* **[!UICONTROL Est égal à]** : ciblez les navigateurs sélectionnés.
-* **[!UICONTROL Est différent de]** : excluez les navigateurs sélectionnés.
+Ciblez ou excluez les participants à l’activité en fonction de leur type, langue ou version de navigateur. De nombreuses options sont connectées avec un OU.
 
-Sélectionnez un ou plusieurs navigateurs. De nombreuses options sont connectées avec un OU.
+| Option | Utilisez-le pour | Opérateurs |
+| --- | --- | --- |
+| **[!UICONTROL Type]** | Ciblez ou excluez un navigateur spécifique. Sélectionnez un ou plusieurs navigateurs. | **[!UICONTROL Est égal à]** cible les navigateurs sélectionnés. **[!UICONTROL Est différent de]** exclut les navigateurs sélectionnés. |
+| **[!UICONTROL Langue]** | Ciblez ou excluez certains navigateurs configurés pour utiliser des langues spécifiques. Sélectionnez une ou plusieurs langues. | **[!UICONTROL Est égal à]** cible les langues de navigateur sélectionnées. **[!UICONTROL Est différent de]** exclut les langues de navigateur sélectionnées. |
+| **[!UICONTROL Version]** | Ciblez ou excluez certaines versions de navigateur. | **[!UICONTROL Est égal à]**, **[!UICONTROL N’est pas égal à]**, **[!UICONTROL Est supérieur à]**, **[!UICONTROL Est supérieur ou égal à]**, **[!UICONTROL Est inférieur à]** et **[!UICONTROL Est inférieur ou égal à]** |
 
-### Langue {#section_7520D1AA464A45A6843EABE2D2B431A1}
+### Langue {#language}
 
-Ciblez ou excluez certains navigateurs configurés pour utiliser des langues spécifiques.
+Par exemple, si une offre n’est disponible qu’en anglais, ciblez les navigateurs dont la langue est définie sur l’anglais. Si une page n’est pas activée pour le double octet, excluez les navigateurs définis sur les langues d’Asie de l’Est.
 
-Par exemple, si une offre n’est disponible qu’en anglais, vous pouvez cibler les navigateurs dont la langue définie est l’anglais. Sinon, si votre page n’est pas compatible avec le format double octet, vous pouvez exclure les navigateurs utilisant les langues d’Asie de l’Est.
+L’inclusion ou l’exclusion d’une langue de navigateur peut fournir un ciblage des visiteurs plus précis que le ciblage basé sur la géographie dans les cas où la langue est plus importante que l’emplacement. Par exemple, pour proposer un article écrit en anglais, ciblez les pays anglophones ou ciblez les navigateurs définis sur l’anglais. Le ciblage du navigateur permet aux anglophones vivant dans un pays dont l’anglais n’est pas la langue première de consulter l’article.
 
-L’inclusion ou l’exclusion d’une langue de navigateur peut fournir un ciblage des visiteurs plus précis que le ciblage basé sur la géographie dans les cas où la langue est plus importante que l’emplacement. Par exemple, si vous proposez un article écrit en anglais, vous pouvez soit cibler les pays anglophones, soit cibler les navigateurs dont la langue définie est l’anglais. Le ciblage du navigateur permet aux anglophones vivant dans un pays dont l’anglais n’est pas la langue première de consulter l’article.
+Les langues de navigateur suivantes peuvent être ciblées ou exclues : anglais, français, allemand, japonais, coréen, portugais, russe, espagnol et chinois traditionnel.
 
-Sélectionnez **[!UICONTROL Langue]**, puis choisissez « est égal à » ou « n’est pas égal à ».
+### Version {#version}
 
-* **[!UICONTROL Est égal à]** : ciblez les langues de navigateur sélectionnées.
-* **[!UICONTROL Est différent de]** : excluez les langues de navigateur sélectionnées.
+Par exemple, si une page ne s’affiche pas correctement dans [!DNL Internet Explorer] version 11 ou antérieure, créez une audience qui exclut ces versions. Configurez une règle où le type de navigateur est égal à [!DNL Internet Explorer] et ajoutez une deuxième règle où la version est inférieure ou égale à 11.
 
-Sélectionnez une ou plusieurs langues. De nombreuses options sont connectées avec un OU.
-
-Les langues de navigateur suivantes peuvent être ciblées ou exclues :
-
-* Anglais
-* Français
-* Allemand
-* Japonais
-* Coréen
-* Portugais
-* Russe
-* Espagnol
-* Chinois traditionnel
-
-### Version {#section_37CC8CE45DA04E8682AE6388321BA6EF}
-
-Ciblez ou excluez certaines versions de navigateur.
-
-Par exemple, si votre page n’apparaît pas correctement dans [!DNL Internet Explorer] version 11 ou antérieure, vous pouvez créer une audience qui exclut ces versions. Dans ce cas, vous devez configurer une règle dans laquelle le type de navigateur est égal à [!DNL Internet Explorer] et ajouter une deuxième règle dans laquelle la version est inférieure ou égale à 11.
-
-Sélectionnez **[!UICONTROL Version]**, puis choisissez un opérateur :
-
-* **[!UICONTROL Est égal]**
-* **[!UICONTROL Est différent de]**
-* **[!UICONTROL Est supérieur à]**
-* Est supérieur ou égal à
-* **[!UICONTROL Est inférieur à]**
-* **[!UICONTROL Est inférieur ou égal à]**
-
-Saisissez le numéro de version. Seules les versions majeures peuvent être saisies dans le champ de texte. La version spécifiée comprend toutes les versions mineures qui lui sont associées. Par exemple, si vous spécifiez la version 10, les visiteurs de la version 10.1 sont également inclus.
-
-De nombreuses options sont connectées avec un OU.
-
-## Vidéo de formation : création d’audiences ![Badge de tutoriel](/help/main/assets/tutorial.png)
-
-Cette vidéo fournit des informations sur l’utilisation des catégories d’audiences.
-
-* Créer des audiences
-* Définir des catégories d’audiences
-
->[!VIDEO](https://video.tv.adobe.com/v/3507772?captions=fre_fr)
-
-## Mises à jour pour [!DNL iPad] et [!DNL iPhone] dans les attributs d’audience [!UICONTROL Browser] (30 avril 2024) {#updates}
-
-[!DNL Adobe Target] vous permet de [cibler sur l’un des attributs de catégorie](/help/main/c-target/c-audiences/c-target-rules/target-rules.md), y compris les utilisateurs qui utilisent un navigateur spécifique ou des options de navigateur lorsqu’ils visitent votre page.
-
-À partir de la version [!DNL Target] Standard/Premium 24.3.1 (4-6 mars 2024), les audiences intégrées créées à l’aide de l’interface utilisateur de Target, telles que `Browser:iPad` et `Browser:iPhone`, ont été mises à jour afin d’effectuer un ciblage approprié pour [!DNL iPad] et [!DNL iPhone] à l’aide de `profile.mobile.deviceVendor`, `profile.mobile.isMobilePhone` et `profile.mobile.isTablet`.
-
-Les audiences intégrées créées à l’aide de l’interface utilisateur [!DNL Target], telles que `Browser:iPad` et `Browser:iPhone`, seront automatiquement déplacées vers la nouvelle définition d’audience et ne nécessitent aucune action de la part des clients. Toutefois, à l’avenir, vous devrez utiliser les paramètres [&#x200B; décrits ci-dessous](#ui).
-
-Si vous utilisez `user.browserType` dans des scripts de profil pour vérifier s’il s’agit d’un [!DNL iPhone] ou d’un [!DNL iPad] (par exemple, `user.browserType == 'iphone'` ou `user.browserType != 'ipad'`), ces scripts de profil doivent être modifiés comme [indiqué ci-dessous](#profile-scripts) avant le 30 avril 2024 afin de vous assurer que ces audiences continuent de fonctionner comme prévu.
-
-Les audiences JavaScript sont des audiences héritées utilisant [!DNL Target] expressions obsolètes dans l’interface utilisateur [!DNL Target Classic]. Ces audiences peuvent uniquement être modifiées via l’API. Les clients ne doivent mettre à jour ces audiences que s’ils continuent à utiliser les audiences héritées dans les activités .
+Seules les versions majeures peuvent être saisies dans le champ de texte. La version spécifiée comprend toutes les versions mineures qui lui sont associées. Par exemple, si la version 10 est spécifiée, les visiteurs de la version 10.1 sont également inclus.
 
 ### Audiences créées à l’aide de l’interface utilisateur [!DNL Target] {#ui}
 
-Les paramètres suivants pourraient être utilisés à l’avenir :
+Les paramètres suivants peuvent être utilisés à l’avenir :
 
 * **Pour les correspondances de navigateur[!DNL Apple]** : **[!UICONTROL Mobile]** > **[!UICONTROL Fournisseur de l’appareil]** **[!UICONTROL correspondances]** [!DNL Apple]
 
@@ -177,58 +122,36 @@ Les paramètres suivants pourraient être utilisés à l’avenir :
 
   ![iPhone](/help/main/r-release-notes/assets/iphone.png)
 
-De nombreux autres paramètres peuvent être utilisés, par exemple lorsque des conditions sont annulées. Voici des exemples de conditions annulées :
+De nombreux autres paramètres sont possibles, par exemple lorsque les conditions sont annulées. Voici quelques exemples de conditions annulées :
 
 * **Pour le navigateur, cela ne correspond pas à iPhone** : **[!UICONTROL Mobile]** > **[!UICONTROL Le fournisseur de l&#39;appareil]** **[!UICONTROL ne correspond pas]** **[!UICONTROL Apple]** avec un conteneur OR avec **[!UICONTROL Mobile]** > **[!UICONTROL Le téléphone mobile]** est **[!UICONTROL faux]**
 
   ![Pas de téléphone mobile](/help/main/r-release-notes/assets/mobile-phone-false.png)
 
-* **Pour le navigateur, cela ne correspond pas à iPad** : **[!UICONTROL Mobile]** > **[!UICONTROL Le fournisseur de l&#39;appareil]** **[!UICONTROL ne correspond pas]** **[!UICONTROL Apple]** avec un conteneur OR avec **[!UICONTROL Mobile]** > **[!UICONTROL Est une tablette]** est **[!UICONTROL faux]**.
+* **Pour le navigateur, cela ne correspond pas à iPad** : **[!UICONTROL Mobile]** > **[!UICONTROL Le fournisseur de l&#39;appareil]** **[!UICONTROL ne correspond pas]** **[!UICONTROL Apple]** avec un conteneur OR avec **[!UICONTROL Mobile]** > **[!UICONTROL Est une tablette]** est **[!UICONTROL faux]**
 
   ![Pas de comprimé](/help/main/r-release-notes/assets/tablet-false.png)
 
 ### Audiences créées à l’aide de scripts de profil {#profile-scripts}
 
-Si vous utilisez `user.browserType` dans les audiences [!DNL Target Classic] héritées ou dans les scripts de profil, les modifications doivent inclure les éléments suivants :
+Si `user.browserType` est utilisé dans les audiences [!DNL Target Classic] héritées ou dans les scripts de profil, effectuez les modifications suivantes :
 
-* **BrowserType est iPhone** :
+* **BrowserType est iPhone :** remplacez `user.browserType=="iphone"` par `profile.mobile.deviceVendor == "Apple" && profile.mobile.isMobilePhone`.
+* **BrowserType n&#39;est pas iPhone :** remplacez `user.browserType!="iphone"` par `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isMobilePhone`.
+* **BrowserType est iPad :** remplacez `user.browserType=="ipad"` par `profile.mobile.deviceVendor == "Apple" && profile.mobile.isTablet`.
+* **BrowserType n&#39;est pas iPad :** remplacez `user.browserType!="ipad"` par `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`.
 
-  Remplacer :
+## Vidéo de formation {#training-video}
 
-  `user.browserType=="iphone"`
++++ Création d’audiences
 
-  Avec :
+Cette vidéo contient des informations sur l’utilisation des catégories d’audience :
 
-  `profile.mobile.deviceVendor == "Apple" && profile.mobile.isMobilePhone`
+* Créer des audiences
+* Définir des catégories d’audiences
 
-* **BrowserType n&#39;est pas iPhone** :
+>[!VIDEO](https://video.tv.adobe.com/v/3507772?captions=fre_fr)
 
-  Remplacer :
-
-  `user.browserType!="iphone"`
-
-  Avec :
-
-  `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isMobilePhone`
-
-* **BrowserType est iPad** :
-
-  Remplacer :
-
-  `user.browserType=="ipad"`
-
-  Avec :
-
-  `profile.mobile.deviceVendor == "Apple" && profile.mobile.isTablet`
-
-* **BrowserType n&#39;est pas iPad** :
-
-  Remplacer :
-
-  `user.browserType!="ipad"`
-
-  Avec :
-
-  `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-browser.md}}

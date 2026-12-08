@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -78,9 +78,9 @@ Chaque activité a besoin d’un nom, d’au moins un emplacement et des audienc
 
    ![](assets/form_2.png)
 
-1. Cliquez sur **[!UICONTROL Ajouter des ajustements d’audience]**, sélectionnez une ou plusieurs [audiences](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522), puis cliquez sur **[!UICONTROL Terminé]**.
+1. Cliquez sur **[!UICONTROL Ajouter des ajustements d’audience]**, sélectionnez une ou plusieurs [audiences](/help/main/c-target/target.md#get-started-audiences), puis cliquez sur **[!UICONTROL Terminé]**.
 
-   Dans le **[!UICONTROL compositeur d’expérience d’après les formulaires]**, les fonctionnalités complètes de l’audience ont remplacé les perfectionnements. Les perfectionnements des activités existantes ont été migrés vers des [audiences d’activité uniquement](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483).
+   Dans le **[!UICONTROL compositeur d’expérience d’après les formulaires]**, les fonctionnalités complètes de l’audience ont remplacé les perfectionnements. Les perfectionnements des activités existantes ont été migrés vers des [audiences d’activité uniquement](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience).
 
 ## Ajouter du contenu à un emplacement {#add-content}
 

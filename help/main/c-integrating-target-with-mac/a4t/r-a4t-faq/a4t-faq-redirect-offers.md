@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
 source-wordcount: '1316'
 ht-degree: 14%
@@ -48,7 +48,7 @@ Cette page répond aux questions fréquentes sur l’utilisation des offres de r
 
 +++ Prise en charge des offres de redirection dans A4T
 
-[!DNL Analytics for Adobe Target] (A4T) prend en charge [les offres de redirection](/help/main/c-experiences/c-manage-content/offer-redirect.md#task_33C80CD722564303B687948261484F94) avec les implémentations suivantes.
+[!DNL Analytics for Adobe Target] (A4T) prend en charge [les offres de redirection](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers) avec les implémentations suivantes.
 
 | Mise en œuvre | Support technique |
 |---|---|
