@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
 workflow-type: tm+mt
-source-wordcount: '2805'
-ht-degree: 25%
+source-wordcount: '1996'
+ht-degree: 24%
 ---
 # Flux {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**Sur cette page :** Découvrez comment les flux importent des entités dans [!DNL Adobe Target Recommendations], quels types de sources sont disponibles et comment créer et surveiller un flux.
+**Sur cette page :** Découvrez comment les flux importent des entités dans [!DNL Adobe Target Recommendations], quels types de sources sont disponibles et comment créer et tester un flux.
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ La liste **[!UICONTROL Flux]** (**[!UICONTROL Recommendations]** > **[!UICONTROL
 | Colonne | Description |
 |---|---|
 | **Nom** | Nom du flux spécifié lors de la création. Pour modifier le nom d’un flux, vous devez modifier le flux lui-même. Lorsque vous enregistrez le flux avec le nouveau nom, il est actualisé. |
-| **État** | État actuel du flux [1&rbrace;.](/help/main/c-recommendations/c-products/feeds.md#concept_E475986720D1400999868B3DFD14A7A0) |
+| **État** | Statut actuel du flux. Les flux présentant un problème affichent **[!UICONTROL Échec du chargement]** ou **[!UICONTROL Partiellement importés]**. Select le flux pour afficher sa boîte de dialogue de détails. <!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
 | **Type** | Les types comprennent les [classifications CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF) et [Analytics](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A). |
 | **Éléments** | Affiche le nombre d’éléments dans le flux. |
 | **Planification** | Affiche le planning de mise à jour du flux : **[!UICONTROL Quotidien]**, **[!UICONTROL Hebdomadaire]**, **[!DNL Every 2 Weeks]** ou **[!UICONTROL Jamais]**. |
@@ -77,7 +77,7 @@ La liste **[!UICONTROL Flux]** (**[!UICONTROL Recommendations]** > **[!UICONTROL
 
 * Cliquez sur l’icône **[!UICONTROL Personnaliser le tableau]** ( ![Icône Personnaliser le tableau](/help/main/assets/icons/ColumnSetting.svg) ) pour sélectionner ou désélectionner les colonnes à afficher.
 * Cliquez sur l’icône **[!UICONTROL Informations]** ( ![Icône Infos](/help/main/assets/icons/InfoOutline.svg) ) pour afficher une vignette qui affiche la date du dernier chargement et l’URL du flux.
-* Cliquez sur l’icône **[!UICONTROL Autres actions]** ( ![Icône Autres actions](/help/main/assets/icons/MoreSmallList.svg) ) pour accéder aux actions suivantes : **[!UICONTROL Désactiver]**, **[!DNL Edit]**, **[!UICONTROL Copier]** et **[!UICONTROL Supprimer]**.
+* Cliquez sur l’icône **[!UICONTROL Autres actions]** ( ![Icône Autres actions](/help/main/assets/icons/MoreSmallList.svg) ) pour accéder aux actions suivantes : **[!UICONTROL Désactiver]**, **[!DNL Edit]**, **[!UICONTROL Afficher l’historique de chargement]**, **[!UICONTROL Copier]** et **[!UICONTROL Supprimer]**.
 
 ## Types de Source {#source-types}
 
@@ -297,6 +297,14 @@ La source détermine où [!DNL Recommendations] récupère les données d&#39;en
 
 1. (Conditionnel) Si vous avez sélectionné **[!UICONTROL Classifications Analytics]**, choisissez la suite de rapports dans la liste déroulante.
 
+<!--
+1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+
+    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+
+    ![Create Feed page](../assets/feeds_9.png)
+-->
+
 1. Cliquez sur la flèche **[!UICONTROL Suivant]** pour afficher les options **[!UICONTROL Planifier]** et sélectionnez une option de mise à jour :
 
    * **[!UICONTROL Quotidienne]**
@@ -320,74 +328,13 @@ La source détermine où [!DNL Recommendations] récupère les données d&#39;en
 
 1. Cliquez sur **[!UICONTROL Enregistrer]**.
 
-Une fois que vous avez créé ou modifié un flux, il s’exécute immédiatement, puis est mis à jour en fonction de vos paramètres. Le flux doit se synchroniser, être traité et indexer avant que ses données ne soient disponibles. Le traitement se poursuit même si vous fermez [!DNL Target], et vous pouvez suivre la progression dans la liste **[!UICONTROL Flux]** avec le [statut de flux](/help/main/c-recommendations/c-products/feeds.md#status).
+<!--
+After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
+-->
 
 Pendant l’indexation, les produits et les en-têtes de flux apparaissent avant les valeurs individuelles. Vous pouvez donc déjà rechercher des produits et créer des collections, des exclusions, des conceptions et des activités.
 
 Le statut « Succès » signifie que le fichier a été trouvé et analysé correctement. Ses données ne sont disponibles qu’après l’indexation, qui prend plus de temps pour les fichiers plus volumineux. Un échec peut provenir d’une URL ou d’informations FTP incorrecte, d’un fichier manquant ou d’une erreur d’analyse.
-
-## Statuts et indicateurs des flux {#concept_E475986720D1400999868B3DFD14A7A0}
-
-Cette section décrit les statuts de flux possibles et leurs indicateurs.
-
-### Statuts des flux {#status}
-
-Un flux peut avoir les états suivants :
-
-| État | Description |
-|--- |--- |
-| **[!UICONTROL Synchronisation]** | Les détails de la configuration du flux sont en cours d’enregistrement dans [!DNL Target]. |
-| **[!UICONTROL Échec De La Synchronisation]** | Impossible d&#39;enregistrer les détails de configuration du flux dans [!DNL Target]. Essayez à nouveau. |
-| **[!UICONTROL Aucune Exécution De Flux]** | Vous avez créé un flux mais il n’a pas été planifié (la fréquence est définie sur Jamais). |
-| Planifié à *date et heure* | Le flux n’a pas été exécuté, mais il doit s’exécuter à la date et à l’heure spécifiées. |
-| **[!UICONTROL En attente de téléchargement]** | [!DNL Target] se prépare à télécharger le fichier de flux. |
-| **[!UICONTROL Téléchargement Du Fichier De Flux]** | [!DNL Target] télécharge le fichier de flux. |
-| **[!UICONTROL Importation D&#39;Éléments]** | [!DNL Target] importe des éléments à partir du fichier de flux. |
-| Flux importé avec succès à l’*heure* | [!DNL Target] a importé le fichier de flux dans son système de diffusion de contenu. Des modifications ont été apportées aux attributs d’élément dans le système de diffusion de contenu et seront bientôt répercutées dans les recommandations diffusées. Si vous ne voyez pas les modifications attendues, réessayez et actualisez la page contenant les recommandations.<br>Remarques :<ul><li>Si les modifications apportées aux attributs d’un élément entraînent l’exclusion d’un élément des recommandations, l’exclusion est immédiatement répercutée. Si un élément vient d’être ajouté ou si des modifications sont apportées aux attributs, un élément n’est *plus exclu* des recommandations, il n’est pas reflété avant la prochaine mise à jour de l’algorithme, qui se produit dans les 24 heures.</li><li>Lorsque ce statut s’affiche, les mises à jour peuvent ne pas encore être reflétées dans l’interface utilisateur de la **[!UICONTROL recherche catalogue]**. Un statut distinct est répertorié dans **[!UICONTROL Recherche catalogue]** indiquant la dernière fois que le catalogue consultable a été mis à jour.</li></ul> |
-| Échec de l’importation partielle | Certaines lignes du fichier de flux n’ont pas été chargées. Voir [Échec de l’importation partielle](#partial-import-failed). |
-| **[!UICONTROL Échec de l&#39;indexation]** | L’opération d’index a échoué. Essayez à nouveau. |
-| Serveur **[!UICONTROL Introuvable]** | Les emplacements FTP, SFTP ou URL ne sont pas valides ou sont inaccessibles. |
-
-#### Échec de l’import partiel {#partial-import-failed}
-
-Auparavant, lorsque toutes les lignes n’étaient pas chargées, le flux était toujours marqué comme réussi. Cela donnait la fausse impression que toutes les lignes avaient été chargées. Le message indique maintenant ce qui s’est passé : le flux est marqué comme échec de l’importation partielle au lieu de réussite.
-
-Le scénario suivant montre pourquoi une importation de flux partielle peut se produire :
-
-* Vous avez chargé un fichier de flux pour l’environnement de production, par exemple 100 lignes.
-* Le flux a exécuté et chargé 80 de ces lignes et en a ignoré 20 en raison d’une mise en forme incorrecte, d’un champ contenant plus de caractères, etc.
-* Le flux a été marqué comme réussi dans l’interface utilisateur, ce qui vous donne l’impression que les 100 lignes ont toutes été chargées.
-* Vous attendez certains de ces 20 produits dans la livraison d&#39;une activité, mais ce n&#39;est pas le cas.
-* Le flux que vous avez chargé contient les détails des produits en question, mais vous ne les voyez pas en arrière-plan lorsque vous effectuez une requête via l’API Entity, ce qui indique qu’ils ne se trouvent pas en arrière-plan.
-
-Pour mettre à jour un flux (par exemple, pour apporter des modifications à la configuration ou au fichier du flux), ouvrez le flux, apportez les modifications souhaitées, puis cliquez sur **[!UICONTROL Enregistrer]**. Le délai d’expiration des entités téléchargées est de 61 jours. Consultez la remarque dans la [Présentation des flux](#concept_D1E9C7347C5D4583AA69B02E79607890) pour connaître la fréquence de chargement.
-
-### Indicateurs de statut du flux {#section_3C8A236C5CB84C769A9E9E36B8BFABA4}
-
-Les indicateurs de l’état du flux suivants s’affichent dans la colonne **[!UICONTROL État]** :
-
-| Indicateur d’état | Description |
-|--- |--- |
-| Indicateur d’état vert | Une fois l’indexation du flux terminée, celui-ci est marqué d’un point vert pour indiquer que son état est Succès. |
-| Indicateur d’état jaune | Lorsqu’un index de flux ou un flux est retardé de 25 % par rapport à la fréquence du flux, un point d’état jaune s’affiche. Par exemple, un point jaune s’affiche pour qu’un jeu de flux s’exécute tous les jours si l’index ne s’est pas terminé six heures après l’heure planifiée. Remarque : une fois que le statut du flux est « En attente de la file d’attente de l’index », les valeurs nouvellement mises à jour sont disponibles dans la diffusion et le traitement des critères. |
-| Indicateur d’état blanc | Lorsqu’un flux n’est pas planifié, un point d’état blanc indique que le flux n’a pas encore été exécuté. |
-| Indicateur d’état rouge | Si le flux ne parvient pas à charger les données sur le serveur, un indicateur de statut rouge s’affiche. |
-
-Prenons les exemples suivants :
-
-**Exemple 1 :**
-
-* Premier jour : processus quotidiens d’alimentation à 9 h (heure du Pacifique).
-* Jour deux : il est 15h30 et le flux n&#39;a pas fonctionné depuis hier à 9h00.
-
-L’état doit être jaune car l’index aurait dû s’exécuter il y a environ 6,5 heures. 6,5 heures +24 = 127 % de l’intervalle d’exécution du flux.
-
-**Exemple 2 :**
-
-* 1er janvier : processus mensuels d&#39;alimentation à 9 h (heure du Pacifique)
-* 3 février : il est 10h00 et le flux n&#39;a pas fonctionné depuis un mois, un jour et une heure auparavant.
-
-L’état doit être jaune car l’index aurait dû s’exécuter il y a environ un jour et une heure. Même si cela représente seulement (31+(1/25))/30 = 1,03 % du paramètre de fréquence, le délai d’un jour maximum a été dépassé.
 
 ## Vidéos de formation
 
