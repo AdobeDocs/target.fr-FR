@@ -2,7 +2,7 @@
 keywords: flux de recommandations;statut du flux;erreur de chargement;test de la connexion;dépannage
 description: Découvrez comment lire le statut d’un flux, comprendre les erreurs de chargement et corriger les échecs de flux courants dans [!DNL Adobe Target] [!DNL Recommendations].
 title: Statuts des flux et erreurs de chargement dans [!DNL Target Recommendations]
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
