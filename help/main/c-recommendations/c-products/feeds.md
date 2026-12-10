@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
+source-git-commit: d2246e4786da71ba6369bdc07fc90ea9d9361ea3
 workflow-type: tm+mt
-source-wordcount: '1996'
-ht-degree: 24%
+source-wordcount: '2141'
+ht-degree: 23%
 ---
 # Flux {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**Sur cette page :** Découvrez comment les flux importent des entités dans [!DNL Adobe Target Recommendations], quels types de sources sont disponibles et comment créer et tester un flux.
+**Sur cette page :** Découvrez comment les flux importent des entités dans [!DNL Adobe Target Recommendations], quels types de sources sont disponibles et comment créer, tester et diagnostiquer ou résoudre les problèmes liés aux flux.
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ La liste **[!UICONTROL Flux]** (**[!UICONTROL Recommendations]** > **[!UICONTROL
 | Colonne | Description |
 |---|---|
 | **Nom** | Nom du flux spécifié lors de la création. Pour modifier le nom d’un flux, vous devez modifier le flux lui-même. Lorsque vous enregistrez le flux avec le nouveau nom, il est actualisé. |
-| **État** | Statut actuel du flux. Les flux présentant un problème affichent **[!UICONTROL Échec du chargement]** ou **[!UICONTROL Partiellement importés]**. Select le flux pour afficher sa boîte de dialogue de détails. <!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
+| **État** | État actuel du flux [1&rbrace;. &#x200B;](/help/main/c-recommendations/c-products/feed-statuses.md)Les flux présentant un problème affichent **[!UICONTROL Échec du chargement]** ou **[!UICONTROL Partiellement importés]**. Select le flux pour afficher sa boîte de dialogue de détails. Voir [Découvrez pourquoi un flux a échoué](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors). |
 | **Type** | Les types comprennent les [classifications CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF) et [Analytics](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A). |
 | **Éléments** | Affiche le nombre d’éléments dans le flux. |
 | **Planification** | Affiche le planning de mise à jour du flux : **[!UICONTROL Quotidien]**, **[!UICONTROL Hebdomadaire]**, **[!DNL Every 2 Weeks]** ou **[!UICONTROL Jamais]**. |
@@ -297,13 +297,11 @@ La source détermine où [!DNL Recommendations] récupère les données d&#39;en
 
 1. (Conditionnel) Si vous avez sélectionné **[!UICONTROL Classifications Analytics]**, choisissez la suite de rapports dans la liste déroulante.
 
-<!--
-1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+1. Testez la connexion à votre flux. Par défaut, [!DNL Target] teste la connexion à votre flux via URL, FTP ou SFTP avant de pouvoir continuer. Si la configuration de flux n’est pas valide, vous ne pouvez pas passer à l’étape suivante, ce qui vous empêche de créer un flux erroné. Vous pouvez également cliquer sur **[!UICONTROL Tester la connexion]** pour exécuter le test vous-même.
 
-    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+   Notez que le test n’enregistre pas le flux. Vous pouvez donc identifier et résoudre les problèmes liés à l’URL ou aux informations d’identification avant que le flux ne commence à échouer.
 
-    ![Create Feed page](../assets/feeds_9.png)
--->
+   ![Créer une page de flux](../assets/feeds_9.png)
 
 1. Cliquez sur la flèche **[!UICONTROL Suivant]** pour afficher les options **[!UICONTROL Planifier]** et sélectionnez une option de mise à jour :
 
@@ -328,9 +326,7 @@ La source détermine où [!DNL Recommendations] récupère les données d&#39;en
 
 1. Cliquez sur **[!UICONTROL Enregistrer]**.
 
-<!--
-After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
--->
+Une fois que vous avez créé ou modifié un flux, il s’exécute immédiatement, puis est mis à jour en fonction de vos paramètres. Le flux doit se synchroniser, être traité et indexer avant que ses données ne soient disponibles. Le traitement se poursuit même si vous fermez [!DNL Target], et vous pouvez suivre la progression dans la liste **[!UICONTROL Flux]** avec le [statut de flux](/help/main/c-recommendations/c-products/feed-statuses.md#status).
 
 Pendant l’indexation, les produits et les en-têtes de flux apparaissent avant les valeurs individuelles. Vous pouvez donc déjà rechercher des produits et créer des collections, des exclusions, des conceptions et des activités.
 
