@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 20%
+source-wordcount: '1231'
+ht-degree: 13%
 ---
 # Notes de mise à jour [!DNL Target] (actuelles)
 
@@ -40,7 +40,81 @@ Découvrez les dernières fonctionnalités, améliorations et correctifs de [!DN
 
 Les numéros de problème, tels que TGT-12345, sont destinés à une utilisation interne à [!DNL Adobe].
 
-## [!DNL Target Standard/Premium] 26.12.1 (10 Décembre 2026)
+## [!DNL Target Standard/Premium] 26.12.2 (11 Décembre 2026)
+
+<table>
+<thead>
+<tr>
+<th><strong>Priorités d’action ajoutées au menu Activités</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>La nouvelle page <strong>Priorités exploitables</strong> centralise les situations de votre compte [!DNL Target] qui nécessitent une décision ou une action, ce qui supprime la nécessité de passer en revue chaque activité individuellement. [!DNL Target] analyse quotidiennement les données de votre compte et affiche chaque situation détectée sous la forme d'une carte qui le décrit et vous recommande l'étape suivante.</p>
+<ul>
+<li>L’onglet <strong>Nécessite une attention</strong> identifie les tests en direct qui sont prêts pour une décision, qui ont tendance à donner un résultat probant ou qui ne produiront probablement pas de résultat concluant.</li>
+<li>L’onglet <strong>Tester les candidats</strong> identifie les emplacements à trafic élevé qu’aucune activité n’utilise et les fonctionnalités de personnalisation que votre compte n’utilise pas encore.</li>
+<li>L’onglet <strong>Nettoyage</strong> répertorie les audiences enregistrées qui ne sont plus modifiées ni utilisées, afin que vous puissiez les réutiliser ou les supprimer.</li>
+<li>À partir des cartes, vous pouvez diagnostiquer un test, concevoir un test ou examiner les audiences inutilisées avec [!DNL Coworker].</li>
+</ul>
+<p>Pour accéder à cette page, sélectionnez <strong>Activités</strong> &gt; <strong>Priorités d’action</strong>.</p>
+<p>Pour plus d'informations, consultez la page <a href="../c-activities/actionable-priorities.md">Priorités d'action</a>.</p>
+<p>Référence de l’événement : TGT-56868</p>
+<img src="../r-release-notes/assets/actionable.gif">
+</td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<thead>
+<tr>
+<th><strong>Recommandations ajoutées à la bannière Informations sur l’IA</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>La bannière <strong>Statut de l’activité</strong> dans l’onglet <strong>Informations sur l’IA</strong> des activités A/B manuelles éligibles affiche désormais le statut de l’activité, les recommandations et les avertissements pour vous aider à décider de la marche à suivre. </p>
+<p>Ce conseil est donné à titre d'information seulement. [!DNL Target] n’arrête pas une activité ou ne déploie pas automatiquement une expérience.</p>
+<p>Pour plus d’informations, consultez la page <a href="../c-activities/ai-insights.md">Informations sur l’IA</a>.</p>
+<img src="../r-release-notes/assets/activity-status-banner.png">
+<p>Référence de l'événement : TOP-6063</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th><strong>Test des messages d’erreur de connexion et de chargement ajoutés aux flux de Recommendations</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot of the Test Connection button and the feed details panel here -->
+<p>[!DNL Target] fournit désormais des commentaires plus détaillés sur les chargements de flux [!DNL Recommendations]. Lorsqu’un chargement échoue ou n’est que partiellement importé, l’interface utilisateur [!DNL Target] indique la cause du problème et l’étape suivante recommandée, qui vous aide à résoudre les problèmes de flux avant qu’ils n’affectent vos recommandations.</p>
+<ul>
+<li>Un bouton <strong>Tester la connexion</strong> vérifie que [!DNL Target] peut atteindre le flux avant son enregistrement.</li>
+<li>Les détails du flux indiquent la dernière tentative de chargement, les éléments ayant échoué d’une importation partielle avec la raison de chaque échec et l’historique de chargement du flux.</li>
+<li>Si votre organisation a accès à [!DNL Coworker], <strong>Demander de l'aide à un collègue</strong> vous aide à corriger l'erreur.</li>
+</ul>
+<p>Pour plus d'informations, voir <a href="../c-recommendations/c-products/feed-statuses.md#upload-errors">Découvrez pourquoi un flux a échoué</a>.</p>
+<p>Référence du problème : TAPER-8762</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+| Zone | Changement | Problème |
+|---|---|---|
+| [!UICONTROL Rapports] | **Chevauchement des segments dans le panneau latéral des rapports de segments automatisés**<br> Correction d’un problème en raison duquel les détails du segment dans le panneau latéral du rapport de segments automatisés se chevauchaient, ce qui les rendait illisibles. | TGT-56780 |
+
+## [!DNL Target Standard/Premium] 26.12.1 (3 Décembre 2026)
 
 <table>
 <thead>
