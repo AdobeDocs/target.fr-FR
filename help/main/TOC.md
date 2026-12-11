@@ -3,9 +3,9 @@ user-guide-title: Guide du spécialiste d’Adobe Target
 breadcrumb-title: Guide de Target
 user-guide-description: Découvrez comment personnaliser les expériences clientèle sur les sites web, les applications et les canaux sociaux pour augmenter le chiffre d’affaires.
 feature-set: Target
-source-git-commit: 2f17b1fc725015754ad1b9eb07e5b9afc98c1fbe
+source-git-commit: 1c078ae7ebfac713ecc79579b93a468b00f9c888
 workflow-type: tm+mt
-source-wordcount: '1328'
+source-wordcount: '1330'
 ht-degree: 69%
 ---
 
@@ -117,6 +117,7 @@ ht-degree: 69%
 + Activités {#activities}
   + [Prise en main des activités](c-activities/activities.md)
   + [Tableau de bord des informations](c-activities/insights-dashboard.md)
+  + [Priorités réalisables](c-activities/actionable-priorities.md)
   + [Calculateur de taille d’échantillon](c-activities/sample-size-calculator.md)
   + [Types d’activités de Target](c-activities/target-activities-guide.md)
   + [Modification d’une activité](c-activities/edit-activity.md)
@@ -333,4 +334,4 @@ ht-degree: 69%
   + [Limites](r-troubleshooting-target/target-limits.md)
 + API de Target {#apis}
   + [Prise en main des SDK et API d’Adobe Target](/help/main/api/api-overview.md)
-+ [Informations sur les ressources et les contacts &#x200B;](cmp-resources-and-contact-information.md)
++ [Informations sur les ressources et les contacts ](cmp-resources-and-contact-information.md)
