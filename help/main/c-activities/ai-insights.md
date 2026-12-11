@@ -6,10 +6,10 @@ feature: Activities
 role: User
 level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '788'
-ht-degree: 35%
+source-wordcount: '881'
+ht-degree: 31%
 ---
 # Informations sur l’IA {#ai-insights}
 
@@ -26,6 +26,16 @@ ht-degree: 35%
 >La section **[!UICONTROL Informations sur l’IA]** est disponible uniquement pour les **[!UICONTROL activités de test A/B]** avec affectation du trafic **[!UICONTROL manuelle]**.
 
 Le menu **[!UICONTROL Informations sur l’IA]** de votre **[!UICONTROL Présentation des activités]** permet d’accéder aux informations et aux opportunités d’optimisation. Utilisez cet onglet pour passer en revue les enseignements tirés des expériences, comparer des traitements et identifier les modifications susceptibles d’améliorer les taux de conversion.
+
+La bannière **[!UICONTROL Statut de l’activité]** de l’onglet **[!UICONTROL Informations sur l’IA]** affiche le statut de l’activité, les recommandations et les avertissements pour vous aider à décider de l’étape suivante :
+
+* **Statut** : signification statistique, expérience principale et délai estimé jusqu’à la signification.
+* **[!UICONTROL Recommandation]** : étape suivante suggérée, par exemple l’arrêt de l’activité et le déploiement de l’expérience gagnante ou l’arrêt d’une activité qui n’aura probablement pas d’importance.
+* **Avertissements** : problèmes tels que des vues ou des résultats manquants, un trafic ralenti ou un effet élévateur négatif élevé.
+
+Les recommandations sont fournies uniquement à titre d’information. [!DNL Target] n’arrête pas une activité ou ne déploie pas automatiquement une expérience.
+
+![](assets/ai-insights-activity-status.png)
 
 ## Configuration pour les insights et les opportunités de l’IA
 
@@ -75,7 +85,7 @@ La mesure principale est automatiquement extraite des paramètres de création d
 
 1. Ouvrez votre activité dans [!DNL Adobe Target].
 
-1. Sélectionnez le menu **[!UICONTROL Informations d’IA]** pour ouvrir le panneau de configuration.
+1. Select le menu **[!UICONTROL Informations d’IA]** pour ouvrir le panneau de configuration.
 
 1. Cliquez sur ![](assets/do-not-localize/Smock_Edit_18_N.svg) pour créer une hypothèse pour votre expérience.
 
@@ -134,7 +144,7 @@ Le panneau **[!UICONTROL Opportunités]** affiche des recommandations générée
 
    ![](assets/ai-insights-5.png)
 
-1. Sélectionnez une opportunité pour ouvrir la fenêtre Détails de l’opportunité , qui décrit une expérience ou une variation spécifique. Cette vue comprend :
+1. Select une opportunité d’ouvrir la fenêtre Détails de l’opportunité , qui décrit une expérience ou une variation spécifique. Cette vue comprend :
 
    * Image de l’expérience actuelle utilisée pour générer l’opportunité.
 
