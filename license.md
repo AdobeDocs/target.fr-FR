@@ -3,11 +3,10 @@ source-git-commit: 98e2d72b31baef3c1eb98628a0224d9402bf1739
 workflow-type: tm+mt
 source-wordcount: '171'
 ht-degree: 46%
-
 ---
 # Licence MIT
 
-© Copyright 2021 Adobe. Tous droits réservés.
+© Copyright 2021 Adobe. All rights reserved.
 
 Une autorisation est accordée, gratuitement, à toute personne obtenant une copie de ce logiciel et des fichiers de documentation associés (le « Logiciel »), afin de traiter le Logiciel sans restriction, y compris et sans s’y limiter, les droits d’utilisation, de copie, de modification, de fusion, de publication, de distribution, de cession sous-licence et/ou de vente du Logiciel, et de permettre aux personnes auxquelles le Logiciel est fourni de le faire, sous réserve des conditions suivantes :
 
