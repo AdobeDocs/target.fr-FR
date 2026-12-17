@@ -2,7 +2,7 @@
 keywords: recommendations;marché;multi-marché;région;régional;environnement;collection;attribut d’élément;attribut de profil;sauvegarde
 description: Découvrez comment afficher aux visiteurs les recommandations qui correspondent à leur marché dans les recommandations Adobe Target.
 title: Fournir des recommandations spécifiques au marché
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 hide: hide-from-toc
 feature: Recommendations
 product_v2:
@@ -146,7 +146,7 @@ Gardez ces points à l’esprit :
 
 * Si votre site sélectionne l’environnement avec un ID dans l’appel API de diffusion au lieu de l’hôte, validez ce routage seul.
 
-Pour connaître le comportement du catalogue et de la prévisualisation, voir [Configurer les paramètres de Recommendations](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations#configure-recommendations-settings).
+Pour connaître le comportement du catalogue et de la prévisualisation, voir [Configurer les paramètres de Recommendations](https://experienceleague.adobe.com/fr/docs/target-dev/developer/recommendations#configure-recommendations-settings).
 
 ## Option 3 : utilisation des collections avec les audiences {#collections}
 
