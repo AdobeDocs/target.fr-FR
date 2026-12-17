@@ -5,9 +5,9 @@ title: Priorités réalisables
 feature: Activities
 role: User
 level: Beginner
-source-git-commit: 91c48fd0d121dae107bf3e278118363cfc9be304
+source-git-commit: 1380dfccf4f09fe66e5ff00072d43a6cc24cf69f
 workflow-type: tm+mt
-source-wordcount: '1801'
+source-wordcount: '1803'
 ht-degree: 0%
 ---
 # Priorités réalisables {#actionable-priorities}
@@ -43,7 +43,8 @@ Les signaux de cet onglet s&#39;appliquent uniquement aux tests A/B suivants :
 * Tests A/B manuels qui sont actifs, qui ont été activés pour la première fois il y a au moins 14 jours et qui n’ont pas de date de fin ou de date de fin dans le futur.
 * Tests utilisant la méthode statistique standard [!DNL Target]. Les tests qui utilisent le reporting bayésien sont exclus.
 * Tests avec une mesure d’objectif de conversion ou de chiffre d’affaires.
-* Les tests qui utilisent [[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) comme source de création de rapports sont évalués sur les données [!DNL Analytics]. Les tests qui utilisent [!DNL Customer Journey Analytics] comme source de création de rapports sont exclus.
+* Les tests qui utilisent [[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) comme source de création de rapports sont évalués sur les données [!DNL Analytics].
+* Les tests qui utilisent [[!DNL Customer Journey Analytics]](../c-integrating-target-with-mac/cja/target-reporting-in-cja.md) comme source de création de rapports sont évalués sur les données [!DNL Customer Journey Analytics].
 
 Une expérience n’est comparée au contrôle qu’une fois qu’elle a reçu au moins 1 000 visiteurs.
 
