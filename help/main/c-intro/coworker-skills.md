@@ -8,9 +8,9 @@ level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
-source-wordcount: '786'
+source-wordcount: '848'
 ht-degree: 2%
 ---
 
@@ -27,7 +27,7 @@ Les compétences de collègues aident les utilisateurs d’Adobe Target à utili
 [!DNL Adobe Target] Les outils MCP et Coworker sont documentés séparément et fournissent différentes fonctionnalités :
 
 * [MCP Target](/help/main/c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md) documente les outils individuels exposés par le serveur MCP direct, y compris leurs types d&#39;activités pris en charge, leurs paramètres, leurs autorisations et leur portée en lecture ou en écriture.
-* [Coworker](https://experienceleague.adobe.com/fr/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) fournit une couche d’orchestration en langage naturel distincte qui peut combiner des fonctionnalités et appliquer des workflows supplémentaires.
+* [Coworker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) fournit une couche d’orchestration en langage naturel distincte qui peut combiner des fonctionnalités et appliquer des workflows supplémentaires.
 
 Le tableau suivant présente une comparaison de haut niveau des fonctionnalités associées.
 
@@ -39,6 +39,7 @@ Le tableau suivant présente une comparaison de haut niveau des fonctionnalités
 | Créez une activité de compositeur d’expérience visuelle Target, une activité de ciblage d’expérience ou un test A/B | Oui | Oui |
 | Création d’une activité Target Recommendations | Oui | Oui |
 | Création d’une offre HTML ou JSON dans Target | Oui | Oui |
+| Recherchez un élément de page décrit en langage clair et prévisualisez une modification avant d’enregistrer | Non | Oui |
 | Utilisation d’un fragment de contenu AEM dans une activité Target | Non | Oui |
 | Recommandez ce qui fonctionne et ce qui doit être testé ensuite | Aucun conseil ou conseil générique | Oui |
 
@@ -51,7 +52,8 @@ Les compétences suivantes sont disponibles sous le plug-in **Target**.
 | **Parcourir Les Entités Cible** | Permet la découverte, le contrôle et le comptage des entités Target en lecture seule, y compris les activités, les audiences, les offres et la configuration associée. | « Répertoriez mes activités actives.« <br>« Combien d’activités sont en cours d’exécution ?« <br>« Affichez-moi les audiences et les offres utilisées par cette activité. » |
 | **Verdict De L’Activité Target** | Détermine si une activité est prête à être expédiée, si elle doit attendre davantage de données, si elle doit s’arrêter ou si elle doit être corrigée. Pour cela, vous utilisez des calculs d’importance et des contrôles de configuration. | « Dois-je envoyer ce test ? »<br>« Cette activité est-elle prête à s’arrêter ? »<br>« La configuration d’activité actuelle présente-t-elle des problèmes ? » |
 | **Gérer Les Entités Cible** | Crée et configure des activités et des offres, génère des URL d’assurance qualité et crée ou optimise du contenu d’offre. | « Créez un test A/B pour la page d’accueil.« <br>« Créez une offre pour l’expérience des visiteurs récurrents.« <br>« Générez une URL d’assurance qualité pour cette activité. » |
-| **Compositeur D’Expérience Visuelle Target** | Crée et modifie les activités du compositeur d’expérience visuelle et leurs audiences de diffusion de pages. | « Créez un test A/B du compositeur d’expérience visuelle pour la page d’accueil. »<br>« Modifiez le titre principal dans mon activité de compositeur d’expérience visuelle.« <br>« Créez une audience de diffusion de page pour cette activité de compositeur d’expérience visuelle. » |
+| **Compositeur D’Expérience Visuelle Target** | Crée et modifie les activités du compositeur d’expérience visuelle et leurs audiences de diffusion de pages, avec des aperçus avant et après. | « Créez un test A/B du compositeur d’expérience visuelle pour la page d’accueil. »<br>« Modifiez le titre principal dans mon activité de compositeur d’expérience visuelle.« <br>« Créez une audience de diffusion de page pour cette activité de compositeur d’expérience visuelle. » |
+| **Page Cible** | Lit une page web, trouve les éléments que vous décrivez et planifie les modifications avec un aperçu avant et après et votre approbation avant d’enregistrer. | « Que se passe-t-il sur `<URL>` ? »<br>« Recherchez le CTA de la page d’accueil principale. »<br>« Changez le texte CTA principal en Shop Summer. » |
 | **Configurer L’Activité Cible** | Les guides terminent la création de l’activité A/B, ciblage d’expérience ou compositeur d’expérience visuelle, y compris les conditions préalables, la planification, l’assurance qualité et l’activation. | « Aidez-moi à créer mon premier test. »<br>« De quoi ai-je besoin avant de créer une activité de ciblage d’expérience ? »<br>« Découvrez-moi comment planifier, contrôler la qualité et activer cette activité. » |
 | **Intelligence Target** | Audits Ciblez les programmes sur les risques, les collisions, les erreurs de configuration, les problèmes d’hygiène et les gains rapides. | « Auditer mes activités Target. »<br>« Rechercher des collisions ou des risques de configuration dans mes activités. »<br>« Quels gains rapides peuvent améliorer l’hygiène de mon programme Target ? » |
 | **Stratégie Target** | Analyse les données historiques de Target pour identifier les modèles gagnants et recommande des tests futurs. | « Sur quoi dois-je tester en fonction des résultats précédents ? »<br>« Quels modèles apparaissent dans mes tests les plus performants ? »<br>« Recommandez un test de suivi en fonction des résultats de cette activité. » |
