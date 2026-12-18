@@ -6,7 +6,7 @@ feature: Overview
 role: User
 level: Beginner, Intermediate
 hide: true
-source-git-commit: 654832fddd8037b8d0cab5e275a40aceec5d8ef8
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
 source-wordcount: '2361'
 ht-degree: 0%
@@ -28,7 +28,7 @@ ht-degree: 0%
 
 >[!IMPORTANT]
 >
->Plusieurs compétences ont été renommées, fusionnées ou fractionnées. Pour trouver la compétence qui remplace une précédente, voir [Compétences précédentes et leurs remplacements](/help/main/c-intro/coworker-skills.md#previous-skills).
+>Plusieurs compétences ont été renommées, fusionnées ou fractionnées. Pour trouver la compétence qui remplace une précédente, voir [Compétences précédentes et leurs remplacements](/help/main/c-intro/coworker-skills-gs.md#previous-skills).
 
 Utilisez les compétences du plug-in **Optimisation de l’expérience** pour planifier, évaluer et améliorer vos tests dans Adobe Target et Experimentation Accelerator (expériences Adobe Journey Optimizer). Décrivez votre tâche dans la conversation avec vos collègues, puis passez en revue les recommandations ou l’analyse renvoyées avant d’entreprendre une action.
 

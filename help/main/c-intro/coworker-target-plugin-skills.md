@@ -6,7 +6,7 @@ feature: Overview
 role: User
 level: Beginner, Intermediate
 hide: true
-source-git-commit: 654832fddd8037b8d0cab5e275a40aceec5d8ef8
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
 source-wordcount: '1848'
 ht-degree: 2%
@@ -26,7 +26,7 @@ ht-degree: 2%
 * [Collègue pour l’optimisation de l’expérience](/help/main/c-intro/coworker-experience-optimization-skills.md)
 * **Collègue pour Adobe Target**
 
-Utilisez les compétences du plug-in **Adobe Target** pour parcourir vos ressources Target, récupérer des rapports d’activité et gérer vos activités, audiences, offres et recommandations. Décrivez votre tâche dans la conversation avec vos collègues, puis passez en revue les recommandations, la configuration ou l’analyse renvoyées avant d’entreprendre une action. Pour trouver la compétence qui remplace une précédente, voir [Compétences précédentes et leurs remplacements](/help/main/c-intro/coworker-skills.md#previous-skills).
+Utilisez les compétences du plug-in **Adobe Target** pour parcourir vos ressources Target, récupérer des rapports d’activité et gérer vos activités, audiences, offres et recommandations. Décrivez votre tâche dans la conversation avec vos collègues, puis passez en revue les recommandations, la configuration ou l’analyse renvoyées avant d’entreprendre une action. Pour trouver la compétence qui remplace une précédente, voir [Compétences précédentes et leurs remplacements](/help/main/c-intro/coworker-skills-gs.md#previous-skills).
 
 | Compétence | Ce qu&#39;il fait |
 | --- | --- |
